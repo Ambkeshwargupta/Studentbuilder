@@ -10,7 +10,7 @@ StudentBuilder is an independent, official-source-first student opportunity inde
 - A scheduled discovery worker using Tavily and Exa for web discovery, Firecrawl for page extraction, and OpenRouter for structured fact extraction.
 - RSS/Atom feed ingestion from the publisher feeds in `sources/feeds.json`.
 - A human-review queue in `data/discovered/pending.json`.
-- A public opportunity page that reads **only** `data/discovered/verified.json`.
+- A public opportunity page backed by a same-origin Vercel Function at `/api/opportunities`; the endpoint reads **only** `data/discovered/verified.json` and filters to human-verified open/upcoming records.
 - A daily GitHub Actions workflow and a manual workflow trigger.
 
 The worker creates **review leads**, not verified listings. It does not decide that an application is open, and it never publishes AI-extracted records to the public verified list. A person must inspect the original organiser page and move a record into the verified file under the rules in [docs/review-workflow.md](docs/review-workflow.md).
@@ -112,7 +112,7 @@ A static production snapshot has been deployed at:
 
 - https://studentbuilder.vercel.app/
 
-The Vercel project in this foundation release was created from a repository snapshot; it is not yet connected to GitHub for automatic Vercel redeploys. New commits to this repository therefore do **not** automatically update the Vercel site. Connect the repository in Vercel's project Settings → Git or create a new deployment after website changes.
+The Vercel project in this release is deployed from repository snapshots and is not yet connected to GitHub for automatic Vercel redeploys. New website-code commits therefore do **not** automatically update the Vercel site; deploy a fresh snapshot after frontend or API changes. The public opportunity data is fetched by `/api/opportunities` from the repository's verified JSON and is cached briefly at the Vercel edge, so editing `verified.json` does not require rebuilding the static pages.
 
 A GitHub Pages Actions workflow is also included at `.github/workflows/pages.yml`. To use it instead, open repository Settings → Pages and set the build and deployment source to **GitHub Actions**. Note that GitHub Pages deployment via the separate workflow is not automatic until Pages has been enabled.
 
