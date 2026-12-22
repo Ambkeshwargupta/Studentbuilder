@@ -8,6 +8,12 @@
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[c]));
   const clean = value => value && String(value).trim() ? String(value).trim() : "";
+  const safeUrl = value => {
+    const candidate = clean(value);
+    return /^https?:\/\//i.test(candidate) ? candidate : "";
+  };
+  const params = new URLSearchParams(window.location.search);
+  if (search) search.value = params.get("q") || "";
   let records = [];
 
   const render = () => {
@@ -41,8 +47,8 @@
         item.stipend_or_benefit ? '<div class="opportunity-detail"><b>BENEFIT</b><span>' + escapeHtml(item.stipend_or_benefit) + '</span></div>' : "",
         deadline ? '<div class="opportunity-detail"><b>DEADLINE</b><span>' + escapeHtml(deadline) + '</span></div>' : ""
       ].filter(Boolean).join("");
-      const apply = clean(item.application_url);
-      const source = clean(item.source_url);
+      const apply = safeUrl(item.application_url);
+      const source = safeUrl(item.source_url);
       card.innerHTML =
         '<div class="opportunity-card-head"><span class="opportunity-category">' +
         escapeHtml(String(item.category || "other").replace("-", " ").toUpperCase()) +
