@@ -80,7 +80,7 @@
             '<div class="source-card-top"><span class="source-type">' + escapeHtml(item.kindLabel) + '</span><span class="source-mark">' + escapeHtml(item.monogram) + '</span></div>' +
             '<h3>' + escapeHtml(item.name) + '</h3>' +
             '<p>' + escapeHtml(item.description) + '</p>' +
-            '<div class="source-card-bottom"><div class="source-tags">' + tags + '</div><a class="source-open" href="' + escapeAttr(item.url) + '" target="_blank" rel="noopener noreferrer">Official source <span>↗</span></a></div>';
+            '<div class="source-card-bottom"><div class="source-tags">' + tags + '</div><a class="source-open" href="' + escapeAttr(item.url) + '" target="_blank" rel="noopener noreferrer">Visit publisher <span>↗</span></a></div>';
           list.appendChild(card);
         });
       } catch (error) {
