@@ -2,47 +2,109 @@
 
 **Find the openings that don't find you.**
 
-StudentBuilder is an independent, official-source-first index for student opportunities: research programmes, institute internships, campus leadership, open source, hackathons, student benefits and scholarships.
+StudentBuilder is an independent, official-source-first student opportunity index covering institute research, internships, student leadership, open source, hackathons, student benefits and scholarships.
 
-## Foundation edition
+## What is live in this repository
 
-This repository contains the editorial-style public frontend and a starter source watchlist. It is intentionally transparent about what is and is not live:
+- An editorial-style static website with a source map and an opportunity listings page.
+- A scheduled discovery worker using Tavily and Exa for web discovery, Firecrawl for page extraction, and OpenRouter for structured fact extraction.
+- RSS/Atom feed ingestion from the publisher feeds in `sources/feeds.json`.
+- A human-review queue in `data/discovered/pending.json`.
+- A public opportunity page that reads **only** `data/discovered/verified.json`.
+- A daily GitHub Actions workflow and a manual workflow trigger.
 
-- The source directory links to official programme owners, institutes and established discovery platforms.
-- The site does **not** claim that every listed programme is currently accepting applications.
-- A programme page is not the same as an active opportunity listing.
-- The Google Summer of Code 2027 signal on the homepage links to the official programme page and reflects the contributor application dates shown there when this edition was prepared.
-- There is no automated crawler, login system or database connected yet. Those are planned engineering phases, not features to imply as already running.
+The worker creates **review leads**, not verified listings. It does not decide that an application is open, and it never publishes AI-extracted records to the public verified list. A person must inspect the original organiser page and move a record into the verified file under the rules in [docs/review-workflow.md](docs/review-workflow.md).
 
 ## Pages
 
-- index.html — editorial homepage
-- explore.html — searchable, filterable source directory
-- sources.html — source watchlist
-- method.html — discovery and verification standard
-- contribute.html — suggest a source through a pre-filled GitHub issue
+- `index.html` — homepage and quick search
+- `explore.html` — source map and publisher directory
+- `opportunities.html` — human-reviewed, current opportunity listings
+- `sources.html` — source watchlist
+- `method.html` — discovery and verification standard
+- `contribute.html` — suggest a source through a pre-filled GitHub issue
 
-## Run locally
+## Discovery pipeline
 
-This is a dependency-free static frontend.
+1. Search the configured opportunity queries through Tavily and Exa.
+2. Read the configured RSS/Atom feeds as additional discovery signals.
+3. Normalize and deduplicate candidate URLs.
+4. Check `robots.txt` and skip pages when disallowed or when access rules cannot be checked.
+5. Scrape a small number of candidate pages through Firecrawl.
+6. Ask OpenRouter to extract explicit fields and supporting quotes.
+7. Validate evidence quotes against the scraped text and keep all new records in `pending.json`.
+8. A human checks the original organiser source before publication.
 
-    python -m http.server 8000
+The starter job is intentionally capped at six queries per provider, eight page-scrape attempts and eight AI extraction attempts per run. PDFs are skipped to avoid unexpected per-page parsing credits. The schedule is once daily at 08:47 India Standard Time; the workflow can also be started manually from GitHub Actions.
 
-Open http://localhost:8000.
+## Run discovery manually
+
+1. Open the repository's **Actions** tab.
+2. Choose **Discover student opportunities**.
+3. Select **Run workflow** on the `main` branch.
+4. Read the job summary and inspect `data/discovered/run-log.json`.
+
+Required repository secrets:
+
+- `TAVILY_API_KEY`
+- `EXA_API_KEY`
+- `FIRECRAWL_API_KEY`
+- `OPENROUTER_API_KEY`
+
+Optional repository variable:
+
+- `OPENROUTER_MODEL` — model identifier. Defaults to `openrouter/free` when unset.
+
+See [docs/api-setup.md](docs/api-setup.md) for setup and [docs/review-workflow.md](docs/review-workflow.md) for publishing rules. Never commit real API keys, share them in Issues, or place them in browser-side JavaScript.
+
+## Run the static website locally
+
+The website has no build step:
+
+```bash
+python -m http.server 8000
+```
+
+Open `http://localhost:8000`.
+
+To run the discovery worker locally, install no extra packages; set the four environment variables in a local `.env` file (never commit it) and run:
+
+```bash
+python crawler/discover.py
+```
+
+The worker's query list is editable in `crawler/queries.json`, and run limits are configurable through the environment variables shown in `.env.example`.
 
 ## Project structure
 
-    .
-    ├── index.html
-    ├── explore.html
-    ├── sources.html
-    ├── method.html
-    ├── contribute.html
-    ├── assets/
-    │   ├── css/site.css
-    │   └── js/app.js
-    └── data/sources.json
-
+```text
+.
+├── assets/
+│   ├── brand/mark.svg
+│   ├── css/
+│   └── js/
+├── crawler/
+│   ├── discover.py
+│   └── queries.json
+├── data/
+│   ├── sources.json
+│   └── discovered/
+│       ├── pending.json
+│       ├── verified.json
+│       ├── expired.json
+│       └── run-log.json
+├── docs/
+│   ├── api-setup.md
+│   ├── design-principles.md
+│   └── review-workflow.md
+├── sources/feeds.json
+├── .github/workflows/
+│   ├── discover-opportunities.yml
+│   └── pages.yml
+├── index.html
+├── explore.html
+└── opportunities.html
+```
 
 ## Deployment
 
@@ -50,35 +112,19 @@ A static production snapshot has been deployed at:
 
 - https://studentbuilder.vercel.app/
 
-The Vercel deployment in this foundation release was created from a repository snapshot; it is not yet connected to GitHub for automatic Vercel redeploys. To enable that workflow, add the GitHub Login Connection in Vercel, then connect this repository in the project's Settings → Git.
+The Vercel project in this foundation release was created from a repository snapshot; it is not yet connected to GitHub for automatic Vercel redeploys. New commits to this repository therefore do **not** automatically update the Vercel site. Connect the repository in Vercel's project Settings → Git or create a new deployment after website changes.
 
-A GitHub Pages Actions workflow is included at `.github/workflows/pages.yml`. To use it as an alternative, open repository Settings → Pages, set the build and deployment source to **GitHub Actions**, and run the workflow. GitHub may ask you to confirm Pages permissions once.
-
-
-## API credentials and source feeds
-
-- [Free API provider setup and GitHub Secrets instructions](docs/api-setup.md)
-- [No-key RSS / Atom feeds](sources/feeds.json)
-- [.env.example](.env.example)
-
-Never commit real API keys. Add them under **Settings → Secrets and variables → Actions → Repository secrets**. These keys are not consumed by the current static frontend yet; the crawler worker and workflow must be implemented before they do anything.
-
-## Next engineering milestones
-
-1. Build a source registry in a database, with source owner, category, allowed crawl method, crawl interval and last checked timestamp.
-2. Implement discovery adapters (official feeds, sitemaps, search APIs and user-submitted sources).
-3. Add a polite crawler with robots.txt checks, rate limits, content hashes and crawl logs.
-4. Extract structured opportunity records with field-level evidence and original source URLs.
-5. Add duplicate resolution, stale-date detection and human review states.
-6. Publish verified records and retain an audit trail for changes.
+A GitHub Pages Actions workflow is also included at `.github/workflows/pages.yml`. To use it instead, open repository Settings → Pages and set the build and deployment source to **GitHub Actions**. Note that GitHub Pages deployment via the separate workflow is not automatic until Pages has been enabled.
 
 ## Verification principles
 
 - Never invent eligibility, stipend, deadline, location or application links.
 - Unknown values remain unknown.
 - Every public opportunity must link to its original organiser or official application page.
-- Distinguish official programme pages from third-party discovery platforms.
-- Respect robots.txt, terms of use, rate limits, authentication boundaries and takedown requests.
+- A search result, publisher feed or third-party platform is a discovery signal, not proof that applications are open.
+- Keep the original source URL and field-level evidence with each record.
+- Respect robots.txt, site terms, rate limits, authentication boundaries and takedown requests.
+- Do not bypass logins, paywalls, CAPTCHAs or other access controls.
 - A crawler cannot guarantee complete internet coverage.
 
 ## Contributing
