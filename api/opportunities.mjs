@@ -40,7 +40,7 @@ export default {
         ["open", "upcoming"].includes(String(item.application_status || "").toLowerCase()) &&
         typeof item.title === "string" &&
         typeof item.source_url === "string" &&
-        /^https?:\\/\\//i.test(item.source_url)
+        (item.source_url.startsWith("https://") || item.source_url.startsWith("http://"))
       );
 
       return Response.json(publicRecords, {
