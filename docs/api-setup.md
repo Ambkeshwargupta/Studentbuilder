@@ -1,24 +1,38 @@
 # API setup for StudentBuilder
 
-The four provider API keys are read only by GitHub Actions and the server-side Python worker; they are never put into the static website. The public `/api/opportunities` Vercel Function has no provider key: it reads only the public repository's human-verified JSON file and filters out pending/unverified records.
+StudentBuilder uses search providers to discover candidate pages, a page-reading service to extract source text, and an LLM to structure facts. Keys are only used server-side by GitHub Actions and the Python worker; they are never included in the public frontend.
 
 ## Integrated services
 
 | Purpose | Provider | GitHub Actions secret | How StudentBuilder uses it |
 |---|---|---|---|
-| Primary web search | Tavily | `TAVILY_API_KEY` | Finds candidate student-opportunity pages from the configured search queries. |
-| Secondary web search | Exa | `EXA_API_KEY` | Adds a second independent set of search results and improves discovery coverage. |
+| Primary web search | Tavily | `TAVILY_API_KEY` | Finds candidate student-opportunity pages from configured search queries. |
+| Secondary web search | Exa | `EXA_API_KEY` | Adds a second independent set of search results. Optional. |
 | Page extraction | Firecrawl | `FIRECRAWL_API_KEY` | Retrieves readable Markdown from candidate pages. |
-| Structured fact extraction | OpenRouter | `OPENROUTER_API_KEY` | Extracts opportunity fields and supporting text quotes. |
+| Primary LLM | Groq GPT-OSS 120B | `GROQ_API_KEY` | Extracts opportunity fields using strict JSON Schema output. |
+| LLM fallback | OpenRouter | `OPENROUTER_API_KEY` | Used when Groq is not configured or a Groq extraction request fails. |
 
-Official dashboards and documentation:
+### Groq model configuration
 
-- Tavily dashboard: https://app.tavily.com/ — https://docs.tavily.com/
-- Exa dashboard: https://dashboard.exa.ai/ — https://docs.exa.ai/
-- Firecrawl dashboard: https://www.firecrawl.dev/app — https://docs.firecrawl.dev/
-- OpenRouter API keys: https://openrouter.ai/settings/keys — https://openrouter.ai/docs/
+The default model is `openai/gpt-oss-120b`. Groq currently documents support for strict JSON Schema outputs on this model. The worker sends the scraped page to Groq, asks for explicitly stated fields and evidence quotations, then independently checks that each returned quotation appears in the page text.
 
-Pricing and free allowances can change. Check each provider's dashboard before running large jobs. StudentBuilder is configured with low daily limits; do not add a payment card or enable automatic top-ups solely for this prototype.
+- Groq API keys: https://console.groq.com/keys
+- GPT-OSS 120B model details: https://console.groq.com/docs/model/openai/gpt-oss-120b
+- Structured Outputs documentation: https://console.groq.com/docs/structured-outputs
+- Rate limits: https://console.groq.com/docs/rate-limits
+- API reference: https://console.groq.com/docs/api-reference
+
+Groq's published free-plan limit table currently lists GPT-OSS 120B at 10 requests/minute, 100 requests/day, 8,000 tokens/minute and 200,000 tokens/day. These are provider-side limits and may change; the exact values for this organisation are shown in the Groq console. The crawler therefore defaults to only two AI extraction attempts per daily run and spaces them out. Do not upgrade or enable paid spend just to run this prototype.
+
+### OpenRouter fallback
+
+OpenRouter is retained as a backup, not called in parallel with Groq when Groq succeeds.
+
+- API keys: https://openrouter.ai/settings/keys
+- Free models: https://openrouter.ai/collections/free-models
+- API docs: https://openrouter.ai/docs/
+
+The default fallback identifier is `openrouter/free`. OpenRouter free-model availability and request limits vary by model and account. Check your current dashboard before depending on the fallback.
 
 ## Save the keys in GitHub
 
@@ -26,30 +40,28 @@ Repository: https://github.com/Ambkeshwargupta/Studentbuilder
 
 1. Open **Settings → Secrets and variables → Actions**.
 2. Under **Repository secrets**, choose **New repository secret**.
-3. Add these exact names, one by one:
+3. Add these exact names:
 
    - `TAVILY_API_KEY`
-   - `EXA_API_KEY`
    - `FIRECRAWL_API_KEY`
-   - `OPENROUTER_API_KEY`
+   - `GROQ_API_KEY`
+   - `OPENROUTER_API_KEY` (recommended fallback)
+   - `EXA_API_KEY` (optional secondary search)
 
 4. Paste each provider key into its Value field and save.
 
-Do not paste key values into the code, README, Issues, pull requests, screenshots or chat. The application cannot read or display saved secret values, so use the exact spellings above.
+At least one LLM key is required: `GROQ_API_KEY` or `OPENROUTER_API_KEY`. If both exist, Groq is attempted first and OpenRouter is used as fallback. The repository tools cannot reveal secret values, so verify the exact names yourself in GitHub. Never paste key values into code, README, Issues, pull requests, screenshots or chat.
 
-## Optional OpenRouter model selection
+## Optional model variables
 
-The workflow defaults to `openrouter/free`. To choose a specific model:
+Under **Settings → Secrets and variables → Actions → Variables**, you can add:
 
-1. Open **Settings → Secrets and variables → Actions → Variables**.
-2. Create a repository variable named `OPENROUTER_MODEL`.
-3. Set its value to a model identifier available to your OpenRouter account. Prefer a free model that supports JSON / structured output.
-
-The worker retries with JSON mode only when the provider reports a structured-output compatibility issue. Other errors such as invalid credentials, exhausted credits or rate limits are recorded as failed extraction attempts.
+- `GROQ_MODEL` — defaults to `openai/gpt-oss-120b`. Do not change it unless the new model supports the worker's schema format.
+- `OPENROUTER_MODEL` — defaults to `openrouter/free`.
 
 ## Local development
 
-Copy `.env.example` to `.env` in the repository root. Fill the four API keys locally, then run:
+Copy `.env.example` to `.env` in the repository root. Add the keys locally, then run:
 
 ```bash
 python crawler/discover.py
@@ -60,16 +72,18 @@ The `.env` file is ignored by Git. Never commit it. The worker uses Python's sta
 ## What the workflow does
 
 - Runs once daily at 08:47 India Standard Time, and can also be started manually.
-- Runs up to six query calls per configured provider.
-- Attempts no more than eight Firecrawl page scrapes and eight OpenRouter extractions per run.
+- Runs up to six search query calls per configured search provider.
+- Attempts no more than eight Firecrawl page scrapes and two LLM extractions per run by default.
 - Reads the RSS/Atom URLs listed in `sources/feeds.json`.
 - Checks robots.txt before reading feeds and scraping candidate pages; skips a page when disallowed or when the policy cannot be checked.
 - Skips PDF pages in this first implementation to keep parsing costs predictable.
+- Uses Groq GPT-OSS 120B first when `GROQ_API_KEY` is present; falls back to OpenRouter if Groq is unavailable or rejects the request.
+- Adds `llm_provider` and `llm_model` to each review lead for model-use traceability.
 - Stores unreviewed discoveries in `data/discovered/pending.json`.
 - Stores run metrics and errors in `data/discovered/run-log.json`.
 - Never exposes API keys in logs or frontend code.
 
-To start a run, go to **Actions → Discover student opportunities → Run workflow**. The workflow should show a summary with searches, pages, extraction attempts and new review leads. The existence of a secret in GitHub cannot be confirmed by the static website; a successful Actions run is the actual integration test.
+To start a run, go to **Actions → Discover student opportunities → Run workflow**. The workflow summary and `run-log.json` contain the actual provider outcomes. A successful key setup cannot be inferred from the public website; a successful Actions run is the integration test.
 
 ## Review before publication
 
@@ -77,9 +91,9 @@ AI discoveries are not automatically published. Inspect the original organiser's
 
 ## Important hosting distinction
 
-GitHub Actions secrets are available to this workflow because it explicitly maps them into its environment. They are not automatically sent to Vercel and cannot be accessed by browser-side JavaScript. The current Vercel deployment is a static snapshot and is not connected to GitHub auto-deploys. A future server-side backend hosted elsewhere needs its own server-side environment variables.
+GitHub Actions secrets are available to the workflow because it explicitly maps them into its environment. They are not automatically sent to Vercel and cannot be accessed by browser-side JavaScript. The Vercel project is deployed from repository snapshots and is not connected to GitHub auto-deploys. The public Vercel Function has no provider key; it only reads the public, human-verified JSON file.
 
-## Optional services not required for this milestone
+## Other services not required for this milestone
 
 - Jina Reader: basic reader use does not require an API key; it is not needed in the current worker.
 - data.gov.in: useful for selected government datasets, but not a general internship or campus-ambassador search API.
