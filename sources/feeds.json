@@ -1,0 +1,30 @@
+[
+  {
+    "publisher": "Google Developers Blog",
+    "feed_url": "https://developers.googleblog.com/feeds/posts/default?alt=rss",
+    "format": "rss",
+    "discovery_only": true,
+    "notes": "Use posts as signals; verify any programme against the official programme page."
+  },
+  {
+    "publisher": "AWS News Blog",
+    "feed_url": "https://aws.amazon.com/blogs/aws/feed/",
+    "format": "rss",
+    "discovery_only": true,
+    "notes": "General AWS product and programme news; filter before treating any post as a student opportunity."
+  },
+  {
+    "publisher": "AWS What's New",
+    "feed_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+    "format": "rss",
+    "discovery_only": true,
+    "notes": "Mostly product updates; include only if an announcement is relevant to students or events."
+  },
+  {
+    "publisher": "GitHub Blog",
+    "feed_url": "https://github.blog/feed/",
+    "format": "rss",
+    "discovery_only": true,
+    "notes": "Use as an additional announcement signal, not as a source of active student opportunities by itself."
+  }
+]
