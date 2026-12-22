@@ -41,8 +41,17 @@ def load_search_queries() -> list[dict[str, str]]:
     if not isinstance(configured, list):
         log("crawler/queries.json is not an array; using built-in search queries.")
         return DEFAULT_SEARCH_QUERIES
+    current_year = NOW.year
+    next_year = current_year + 1
+    academic_year = f"{current_year}-{str(next_year)[-2:]}"
     valid = [
-        {"category": str(item.get("category", "other")), "query": str(item.get("query", "")).strip()}
+        {
+            "category": str(item.get("category", "other")),
+            "query": str(item.get("query", "")).strip()
+                .replace("{current_year}", str(current_year))
+                .replace("{next_year}", str(next_year))
+                .replace("{academic_year}", academic_year)
+        }
         for item in configured
         if isinstance(item, dict) and str(item.get("query", "")).strip()
     ]
@@ -61,6 +70,24 @@ def read_json(path: Path, default: Any) -> Any:
         return json.loads(path.read_text(encoding="utf-8"))
     except FileNotFoundError:
         return default
+
+def load_local_env() -> None:
+    """Load a simple, gitignored .env file for local runs without extra packages."""
+    env_file = ROOT / ".env"
+    if not env_file.is_file():
+        return
+    for raw_line in env_file.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        name, value = line.split("=", 1)
+        name = name.strip()
+        value = value.strip()
+        if not re.fullmatch(r"[A-Z][A-Z0-9_]*", name) or name in os.environ:
+            continue
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
+            value = value[1:-1]
+        os.environ[name] = value
 
 
 def write_json(path: Path, value: Any) -> None:
@@ -226,7 +253,7 @@ def search_tavily(query: str) -> list[dict[str, Any]]:
         {
             "query": query, "search_depth": "basic", "max_results": 5,
             "topic": "general", "include_answer": False, "include_raw_content": False,
-            "country": "india", "language": "en"
+            "include_published_date": True, "country": "india", "language": "en"
         }
     )
     results = []
@@ -488,6 +515,7 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
 
 
 def main() -> int:
+    load_local_env()
     required = ["TAVILY_API_KEY", "FIRECRAWL_API_KEY", "OPENROUTER_API_KEY"]
     missing = [name for name in required if not os.environ.get(name, "").strip()]
     if missing:
