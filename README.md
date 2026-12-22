@@ -7,7 +7,7 @@ StudentBuilder is an independent, official-source-first student opportunity inde
 ## What is live in this repository
 
 - An editorial-style static website with a source map and an opportunity listings page.
-- A scheduled discovery worker using Tavily and Exa for web discovery, Firecrawl for page extraction, and OpenRouter for structured fact extraction.
+- A scheduled discovery worker using Tavily and Exa for web discovery, Firecrawl for page extraction, Groq GPT-OSS 120B for structured fact extraction, and OpenRouter as an LLM fallback.
 - RSS/Atom feed ingestion from the publisher feeds in `sources/feeds.json`.
 - A human-review queue in `data/discovered/pending.json`.
 - A public opportunity page backed by a same-origin Vercel Function at `/api/opportunities`; the endpoint reads **only** `data/discovered/verified.json` and filters to human-verified open/upcoming records.
@@ -31,11 +31,11 @@ The worker creates **review leads**, not verified listings. It does not decide t
 3. Normalize and deduplicate candidate URLs.
 4. Check `robots.txt` and skip pages when disallowed or when access rules cannot be checked.
 5. Scrape a small number of candidate pages through Firecrawl.
-6. Ask OpenRouter to extract explicit fields and supporting quotes.
+6. Ask Groq GPT-OSS 120B to extract explicit facts and supporting quotes. If Groq is unavailable or rejects the request, OpenRouter is tried as the fallback when its key is configured.
 7. Validate evidence quotes against the scraped text and keep all new records in `pending.json`.
 8. A human checks the original organiser source before publication.
 
-The starter job is intentionally capped at six queries per provider, eight page-scrape attempts and eight AI extraction attempts per run. PDFs are skipped to avoid unexpected per-page parsing credits. The schedule is once daily at 08:47 India Standard Time; the workflow can also be started manually from GitHub Actions.
+The starter job is intentionally capped at six queries per provider, eight page-scrape attempts and **two AI extraction attempts** per daily run. The two-extraction cap keeps the starter Groq configuration conservative under free-plan token limits. PDFs are skipped to avoid unexpected per-page parsing credits. The schedule is once daily at 08:47 India Standard Time; the workflow can also be started manually from GitHub Actions.
 
 ## Run discovery manually
 
@@ -47,13 +47,19 @@ The starter job is intentionally capped at six queries per provider, eight page-
 Required repository secrets:
 
 - `TAVILY_API_KEY`
-- `EXA_API_KEY`
 - `FIRECRAWL_API_KEY`
-- `OPENROUTER_API_KEY`
+- At least one LLM key: `GROQ_API_KEY` or `OPENROUTER_API_KEY`
 
-Optional repository variable:
+Optional repository secrets:
 
-- `OPENROUTER_MODEL` — model identifier. Defaults to `openrouter/free` when unset.
+- `EXA_API_KEY` — secondary search provider.
+- `OPENROUTER_API_KEY` — fallback LLM when Groq is configured.
+- `GROQ_API_KEY` — preferred LLM when configured.
+
+Optional repository variables:
+
+- `GROQ_MODEL` — defaults to `openai/gpt-oss-120b`.
+- `OPENROUTER_MODEL` — fallback model, defaults to `openrouter/free`.
 
 See [docs/api-setup.md](docs/api-setup.md) for setup and [docs/review-workflow.md](docs/review-workflow.md) for publishing rules. Never commit real API keys, share them in Issues, or place them in browser-side JavaScript.
 
@@ -67,18 +73,20 @@ python -m http.server 8000
 
 Open `http://localhost:8000`.
 
-To run the discovery worker locally, install no extra packages; set the four environment variables in a local `.env` file (never commit it) and run:
+To run the discovery worker locally, copy `.env.example` to `.env`, add the required keys, and run:
 
 ```bash
 python crawler/discover.py
 ```
 
-The worker's query list is editable in `crawler/queries.json`, and run limits are configurable through the environment variables shown in `.env.example`.
+The `.env` file is ignored by Git. Never commit it. The worker uses Python's standard library and requires Python 3.10 or newer.
 
 ## Project structure
 
 ```text
 .
+├── api/
+│   └── opportunities.mjs
 ├── assets/
 │   ├── brand/mark.svg
 │   ├── css/
@@ -123,6 +131,7 @@ A GitHub Pages Actions workflow is also included at `.github/workflows/pages.yml
 - Every public opportunity must link to its original organiser or official application page.
 - A search result, publisher feed or third-party platform is a discovery signal, not proof that applications are open.
 - Keep the original source URL and field-level evidence with each record.
+- Record the LLM provider and model used for each extracted review lead.
 - Respect robots.txt, site terms, rate limits, authentication boundaries and takedown requests.
 - Do not bypass logins, paywalls, CAPTCHAs or other access controls.
 - A crawler cannot guarantee complete internet coverage.
