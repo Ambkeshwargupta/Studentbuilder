@@ -199,5 +199,37 @@
       "Internships",
       "Discovery"
     ]
+  },
+  {
+    "name": "National Scholarship Portal",
+    "organization": "Government of India",
+    "category": "Scholarships & support",
+    "categoryKey": "scholarships",
+    "kindLabel": "GOVERNMENT PORTAL",
+    "monogram": "NSP",
+    "description": "Government scholarship portal. The AY 2026–27 site currently lists fresh PM-USP CSSS applications through 31 Dec 2026; eligibility is scheme-specific and must be checked.",
+    "url": "https://scholarships.gov.in/",
+    "tags": [
+      "India",
+      "AY 2026–27",
+      "Deadline 31 Dec",
+      "Scholarship"
+    ]
+  },
+  {
+    "name": "INSPIRE Programme Portal",
+    "organization": "Department of Science & Technology",
+    "category": "Scholarships & support",
+    "categoryKey": "scholarships",
+    "kindLabel": "GOVERNMENT PROGRAMME",
+    "monogram": "DST",
+    "description": "Official DST portal for INSPIRE scholarships and fellowships. INSPIRE-SHE is limited to eligible students in basic and natural sciences; it is not a general engineering scholarship.",
+    "url": "https://online-inspire.gov.in/",
+    "tags": [
+      "DST",
+      "Scholarship",
+      "Science degrees",
+      "INSPIRE"
+    ]
   }
 ]
