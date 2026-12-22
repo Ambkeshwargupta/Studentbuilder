@@ -6,9 +6,14 @@
     "categoryKey": "research",
     "kindLabel": "INSTITUTE PROGRAMME",
     "monogram": "IITGN",
-    "description": "Official portal for the institute's summer research internship programme, project information, guidelines and announcements.",
+    "description": "IITGN's official summer research portal. The 2026 FAQ encouraged first-, second- and third-year undergraduates; 2026 results are published, so watch here for the next cycle.",
     "url": "https://srip.iitgn.ac.in/",
-    "tags": ["IIT", "Research", "Offline"]
+    "tags": [
+      "IIT",
+      "Research",
+      "UG year 1–3",
+      "Campus"
+    ]
   },
   {
     "name": "IIT Bombay Research Internship Awards",
@@ -17,9 +22,14 @@
     "categoryKey": "research",
     "kindLabel": "INSTITUTE PROGRAMME",
     "monogram": "IITB",
-    "description": "Official research internship portal with project information, eligibility requirements and application instructions. Read the current cycle before applying.",
+    "description": "Official IITB research internship portal. The 2026–27 application window has closed; that cycle required bachelor’s students to be in year 3 or 4 and rank in the top 20% of their discipline.",
     "url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/",
-    "tags": ["IIT", "Research", "Eligibility"]
+    "tags": [
+      "IIT",
+      "Research",
+      "Year 3–4",
+      "Closed 2026"
+    ]
   },
   {
     "name": "Summer Research Fellowship Programme",
@@ -28,9 +38,14 @@
     "categoryKey": "research",
     "kindLabel": "INSTITUTE PROGRAMME",
     "monogram": "IITD",
-    "description": "Official fellowship portal for undergraduate and postgraduate research opportunities under IIT Delhi faculty. Eligibility can be selective and year-specific.",
+    "description": "Official IIT Delhi fellowship portal. The 2026 cycle is closed; undergraduate applicants needed to have completed at least two years and be within the top ten in their branch.",
     "url": "https://srfp.iitd.ac.in/srf/",
-    "tags": ["IIT", "Fellowship", "Research"]
+    "tags": [
+      "IIT",
+      "Research",
+      "After year 2",
+      "Closed 2026"
+    ]
   },
   {
     "name": "AICTE Internship Portal",
@@ -41,7 +56,11 @@
     "monogram": "AICTE",
     "description": "National internship portal listing opportunities for students. Check each posting's eligibility, provider and application route.",
     "url": "https://internship.aicte-india.org/",
-    "tags": ["India", "Internships", "Government"]
+    "tags": [
+      "India",
+      "Internships",
+      "Government"
+    ]
   },
   {
     "name": "Google Summer of Code",
@@ -52,7 +71,11 @@
     "monogram": "GSoC",
     "description": "A global, mentored programme that introduces new contributors to open-source development through project work with participating organisations.",
     "url": "https://summerofcode.withgoogle.com/",
-    "tags": ["Global", "Mentorship", "Open source"]
+    "tags": [
+      "Global",
+      "Mentorship",
+      "Open source"
+    ]
   },
   {
     "name": "GitHub Campus Experts",
@@ -61,9 +84,14 @@
     "categoryKey": "leadership",
     "kindLabel": "STUDENT LEADERSHIP",
     "monogram": "GH",
-    "description": "A student leadership programme focused on building inclusive technical communities, organising events and helping peers develop developer skills.",
+    "description": "GitHub's student leadership programme for growing campus technology communities through events, mentorship, training and peer learning.",
     "url": "https://github.com/education/students/campus-expert",
-    "tags": ["Community", "Leadership", "GitHub"]
+    "tags": [
+      "GitHub",
+      "Campus leadership",
+      "Events",
+      "Mentorship"
+    ]
   },
   {
     "name": "Microsoft Student Ambassadors",
@@ -72,9 +100,14 @@
     "categoryKey": "leadership",
     "kindLabel": "STUDENT COMMUNITY",
     "monogram": "MS",
-    "description": "Microsoft's student community for learning, sharing knowledge and building technology-led campus initiatives. Check the official programme for current registration steps.",
+    "description": "Microsoft's official student community. Current guidance says registration is open across degree fields with no application; onboarding activities and milestones lead to membership.",
     "url": "https://mvp.microsoft.com/en-US/studentambassadors",
-    "tags": ["Microsoft", "Community", "Leadership"]
+    "tags": [
+      "Microsoft",
+      "Student community",
+      "No application",
+      "Leadership"
+    ]
   },
   {
     "name": "AWS Student Builder Groups",
@@ -83,9 +116,14 @@
     "categoryKey": "leadership",
     "kindLabel": "STUDENT COMMUNITY",
     "monogram": "AWS",
-    "description": "Student-led campus communities where learners explore cloud technology, build projects and organise peer learning activities.",
+    "description": "AWS's student-led campus communities (formerly AWS Cloud Clubs). Students can join a group or apply to start one; current membership guidance is for post-secondary learners aged 18+.",
     "url": "https://builder.aws.com/community/student-builder-groups",
-    "tags": ["AWS", "Cloud", "Campus"]
+    "tags": [
+      "AWS",
+      "Student community",
+      "Group leaders",
+      "18+"
+    ]
   },
   {
     "name": "Google Developer Groups",
@@ -96,7 +134,11 @@
     "monogram": "GDG",
     "description": "A global directory of local developer communities that host meetups, talks, workshops, technical events and hands-on learning.",
     "url": "https://gdg.community.dev/",
-    "tags": ["Google", "Meetups", "Events"]
+    "tags": [
+      "Google",
+      "Meetups",
+      "Events"
+    ]
   },
   {
     "name": "Google Developer Program",
@@ -107,7 +149,11 @@
     "monogram": "G",
     "description": "A central place for developer learning journeys, hands-on codelabs, profile achievements and community resources across Google technologies.",
     "url": "https://developers.google.com/program",
-    "tags": ["Google", "Learning", "Developer"]
+    "tags": [
+      "Google",
+      "Learning",
+      "Developer"
+    ]
   },
   {
     "name": "Microsoft Learn Student Hub",
@@ -118,7 +164,11 @@
     "monogram": "ML",
     "description": "Student-focused learning paths, practical resources and guidance for developing skills with Microsoft technologies.",
     "url": "https://learn.microsoft.com/en-us/training/student-hub/",
-    "tags": ["Microsoft", "Learning", "Skills"]
+    "tags": [
+      "Microsoft",
+      "Learning",
+      "Skills"
+    ]
   },
   {
     "name": "Devfolio",
@@ -129,7 +179,11 @@
     "monogram": "DV",
     "description": "A platform used by organisers to host and manage hackathons. Individual event terms, dates and eligibility must be checked on each event page.",
     "url": "https://devfolio.co/",
-    "tags": ["Hackathons", "Build", "Events"]
+    "tags": [
+      "Hackathons",
+      "Build",
+      "Events"
+    ]
   },
   {
     "name": "Unstop",
@@ -140,6 +194,10 @@
     "monogram": "UN",
     "description": "A discovery platform covering competitions, internships, challenges, campus activities and early-career opportunities. Verify each listing with its organiser.",
     "url": "https://unstop.com/",
-    "tags": ["Competitions", "Internships", "Discovery"]
+    "tags": [
+      "Competitions",
+      "Internships",
+      "Discovery"
+    ]
   }
 ]
