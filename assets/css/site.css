@@ -23,3 +23,5 @@
 
 .hero-search{height:54px;display:flex;align-items:center;gap:12px;max-width:470px;margin-top:27px;padding:0 15px;background:#fbfaf6;border:1px solid #cfd2c9;transition:border .2s,box-shadow .2s}.hero-search:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px rgba(53,91,250,.08)}.hero-search .search-icon{font-size:21px;color:#89928f}.hero-search input{border:0;outline:0;background:transparent;min-width:0;flex:1;font-size:11px;color:var(--ink)}.hero-search input::placeholder{color:#9aa29e}.hero-search kbd{font:9px var(--mono);color:#8d9792;border:1px solid #dfe1d8;padding:4px 6px}
 @media(max-width:760px){.hero-search{max-width:100%;margin-top:24px}}
+
+.signal-card + .signal-card{margin-top:12px}
