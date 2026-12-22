@@ -66,7 +66,10 @@
     });
   };
 
-  fetch("data/discovered/verified.json", { cache: "no-store" })
+  const verifiedFeed = new URL("https://raw.githubusercontent.com/Ambkeshwargupta/Studentbuilder/main/data/discovered/verified.json");
+  verifiedFeed.searchParams.set("refresh", String(Date.now()));
+
+  fetch(verifiedFeed.toString(), { cache: "no-store" })
     .then(response => {
       if (!response.ok) throw new Error("Verified index unavailable");
       return response.json();
