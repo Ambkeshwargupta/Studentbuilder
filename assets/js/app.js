@@ -35,7 +35,7 @@
       event.preventDefault();
       const input = $("input[type=search]", form);
       const query = input ? input.value.trim() : "";
-      const target = new URL("explore.html", window.location.href);
+      const target = new URL("opportunities.html", window.location.href);
       if (query) target.searchParams.set("q", query);
       window.location.href = target.toString();
     });
