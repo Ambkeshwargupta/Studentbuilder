@@ -1,6 +1,6 @@
 # API setup for StudentBuilder
 
-The scheduled discovery workflow now uses all four configured providers. API keys are read only by GitHub Actions and the server-side Python worker; they are never put into the static website.
+The four provider API keys are read only by GitHub Actions and the server-side Python worker; they are never put into the static website. The public `/api/opportunities` Vercel Function has no provider key: it reads only the public repository's human-verified JSON file and filters out pending/unverified records.
 
 ## Integrated services
 
