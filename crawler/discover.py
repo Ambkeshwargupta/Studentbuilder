@@ -7,6 +7,7 @@ It uses the standard library so GitHub Actions does not need a paid runner or pa
 from __future__ import annotations
 
 import hashlib
+import ipaddress
 import json
 import os
 import re
@@ -26,7 +27,7 @@ BOT_UA = "StudentBuilderBot/0.1 (+https://studentbuilder.vercel.app/method.html)
 NOW = datetime.now(timezone.utc)
 NOW_ISO = NOW.replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
-SEARCH_QUERIES = [
+DEFAULT_SEARCH_QUERIES = [
     {"category": "research", "query": "India undergraduate summer research internship 2027 IIT NIT IISc IIIT research fellowship faculty projects first year second year applications"},
     {"category": "leadership", "query": "India student partner campus ambassador campus champion student representative student advocate campus leader programme 2027 applications"},
     {"category": "research", "query": "India engineering undergraduate internships open to first year students 2027 stipend research institute company applications"},
@@ -34,6 +35,18 @@ SEARCH_QUERIES = [
     {"category": "scholarships", "query": "India undergraduate engineering scholarships fellowships 2026-27 2027 application deadlines official"},
     {"category": "learning", "query": "student developer programmes student ambassadors student community benefits grants cloud credits certifications 2027 India"}
 ]
+
+def load_search_queries() -> list[dict[str, str]]:
+    configured = read_json(ROOT / "crawler" / "queries.json", DEFAULT_SEARCH_QUERIES)
+    if not isinstance(configured, list):
+        log("crawler/queries.json is not an array; using built-in search queries.")
+        return DEFAULT_SEARCH_QUERIES
+    valid = [
+        {"category": str(item.get("category", "other")), "query": str(item.get("query", "")).strip()}
+        for item in configured
+        if isinstance(item, dict) and str(item.get("query", "")).strip()
+    ]
+    return valid or DEFAULT_SEARCH_QUERIES
 
 CATEGORY_KEYS = {"research", "leadership", "opensource", "events", "learning", "scholarships", "other"}
 ROBOTS_CACHE: dict[str, urllib.robotparser.RobotFileParser | None] = {}
@@ -106,7 +119,16 @@ def normalize_url(value: str) -> str:
             return ""
         if parts.username or parts.password:
             return ""
-        host = parts.hostname.lower()
+        host_name = parts.hostname.lower()
+        if host_name in ("localhost",) or host_name.endswith((".localhost", ".local", ".internal")):
+            return ""
+        try:
+            address = ipaddress.ip_address(host_name)
+            if not address.is_global:
+                return ""
+        except ValueError:
+            pass
+        host = f"[{host_name}]" if ":" in host_name else host_name
         if parts.port:
             host += f":{parts.port}"
         query = [
@@ -375,7 +397,13 @@ def extract_with_openrouter(title: str, source_url: str, snippet: str, markdown:
     }
     try:
         data = request_json("https://openrouter.ai/api/v1/chat/completions", headers, base)
-    except RuntimeError:
+    except RuntimeError as exc:
+        reason = str(exc).lower()
+        compatibility_issue = any(token in reason for token in (
+            "json_schema", "response_format", "structured output", "not supported"
+        ))
+        if not compatibility_issue:
+            raise
         fallback = dict(base)
         fallback["response_format"] = {"type": "json_object"}
         data = request_json("https://openrouter.ai/api/v1/chat/completions", headers, fallback)
@@ -467,7 +495,8 @@ def main() -> int:
         return 2
     if not os.environ.get("EXA_API_KEY", "").strip():
         log("EXA_API_KEY is missing; Exa will be skipped. Tavily will still run.")
-    max_queries = max(1, min(int(os.environ.get("MAX_SEARCH_QUERIES", "6")), len(SEARCH_QUERIES)))
+    search_queries = load_search_queries()
+    max_queries = max(1, min(int(os.environ.get("MAX_SEARCH_QUERIES", "6")), len(search_queries)))
     max_scrapes = max(1, min(int(os.environ.get("MAX_SCRAPES_PER_RUN", "8")), 20))
     max_ai = max(1, min(int(os.environ.get("MAX_AI_EXTRACTIONS", "8")), 20))
 
@@ -493,7 +522,7 @@ def main() -> int:
     run_errors: list[str] = []
     raw_candidates: list[dict[str, Any]] = []
     provider_successes = 0
-    for item in SEARCH_QUERIES[:max_queries]:
+    for item in search_queries[:max_queries]:
         query = item["query"]
         try:
             results = search_tavily(query)
@@ -534,18 +563,21 @@ def main() -> int:
             fresh.append(candidate)
             fresh_urls.add(url)
 
+    scrape_attempts = 0
     scrape_count = 0
+    ai_attempts = 0
     extraction_count = 0
     inserted = 0
     skipped = 0
     for candidate in fresh:
-        if scrape_count >= max_scrapes or extraction_count >= max_ai:
+        if scrape_attempts >= max_scrapes or ai_attempts >= max_ai:
             break
         url = candidate["url"]
         if url.lower().split("?", 1)[0].endswith(".pdf"):
             skipped += 1
             continue
         try:
+            scrape_attempts += 1
             time.sleep(1.1)
             markdown, metadata = scrape_page(url)
             scrape_count += 1
@@ -555,6 +587,7 @@ def main() -> int:
             log(f"Skipped page {url}: {exc}")
             continue
         try:
+            ai_attempts += 1
             time.sleep(0.5)
             extraction = extract_with_openrouter(candidate.get("title", ""), url,
                                                  " ".join(candidate.get("snippets", [])), markdown)
@@ -577,7 +610,8 @@ def main() -> int:
         "ran_at": NOW_ISO, "queries_requested": max_queries,
         "search_provider_calls_succeeded": provider_successes,
         "feed_items_found": len(feed_candidates), "unique_candidates_found": len(candidates),
-        "new_pages_scraped": scrape_count, "ai_extractions": extraction_count,
+        "new_page_scrape_attempts": scrape_attempts, "new_pages_scraped": scrape_count,
+        "ai_extraction_attempts": ai_attempts, "ai_extractions": extraction_count,
         "new_review_leads": inserted, "skipped": skipped,
         "pending_total": len(pending), "errors": run_errors[:25]
     }
@@ -593,8 +627,8 @@ def main() -> int:
         with open(summary_path, "a", encoding="utf-8") as handle:
             handle.write("## StudentBuilder discovery run\n\n")
             handle.write(f"- New review leads: **{inserted}**\n")
-            handle.write(f"- New pages scraped: {scrape_count}\n")
-            handle.write(f"- AI extractions: {extraction_count}\n")
+            handle.write(f"- Page scrape attempts: {scrape_attempts} (successful: {scrape_count})\n")
+            handle.write(f"- AI extraction attempts: {ai_attempts} (successful: {extraction_count})\n")
             handle.write(f"- Candidate pages seen: {len(candidates)}\n")
             handle.write(f"- Pending review total: {len(pending)}\n")
             handle.write(f"- Skipped: {skipped}\n")
