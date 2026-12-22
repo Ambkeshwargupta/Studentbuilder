@@ -32,13 +32,13 @@ Move the reviewed record from pending.json into verified.json, then set:
 - verified_by: reviewer GitHub username
 - last_checked_at: the date/time the official source was checked
 
-Keep source_url, the supporting evidence, and the original application URL. Add a record to expired.json when a cycle closes or is superseded, and remove it from the public verified list.
+Keep source_url, the supporting evidence, the original application URL, and the llm_provider / llm_model audit fields. Those fields identify which model produced the draft; they do not prove the extracted facts are correct. Add a record to expired.json when a cycle closes or is superseded, and remove it from the public verified list.
 
 The public opportunities.html page reads only verified.json records with status=verified and application_status=open or upcoming. Pending AI discoveries are not shown as live opportunities.
 
 ## Cost, access and safety controls
 
-- The scheduled job performs at most six queries per provider, eight Firecrawl page scrapes and eight AI extractions per run.
+- The scheduled job performs at most six queries per provider, eight Firecrawl page scrapes and two AI extraction attempts per run by default.
 - PDFs are skipped in this starter worker to avoid unexpected per-page parsing credits.
 - The worker checks each page's robots.txt; it skips a page if access rules disallow crawling or the robots policy cannot be read.
 - It does not log or store API keys.
