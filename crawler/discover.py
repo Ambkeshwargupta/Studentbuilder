@@ -670,6 +670,7 @@ def main() -> int:
     extraction_count = 0
     inserted = 0
     skipped = 0
+    llm_provider_counts: dict[str, int] = {}
     for candidate in fresh:
         if scrape_attempts >= max_scrapes or ai_attempts >= max_ai:
             break
@@ -695,6 +696,8 @@ def main() -> int:
             extraction = extract_with_ai(candidate.get("title", ""), url,
                                          " ".join(candidate.get("snippets", [])), markdown)
             extraction_count += 1
+            ai_provider = str(extraction.get("_llm_provider", "unknown"))
+            llm_provider_counts[ai_provider] = llm_provider_counts.get(ai_provider, 0) + 1
             if not extraction.get("is_opportunity"):
                 skipped += 1
                 continue
@@ -715,6 +718,7 @@ def main() -> int:
         "feed_items_found": len(feed_candidates), "unique_candidates_found": len(candidates),
         "new_page_scrape_attempts": scrape_attempts, "new_pages_scraped": scrape_count,
         "ai_extraction_attempts": ai_attempts, "ai_extractions": extraction_count,
+        "llm_provider_counts": llm_provider_counts,
         "new_review_leads": inserted, "skipped": skipped,
         "pending_total": len(pending), "errors": run_errors[:25]
     }
@@ -732,6 +736,8 @@ def main() -> int:
             handle.write(f"- New review leads: **{inserted}**\n")
             handle.write(f"- Page scrape attempts: {scrape_attempts} (successful: {scrape_count})\n")
             handle.write(f"- AI extraction attempts: {ai_attempts} (successful: {extraction_count})\n")
+            if llm_provider_counts:
+                handle.write("- LLM providers: " + ", ".join(f"{provider}: {count}" for provider, count in sorted(llm_provider_counts.items())) + "\n")
             handle.write(f"- Candidate pages seen: {len(candidates)}\n")
             handle.write(f"- Pending review total: {len(pending)}\n")
             handle.write(f"- Skipped: {skipped}\n")
