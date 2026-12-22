@@ -54,6 +54,15 @@ The Vercel deployment in this foundation release was created from a repository s
 
 A GitHub Pages Actions workflow is included at `.github/workflows/pages.yml`. To use it as an alternative, open repository Settings → Pages, set the build and deployment source to **GitHub Actions**, and run the workflow. GitHub may ask you to confirm Pages permissions once.
 
+
+## API credentials and source feeds
+
+- [Free API provider setup and GitHub Secrets instructions](docs/api-setup.md)
+- [No-key RSS / Atom feeds](sources/feeds.json)
+- [.env.example](.env.example)
+
+Never commit real API keys. Add them under **Settings → Secrets and variables → Actions → Repository secrets**. These keys are not consumed by the current static frontend yet; the crawler worker and workflow must be implemented before they do anything.
+
 ## Next engineering milestones
 
 1. Build a source registry in a database, with source owner, category, allowed crawl method, crawl interval and last checked timestamp.
