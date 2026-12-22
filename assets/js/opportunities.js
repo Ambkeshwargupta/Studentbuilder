@@ -14,6 +14,11 @@
   };
   const params = new URLSearchParams(window.location.search);
   if (search) search.value = params.get("q") || "";
+  const requestedCategory = params.get("category");
+  const supportedCategories = ["research", "leadership", "opensource", "events", "learning", "scholarships"];
+  if (category && supportedCategories.includes(requestedCategory)) {
+    category.value = requestedCategory;
+  }
   let records = [];
 
   const render = () => {
