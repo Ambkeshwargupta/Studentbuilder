@@ -28,6 +28,11 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Validate Python and query configuration
+        run: |
+          python -m py_compile crawler/discover.py
+          python -m json.tool crawler/queries.json > /dev/null
+
       - name: Run discovery worker
         env:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
