@@ -28,7 +28,7 @@ NOW = datetime.now(timezone.utc)
 NOW_ISO = NOW.replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
 DEFAULT_SEARCH_QUERIES = [
-    {"category": "research", "query": "India undergraduate summer research internship 2027 IIT NIT IISc IIIT research fellowship faculty projects first year second year applications {next_year}"},
+    {"category": "research", "query": "India undergraduate summer research internship IIT NIT IISc IIIT research fellowship faculty projects first year second year applications {next_year}"},
     {"category": "leadership", "query": "India student partner campus ambassador campus champion student representative student advocate campus leader programme {next_year} applications"},
     {"category": "research", "query": "India engineering undergraduate internships open to first year students {next_year} stipend research institute company applications"},
     {"category": "events", "query": "India student hackathons {next_year} upcoming registrations open university technology challenges student competitions"},
@@ -44,18 +44,21 @@ def load_search_queries() -> list[dict[str, str]]:
     current_year = NOW.year
     next_year = current_year + 1
     academic_year = f"{current_year}-{str(next_year)[-2:]}"
-    valid = [
-        {
+
+    def expand(item: dict[str, Any]) -> dict[str, str]:
+        query = str(item.get("query", "")).strip()
+        return {
             "category": str(item.get("category", "other")),
-            "query": str(item.get("query", "")).strip()
-                .replace("{current_year}", str(current_year))
+            "query": query.replace("{current_year}", str(current_year))
                 .replace("{next_year}", str(next_year))
                 .replace("{academic_year}", academic_year)
         }
-        for item in configured
+
+    valid = [
+        expand(item) for item in configured
         if isinstance(item, dict) and str(item.get("query", "")).strip()
     ]
-    return valid or DEFAULT_SEARCH_QUERIES
+    return valid or [expand(item) for item in DEFAULT_SEARCH_QUERIES]
 
 CATEGORY_KEYS = {"research", "leadership", "opensource", "events", "learning", "scholarships", "other"}
 ROBOTS_CACHE: dict[str, urllib.robotparser.RobotFileParser | None] = {}
