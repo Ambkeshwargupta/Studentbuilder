@@ -426,7 +426,7 @@ def extract_with_openrouter(title: str, source_url: str, snippet: str, markdown:
         data = request_json("https://openrouter.ai/api/v1/chat/completions", headers, base)
     except RuntimeError as exc:
         reason = str(exc).lower()
-        compatibility_issue = any(token in reason for token in (
+        compatibility_issue = "http 400" in reason or any(token in reason for token in (
             "json_schema", "response_format", "structured output", "not supported"
         ))
         if not compatibility_issue:
