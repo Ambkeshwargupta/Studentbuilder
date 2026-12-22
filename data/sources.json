@@ -1,0 +1,145 @@
+[
+  {
+    "name": "Summer Research Internship Program",
+    "organization": "IIT Gandhinagar",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "INSTITUTE PROGRAMME",
+    "monogram": "IITGN",
+    "description": "Official portal for the institute's summer research internship programme, project information, guidelines and announcements.",
+    "url": "https://srip.iitgn.ac.in/",
+    "tags": ["IIT", "Research", "Offline"]
+  },
+  {
+    "name": "IIT Bombay Research Internship Awards",
+    "organization": "IIT Bombay",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "INSTITUTE PROGRAMME",
+    "monogram": "IITB",
+    "description": "Official research internship portal with project information, eligibility requirements and application instructions. Read the current cycle before applying.",
+    "url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/",
+    "tags": ["IIT", "Research", "Eligibility"]
+  },
+  {
+    "name": "Summer Research Fellowship Programme",
+    "organization": "IIT Delhi",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "INSTITUTE PROGRAMME",
+    "monogram": "IITD",
+    "description": "Official fellowship portal for undergraduate and postgraduate research opportunities under IIT Delhi faculty. Eligibility can be selective and year-specific.",
+    "url": "https://srfp.iitd.ac.in/srf/",
+    "tags": ["IIT", "Fellowship", "Research"]
+  },
+  {
+    "name": "AICTE Internship Portal",
+    "organization": "All India Council for Technical Education",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "NATIONAL PORTAL",
+    "monogram": "AICTE",
+    "description": "National internship portal listing opportunities for students. Check each posting's eligibility, provider and application route.",
+    "url": "https://internship.aicte-india.org/",
+    "tags": ["India", "Internships", "Government"]
+  },
+  {
+    "name": "Google Summer of Code",
+    "organization": "Google",
+    "category": "Open source",
+    "categoryKey": "opensource",
+    "kindLabel": "GLOBAL PROGRAMME",
+    "monogram": "GSoC",
+    "description": "A global, mentored programme that introduces new contributors to open-source development through project work with participating organisations.",
+    "url": "https://summerofcode.withgoogle.com/",
+    "tags": ["Global", "Mentorship", "Open source"]
+  },
+  {
+    "name": "GitHub Campus Experts",
+    "organization": "GitHub Education",
+    "category": "Student leadership",
+    "categoryKey": "leadership",
+    "kindLabel": "STUDENT LEADERSHIP",
+    "monogram": "GH",
+    "description": "A student leadership programme focused on building inclusive technical communities, organising events and helping peers develop developer skills.",
+    "url": "https://github.com/education/students/campus-expert",
+    "tags": ["Community", "Leadership", "GitHub"]
+  },
+  {
+    "name": "Microsoft Student Ambassadors",
+    "organization": "Microsoft",
+    "category": "Student leadership",
+    "categoryKey": "leadership",
+    "kindLabel": "STUDENT COMMUNITY",
+    "monogram": "MS",
+    "description": "Microsoft's student community for learning, sharing knowledge and building technology-led campus initiatives. Check the official programme for current registration steps.",
+    "url": "https://mvp.microsoft.com/en-US/studentambassadors",
+    "tags": ["Microsoft", "Community", "Leadership"]
+  },
+  {
+    "name": "AWS Student Builder Groups",
+    "organization": "Amazon Web Services",
+    "category": "Student leadership",
+    "categoryKey": "leadership",
+    "kindLabel": "STUDENT COMMUNITY",
+    "monogram": "AWS",
+    "description": "Student-led campus communities where learners explore cloud technology, build projects and organise peer learning activities.",
+    "url": "https://builder.aws.com/community/student-builder-groups",
+    "tags": ["AWS", "Cloud", "Campus"]
+  },
+  {
+    "name": "Google Developer Groups",
+    "organization": "Google for Developers",
+    "category": "Events & communities",
+    "categoryKey": "events",
+    "kindLabel": "COMMUNITY DIRECTORY",
+    "monogram": "GDG",
+    "description": "A global directory of local developer communities that host meetups, talks, workshops, technical events and hands-on learning.",
+    "url": "https://gdg.community.dev/",
+    "tags": ["Google", "Meetups", "Events"]
+  },
+  {
+    "name": "Google Developer Program",
+    "organization": "Google for Developers",
+    "category": "Learning & benefits",
+    "categoryKey": "learning",
+    "kindLabel": "DEVELOPER PROGRAMME",
+    "monogram": "G",
+    "description": "A central place for developer learning journeys, hands-on codelabs, profile achievements and community resources across Google technologies.",
+    "url": "https://developers.google.com/program",
+    "tags": ["Google", "Learning", "Developer"]
+  },
+  {
+    "name": "Microsoft Learn Student Hub",
+    "organization": "Microsoft",
+    "category": "Learning & benefits",
+    "categoryKey": "learning",
+    "kindLabel": "STUDENT RESOURCE HUB",
+    "monogram": "ML",
+    "description": "Student-focused learning paths, practical resources and guidance for developing skills with Microsoft technologies.",
+    "url": "https://learn.microsoft.com/en-us/training/student-hub/",
+    "tags": ["Microsoft", "Learning", "Skills"]
+  },
+  {
+    "name": "Devfolio",
+    "organization": "Devfolio",
+    "category": "Events & communities",
+    "categoryKey": "events",
+    "kindLabel": "HACKATHON PLATFORM",
+    "monogram": "DV",
+    "description": "A platform used by organisers to host and manage hackathons. Individual event terms, dates and eligibility must be checked on each event page.",
+    "url": "https://devfolio.co/",
+    "tags": ["Hackathons", "Build", "Events"]
+  },
+  {
+    "name": "Unstop",
+    "organization": "Unstop",
+    "category": "Events & communities",
+    "categoryKey": "events",
+    "kindLabel": "OPPORTUNITY PLATFORM",
+    "monogram": "UN",
+    "description": "A discovery platform covering competitions, internships, challenges, campus activities and early-career opportunities. Verify each listing with its organiser.",
+    "url": "https://unstop.com/",
+    "tags": ["Competitions", "Internships", "Discovery"]
+  }
+]
