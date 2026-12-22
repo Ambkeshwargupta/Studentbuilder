@@ -599,7 +599,7 @@ def main() -> int:
     search_queries = load_search_queries()
     max_queries = max(1, min(int(os.environ.get("MAX_SEARCH_QUERIES", "6")), len(search_queries)))
     max_scrapes = max(1, min(int(os.environ.get("MAX_SCRAPES_PER_RUN", "8")), 20))
-    max_ai = max(1, min(int(os.environ.get("MAX_AI_EXTRACTIONS", "8")), 20))
+    max_ai = max(1, min(int(os.environ.get("MAX_AI_EXTRACTIONS", "2")), 20))
 
     discovered_dir = ROOT / "data" / "discovered"
     pending_path = discovered_dir / "pending.json"
