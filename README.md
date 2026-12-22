@@ -43,6 +43,17 @@ Open http://localhost:8000.
     │   └── js/app.js
     └── data/sources.json
 
+
+## Deployment
+
+A static production snapshot has been deployed at:
+
+- https://studentbuilder.vercel.app/
+
+The Vercel deployment in this foundation release was created from a repository snapshot; it is not yet connected to GitHub for automatic Vercel redeploys. To enable that workflow, add the GitHub Login Connection in Vercel, then connect this repository in the project's Settings → Git.
+
+A GitHub Pages Actions workflow is included at `.github/workflows/pages.yml`. To use it as an alternative, open repository Settings → Pages, set the build and deployment source to **GitHub Actions**, and run the workflow. GitHub may ask you to confirm Pages permissions once.
+
 ## Next engineering milestones
 
 1. Build a source registry in a database, with source owner, category, allowed crawl method, crawl interval and last checked timestamp.
