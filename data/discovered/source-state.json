@@ -33,7 +33,7 @@
   },
   "nats": {
     "last_checked_at": "2026-12-23T09:11:06Z",
-    "status": "error",
+    "status": "manual_check_only",
     "last_error": "nats: RuntimeError: robots.txt disallows crawling or could not be checked"
   },
   "nsp-home": {
@@ -102,7 +102,7 @@
   },
   "moefcc-internship": {
     "last_checked_at": "2026-12-23T09:11:06Z",
-    "status": "error",
+    "status": "manual_check_only",
     "last_error": "moefcc-internship: RuntimeError: robots.txt disallows crawling or could not be checked"
   },
   "c2s-internship": {
@@ -139,17 +139,17 @@
   },
   "cfp": {
     "last_checked_at": "2026-12-23T09:11:06Z",
-    "status": "error",
+    "status": "manual_check_only",
     "last_error": "cfp: RuntimeError: robots.txt disallows crawling or could not be checked"
   },
   "inspire": {
     "last_checked_at": "2026-12-23T09:11:06Z",
-    "status": "error",
+    "status": "manual_check_only",
     "last_error": "inspire: RuntimeError: robots.txt disallows crawling or could not be checked"
   },
   "iitgn-srip": {
     "last_checked_at": "2026-12-23T09:11:06Z",
-    "status": "error",
+    "status": "manual_check_only",
     "last_error": "iitgn-srip: RuntimeError: No readable text"
   },
   "iitb-ircc": {
@@ -186,7 +186,7 @@
   },
   "iirs-internship": {
     "last_checked_at": "2026-12-23T09:11:06Z",
-    "status": "error",
+    "status": "manual_check_only",
     "last_error": "iirs-internship: RuntimeError: robots.txt disallows crawling or could not be checked"
   },
   "vssc-internship": {
@@ -271,7 +271,7 @@
   },
   "drdo": {
     "last_checked_at": "2026-12-23T09:11:06Z",
-    "status": "error",
+    "status": "manual_check_only",
     "last_error": "drdo: RuntimeError: robots.txt disallows crawling or could not be checked"
   },
   "csir": {

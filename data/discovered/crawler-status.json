@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T09:17:12Z",
+  "updated_at": "2026-12-23T09:18:43Z",
   "discovery": {
     "ran_at": "2026-12-23T09:17:12Z",
     "queries_requested": 6,
@@ -30,14 +30,15 @@
     "errors": []
   },
   "source_monitor": {
-    "ran_at": "2026-12-23T09:14:27Z",
+    "ran_at": "2026-12-23T09:18:43Z",
     "configured_sources": 39,
-    "checked": 3,
+    "checked": 0,
     "healthy": 32,
     "unchanged": 0,
     "changed": 0,
-    "failed": 7,
-    "new_queue_items": 3,
+    "failed": 0,
+    "manual_check_only": 7,
+    "new_queue_items": 0,
     "source_rows": [
       {
         "id": "aicte-internships",
@@ -45,7 +46,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "aicte-home",
@@ -53,15 +55,17 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "nats",
         "name": "National Apprenticeship Training Scheme",
         "authority": "official",
-        "status": "error",
+        "status": "manual_check_only",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": "nats: RuntimeError: robots.txt disallows crawling or could not be checked"
       },
       {
         "id": "nsp-home",
@@ -69,7 +73,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "nsp-students",
@@ -77,7 +82,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "mygov-task",
@@ -85,7 +91,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:14:27Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "innovate-india",
@@ -93,7 +100,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "nptel-internship",
@@ -101,15 +109,17 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "moefcc-internship",
         "name": "MoEFCC Internship Scheme",
         "authority": "official",
-        "status": "error",
+        "status": "manual_check_only",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": "moefcc-internship: RuntimeError: robots.txt disallows crawling or could not be checked"
       },
       {
         "id": "c2s-internship",
@@ -117,7 +127,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "mea-internship",
@@ -125,31 +136,35 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "cfp",
         "name": "Common Fellowship Portal",
         "authority": "official",
-        "status": "error",
+        "status": "manual_check_only",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": "cfp: RuntimeError: robots.txt disallows crawling or could not be checked"
       },
       {
         "id": "inspire",
         "name": "INSPIRE Programme Portal",
         "authority": "official",
-        "status": "error",
+        "status": "manual_check_only",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": "inspire: RuntimeError: robots.txt disallows crawling or could not be checked"
       },
       {
         "id": "iitgn-srip",
         "name": "IIT Gandhinagar SRIP",
         "authority": "official",
-        "status": "error",
+        "status": "manual_check_only",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": "iitgn-srip: RuntimeError: No readable text"
       },
       {
         "id": "iitb-ircc",
@@ -157,7 +172,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iitd-srfp",
@@ -165,15 +181,17 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iirs-internship",
         "name": "IIRS External Student Internship",
         "authority": "official",
-        "status": "error",
+        "status": "manual_check_only",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": "iirs-internship: RuntimeError: robots.txt disallows crawling or could not be checked"
       },
       {
         "id": "vssc-internship",
@@ -181,7 +199,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "ursc-students",
@@ -189,7 +208,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "istrac-internship",
@@ -197,7 +217,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "isro-careers",
@@ -205,7 +226,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "anrf",
@@ -213,15 +235,17 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "drdo",
         "name": "DRDO Announcements",
         "authority": "official",
-        "status": "error",
+        "status": "manual_check_only",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": "drdo: RuntimeError: robots.txt disallows crawling or could not be checked"
       },
       {
         "id": "csir",
@@ -229,7 +253,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "csir-hrdg",
@@ -237,7 +262,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "nccs-updates",
@@ -245,7 +271,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:14:27Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "google-summer-code",
@@ -253,7 +280,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "github-campus-experts",
@@ -261,7 +289,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "microsoft-student-ambassadors",
@@ -269,7 +298,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "aws-student-builder-groups",
@@ -277,7 +307,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "google-developer-program",
@@ -285,7 +316,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "gdg-community",
@@ -293,7 +325,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "devfolio",
@@ -301,7 +334,8 @@
         "authority": "discovery_platform",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "unstop",
@@ -309,7 +343,8 @@
         "authority": "discovery_platform",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "hackerearth",
@@ -317,7 +352,8 @@
         "authority": "discovery_platform",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "hack2skill",
@@ -325,7 +361,8 @@
         "authority": "discovery_platform",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "internshala",
@@ -333,7 +370,8 @@
         "authority": "discovery_platform",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "mlh-events",
@@ -341,7 +379,8 @@
         "authority": "discovery_platform",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iitgn-srip-info",
@@ -349,7 +388,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:14:27Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       }
     ]
   },
@@ -362,10 +402,11 @@
   },
   "source_summary": {
     "configured": 39,
-    "checked": 3,
+    "checked": 0,
     "healthy": 32,
     "changed": 0,
-    "failed": 7
+    "failed": 0,
+    "manual_check_only": 7
   },
   "alerts": [],
   "status_alerts": []
