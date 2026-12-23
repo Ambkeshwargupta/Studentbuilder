@@ -35,7 +35,8 @@ def main():
     if not isinstance(records,list): raise SystemExit("verified.json must contain an array")
     old_alerts=read(ALERTS,[])
     if not isinstance(old_alerts,list): old_alerts=[]
-    alerts_by_id={str(a.get("record_id")):a for a in old_alerts if isinstance(a,dict)}
+    old_alerts_by_id={str(a.get("record_id")):a for a in old_alerts if isinstance(a,dict)}
+    active_alerts={}
     checked=flagged=0
     for row in records:
         if not isinstance(row,dict) or row.get("status")!="verified":
@@ -62,7 +63,8 @@ def main():
                 row["application_status"]="review_required"
                 row["review_required_at"]=ran
             row["review_required_reason"]=reason
-            alerts_by_id[str(row.get("id") or row.get("source_url"))]={
+            key=str(row.get("id") or row.get("source_url"))
+            active_alerts[key]={
                 "record_id":row.get("id"),"title":row.get("title"),
                 "source_url":row.get("source_url"),"reason":reason,
                 "flagged_at":row.get("review_required_at",ran),
@@ -71,8 +73,15 @@ def main():
             flagged+=1
         elif app_status=="review_required":
             # Keep the hold until a human explicitly restores open/upcoming.
-            continue
-    alerts=list(alerts_by_id.values())[-500:]
+            key=str(row.get("id") or row.get("source_url"))
+            active_alerts[key]=old_alerts_by_id.get(key,{
+                "record_id":row.get("id"),"title":row.get("title"),
+                "source_url":row.get("source_url"),
+                "reason":row.get("review_required_reason") or "Human review is required.",
+                "flagged_at":row.get("review_required_at",ran),
+                "application_status":"review_required",
+            })
+    alerts=list(active_alerts.values())[-500:]
     write(VERIFIED,records)
     write(ALERTS,alerts)
     summary={"ran_at":ran,"checked_verified_records":checked,"newly_flagged_or_still_flagged":flagged,"active_alerts":len(alerts),"note":"Expired or stale records are hidden from public results until a human re-verifies them."}
