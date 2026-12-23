@@ -7,7 +7,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = [
     "index.html", "explore.html", "opportunities.html", "sources.html",
-    "method.html", "contribute.html", "crawler.html", "404.html",
+    "method.html", "contribute.html", "crawler.html", "major-opportunities.html", "404.html",
 ]
 
 
@@ -44,7 +44,7 @@ class SiteUITests(unittest.TestCase):
     def test_homepage_preserves_search_and_category_navigation(self):
         content = (ROOT / "index.html").read_text(encoding="utf-8")
         for marker in (
-            'data-search-form', 'data-source-count', 'data-tilt',
+            'data-search-form', 'data-source-count', 'data-tilt', 'data-major-preview', 'major-opportunities.html',
             'opportunities.html?category=research',
             'opportunities.html?category=leadership',
             'opportunities.html?category=opensource',
@@ -52,6 +52,12 @@ class SiteUITests(unittest.TestCase):
             'opportunities.html?category=scholarships',
             'opportunities.html?category=learning',
         ):
+            with self.subTest(marker=marker):
+                self.assertIn(marker, content)
+
+    def test_major_opportunities_page_has_filters_and_listing_mount(self):
+        content = (ROOT / "major-opportunities.html").read_text(encoding="utf-8")
+        for marker in ("data-major-list", "data-major-search", "data-major-category", "data-major-status", "data-major-source"):
             with self.subTest(marker=marker):
                 self.assertIn(marker, content)
 
