@@ -753,8 +753,8 @@ def main() -> int:
 
     search_queries = load_search_queries()
     max_queries = max(1, min(int(os.environ.get("MAX_SEARCH_QUERIES", "6")), len(search_queries)))
-    max_scrapes = max(1, min(int(os.environ.get("MAX_SCRAPES_PER_RUN", "8")), 30))
-    max_ai = max(1, min(int(os.environ.get("MAX_AI_EXTRACTIONS", "2")), 10))
+    max_scrapes = max(1, min(int(os.environ.get("MAX_SCRAPES_PER_RUN", "12")), 30))
+    max_ai = max(1, min(int(os.environ.get("MAX_AI_EXTRACTIONS", "4")), 10))
     # Rotate through the query bank so a small per-run budget still covers every topic.
     run_slot = int(NOW.timestamp() // (12 * 60 * 60))
     start_index = (run_slot * max_queries) % len(search_queries)
