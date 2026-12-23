@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T09:22:30Z",
+  "updated_at": "2026-12-23T09:23:13Z",
   "discovery": {
     "ran_at": "2026-12-23T09:22:30Z",
     "queries_requested": 6,
@@ -31,15 +31,15 @@
     ]
   },
   "source_monitor": {
-    "ran_at": "2026-12-23T09:18:43Z",
-    "configured_sources": 39,
-    "checked": 0,
-    "healthy": 32,
+    "ran_at": "2026-12-23T09:23:13Z",
+    "configured_sources": 45,
+    "checked": 6,
+    "healthy": 37,
     "unchanged": 0,
     "changed": 0,
     "failed": 0,
-    "manual_check_only": 7,
-    "new_queue_items": 0,
+    "manual_check_only": 8,
+    "new_queue_items": 5,
     "source_rows": [
       {
         "id": "aicte-internships",
@@ -391,6 +391,55 @@
         "last_checked_at": "2026-12-23T09:14:27Z",
         "last_changed_at": null,
         "last_error": null
+      },
+      {
+        "id": "iitj-suraj",
+        "name": "IIT Jodhpur SURAJ Summer Research Programme",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:23:13Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "iith-sure",
+        "name": "IIT Hyderabad SURE Internships",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:23:13Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "iitm-sfp-ed",
+        "name": "IIT Madras Summer Fellowship — Engineering Design",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:23:13Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "iitr-spark",
+        "name": "IIT Roorkee SPARK Internship Programme",
+        "authority": "official",
+        "status": "manual_check_only",
+        "last_checked_at": "2026-12-23T09:23:13Z",
+        "last_changed_at": null,
+        "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
+      },
+      {
+        "id": "iitk-surge",
+        "name": "IIT Kanpur SURGE Undergraduate Research Programme",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:23:13Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "iitk-rise",
+        "name": "IIT Kanpur RISE Research Internship",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:23:13Z",
+        "last_changed_at": null
       }
     ]
   },
@@ -402,18 +451,18 @@
     "note": "Expired or stale records are hidden from public results until a human re-verifies them."
   },
   "queue": {
-    "total": 78,
-    "queued": 70,
+    "total": 83,
+    "queued": 75,
     "retry_wait": 8,
     "manual_review": 0
   },
   "source_summary": {
-    "configured": 39,
-    "checked": 0,
-    "healthy": 32,
+    "configured": 45,
+    "checked": 6,
+    "healthy": 37,
     "changed": 0,
     "failed": 0,
-    "manual_check_only": 7
+    "manual_check_only": 8
   },
   "alerts": [],
   "status_alerts": []

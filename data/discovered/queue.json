@@ -1962,5 +1962,155 @@
     "first_seen_at": "2026-12-23T09:14:33Z",
     "last_seen_at": "2026-12-23T09:14:33Z",
     "next_retry_at": "2026-12-23T09:14:33Z"
+  },
+  {
+    "url": "https://iitj.ac.in/suraj",
+    "title": "Summer Undergraduate Research at Jodhpur (SURAJ) | IIT Jodhpur",
+    "snippets": [
+      "Summer Undergraduate Research at Jodhpur (SURAJ) | IIT Jodhpur ###147852369$$$_RedirectToLoginPage_%%%963258741!!! A+ A A- हिन्दी | Sitemap Home People About Internship Eligibility How to Apply Documents Required Updates and notifications Contacts Summer Undergraduate Research at Jodhpur (SURAJ) Previous Next play_arrow Welcome to the Summer Undergraduate Research at Jodhpur (SURAJ), IIT Jodhpur An opportunity to engage in mentored research with IIT Jodhpur faculty, explore advanced laboratories, and gain hands-on project, technical, and research experience. IIT Jodhpur has a provision for direct admission to the meritorious B.Tech. students from NITs to pursue Ph.D. at IIT Jodhpur. In order to provide a prior exposure of the state-of-the-art research labs of the different academic units at IIT Jodhpur, the institute has launched a summer internship program “Summer Undergraduate Research at Jodhpur (SURAJ)” from 2025 summer onwards. The following are the main highlights of of the SURAJ. Opportunity for NIT students to join PhD program at IIT after BTech./B.S./M.Sc. Offline Mode For Easy Access State-of-the-art research facilities Poster Session and Oral Presentations and Best Project Certificates Stipend of Rs.6000/- per month for maximum 2 months SURAJ offers an opportunity to gain research experience with distinguished faculty from IIT Jodhpur. Applicants are advised to explore the faculty profiles and research areas available on the IIT Jodhpur website before submitting their preferences for project mentors . Applicants can visit the IIT Jodhpur website to explore the faculty’s research areas and prioritise mentors according to their interests. They may contact faculty via email with a well-crafted SoP and resume, clearly demonstrating their willingness to learn and potential contribution to the faculty's research. Departments Offering Internship in the IIT Jodhpur Departments Bioscience & Bioengineering Chemistry Engineering Chemical Engineering Civil and Infrastructure Engineering Computer Science & Engineering Electrical Engineering Mathematics Engineering Mechanical Engineering Metallurgical and Materials Engineering Physics Schools School of Artificial I"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: IIT Jodhpur SURAJ Summer Research Programme"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "iitj-suraj",
+    "source_authority": "official",
+    "change_hash": "783974bb4c5907479f32e9b493106b968994b49d8e75e06cb7308ff4db65cbe2",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:23:13Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:iitj-suraj",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:23:34Z",
+    "last_seen_at": "2026-12-23T09:23:34Z",
+    "next_retry_at": "2026-12-23T09:23:34Z"
+  },
+  {
+    "url": "https://www.iith.ac.in/news/2026/03/10/Summer-Undergraduate-Research-Exposure",
+    "title": "Last Date Extended to 14 March 2026 - Applications are invited for Summer Undergraduate Research Exposure (SURE) Internships 2026 | IIT Hyderabad",
+    "snippets": [
+      "Last Date Extended to 14 March 2026 - Applications are invited for Summer Undergraduate Research Exposure (SURE) Internships 2026 | IIT Hyderabad Home Academics + Admissions Programs Departments Calendars & Timetables Office of Career Services Centre for Continuing Education Office of Academic Affairs Research + Science Communication Research & Publications Working Papers Research Centres Incubation Center Institute Innovation Council Research Facilities Office of SRC Relations + Press Releases Newsletter JICA Friendship Program Public Relations Alumni & Corporate Relations International Relations About + About IITH IITH Brochure Board of Governors Senate Governance Rankings & Reports Sustainability IITH Policies People + Faculty Staff Students Directory Administration + Director Registrar Academic Office Construction and Maintenance Division Coordination Section Dean (Students) Office Dean of Faculty Affairs office Finance & Accounts Section HR Department (Staff) MS Section Office of Digital Transformation Office of SRC Office of the Registrar Stores & Purchase Careers Donate to IITH Visit IITH Search 10 March 2026 Last Date Extended to 14 March 2026 - Applications are invited for Summer Undergraduate Research Exposure (SURE) Internships 2026 Guidelines: 1. Number of intake: Total 250 interns (100 exclusive for girls only). 2. Amount of fellowship: Rs. 15,000 per intern altogether for 2 months. Rs. 7,500 per month per intern & Rs. 10,000 for one-and-a-half months per intern. Interns can choose one option: one month duration, one-and-a-half-month duration, or complete two months duration. No other amount/benefit shall be applicable. 3. Duration: 1-2 months between May and July (Tentative 15.05.2026 to 14.07.2026). Minimum of one month and maximum of two months only. 4. Accommodation and Food: Hostel accommodation provided in IITH student hostels. Mess charges to be borne by the interns. 5. Eligibility: ONLY NON-IIT HYDERABAD STUDENTS with below mentioned eligibility. Should be a first year MSc (Maths/Physics/Chemistry/Biology) OR MA first Year OR the 2nd/3rd Year B.Tech./B.Des. (All branches) OR the 3rd/4th Year Integrated B.Tech.-M.Tech. program. Applicants sho"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: IIT Hyderabad SURE Internships"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "iith-sure",
+    "source_authority": "official",
+    "change_hash": "7d5ff324e782c173f5f5dc7c8bfb665c6bf1718cec7b3dbeb5fea75f74e45aa1",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:23:13Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:iith-sure",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:23:40Z",
+    "last_seen_at": "2026-12-23T09:23:40Z",
+    "next_retry_at": "2026-12-23T09:23:40Z"
+  },
+  {
+    "url": "https://ed.iitm.ac.in/summerfellowship.html",
+    "title": "Summer Fellowship Program | Department of Engineering Design, IIT Madras",
+    "snippets": [
+      "Summer Fellowship Program | Department of Engineering Design, IIT Madras Academics · Engineering Design Summer Fellowship Program A research internship opportunity for undergraduate students to work with faculty at IIT Madras. About the Program The Department of Engineering Design participates in the Summer Fellowship Program (SFP) offered by IIT Madras. The SFP provides B.Tech. students who have completed their 6th semester an opportunity to undertake a guided research internship at IIT Madras under the supervision of faculty members. Eligibility B.Tech. students who have completed their 6th semester from any recognized institution. Students from CFTIs (Centrally Funded Technical Institutions) — including NITs, IIITs and other institutions — may apply under the MoU framework ↗ . Special Opportunity for CFTI Students Students selected for the internship from CFTIs are given an option to carry out their final year project in our department based on their internship performance, subject to the clauses related to course work requirements under the respective MoU. How to Apply Applications are submitted through the IIT Madras Summer Fellowship Portal. Note the Project ID of the project you are interested in and mention it in your application. For queries about the SFP or internships under MoUs with CFTIs, contact edoffice@iitm.ac.in . Applications are accepted on a rolling basis. Check the portal for current deadlines and available projects in the Department of Engineering Design. Apply via SFP Portal ↗ CFTI MoU Information ↗ iSDTxRi4u3VA2FHIuiDYsN5k1_cndGUWG5uMwldUaOI=.html"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: IIT Madras Summer Fellowship — Engineering Design"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "iitm-sfp-ed",
+    "source_authority": "official",
+    "change_hash": "49a140e8760c2c6337393f2eb4b1fd7602956f86391d5bbd6a0ac2e471ecc008",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:23:13Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:iitm-sfp-ed",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:23:42Z",
+    "last_seen_at": "2026-12-23T09:23:42Z",
+    "next_retry_at": "2026-12-23T09:23:42Z"
+  },
+  {
+    "url": "https://www.iitk.ac.in/surge",
+    "title": "IITK",
+    "snippets": [
+      "IITK"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: IIT Kanpur SURGE Undergraduate Research Programme"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "iitk-surge",
+    "source_authority": "official",
+    "change_hash": "da66be6f1798fda765edafc85f874b9353bc8b23cf76b86a0f05c6612dc7b69b",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:23:13Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:iitk-surge",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:23:47Z",
+    "last_seen_at": "2026-12-23T09:23:47Z",
+    "next_retry_at": "2026-12-23T09:23:47Z"
+  },
+  {
+    "url": "https://www.iitk.ac.in/oir/iitk-rise",
+    "title": "Research Internship in Science & Engineering (RISE) at IITK",
+    "snippets": [
+      "Research Internship in Science & Engineering (RISE) at IITK Search Result Error 404 Research Internships & Summer Programs Semester Exchange Programme Scholarship Schemes Joint Degree Programme Scholarships Schemes Academic Programs Faculty Fellowships Hostel Accommodation Visa & Registration MoUs with Australia & Oceania MoUs with Europe MoUs with North America MoUs with Asia MoUs with Africa MoUs with South America Team Partnership Announcements GIAN Vajra Office Orders IITK Students Visitors List International Students DAAD Announcements Archive NYU Tandon-IIT Kanpur Joint Research Funding Rice - IITK Strategic Collaboration Awards IITK Brochure Admissions Flyer International Students Activity University of Alberta -IITK Seed Grant Fund Previous Deans Newsletter How to apply Research Internship in Science & Engineering (RISE) at IITK LOTUS Programme IITK-RISE Internship Programme Office of International Relations Indian Institute of Technology Kanpur Search... Home Program IITK Students Research Internships & Summer Programs Semester Exchange Programme Scholarship / Fellowship Schemes Joint Degree Programme LOTUS Programme Foreign Students Academic Programs Scholarships Schemes Professional Training Programs Internship RISE Internship Faculty Fellowships/Schemes Explore Research @ IITK Academics Hostel Accommodation Student Life Visa & Registration Partnerships MoUs with Australia & Oceania MoUs with Europe MoUs with North America MoUs with Asia MoUs with Africa MoUs with South America Latest News Publications OIR Brochure Admissions Flyer IIT Kanpur Newsletter International Students Activity Our Team Previous Deans Contact Us Research Internship in Science & Engineering (RISE) at IITK Applications invited for RISE @ IITK Winter Virtual Internship 2026 For the application process and link, refer to the Application Guide for Students About the Program RISE (Research Internship for International Students) at IITK is an international research internship programme that provides students from around the world with an opportunity to gain hands-on research experience under the mentorship of IIT Kanpur faculty. The programme enables participants to engage in cutting-"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: IIT Kanpur RISE Research Internship"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "iitk-rise",
+    "source_authority": "official",
+    "change_hash": "74c62b3bf7b5a0272c2853e294cbff57ce95197a7c7d1b3ba68b54452b4566e1",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:23:13Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:iitk-rise",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:23:50Z",
+    "last_seen_at": "2026-12-23T09:23:50Z",
+    "next_retry_at": "2026-12-23T09:23:50Z"
   }
 ]
