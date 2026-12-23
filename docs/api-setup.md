@@ -72,7 +72,7 @@ The `.env` file is ignored by Git. Never commit it. The worker uses Python's sta
 ## What the workflows do
 
 - **Discover student opportunities** runs twice daily at 08:47 and 20:47 India Standard Time. It rotates through the query bank, reads RSS feeds, saves every new unique candidate to the durable queue, then processes a bounded batch.
-- The default per-run budget is six search queries per configured provider, eight Firecrawl page-scrape attempts and two LLM extraction attempts. Items not processed remain in `data/discovered/queue.json` and retry with exponential backoff.
+- The default per-run budget is six search queries per configured provider, twelve Firecrawl page-scrape attempts and four LLM extraction attempts. Items not processed remain in `data/discovered/queue.json` and retry with exponential backoff.
 - **Monitor official opportunity sources** runs every six hours. It reads `sources/monitor.json`, uses robots.txt plus conditional HTTP headers (ETag / Last-Modified) where available, and compares page-content hashes when needed. It performs first-time baseline scans and queues meaningful page changes without requiring API keys.
 - Already verified listing pages are added to the monitor dynamically. A changed page temporarily changes its verified listing to `application_status: review_required` until a person checks the current organiser page.
 - **Refresh verified opportunity status** runs daily at 06:00 IST. It flags records with an explicitly parsed numeric deadline in the past or a human verification timestamp older than 14 days. It never declares a listing closed on its own.
