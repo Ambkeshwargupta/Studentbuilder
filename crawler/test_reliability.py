@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from discover import normalize_url, parse_llm_json
+from discover import normalize_url, parse_llm_json, score_lead_completeness
 from monitor_sources import parse_page, delta_text, queue_change
 from refresh_status import parse_exact_date
 
@@ -67,6 +67,26 @@ class CrawlerReliabilityTests(unittest.TestCase):
         response = {"choices": [{"message": {"content": "I cannot provide JSON."}}]}
         with self.assertRaises(RuntimeError):
             parse_llm_json(response, "test-provider", "test-model")
+
+    def test_completeness_score_is_high_only_when_key_fields_are_present(self):
+        evidence = [{"field": "eligibility", "quote": "Undergraduate students"},
+                    {"field": "deadline", "quote": "Apply by 31 March"},
+                    {"field": "programme", "quote": "Summer internship"}]
+        score, tier, factors = score_lead_completeness(
+            "official", evidence, "Undergraduate students", "https://example.org/apply",
+            "31 March 2027", None, None, "Example Institute", "Research internship"
+        )
+        self.assertEqual(score, 100)
+        self.assertEqual(tier, "complete_lead")
+        self.assertEqual(factors, [])
+
+    def test_third_party_sparse_lead_is_flagged_for_human_confirmation(self):
+        score, tier, factors = score_lead_completeness(
+            "discovery_platform", [], None, None, None, None, None, None, None
+        )
+        self.assertEqual(score, 8)
+        self.assertEqual(tier, "sparse_lead")
+        self.assertTrue(any("original organiser" in item for item in factors))
 
 
 if __name__ == "__main__":
