@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T09:25:36Z",
+  "updated_at": "2026-12-23T09:26:27Z",
   "discovery": {
-    "ran_at": "2026-12-23T09:25:36Z",
+    "ran_at": "2026-12-23T09:26:27Z",
     "queries_requested": 6,
     "query_rotation_slot": 41620,
     "query_categories": [
@@ -14,7 +14,7 @@
     "unique_candidates_found": 49,
     "new_queue_items": 0,
     "queue_processed": 2,
-    "queue_remaining": 81,
+    "queue_remaining": 79,
     "new_page_scrape_attempts": 2,
     "new_pages_scraped": 2,
     "ai_extraction_attempts": 2,
@@ -450,8 +450,8 @@
     "note": "Expired or stale records are hidden from public results until a human re-verifies them."
   },
   "queue": {
-    "total": 81,
-    "queued": 71,
+    "total": 79,
+    "queued": 69,
     "retry_wait": 10,
     "manual_review": 0
   },

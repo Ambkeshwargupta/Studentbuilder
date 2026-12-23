@@ -1,5 +1,33 @@
 [
   {
+    "ran_at": "2026-12-23T09:26:27Z",
+    "queries_requested": 6,
+    "query_rotation_slot": 41620,
+    "query_categories": [
+      "events",
+      "research"
+    ],
+    "search_provider_calls_succeeded": 6,
+    "feed_items_found": 24,
+    "unique_candidates_found": 49,
+    "new_queue_items": 0,
+    "queue_processed": 2,
+    "queue_remaining": 79,
+    "new_page_scrape_attempts": 2,
+    "new_pages_scraped": 2,
+    "ai_extraction_attempts": 2,
+    "ai_extractions": 2,
+    "llm_provider_counts": {
+      "OpenRouter": 2
+    },
+    "new_review_leads": 0,
+    "update_review_leads": 0,
+    "non_opportunities": 2,
+    "skipped": 0,
+    "pending_total": 3,
+    "errors": []
+  },
+  {
     "ran_at": "2026-12-23T09:25:36Z",
     "queries_requested": 6,
     "query_rotation_slot": 41620,

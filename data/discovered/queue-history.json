@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.csir.res.in/",
+    "title": "CSIR Announcements",
+    "outcome": "not_an_opportunity",
+    "processed_at": "2026-12-23T09:26:27Z",
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ]
+  },
+  {
+    "url": "https://anrfonline.in/",
+    "title": "The Electronic Project Proposal Management System, For ANRF The Electronic Project Proposal Management System, For ANRF",
+    "outcome": "not_an_opportunity",
+    "processed_at": "2026-12-23T09:26:27Z",
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ]
+  },
+  {
     "url": "https://www.isro.gov.in/Careers.html",
     "title": "Careers | ISRO, Department of Space",
     "outcome": "not_an_opportunity",
