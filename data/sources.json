@@ -278,14 +278,14 @@
     ]
   },
   {
-    "name": "MyGov Tasks",
+    "name": "MyGov Official Tasks and Competitions",
     "organization": "MyGov / Government of India",
     "category": "Events & communities",
     "categoryKey": "events",
     "kindLabel": "EVENTS / CHALLENGES",
     "monogram": "MYGOV",
-    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
-    "url": "https://www.mygov.in/task/",
+    "description": "Official Government of India task and competition index. Watch active tasks and contests; verify participant eligibility, deadlines and submission rules on each individual task page.",
+    "url": "https://www.mygov.in/home/do",
     "tags": [
       "events",
       "Official publisher",
@@ -518,14 +518,14 @@
     ]
   },
   {
-    "name": "National Centre for Communication Security Updates",
+    "name": "NCCS Official Announcements and Internship Notices",
     "organization": "Department of Telecommunications",
     "category": "Research & internships",
     "categoryKey": "research",
     "kindLabel": "RESEARCH / INTERNSHIPS",
     "monogram": "NCCS",
-    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
-    "url": "https://nccs.gov.in/public/latest_updates",
+    "description": "Official Department of Telecommunications announcements page. Recent notices include internship calls; inspect the linked notice and its eligibility and deadline before treating any item as an opportunity.",
+    "url": "https://www.nccs.gov.in/",
     "tags": [
       "research",
       "Official publisher",
@@ -605,6 +605,23 @@
       "events",
       "Discovery signal",
       "Monitored source"
+    ]
+  },
+  {
+    "name": "IIT Gandhinagar SRIP Information Page",
+    "organization": "IIT Gandhinagar",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "INSTITUTE PROGRAMME",
+    "monogram": "IITGN",
+    "description": "IIT Gandhinagar's academic information page for the Summer Research Internship Program. Use alongside the official SRIP portal for current-cycle application details.",
+    "url": "https://cse.iitgn.ac.in/academics/srip/",
+    "tags": [
+      "IIT",
+      "Research",
+      "Undergraduate",
+      "Official source",
+      "Monitored"
     ]
   }
 ]
