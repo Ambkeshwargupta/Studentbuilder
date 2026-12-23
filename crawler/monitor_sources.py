@@ -109,7 +109,16 @@ def main():
     if not isinstance(state,dict) or not isinstance(queue,list) or not isinstance(verified,list):
         raise SystemExit("Invalid monitor state, queue or verified JSON")
     old_alert_map={str(a.get("record_id")):a for a in old_alerts if isinstance(a,dict)}
-    active_alerts=dict(old_alert_map)
+    active_alerts={}
+    for published in verified:
+        if isinstance(published,dict) and str(published.get("application_status","")).lower()=="review_required":
+            key=str(published.get("id") or published.get("source_url"))
+            active_alerts[key]=old_alert_map.get(key,{
+                "record_id":published.get("id"),"title":published.get("title"),
+                "source_url":published.get("source_url"),
+                "reason":published.get("review_required_reason") or "Human review is required.",
+                "flagged_at":published.get("review_required_at"),"application_status":"review_required"
+            })
     sources=monitored_sources(); checked=healthy=unchanged=changed=failed=queued=0
     errors=[]; rows=[]; previous_host=""
     for src in sources:
@@ -162,6 +171,9 @@ def main():
             failed+=1; err=f"{sid}: {type(e).__name__}: {str(e)[:160]}"; errors.append(err)
             old.update({"last_checked_at":started,"status":"error","last_error":err}); state[sid]=old
             rows.append({"id":sid,"name":src.get("name",sid),"authority":src.get("authority","unknown"),"status":"error","last_checked_at":started,"last_changed_at":old.get("last_changed_at")})
+    # Report current known source health, including pages not due in this six-hour window.
+    healthy=sum(1 for item in rows if item.get("status")=="healthy")
+    failed=sum(1 for item in rows if item.get("status")=="error")
     counts={"total":len(queue),"queued":sum(x.get("status")=="queued" for x in queue),"retry_wait":sum(x.get("status")=="retry_wait" for x in queue),"manual_review":sum(x.get("status")=="manual_review" for x in queue)}
     summary={"ran_at":started,"configured_sources":len(sources),"checked":checked,"healthy":healthy,"unchanged":unchanged,"changed":changed,"failed":failed,"new_queue_items":queued,"queue_total":len(queue),"errors":errors[:40],"source_rows":rows[:160]}
     history=read(LOG,[]); history=history if isinstance(history,list) else []; history.insert(0,summary)
