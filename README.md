@@ -41,7 +41,7 @@ The worker creates **review leads**, not verified listings. It does not decide t
 8. Validate evidence quotes against page text. All extracted records remain in pending.json until a person checks the original organiser page.
 9. Re-check verified records daily. A passed explicit numeric deadline, stale human verification or a changed monitored source page puts the listing into review_required; it disappears from public results until a human restores it.
 
-Search runs twice daily at 08:47 and 20:47 India Standard Time. The independent, low-cost source monitor runs every six hours, and the verified-listing freshness check runs daily at 06:00 IST. The default search budget is six queries per run, eight page-scrape attempts and two LLM extraction attempts. Unprocessed items stay in the persistent queue; they are not thrown away when a run reaches its quota. Source monitoring requires no additional paid API key.
+Search runs twice daily at 08:47 and 20:47 India Standard Time. The independent, low-cost source monitor runs every six hours, and the verified-listing freshness check runs daily at 06:00 IST. The default search budget is six queries per run, twelve page-scrape attempts and four LLM extraction attempts. Unprocessed items stay in the persistent queue; they are not thrown away when a run reaches its quota. Source monitoring requires no additional paid API key.
 
 ## Run discovery manually
 
