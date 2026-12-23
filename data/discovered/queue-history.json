@@ -1,5 +1,38 @@
 [
   {
+    "url": "https://mvp.microsoft.com/en-US/studentambassadors",
+    "title": "Microsoft Student Ambassadors",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-23T09:28:11Z",
+    "record_id": "5e79c3e828ccff1e",
+    "is_update_review": false
+  },
+  {
+    "url": "https://github.com/education/students/campus-expert",
+    "title": "Campus Experts",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-23T09:28:11Z",
+    "record_id": "372ac669d6777fc4",
+    "is_update_review": false
+  },
+  {
+    "url": "https://summerofcode.withgoogle.com/",
+    "title": "Google Summer of Code 2027 is here!",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-23T09:28:11Z",
+    "record_id": "7f546bc7cb912024",
+    "is_update_review": false
+  },
+  {
+    "url": "https://csirhrdg.res.in/",
+    "title": "Select Language",
+    "outcome": "not_an_opportunity",
+    "processed_at": "2026-12-23T09:28:11Z",
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ]
+  },
+  {
     "url": "https://www.csir.res.in/",
     "title": "CSIR Announcements",
     "outcome": "not_an_opportunity",

@@ -1,5 +1,234 @@
 [
   {
+    "id": "7f546bc7cb912024",
+    "title": "Google Summer of Code 2027 is here!",
+    "organization": null,
+    "description": "Google Summer of Code is a global, online program focused on bringing new contributors into open source software development. GSoC Contributors work with an open source organization on a 12+ week programming project under the guidance of mentors.",
+    "category": "opensource",
+    "programme_type": "internship",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": "online",
+    "stipend_or_benefit": null,
+    "application_deadline": "March 31, 2026 at 18:00 UTC",
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://opensource.googleblog.com/2026/03/open-source-open-doors-apply-now-for-google-summer-of-code.html",
+    "source_url": "https://summerofcode.withgoogle.com/",
+    "source_domain": "summerofcode.withgoogle.com",
+    "source_authority": "official",
+    "source_page_title": "Home | Google Summer of Code",
+    "published_at_from_search": null,
+    "lead_completeness_score": 80,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "open",
+    "evidence": [
+      {
+        "field": "academic_year",
+        "quote": "Google Summer of Code 2027 is here!",
+        "source_url": "https://summerofcode.withgoogle.com/"
+      },
+      {
+        "field": "application_deadline",
+        "quote": "Applications for GSoC are open from now - March 31, 2026 at 18:00 UTC.",
+        "source_url": "https://summerofcode.withgoogle.com/"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://opensource.googleblog.com/2026/03/open-source-open-doors-apply-now-for-google-summer-of-code.html",
+        "source_url": "https://summerofcode.withgoogle.com/"
+      },
+      {
+        "field": "category",
+        "quote": "Google Summer of Code is a global, online program focused on bringing new contributors into open source software development.",
+        "source_url": "https://summerofcode.withgoogle.com/"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "search_queries": [
+      "Initial baseline scan: Google Summer of Code"
+    ],
+    "first_seen_at": "2026-12-23T09:28:11Z",
+    "last_seen_at": "2026-12-23T09:28:11Z",
+    "last_checked_at": "2026-12-23T09:28:11Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "google-summer-code",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "395b849fa24fc24c6650b4947c6756768b91072569f90e2d8dcc087fefabe11f",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "372ac669d6777fc4",
+    "title": "Campus Experts",
+    "organization": "GitHub Education",
+    "description": "Campus Experts are bridging the gap between industry and academia for their local communities, and doing so by recognizing the inherent struggles many students face in learning industry best practices.",
+    "category": "events",
+    "programme_type": "student leadership programme",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://education.github.com/campus_experts",
+    "source_url": "https://github.com/education/students/campus-expert",
+    "source_domain": "github.com",
+    "source_authority": "official",
+    "source_page_title": "Campus Experts",
+    "published_at_from_search": null,
+    "lead_completeness_score": 77,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "description",
+        "quote": "Campus Experts are bridging the gap between industry and academia for their local communities, and doing so by recognizing the inherent struggles many students face in learning industry best practices.",
+        "source_url": "https://github.com/education/students/campus-expert"
+      },
+      {
+        "field": "category",
+        "quote": "Campus Experts are students that are passionate about learning opportunities beyond just a classroom; that’s why they work together to bring tech community events to as many of their peers as possible.",
+        "source_url": "https://github.com/education/students/campus-expert"
+      },
+      {
+        "field": "application_url",
+        "quote": "The very first step to being a Campus Expert is applying for the Student Developer Pack. Gain access to tons of free software and GitHub Pro!",
+        "source_url": "https://github.com/education/students/campus-expert"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "search_queries": [
+      "Initial baseline scan: GitHub Campus Experts"
+    ],
+    "first_seen_at": "2026-12-23T09:28:11Z",
+    "last_seen_at": "2026-12-23T09:28:11Z",
+    "last_checked_at": "2026-12-23T09:28:11Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "github-campus-experts",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "29e2a2caaff79fd55da62bef035a29574c4721e6886ad01500923f20a19e8937",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "5e79c3e828ccff1e",
+    "title": "Microsoft Student Ambassadors",
+    "organization": "Microsoft",
+    "description": "Join a global community of students exploring what’s possible with Microsoft technology. Build practical skills and leadership experiences that help you move forward—creating opportunities aligned to what you care about most.",
+    "category": "leadership",
+    "programme_type": "student leadership programme",
+    "eligibility": "Open to students from every background, with no application or gatekeeping—just jump in.",
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://mvp.microsoft.com/en-us/account",
+    "source_url": "https://mvp.microsoft.com/en-US/studentambassadors",
+    "source_domain": "mvp.microsoft.com",
+    "source_authority": "official",
+    "source_page_title": "MVP Communities",
+    "published_at_from_search": null,
+    "lead_completeness_score": 92,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Microsoft Student Ambassadors",
+        "source_url": "https://mvp.microsoft.com/en-US/studentambassadors"
+      },
+      {
+        "field": "description",
+        "quote": "Join a global community of students exploring what’s possible with Microsoft technology. Build practical skills and leadership experiences that help you move forward—creating opportunities aligned to what you care about most.",
+        "source_url": "https://mvp.microsoft.com/en-US/studentambassadors"
+      },
+      {
+        "field": "category",
+        "quote": "Take the lead and shape your future",
+        "source_url": "https://mvp.microsoft.com/en-US/studentambassadors"
+      },
+      {
+        "field": "eligibility",
+        "quote": "Open to students from every background, with no application or gatekeeping—just jump in.",
+        "source_url": "https://mvp.microsoft.com/en-US/studentambassadors"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://mvp.microsoft.com/en-us/account",
+        "source_url": "https://mvp.microsoft.com/en-US/studentambassadors"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "search_queries": [
+      "Initial baseline scan: Microsoft Learn Student Ambassadors"
+    ],
+    "first_seen_at": "2026-12-23T09:28:11Z",
+    "last_seen_at": "2026-12-23T09:28:11Z",
+    "last_checked_at": "2026-12-23T09:28:11Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "microsoft-student-ambassadors",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "10c4631d94de7d61ac11cfc630d084a604d4c3717110aeff8bb2870f86d19c89",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
     "id": "caaaf1d00fb1bf17",
     "title": "MEA Internship Portal",
     "organization": null,
