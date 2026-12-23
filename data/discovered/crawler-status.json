@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T09:11:06Z",
+  "updated_at": "2026-12-23T09:12:51Z",
   "discovery": {
-    "ran_at": "2026-12-23T09:09:47Z",
+    "ran_at": "2026-12-23T09:12:51Z",
     "queries_requested": 6,
     "query_rotation_slot": 41620,
     "query_categories": [
@@ -12,23 +12,22 @@
     "search_provider_calls_succeeded": 6,
     "feed_items_found": 24,
     "unique_candidates_found": 49,
-    "new_queue_items": 49,
-    "queue_processed": 1,
-    "queue_remaining": 48,
+    "new_queue_items": 1,
+    "queue_processed": 0,
+    "queue_remaining": 78,
     "new_page_scrape_attempts": 2,
     "new_pages_scraped": 2,
     "ai_extraction_attempts": 2,
-    "ai_extractions": 1,
-    "llm_provider_counts": {
-      "OpenRouter": 1
-    },
+    "ai_extractions": 0,
+    "llm_provider_counts": {},
     "new_review_leads": 0,
     "update_review_leads": 0,
-    "non_opportunities": 1,
-    "skipped": 1,
+    "non_opportunities": 0,
+    "skipped": 2,
     "pending_total": 0,
     "errors": [
-      "Extract psigenei.com: OpenRouter failed: OpenRouter did not return valid JSON"
+      "Extract internship.aicte-india.org: OpenRouter failed: OpenRouter did not return a JSON object",
+      "Extract internship.aicte-india.org: OpenRouter failed: OpenRouter did not return a JSON object"
     ]
   },
   "source_monitor": {
@@ -349,9 +348,9 @@
   },
   "status_refresh": null,
   "queue": {
-    "total": 77,
-    "queued": 76,
-    "retry_wait": 1,
+    "total": 78,
+    "queued": 75,
+    "retry_wait": 3,
     "manual_review": 0
   },
   "source_summary": {

@@ -1,5 +1,34 @@
 [
   {
+    "ran_at": "2026-12-23T09:12:51Z",
+    "queries_requested": 6,
+    "query_rotation_slot": 41620,
+    "query_categories": [
+      "events",
+      "research"
+    ],
+    "search_provider_calls_succeeded": 6,
+    "feed_items_found": 24,
+    "unique_candidates_found": 49,
+    "new_queue_items": 1,
+    "queue_processed": 0,
+    "queue_remaining": 78,
+    "new_page_scrape_attempts": 2,
+    "new_pages_scraped": 2,
+    "ai_extraction_attempts": 2,
+    "ai_extractions": 0,
+    "llm_provider_counts": {},
+    "new_review_leads": 0,
+    "update_review_leads": 0,
+    "non_opportunities": 0,
+    "skipped": 2,
+    "pending_total": 0,
+    "errors": [
+      "Extract internship.aicte-india.org: OpenRouter failed: OpenRouter did not return a JSON object",
+      "Extract internship.aicte-india.org: OpenRouter failed: OpenRouter did not return a JSON object"
+    ]
+  },
+  {
     "ran_at": "2026-12-23T09:09:47Z",
     "queries_requested": 6,
     "query_rotation_slot": 41620,
