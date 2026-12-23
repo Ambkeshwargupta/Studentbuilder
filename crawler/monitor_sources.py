@@ -142,7 +142,8 @@ def main():
                 old.update({"last_checked_at":started,"status":"healthy","last_error":None}); state[sid]=old; unchanged+=1
             else:
                 digest=hashlib.sha256(text.encode()).hexdigest()
-                changed_now=bool(old.get("content_hash") and old["content_hash"]!=digest)
+                previous_hash=str(old.get("content_hash") or "")
+                changed_now=bool(previous_hash and previous_hash!=digest)
                 row={"source_id":sid,"name":src.get("name",sid),"organization":src.get("organization"),"category":src.get("category","other"),"authority":src.get("authority","unknown"),"url":url,"content_hash":digest,"etag":headers["etag"],"last_modified":headers["last_modified"],"content_type":headers["content_type"],"last_checked_at":started,"status":"healthy","last_error":None,"last_changed_at":old.get("last_changed_at")}
                 if changed_now:
                     delta=text[:2200]; row["last_changed_at"]=started; changed+=1
