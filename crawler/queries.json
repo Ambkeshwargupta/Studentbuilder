@@ -86,5 +86,45 @@
   {
     "category": "events",
     "query": "Madhya Pradesh student hackathons university innovation challenges engineering competitions registrations {next_year} official"
+  },
+  {
+    "category": "research",
+    "query": "site:kriti.iitkgp.ac.in/programs/grishma IIT Kharagpur GRISHMA undergraduate summer research programme next cycle applications eligibility"
+  },
+  {
+    "category": "research",
+    "query": "site:cni.iisc.ac.in/opportunities/research-intern IISc Centre for Networked Intelligence research intern undergraduate application Summer {next_year}"
+  },
+  {
+    "category": "research",
+    "query": "site:internship.mospi.gov.in National Internship in Official Statistics NIOS {academic_year} undergraduate eligibility application deadline"
+  },
+  {
+    "category": "research",
+    "query": "site:intern.meity.gov.in Digital India Internship Scheme {next_year} application schedule eligibility BTech"
+  },
+  {
+    "category": "learning",
+    "query": "site:merayuva.mp.gov.in Madhya Pradesh youth student skill development higher education internship opportunity"
+  },
+  {
+    "category": "research",
+    "query": "site:mpcost.gov.in student young scientist research fellowship internship Madhya Pradesh applications"
+  },
+  {
+    "category": "events",
+    "query": "site:mpysc.in Madhya Pradesh Young Scientist Congress {next_year} application call research paper student"
+  },
+  {
+    "category": "other",
+    "query": "site:career.rgpv.ac.in Madhya Pradesh technical university campus placement recruitment career opportunity students"
+  },
+  {
+    "category": "research",
+    "query": "Madhya Pradesh college undergraduate engineering research support Anusandhan MPCST student call applications official"
+  },
+  {
+    "category": "research",
+    "query": "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY {next_year} eligibility cycle"
   }
 ]
