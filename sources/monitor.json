@@ -1,0 +1,382 @@
+[
+  {
+    "id": "aicte-internships",
+    "name": "AICTE National Internship Portal — Listings",
+    "organization": "AICTE / Ministry of Education",
+    "category": "research",
+    "authority": "official",
+    "url": "https://internship.aicte-india.org/internships",
+    "check_interval_hours": 6,
+    "enabled": true
+  },
+  {
+    "id": "aicte-home",
+    "name": "AICTE National Internship Portal",
+    "organization": "AICTE / Ministry of Education",
+    "category": "research",
+    "authority": "official",
+    "url": "https://internship.aicte-india.org/",
+    "check_interval_hours": 6,
+    "enabled": true
+  },
+  {
+    "id": "nats",
+    "name": "National Apprenticeship Training Scheme",
+    "organization": "Ministry of Education",
+    "category": "research",
+    "authority": "official",
+    "url": "https://nats.education.gov.in/",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "nsp-home",
+    "name": "National Scholarship Portal",
+    "organization": "Government of India",
+    "category": "scholarships",
+    "authority": "official",
+    "url": "https://scholarships.gov.in/",
+    "check_interval_hours": 6,
+    "enabled": true
+  },
+  {
+    "id": "nsp-students",
+    "name": "National Scholarship Portal — Student Schemes",
+    "organization": "Government of India",
+    "category": "scholarships",
+    "authority": "official",
+    "url": "https://scholarships.gov.in/Students",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "mygov-task",
+    "name": "MyGov Tasks",
+    "organization": "MyGov / Government of India",
+    "category": "events",
+    "authority": "official",
+    "url": "https://www.mygov.in/task/",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "innovate-india",
+    "name": "Innovate India Challenges",
+    "organization": "MyGov / Government of India",
+    "category": "events",
+    "authority": "official",
+    "url": "https://innovateindia.mygov.in/",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "nptel-internship",
+    "name": "NPTEL Summer / Winter Internship",
+    "organization": "NPTEL",
+    "category": "research",
+    "authority": "official",
+    "url": "https://nptel.ac.in/internship",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "moefcc-internship",
+    "name": "MoEFCC Internship Scheme",
+    "organization": "Ministry of Environment, Forest and Climate Change",
+    "category": "research",
+    "authority": "official",
+    "url": "https://www.portals.moef.gov.in/internship/eligibility",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "c2s-internship",
+    "name": "Chips to Startup Internship Opportunities",
+    "organization": "Ministry of Electronics and IT",
+    "category": "research",
+    "authority": "official",
+    "url": "https://c2s.gov.in/internship.jsp",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "mea-internship",
+    "name": "Ministry of External Affairs Internship",
+    "organization": "Ministry of External Affairs",
+    "category": "research",
+    "authority": "official",
+    "url": "https://internship.mea.gov.in/",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "cfp",
+    "name": "Common Fellowship Portal",
+    "organization": "Government of India",
+    "category": "scholarships",
+    "authority": "official",
+    "url": "https://fellowships.gov.in/",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "inspire",
+    "name": "INSPIRE Programme Portal",
+    "organization": "Department of Science and Technology",
+    "category": "scholarships",
+    "authority": "official",
+    "url": "https://online-inspire.gov.in/",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "iitgn-srip",
+    "name": "IIT Gandhinagar SRIP",
+    "organization": "IIT Gandhinagar",
+    "category": "research",
+    "authority": "official",
+    "url": "https://srip.iitgn.ac.in/",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "iitb-ircc",
+    "name": "IIT Bombay Research Internship Awards",
+    "organization": "IIT Bombay",
+    "category": "research",
+    "authority": "official",
+    "url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "iitd-srfp",
+    "name": "IIT Delhi Summer Research Fellowship",
+    "organization": "IIT Delhi",
+    "category": "research",
+    "authority": "official",
+    "url": "https://srfp.iitd.ac.in/srf/",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "iirs-internship",
+    "name": "IIRS External Student Internship",
+    "organization": "IIRS / ISRO",
+    "category": "research",
+    "authority": "official",
+    "url": "https://www.iirs.gov.in/content/external-student-internship",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "vssc-internship",
+    "name": "VSSC Internship and Project Work",
+    "organization": "Vikram Sarabhai Space Centre / ISRO",
+    "category": "research",
+    "authority": "official",
+    "url": "https://vsscinternship.vssc.gov.in/HRDD_LOGIN/beforeLoginPage.jsp",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "ursc-students",
+    "name": "URSC Student Endeavour",
+    "organization": "U R Rao Satellite Centre / ISRO",
+    "category": "research",
+    "authority": "official",
+    "url": "https://www.ursc.gov.in/hrd/students.jsp",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "istrac-internship",
+    "name": "ISTRAC Student Internship",
+    "organization": "ISTRAC / ISRO",
+    "category": "research",
+    "authority": "official",
+    "url": "https://www.istrac.gov.in/Student_Internship.html",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "isro-careers",
+    "name": "ISRO Careers and Opportunities",
+    "organization": "ISRO",
+    "category": "research",
+    "authority": "official",
+    "url": "https://www.isro.gov.in/Careers.html",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "anrf",
+    "name": "Anusandhan National Research Foundation",
+    "organization": "ANRF",
+    "category": "research",
+    "authority": "official",
+    "url": "https://anrfonline.in/",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "drdo",
+    "name": "DRDO Announcements",
+    "organization": "DRDO / Ministry of Defence",
+    "category": "research",
+    "authority": "official",
+    "url": "https://drdo.gov.in/drdo/",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "csir",
+    "name": "CSIR Announcements",
+    "organization": "CSIR",
+    "category": "research",
+    "authority": "official",
+    "url": "https://www.csir.res.in/",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "csir-hrdg",
+    "name": "CSIR Human Resource Development Group",
+    "organization": "CSIR",
+    "category": "scholarships",
+    "authority": "official",
+    "url": "https://csirhrdg.res.in/",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "nccs-updates",
+    "name": "National Centre for Communication Security Updates",
+    "organization": "Department of Telecommunications",
+    "category": "research",
+    "authority": "official",
+    "url": "https://nccs.gov.in/public/latest_updates",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "google-summer-code",
+    "name": "Google Summer of Code",
+    "organization": "Google",
+    "category": "opensource",
+    "authority": "official",
+    "url": "https://summerofcode.withgoogle.com/",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "github-campus-experts",
+    "name": "GitHub Campus Experts",
+    "organization": "GitHub Education",
+    "category": "leadership",
+    "authority": "official",
+    "url": "https://github.com/education/students/campus-expert",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "microsoft-student-ambassadors",
+    "name": "Microsoft Learn Student Ambassadors",
+    "organization": "Microsoft",
+    "category": "leadership",
+    "authority": "official",
+    "url": "https://mvp.microsoft.com/en-US/studentambassadors",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "aws-student-builder-groups",
+    "name": "AWS Student Builder Groups",
+    "organization": "Amazon Web Services",
+    "category": "leadership",
+    "authority": "official",
+    "url": "https://builder.aws.com/community/student-builder-groups",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "google-developer-program",
+    "name": "Google Developer Program",
+    "organization": "Google for Developers",
+    "category": "learning",
+    "authority": "official",
+    "url": "https://developers.google.com/program",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "gdg-community",
+    "name": "Google Developer Groups",
+    "organization": "Google for Developers",
+    "category": "events",
+    "authority": "official",
+    "url": "https://gdg.community.dev/",
+    "check_interval_hours": 24,
+    "enabled": true
+  },
+  {
+    "id": "devfolio",
+    "name": "Devfolio Hackathons",
+    "organization": "Devfolio",
+    "category": "events",
+    "authority": "discovery_platform",
+    "url": "https://devfolio.co/hackathons",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "unstop",
+    "name": "Unstop Opportunities and Competitions",
+    "organization": "Unstop",
+    "category": "events",
+    "authority": "discovery_platform",
+    "url": "https://unstop.com/",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "hackerearth",
+    "name": "HackerEarth Challenges",
+    "organization": "HackerEarth",
+    "category": "events",
+    "authority": "discovery_platform",
+    "url": "https://www.hackerearth.com/challenges/",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "hack2skill",
+    "name": "Hack2skill Events",
+    "organization": "Hack2skill",
+    "category": "events",
+    "authority": "discovery_platform",
+    "url": "https://hack2skill.com/",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "internshala",
+    "name": "Internshala Internship Listings",
+    "organization": "Internshala",
+    "category": "research",
+    "authority": "discovery_platform",
+    "url": "https://internshala.com/internships/",
+    "check_interval_hours": 12,
+    "enabled": true
+  },
+  {
+    "id": "mlh-events",
+    "name": "Major League Hacking Events",
+    "organization": "Major League Hacking",
+    "category": "events",
+    "authority": "discovery_platform",
+    "url": "https://mlh.io/seasons/2027/events",
+    "check_interval_hours": 24,
+    "enabled": true
+  }
+]
