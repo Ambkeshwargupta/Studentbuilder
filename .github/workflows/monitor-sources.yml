@@ -6,6 +6,7 @@ on:
     paths:
       - "sources/monitor.json"
       - "crawler/monitor_sources.py"
+      - "data/discovered/verified.json"
   schedule:
     # Lightweight page checks every six hours, independent of search/LLM credits.
     - cron: "0 */6 * * *"
