@@ -491,7 +491,7 @@ def extract_with_groq(title: str, source_url: str, snippet: str, markdown: str) 
 
 def extract_with_openrouter(title: str, source_url: str, snippet: str, markdown: str) -> dict[str, Any]:
     key = os.environ["OPENROUTER_API_KEY"].strip()
-    model = os.environ.get("OPENROUTER_MODEL", "openrouter/free").strip() or "openrouter/free"
+    model = os.environ.get("OPENROUTER_MODEL", "meta-llama/llama-3.3-70b-instruct:free").strip() or "meta-llama/llama-3.3-70b-instruct:free"
     payload = {
         "model": model,
         "messages": build_extraction_messages(title, source_url, snippet, markdown),
