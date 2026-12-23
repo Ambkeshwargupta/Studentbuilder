@@ -727,6 +727,17 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
     }
 
 
+def retry_delay_hours(error: Exception, attempts: int) -> int:
+    """Use short retries for quota/transient failures and longer backoff for others."""
+    reason = str(error).lower()
+    exponent = min(max(attempts - 1, 0), 7)
+    if "http 429" in reason or "rate-limit" in reason or "rate limit" in reason:
+        return min(1 * (2 ** exponent), 24)
+    if any(token in reason for token in ("http 500", "http 502", "http 503", "http 504", "timeout", "network error")):
+        return min(2 * (2 ** exponent), 48)
+    return min(6 * (2 ** exponent), 168)
+
+
 def main() -> int:
     load_local_env()
     required = ["TAVILY_API_KEY", "FIRECRAWL_API_KEY"]
@@ -909,7 +920,7 @@ def main() -> int:
                 log(f"Moved {url} to manual review instead of retrying a blocked page.")
             else:
                 attempts = int(candidate.get("attempts", 0)) + 1
-                delay_hours = min(24 * (2 ** min(attempts - 1, 7)), 168)
+                delay_hours = retry_delay_hours(exc, attempts)
                 candidate.update({
                     "status": "retry_wait",
                     "attempts": attempts,
