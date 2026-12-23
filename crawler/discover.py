@@ -569,6 +569,62 @@ def quote_is_present(quote: str, page: str) -> bool:
     return bool(quote_clean and quote_clean in page_clean)
 
 
+def infer_source_authority(candidate: dict[str, Any]) -> str:
+    """Classify a discovery domain using the curated source registry, not model claims."""
+    declared = str(candidate.get("source_authority") or "").strip().lower()
+    if declared in ("official", "verified_listing", "discovery_platform"):
+        return declared
+    candidate_host = url_domain(str(candidate.get("url") or ""))
+    registry = read_json(ROOT / "sources" / "monitor.json", [])
+    for source in registry if isinstance(registry, list) else []:
+        source_host = url_domain(str(source.get("url") or ""))
+        if source_host and candidate_host and (
+            candidate_host == source_host or candidate_host.endswith("." + source_host)
+        ):
+            authority = str(source.get("authority") or "").lower()
+            if authority in ("official", "verified_listing", "discovery_platform"):
+                return authority
+    return "unclassified"
+
+
+def score_lead_completeness(
+    authority: str,
+    evidence: list[dict[str, Any]],
+    eligibility: str | None,
+    application_url: str | None,
+    deadline: str | None,
+    opening_date: str | None,
+    closing_date: str | None,
+    organization: str | None,
+    description: str | None,
+) -> tuple[int, str, list[str]]:
+    """A review triage heuristic; it is not a truth, safety, or publication score."""
+    points = 30 if authority in ("official", "verified_listing") else 8 if authority == "discovery_platform" else 15
+    points += min(len(evidence), 3) * 8
+    points += 15 if eligibility else 0
+    points += 12 if application_url else 0
+    points += 8 if (deadline or opening_date or closing_date) else 0
+    points += 5 if organization else 0
+    points += 6 if description else 0
+    score = min(100, points)
+
+    factors = []
+    if authority == "discovery_platform":
+        factors.append("Third-party discovery platform: locate and confirm the original organiser announcement.")
+    elif authority == "unclassified":
+        factors.append("Publisher authority is not classified in the curated source registry.")
+    if not evidence:
+        factors.append("No exact supporting quote was validated.")
+    if not eligibility:
+        factors.append("Eligibility is not explicit in the extracted page evidence.")
+    if not application_url:
+        factors.append("A direct application URL was not found verbatim in the source page.")
+    if not (deadline or opening_date or closing_date):
+        factors.append("No explicit application date was extracted.")
+    tier = "complete_lead" if score >= 80 else "partially_complete" if score >= 55 else "sparse_lead"
+    return score, tier, factors
+
+
 def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown: str,
                 metadata: dict[str, Any]) -> dict[str, Any]:
     evidence = []
@@ -582,32 +638,50 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
             evidence.append({"field": field, "quote": quote, "source_url": candidate["url"]})
     if not evidence:
         warnings.append("No exact supporting quote survived evidence validation.")
+
     application_url = nullable_text(extraction.get("application_url"), 800)
     if application_url:
         if not application_url.startswith(("https://", "http://")) or application_url not in markdown:
             warnings.append("AI-suggested application URL was not found verbatim in the page; removed.")
             application_url = None
+
     category = extraction.get("category") if extraction.get("category") in CATEGORY_KEYS else "other"
     title = nullable_text(extraction.get("title"), 220) or candidate.get("title") or "Untitled opportunity"
+    organization = nullable_text(extraction.get("organization"), 180)
+    description = nullable_text(extraction.get("description"), 800)
+    eligibility = nullable_text(extraction.get("eligibility"), 1200)
+    application_deadline = nullable_text(extraction.get("application_deadline"), 120)
+    opening_date = nullable_text(extraction.get("opening_date"), 120)
+    closing_date = nullable_text(extraction.get("closing_date"), 120)
+    authority = infer_source_authority(candidate)
+    completeness_score, completeness_tier, completeness_factors = score_lead_completeness(
+        authority, evidence, eligibility, application_url,
+        application_deadline, opening_date, closing_date, organization, description
+    )
     identity = hashlib.sha256(candidate["url"].encode("utf-8")).hexdigest()[:16]
+
     return {
         "id": identity, "title": title,
-        "organization": nullable_text(extraction.get("organization"), 180),
-        "description": nullable_text(extraction.get("description"), 800),
+        "organization": organization,
+        "description": description,
         "category": category,
         "programme_type": nullable_text(extraction.get("programme_type"), 120),
-        "eligibility": nullable_text(extraction.get("eligibility"), 1200),
+        "eligibility": eligibility,
         "academic_year": nullable_text(extraction.get("academic_year"), 120),
         "location": nullable_text(extraction.get("location"), 180),
         "mode": nullable_text(extraction.get("mode"), 100),
         "stipend_or_benefit": nullable_text(extraction.get("stipend_or_benefit"), 240),
-        "application_deadline": nullable_text(extraction.get("application_deadline"), 120),
-        "opening_date": nullable_text(extraction.get("opening_date"), 120),
-        "closing_date": nullable_text(extraction.get("closing_date"), 120),
+        "application_deadline": application_deadline,
+        "opening_date": opening_date,
+        "closing_date": closing_date,
         "application_url": application_url,
         "source_url": candidate["url"], "source_domain": url_domain(candidate["url"]),
+        "source_authority": authority,
         "source_page_title": nullable_text(metadata.get("title"), 220) or candidate.get("title"),
         "published_at_from_search": candidate.get("published_at"),
+        "lead_completeness_score": completeness_score,
+        "lead_completeness_tier": completeness_tier,
+        "lead_completeness_factors": completeness_factors,
         "status": "needs_review", "application_status": "unknown",
         "llm_provider": extraction.get("_llm_provider", "unknown"),
         "llm_model": extraction.get("_llm_model", "unknown"),
