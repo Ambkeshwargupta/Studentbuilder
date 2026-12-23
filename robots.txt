@@ -4,3 +4,9 @@ Disallow: /data/discovered/pending.json
 Disallow: /data/discovered/run-log.json
 Disallow: /data/discovered/expired.json
 Sitemap: https://studentbuilder.vercel.app/sitemap.xml
+Disallow: /data/discovered/queue.json
+Disallow: /data/discovered/queue-history.json
+Disallow: /data/discovered/source-state.json
+Disallow: /data/discovered/monitor-log.json
+Disallow: /data/discovered/status-alerts.json
+Disallow: /data/discovered/crawler-status.json
