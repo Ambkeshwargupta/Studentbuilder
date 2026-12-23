@@ -596,20 +596,31 @@ def main() -> int:
         return 2
     if not os.environ.get("EXA_API_KEY", "").strip():
         log("EXA_API_KEY is missing; Exa will be skipped. Tavily will still run.")
+
     search_queries = load_search_queries()
     max_queries = max(1, min(int(os.environ.get("MAX_SEARCH_QUERIES", "6")), len(search_queries)))
-    max_scrapes = max(1, min(int(os.environ.get("MAX_SCRAPES_PER_RUN", "8")), 20))
-    max_ai = max(1, min(int(os.environ.get("MAX_AI_EXTRACTIONS", "2")), 20))
+    max_scrapes = max(1, min(int(os.environ.get("MAX_SCRAPES_PER_RUN", "8")), 30))
+    max_ai = max(1, min(int(os.environ.get("MAX_AI_EXTRACTIONS", "2")), 10))
+    # Rotate through the query bank so a small per-run budget still covers every topic.
+    run_slot = int(NOW.timestamp() // (12 * 60 * 60))
+    start_index = (run_slot * max_queries) % len(search_queries)
+    selected_queries = [search_queries[(start_index + i) % len(search_queries)] for i in range(max_queries)]
 
     discovered_dir = ROOT / "data" / "discovered"
     pending_path = discovered_dir / "pending.json"
     verified_path = discovered_dir / "verified.json"
     expired_path = discovered_dir / "expired.json"
+    queue_path = discovered_dir / "queue.json"
+    queue_history_path = discovered_dir / "queue-history.json"
     log_path = discovered_dir / "run-log.json"
+    status_path = discovered_dir / "crawler-status.json"
+
     pending = read_json(pending_path, [])
     verified = read_json(verified_path, [])
     expired = read_json(expired_path, [])
-    if not isinstance(pending, list) or not isinstance(verified, list) or not isinstance(expired, list):
+    queue = read_json(queue_path, [])
+    queue_history = read_json(queue_history_path, [])
+    if not all(isinstance(value, list) for value in (pending, verified, expired, queue, queue_history)):
         log("Discovery JSON store has an invalid shape; expected arrays.")
         return 2
 
@@ -619,11 +630,12 @@ def main() -> int:
             normalized = normalize_url(str(record.get(key) or ""))
             if normalized:
                 known_urls.add(normalized)
+    pending_by_url = {normalize_url(str(row.get("source_url", ""))): row for row in pending}
 
     run_errors: list[str] = []
     raw_candidates: list[dict[str, Any]] = []
     provider_successes = 0
-    for item in search_queries[:max_queries]:
+    for item in selected_queries:
         query = item["query"]
         try:
             results = search_tavily(query)
@@ -648,36 +660,85 @@ def main() -> int:
     raw_candidates.extend(feed_candidates)
     candidates = merge_candidates(raw_candidates)
 
-    pending_by_url = {normalize_url(str(row.get("source_url", ""))): row for row in pending}
-    fresh: list[dict[str, Any]] = []
-    fresh_urls = set()
+    # Persist every unique search/feeds candidate before spending scrape or LLM credits.
+    queue_by_key = {str(row.get("_queue_key") or ""): row for row in queue if row.get("_queue_key")}
+    queue_added = 0
+    newly_seen = set()
     for candidate in candidates:
-        url = candidate["url"]
+        url = normalize_url(str(candidate.get("url") or ""))
+        if not url:
+            continue
         if url in known_urls:
             if url in pending_by_url:
-                old = pending_by_url[url]
-                old["last_seen_at"] = NOW_ISO
-                old["seen_count"] = int(old.get("seen_count", 1)) + 1
-                old["discovery_methods"] = sorted(set(old.get("discovery_methods", [])) | set(candidate.get("providers", [])))
+                old_record = pending_by_url[url]
+                old_record["last_seen_at"] = NOW_ISO
+                old_record["seen_count"] = int(old_record.get("seen_count", 1)) + 1
+                old_record["discovery_methods"] = sorted(set(old_record.get("discovery_methods", [])) | set(candidate.get("providers", [])))
             continue
-        if url not in fresh_urls:
-            fresh.append(candidate)
-            fresh_urls.add(url)
+        key = "search:" + url
+        if key in queue_by_key:
+            row = queue_by_key[key]
+            row["last_seen_at"] = NOW_ISO
+            row["seen_count"] = int(row.get("seen_count", 1)) + 1
+            row["providers"] = sorted(set(row.get("providers", [])) | set(candidate.get("providers", [])))
+            row["queries"] = list(dict.fromkeys((row.get("queries", []) + candidate.get("queries", []))))[:12]
+            continue
+        if url in newly_seen:
+            continue
+        row = {
+            **candidate,
+            "url": url,
+            "_queue_key": key,
+            "status": "queued",
+            "attempts": 0,
+            "seen_count": 1,
+            "first_seen_at": NOW_ISO,
+            "last_seen_at": NOW_ISO,
+            "next_retry_at": NOW_ISO,
+        }
+        queue.append(row)
+        queue_by_key[key] = row
+        newly_seen.add(url)
+        queue_added += 1
 
-    scrape_attempts = 0
-    scrape_count = 0
-    ai_attempts = 0
-    extraction_count = 0
-    inserted = 0
-    skipped = 0
+    # Process due queue work, giving changed official/verified pages first priority.
+    def retry_due(item: dict[str, Any]) -> bool:
+        if item.get("status") not in ("queued", "retry_wait"):
+            return False
+        due = item.get("next_retry_at")
+        if not due:
+            return True
+        try:
+            return datetime.fromisoformat(str(due).replace("Z", "+00:00")) <= NOW
+        except ValueError:
+            return True
+
+    due_items = [item for item in queue if retry_due(item)]
+    due_items.sort(key=lambda item: (
+        0 if item.get("force_recheck") else 1,
+        0 if item.get("source_authority") in ("official", "verified_listing") else 1,
+        str(item.get("first_seen_at", "")),
+    ))
+
+    scrape_attempts = scrape_count = ai_attempts = extraction_count = 0
+    inserted = skipped = recheck_leads = non_opportunities = 0
     llm_provider_counts: dict[str, int] = {}
-    for candidate in fresh:
+    processed_keys: set[str] = set()
+
+    for candidate in due_items:
         if scrape_attempts >= max_scrapes or ai_attempts >= max_ai:
             break
-        url = candidate["url"]
+        url = normalize_url(str(candidate.get("url") or ""))
+        if not url:
+            candidate["status"] = "manual_review"
+            candidate["last_error"] = "Invalid or unsafe URL; inspect manually."
+            continue
         if url.lower().split("?", 1)[0].endswith(".pdf"):
+            candidate["status"] = "manual_review"
+            candidate["last_error"] = "PDF requires manual review; automated PDF parsing is disabled."
             skipped += 1
             continue
+
         try:
             scrape_attempts += 1
             time.sleep(1.1)
@@ -685,67 +746,165 @@ def main() -> int:
             scrape_count += 1
         except Exception as exc:
             skipped += 1
+            attempts = int(candidate.get("attempts", 0)) + 1
+            delay_hours = min(24 * (2 ** min(attempts - 1, 7)), 168)
+            candidate.update({
+                "status": "retry_wait",
+                "attempts": attempts,
+                "last_error": f"Scrape: {type(exc).__name__}: {str(exc)[:180]}",
+                "last_attempt_at": NOW_ISO,
+                "next_retry_at": (NOW + __import__("datetime").timedelta(hours=delay_hours)).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
+            })
             run_errors.append(f"Scrape {url_domain(url)}: {exc}")
-            log(f"Skipped page {url}: {exc}")
+            log(f"Queued retry for {url}: {exc}")
             continue
+
         try:
             ai_attempts += 1
-            # GPT-OSS 120B on Groq has a lower free-tier token-per-minute ceiling.
-            # Space requests out and keep the per-run limit low to avoid quota spikes.
             time.sleep(12 if os.environ.get("GROQ_API_KEY", "").strip() else 0.5)
-            extraction = extract_with_ai(candidate.get("title", ""), url,
-                                         " ".join(candidate.get("snippets", [])), markdown)
+            extraction = extract_with_ai(
+                candidate.get("title", ""), url,
+                " ".join(candidate.get("snippets", [])), markdown
+            )
             extraction_count += 1
             ai_provider = str(extraction.get("_llm_provider", "unknown"))
             llm_provider_counts[ai_provider] = llm_provider_counts.get(ai_provider, 0) + 1
             if not extraction.get("is_opportunity"):
-                skipped += 1
+                non_opportunities += 1
+                candidate["status"] = "not_an_opportunity"
+                candidate["processed_at"] = NOW_ISO
+                candidate["last_error"] = None
+                processed_keys.add(str(candidate.get("_queue_key") or ""))
+                queue_history.insert(0, {
+                    "url": url, "title": candidate.get("title"),
+                    "outcome": "not_an_opportunity", "processed_at": NOW_ISO,
+                    "providers": candidate.get("providers", []),
+                })
                 continue
+
             record = make_record(candidate, extraction, markdown, metadata)
+            if candidate.get("force_recheck"):
+                digest = str(candidate.get("change_hash") or hashlib.sha256(markdown.encode("utf-8")).hexdigest())
+                record["id"] = hashlib.sha256((url + "#" + digest).encode("utf-8")).hexdigest()[:16]
+                record.update({
+                    "is_update_review": True,
+                    "source_id": candidate.get("source_id"),
+                    "source_authority": candidate.get("source_authority"),
+                    "change_detected_at": candidate.get("change_detected_at"),
+                    "change_summary": candidate.get("change_summary"),
+                    "previous_change_hash": candidate.get("previous_change_hash"),
+                    "current_change_hash": digest,
+                    "authority_note": candidate.get("authority_note"),
+                })
+                record["review_warnings"].append(
+                    "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+                )
+                matching_verified = next(
+                    (row for row in verified if normalize_url(str(row.get("source_url") or "")) == url),
+                    None
+                )
+                if matching_verified:
+                    record["supersedes_verified_id"] = matching_verified.get("id")
+                recheck_leads += 1
             pending.append(record)
-            known_urls.add(url)
             inserted += 1
+            candidate["status"] = "processed"
+            candidate["processed_at"] = NOW_ISO
+            candidate["last_error"] = None
+            processed_keys.add(str(candidate.get("_queue_key") or ""))
+            queue_history.insert(0, {
+                "url": url, "title": record.get("title"),
+                "outcome": "review_lead_created", "processed_at": NOW_ISO,
+                "record_id": record.get("id"),
+                "is_update_review": bool(record.get("is_update_review")),
+            })
         except Exception as exc:
             skipped += 1
+            attempts = int(candidate.get("attempts", 0)) + 1
+            delay_hours = min(24 * (2 ** min(attempts - 1, 7)), 168)
+            candidate.update({
+                "status": "retry_wait",
+                "attempts": attempts,
+                "last_error": f"Extraction: {type(exc).__name__}: {str(exc)[:180]}",
+                "last_attempt_at": NOW_ISO,
+                "next_retry_at": (NOW + __import__("datetime").timedelta(hours=delay_hours)).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
+            })
             run_errors.append(f"Extract {url_domain(url)}: {exc}")
-            log(f"Extraction failed for {url}: {exc}")
+            log(f"Queued extraction retry for {url}: {exc}")
 
+    queue = [row for row in queue if str(row.get("_queue_key") or "") not in processed_keys]
     pending.sort(key=lambda row: str(row.get("first_seen_at", "")), reverse=True)
-    pending = pending[:500]
+    queue_history = queue_history[:1000]
+
     run_record = {
-        "ran_at": NOW_ISO, "queries_requested": max_queries,
+        "ran_at": NOW_ISO,
+        "queries_requested": max_queries,
+        "query_rotation_slot": run_slot,
+        "query_categories": sorted(set(item["category"] for item in selected_queries)),
         "search_provider_calls_succeeded": provider_successes,
-        "feed_items_found": len(feed_candidates), "unique_candidates_found": len(candidates),
-        "new_page_scrape_attempts": scrape_attempts, "new_pages_scraped": scrape_count,
-        "ai_extraction_attempts": ai_attempts, "ai_extractions": extraction_count,
+        "feed_items_found": len(feed_candidates),
+        "unique_candidates_found": len(candidates),
+        "new_queue_items": queue_added,
+        "queue_processed": len(processed_keys),
+        "queue_remaining": len(queue),
+        "new_page_scrape_attempts": scrape_attempts,
+        "new_pages_scraped": scrape_count,
+        "ai_extraction_attempts": ai_attempts,
+        "ai_extractions": extraction_count,
         "llm_provider_counts": llm_provider_counts,
-        "new_review_leads": inserted, "skipped": skipped,
-        "pending_total": len(pending), "errors": run_errors[:25]
+        "new_review_leads": inserted,
+        "update_review_leads": recheck_leads,
+        "non_opportunities": non_opportunities,
+        "skipped": skipped,
+        "pending_total": len(pending),
+        "errors": run_errors[:25],
     }
     run_history = read_json(log_path, [])
     if not isinstance(run_history, list):
         run_history = []
     run_history.insert(0, run_record)
+
+    queue_counts = {
+        "total": len(queue),
+        "queued": sum(1 for row in queue if row.get("status") == "queued"),
+        "retry_wait": sum(1 for row in queue if row.get("status") == "retry_wait"),
+        "manual_review": sum(1 for row in queue if row.get("status") == "manual_review"),
+    }
+    status = read_json(status_path, {})
+    if not isinstance(status, dict):
+        status = {}
+    status.update({
+        "schema_version": 1,
+        "updated_at": NOW_ISO,
+        "discovery": run_record,
+        "queue": queue_counts,
+    })
+
     write_json(pending_path, pending)
-    write_json(log_path, run_history[:30])
+    write_json(queue_path, queue)
+    write_json(queue_history_path, queue_history)
+    write_json(log_path, run_history[:45])
+    write_json(status_path, status)
 
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary_path:
         with open(summary_path, "a", encoding="utf-8") as handle:
             handle.write("## StudentBuilder discovery run\n\n")
-            handle.write(f"- New review leads: **{inserted}**\n")
+            handle.write(f"- New review leads: **{inserted}** (page-change updates: {recheck_leads})\n")
+            handle.write(f"- New queue items: **{queue_added}** · processed: **{len(processed_keys)}** · remaining: **{len(queue)}**\n")
+            handle.write(f"- Search queries: {max_queries} across categories: {', '.join(run_record['query_categories'])}\n")
             handle.write(f"- Page scrape attempts: {scrape_attempts} (successful: {scrape_count})\n")
-            handle.write(f"- AI extraction attempts: {ai_attempts} (successful: {extraction_count})\n")
+            handle.write(f"- AI extractions: {extraction_count} / {ai_attempts}\n")
             if llm_provider_counts:
                 handle.write("- LLM providers: " + ", ".join(f"{provider}: {count}" for provider, count in sorted(llm_provider_counts.items())) + "\n")
-            handle.write(f"- Candidate pages seen: {len(candidates)}\n")
-            handle.write(f"- Pending review total: {len(pending)}\n")
-            handle.write(f"- Skipped: {skipped}\n")
+            handle.write(f"- Non-opportunity pages: {non_opportunities} · pending review total: {len(pending)}\n")
             if run_errors:
-                handle.write(f"- Warnings/errors: {len(run_errors)} (details are in data/discovered/run-log.json)\n")
-            handle.write("\nNew discoveries remain **needs_review** and are not shown as verified/open.\n")
+                handle.write(f"- Warnings/errors: {len(run_errors)} (details in data/discovered/run-log.json)\n")
+            handle.write("\nNew discoveries and page changes remain **needs_review**. Nothing is auto-published.\n")
+
     log(json.dumps(run_record, ensure_ascii=False))
-    return 0
+    # A complete provider outage is a failed run; an ordinary zero-result run is not.
+    return 1 if provider_successes == 0 and not feed_candidates else 0
 
 
 if __name__ == "__main__":
