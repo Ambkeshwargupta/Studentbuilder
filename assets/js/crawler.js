@@ -52,8 +52,10 @@
     rows.forEach(item=>{
       const tr=node("tr"),td=node("td");
       const status=item.status||"unknown";
+      const statusLabel=status==="manual_check_only"?"manual check":status;
+      const statusClass=status==="healthy"?"ok":status==="error"?"error":status==="manual_check_only"?"manual":"unknown";
       tr.append(node("td","",item.name||item.id),node("td","",item.authority||"—"),node("td","",fmtDate(item.last_checked_at)));
-      td.append(node("span","health-badge "+(status==="healthy"?"ok":status==="error"?"error":"unknown"),status));
+      td.append(node("span","health-badge "+statusClass,statusLabel));
       tr.append(td);root.append(tr);
     });
   }
@@ -72,7 +74,7 @@
       const metrics=$("#pipeline-metrics");
       metrics.replaceChildren(
         metric("MONITORED SOURCES",sources,"Curated pages + verified listings"),
-        metric("HEALTHY SOURCES",healthy,(monitor.failed??0)+" failed in the latest run"),
+        metric("HEALTHY SOURCES",healthy,(monitor.failed??0)+" failed · "+(monitor.manual_check_only??data.source_summary?.manual_check_only??0)+" manual-check-only"),
         metric("PAGE CHANGES",changed,"Latest monitor run"),
         metric("OUTSTANDING QUEUE",queue.total??0,(queue.queued??0)+" ready · "+(queue.retry_wait??0)+" in backoff"),
         metric("HUMAN REVIEW LEADS",leads,"Awaiting human verification"),
