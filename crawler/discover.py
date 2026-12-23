@@ -675,13 +675,13 @@ def main() -> int:
                 old_record["seen_count"] = int(old_record.get("seen_count", 1)) + 1
                 old_record["discovery_methods"] = sorted(set(old_record.get("discovery_methods", [])) | set(candidate.get("providers", [])))
             continue
-        key = "search:" + url
-        if key in queue_by_key:
-            row = queue_by_key[key]
-            row["last_seen_at"] = NOW_ISO
-            row["seen_count"] = int(row.get("seen_count", 1)) + 1
-            row["providers"] = sorted(set(row.get("providers", [])) | set(candidate.get("providers", [])))
-            row["queries"] = list(dict.fromkeys((row.get("queries", []) + candidate.get("queries", []))))[:12]
+        # Deduplicate across discovery and monitored-source queue namespaces.
+        existing_row = next((row for row in queue if normalize_url(str(row.get("url") or "")) == url), None)
+        if existing_row:
+            existing_row["last_seen_at"] = NOW_ISO
+            existing_row["seen_count"] = int(existing_row.get("seen_count", 1)) + 1
+            existing_row["providers"] = sorted(set(existing_row.get("providers", [])) | set(candidate.get("providers", [])))
+            existing_row["queries"] = list(dict.fromkeys((existing_row.get("queries", []) + candidate.get("queries", []))))[:12]
             continue
         if url in newly_seen:
             continue
