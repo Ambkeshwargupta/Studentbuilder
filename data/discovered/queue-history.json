@@ -1,5 +1,13 @@
 [
   {
+    "url": "https://internship.mea.gov.in/",
+    "title": "MEA Internship Portal",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-23T09:19:08Z",
+    "record_id": "caaaf1d00fb1bf17",
+    "is_update_review": false
+  },
+  {
     "url": "https://nptel.ac.in/internship",
     "title": "NPTEL Summer/ Winter Internship",
     "outcome": "review_lead_created",

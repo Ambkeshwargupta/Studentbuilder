@@ -1,5 +1,35 @@
 [
   {
+    "ran_at": "2026-12-23T09:19:08Z",
+    "queries_requested": 6,
+    "query_rotation_slot": 41620,
+    "query_categories": [
+      "events",
+      "research"
+    ],
+    "search_provider_calls_succeeded": 6,
+    "feed_items_found": 24,
+    "unique_candidates_found": 49,
+    "new_queue_items": 0,
+    "queue_processed": 1,
+    "queue_remaining": 78,
+    "new_page_scrape_attempts": 2,
+    "new_pages_scraped": 2,
+    "ai_extraction_attempts": 2,
+    "ai_extractions": 1,
+    "llm_provider_counts": {
+      "OpenRouter": 1
+    },
+    "new_review_leads": 1,
+    "update_review_leads": 0,
+    "non_opportunities": 0,
+    "skipped": 1,
+    "pending_total": 3,
+    "errors": [
+      "Extract c2s.gov.in: OpenRouter failed: OpenRouter did not return a JSON object (finish_reason='length', message_keys=['content', 'reasoning', 'reasoning_details', 'refusal', 'role'], content_preview='')"
+    ]
+  },
+  {
     "ran_at": "2026-12-23T09:17:12Z",
     "queries_requested": 6,
     "query_rotation_slot": 41620,
