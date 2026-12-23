@@ -1,26 +1,82 @@
 [
   {
     "category": "research",
-    "query": "India undergraduate summer research internship {next_year} IIT NIT IISc IIIT research fellowship faculty projects first year second year applications"
-  },
-  {
-    "category": "leadership",
-    "query": "India student partner campus ambassador campus champion student representative student advocate campus leader programme {next_year} applications"
+    "query": "India undergraduate summer research internship {next_year} IIT NIT IISc IISER IIIT official application first year second year"
   },
   {
     "category": "research",
-    "query": "India engineering undergraduate internships open to first year students {next_year} stipend research institute company applications"
+    "query": "site:iit.ac.in summer research internship undergraduate students {next_year} official"
+  },
+  {
+    "category": "research",
+    "query": "site:nit.ac.in summer internship undergraduate BTech students {next_year} official"
+  },
+  {
+    "category": "research",
+    "query": "India government research laboratory student internship undergraduate applications {current_year} {next_year} official organisation"
+  },
+  {
+    "category": "research",
+    "query": "India engineering undergraduate internship first year second year stipend official organisation apply {next_year}"
+  },
+  {
+    "category": "research",
+    "query": "India winter internship undergraduate engineering research institute {next_year} official"
+  },
+  {
+    "category": "research",
+    "query": "faculty project undergraduate research assistant internship university India official call for applications"
+  },
+  {
+    "category": "research",
+    "query": "ISRO DRDO CSIR ICMR student internship project trainee undergraduate applications {next_year} official"
   },
   {
     "category": "events",
-    "query": "India student hackathons {next_year} upcoming registrations open university technology challenges student competitions"
+    "query": "India student hackathon registration open upcoming {next_year} official organiser engineering"
+  },
+  {
+    "category": "events",
+    "query": "India university innovation challenge student competition registration deadline {next_year} official"
+  },
+  {
+    "category": "events",
+    "query": "global online student hackathon coding competition open to Indian university students {next_year}"
   },
   {
     "category": "scholarships",
-    "query": "India undergraduate engineering scholarships fellowships {academic_year} and {next_year} application deadlines official"
+    "query": "India undergraduate engineering scholarship fresh application {academic_year} official deadline"
+  },
+  {
+    "category": "scholarships",
+    "query": "India merit need based college scholarship undergraduate engineering students {next_year} official"
+  },
+  {
+    "category": "leadership",
+    "query": "India campus ambassador student partner campus leader programme applications {next_year} official technology"
+  },
+  {
+    "category": "leadership",
+    "query": "student developer ambassador campus expert student community programme applications {next_year} official"
+  },
+  {
+    "category": "opensource",
+    "query": "Google Summer of Code {next_year} application timeline official open source students"
+  },
+  {
+    "category": "opensource",
+    "query": "open source mentorship internships student contributor programmes {next_year} official global"
   },
   {
     "category": "learning",
-    "query": "student developer programmes student ambassadors student community benefits grants cloud credits certifications {next_year} India"
+    "query": "student developer programmes cloud credits certification benefits grants India {next_year} official"
+  },
+  {
+    "category": "learning",
+    "query": "free student technology programme developer community workshops mentorship India {next_year} official"
+  },
+  {
+    "category": "other",
+    "query": "international undergraduate student research internship fellowship open to India {next_year} official"
   }
 ]
