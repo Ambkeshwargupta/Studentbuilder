@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T09:15:24Z",
+  "updated_at": "2026-12-23T09:17:12Z",
   "discovery": {
-    "ran_at": "2026-12-23T09:15:24Z",
+    "ran_at": "2026-12-23T09:17:12Z",
     "queries_requested": 6,
     "query_rotation_slot": 41620,
     "query_categories": [
@@ -13,22 +13,21 @@
     "feed_items_found": 24,
     "unique_candidates_found": 49,
     "new_queue_items": 0,
-    "queue_processed": 0,
-    "queue_remaining": 81,
+    "queue_processed": 2,
+    "queue_remaining": 79,
     "new_page_scrape_attempts": 2,
     "new_pages_scraped": 2,
     "ai_extraction_attempts": 2,
-    "ai_extractions": 0,
-    "llm_provider_counts": {},
-    "new_review_leads": 0,
+    "ai_extractions": 2,
+    "llm_provider_counts": {
+      "OpenRouter": 2
+    },
+    "new_review_leads": 2,
     "update_review_leads": 0,
     "non_opportunities": 0,
-    "skipped": 2,
-    "pending_total": 0,
-    "errors": [
-      "Extract scholarships.gov.in: OpenRouter failed: OpenRouter did not return a JSON object (finish_reason='length', message_keys=['content', 'reasoning', 'reasoning_details', 'refusal', 'role'], content_preview='')",
-      "Extract scholarships.gov.in: OpenRouter failed: OpenRouter did not return a JSON object (finish_reason='length', message_keys=['content', 'reasoning', 'reasoning_details', 'refusal', 'role'], content_preview='')"
-    ]
+    "skipped": 0,
+    "pending_total": 2,
+    "errors": []
   },
   "source_monitor": {
     "ran_at": "2026-12-23T09:14:27Z",
@@ -356,8 +355,8 @@
   },
   "status_refresh": null,
   "queue": {
-    "total": 81,
-    "queued": 76,
+    "total": 79,
+    "queued": 74,
     "retry_wait": 5,
     "manual_review": 0
   },

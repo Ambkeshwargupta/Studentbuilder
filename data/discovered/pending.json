@@ -1,1 +1,215 @@
-[]
+[
+  {
+    "id": "fa3289a09f4ff0d0",
+    "title": "CSIR Societal Platform 2024",
+    "organization": "Council of Scientific & Industrial Research (CSIR)",
+    "description": "The Council of Scientific & Industrial Research (CSIR), known for its cutting edge R&D knowledgebase in diverse S&T areas, is a contemporary R&D organization.",
+    "category": "research",
+    "programme_type": "research",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": "31/12/2026",
+    "opening_date": "16/02/2024",
+    "closing_date": "31/12/2026",
+    "application_url": "https://innovateindia.mygov.in/csir-societal-platform-2024/",
+    "source_url": "https://innovateindia.mygov.in/",
+    "source_domain": "innovateindia.mygov.in",
+    "source_authority": "official",
+    "source_page_title": "Innovate India",
+    "published_at_from_search": null,
+    "lead_completeness_score": 85,
+    "lead_completeness_tier": "complete_lead",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "SUBMISSION OPEN",
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "CSIR Societal Platform 2024",
+        "source_url": "https://innovateindia.mygov.in/"
+      },
+      {
+        "field": "organization",
+        "quote": "Council of Scientific & Industrial Research (CSIR)",
+        "source_url": "https://innovateindia.mygov.in/"
+      },
+      {
+        "field": "description",
+        "quote": "The Council of Scientific & Industrial Research (CSIR), known for its cutting edge R&D knowledgebase in diverse S&T areas, is a contemporary R&D organization.",
+        "source_url": "https://innovateindia.mygov.in/"
+      },
+      {
+        "field": "status_claim",
+        "quote": "SUBMISSION OPEN",
+        "source_url": "https://innovateindia.mygov.in/"
+      },
+      {
+        "field": "dates",
+        "quote": "16/02/2024 - 31/12/2026",
+        "source_url": "https://innovateindia.mygov.in/"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://innovateindia.mygov.in/csir-societal-platform-2024/",
+        "source_url": "https://innovateindia.mygov.in/"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "search_queries": [
+      "Initial baseline scan: Innovate India Challenges"
+    ],
+    "first_seen_at": "2026-12-23T09:17:12Z",
+    "last_seen_at": "2026-12-23T09:17:12Z",
+    "last_checked_at": "2026-12-23T09:17:12Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "innovate-india",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "c56c16781b922f42e233da56fea76d462d0c628363601f3903181c4f189116fe",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "460071f6ae99d74b",
+    "title": "NPTEL Summer/ Winter Internship",
+    "organization": "NPTEL",
+    "description": "NPTEL provides an opportunity to its learners to have research experiences with the faculty from IITs/IISc/IISER/IIIT/other course offering institutes.",
+    "category": "research",
+    "programme_type": "internship",
+    "eligibility": "NPTEL course toppers and candidates passing the certification exam in the Elite-Gold category are only eligible to apply. The internships will be considered for the Students and Faculty members (as per the profession selected during the course enrolment).",
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": "In-person internship stipend: Rs. 7500/- for 2 weeks, Rs. 15,000/- for 4 weeks, Rs. 22,500/- for 6 weeks, Rs. 30,000/- for 8 weeks, Rs. 37,500/- for 10 weeks, Rs. 45,000/- for 12 weeks. No stipends are payable for the virtual internship.",
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://nptel.ac.in/internship",
+    "source_domain": "nptel.ac.in",
+    "source_authority": "official",
+    "source_page_title": "NPTEL Summer/ Winter Internship · NPTEL",
+    "published_at_from_search": null,
+    "lead_completeness_score": 80,
+    "lead_completeness_tier": "complete_lead",
+    "lead_completeness_factors": [
+      "A direct application URL was not found verbatim in the source page.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "NPTEL Summer/ Winter Internship",
+        "source_url": "https://nptel.ac.in/internship"
+      },
+      {
+        "field": "organization",
+        "quote": "NPTEL provides an opportunity to its learners",
+        "source_url": "https://nptel.ac.in/internship"
+      },
+      {
+        "field": "description",
+        "quote": "NPTEL provides an opportunity to its learners to have research experiences with the faculty from IITs/IISc/IISER/IIIT/other course offering institutes.",
+        "source_url": "https://nptel.ac.in/internship"
+      },
+      {
+        "field": "category",
+        "quote": "have research experiences with the faculty",
+        "source_url": "https://nptel.ac.in/internship"
+      },
+      {
+        "field": "programme_type",
+        "quote": "NPTEL internship opportunities are available under the supervision of the course instructors",
+        "source_url": "https://nptel.ac.in/internship"
+      },
+      {
+        "field": "eligibility",
+        "quote": "NPTEL course toppers and candidates passing the certification exam in the Elite-Gold category are only eligible to apply.",
+        "source_url": "https://nptel.ac.in/internship"
+      },
+      {
+        "field": "eligibility",
+        "quote": "The internships will be considered for the Students and Faculty members (as per the profession selected during the course enrolment).",
+        "source_url": "https://nptel.ac.in/internship"
+      },
+      {
+        "field": "stipend_or_benefit",
+        "quote": "No stipends are payable for the virtual internship.",
+        "source_url": "https://nptel.ac.in/internship"
+      },
+      {
+        "field": "stipend_or_benefit",
+        "quote": "| 2 weeks | Rs. 7500/- |",
+        "source_url": "https://nptel.ac.in/internship"
+      },
+      {
+        "field": "stipend_or_benefit",
+        "quote": "| 4 weeks | Rs. 15,000/- |",
+        "source_url": "https://nptel.ac.in/internship"
+      },
+      {
+        "field": "stipend_or_benefit",
+        "quote": "| 6 weeks | Rs. 22,500/- |",
+        "source_url": "https://nptel.ac.in/internship"
+      },
+      {
+        "field": "stipend_or_benefit",
+        "quote": "| 8 weeks | Rs. 30,000/- |",
+        "source_url": "https://nptel.ac.in/internship"
+      },
+      {
+        "field": "stipend_or_benefit",
+        "quote": "| 10 weeks | Rs. 37,500/- |",
+        "source_url": "https://nptel.ac.in/internship"
+      },
+      {
+        "field": "stipend_or_benefit",
+        "quote": "| 12 weeks | Rs. 45,000/- |",
+        "source_url": "https://nptel.ac.in/internship"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "search_queries": [
+      "Initial baseline scan: NPTEL Summer / Winter Internship"
+    ],
+    "first_seen_at": "2026-12-23T09:17:12Z",
+    "last_seen_at": "2026-12-23T09:17:12Z",
+    "last_checked_at": "2026-12-23T09:17:12Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "nptel-internship",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "3be38a6cb68b2e585ef1bd22624878a44c61397c054b1ec89513474d1abfb265",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  }
+]
