@@ -7,9 +7,12 @@ StudentBuilder is an independent, official-source-first student opportunity inde
 ## What is live in this repository
 
 - An editorial-style static website with a source map and an opportunity listings page.
-- A scheduled discovery worker using Tavily and Exa for web discovery, Firecrawl for page extraction, Groq GPT-OSS 120B for structured fact extraction, and OpenRouter as an LLM fallback.
-- RSS/Atom feed ingestion from the publisher feeds in `sources/feeds.json`.
-- A human-review queue in `data/discovered/pending.json`.
+- A rotating search worker using Tavily and Exa, Firecrawl page extraction, Groq structured extraction and OpenRouter fallback.
+- A curated registry of official and discovery sources in `sources/monitor.json`, checked on a six-hour schedule with low-cost conditional HTTP requests and page-content hashes.
+- RSS/Atom feed ingestion from `sources/feeds.json`.
+- A durable candidate queue in `data/discovered/queue.json`, with retries and bounded processing so unused discoveries are not discarded when daily API limits are reached.
+- A human-review queue in `data/discovered/pending.json`, plus a public crawler status dashboard at `crawler.html`.
+- A daily freshness checker that temporarily hides verified listings when an explicit numeric deadline has passed or a human re-check is overdue.
 - A public opportunity page backed by a same-origin Vercel Function at `/api/opportunities`; the endpoint reads **only** `data/discovered/verified.json` and filters to human-verified open/upcoming records.
 - A daily GitHub Actions workflow and a manual workflow trigger.
 
@@ -23,26 +26,28 @@ The worker creates **review leads**, not verified listings. It does not decide t
 - `sources.html` — source watchlist
 - `method.html` — discovery and verification standard
 - `contribute.html` — suggest a source through a pre-filled GitHub issue
+- `crawler.html` — public crawler health, source coverage, queue and alert dashboard
 
 ## Discovery pipeline
 
-1. Search the configured opportunity queries through Tavily and Exa.
-2. Read the configured RSS/Atom feeds as additional discovery signals.
-3. Normalize and deduplicate candidate URLs.
-4. Check `robots.txt` and skip pages when disallowed or when access rules cannot be checked.
-5. Scrape a small number of candidate pages through Firecrawl.
-6. Ask Groq GPT-OSS 120B to extract explicit facts and supporting quotes. If Groq is unavailable or rejects the request, OpenRouter is tried as the fallback when its key is configured.
-7. Validate evidence quotes against the scraped text and keep all new records in `pending.json`.
-8. A human checks the original organiser source before publication.
+1. Rotate through category-specific search queries so a bounded search budget covers research, government/private internships, scholarships, hackathons, student leadership, open source and benefits over successive runs.
+2. Read RSS/Atom feeds and monitor the curated publisher registry. Official pages are checked every six hours; already verified opportunity pages are added to the watchlist automatically.
+3. Use ETag / Last-Modified where available and compare normalized page-content hashes when servers do not support conditional requests.
+4. Add first-time source baselines and meaningful page changes to a durable queue. Existing source URLs are not treated as proof that a page has not changed.
+5. Deduplicate queue entries, prioritise changed source pages, and preserve failed work with exponential retry backoff. A queue item is removed only after a successful review-lead extraction or a positive determination that the page is not a concrete opportunity.
+6. Check `robots.txt` and skip pages when access rules disallow crawling or cannot be checked. The monitor does not bypass logins, paywalls, CAPTCHAs or access controls.
+7. Scrape a bounded number of due queue items through Firecrawl, then ask Groq for explicit facts and supporting quotes. OpenRouter is the configured fallback.
+8. Validate evidence quotes against page text. All extracted records remain in pending.json until a person checks the original organiser page.
+9. Re-check verified records daily. A passed explicit numeric deadline, stale human verification or a changed monitored source page puts the listing into review_required; it disappears from public results until a human restores it.
 
-The starter job is intentionally capped at six queries per provider, eight page-scrape attempts and **two AI extraction attempts** per daily run. The two-extraction cap keeps the starter Groq configuration conservative under free-plan token limits. PDFs are skipped to avoid unexpected per-page parsing credits. The schedule is once daily at 08:47 India Standard Time; the workflow can also be started manually from GitHub Actions.
+Search runs twice daily at 08:47 and 20:47 India Standard Time. The independent, low-cost source monitor runs every six hours, and the verified-listing freshness check runs daily at 06:00 IST. The default search budget is six queries per run, eight page-scrape attempts and two LLM extraction attempts. Unprocessed items stay in the persistent queue; they are not thrown away when a run reaches its quota. Source monitoring requires no additional paid API key.
 
 ## Run discovery manually
 
 1. Open the repository's **Actions** tab.
-2. Choose **Discover student opportunities**.
+2. Choose **Discover student opportunities** for search + queue processing, **Monitor official opportunity sources** for page checks, or **Refresh verified opportunity status** for the daily freshness check.
 3. Select **Run workflow** on the `main` branch.
-4. Read the job summary and inspect `data/discovered/run-log.json`.
+4. Read the run summary and inspect `data/discovered/run-log.json`, `monitor-log.json`, `queue.json` and `crawler-status.json`.
 
 Required repository secrets:
 
@@ -93,6 +98,9 @@ The `.env` file is ignored by Git. Never commit it. The worker uses Python's sta
 │   └── js/
 ├── crawler/
 │   ├── discover.py
+│   ├── monitor_sources.py
+│   ├── refresh_status.py
+│   ├── test_reliability.py
 │   └── queries.json
 ├── data/
 │   ├── sources.json
@@ -100,14 +108,25 @@ The `.env` file is ignored by Git. Never commit it. The worker uses Python's sta
 │       ├── pending.json
 │       ├── verified.json
 │       ├── expired.json
+│       ├── queue.json
+│       ├── queue-history.json
+│       ├── source-state.json
+│       ├── monitor-log.json
+│       ├── status-alerts.json
+│       ├── crawler-status.json
 │       └── run-log.json
 ├── docs/
 │   ├── api-setup.md
 │   ├── design-principles.md
 │   └── review-workflow.md
 ├── sources/feeds.json
+├── sources/monitor.json
+├── crawler.html
 ├── .github/workflows/
 │   ├── discover-opportunities.yml
+│   ├── monitor-sources.yml
+│   ├── refresh-opportunity-status.yml
+│   ├── validate.yml
 │   └── pages.yml
 ├── index.html
 ├── explore.html
@@ -134,7 +153,9 @@ A GitHub Pages Actions workflow is also included at `.github/workflows/pages.yml
 - Record the LLM provider and model used for each extracted review lead.
 - Respect robots.txt, site terms, rate limits, authentication boundaries and takedown requests.
 - Do not bypass logins, paywalls, CAPTCHAs or other access controls.
-- A crawler cannot guarantee complete internet coverage.
+- A crawler cannot guarantee complete internet coverage; dynamic sites, inaccessible pages, image-only notices and unregistered publishers may still be missed.
+- Source monitoring is a change detector, not a completeness guarantee. First-time baseline scans and changed pages only create review leads.
+- A page change or expired deadline temporarily removes an existing public listing until a human rechecks it; do not restore it without checking the current organiser page.
 
 ## Contributing
 
