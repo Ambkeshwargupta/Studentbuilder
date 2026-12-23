@@ -102,7 +102,14 @@ def queue_change(queue, item):
 
 def main():
     started=now(); state=read(STATE,{}); queue=read(QUEUE,[])
-    if not isinstance(state,dict) or not isinstance(queue,list): raise SystemExit("Invalid monitor state or queue JSON")
+    verified_path=ROOT/"data/discovered/verified.json"
+    alerts_path=ROOT/"data/discovered/status-alerts.json"
+    verified=read(verified_path,[])
+    old_alerts=read(alerts_path,[])
+    if not isinstance(state,dict) or not isinstance(queue,list) or not isinstance(verified,list):
+        raise SystemExit("Invalid monitor state, queue or verified JSON")
+    old_alert_map={str(a.get("record_id")):a for a in old_alerts if isinstance(a,dict)}
+    active_alerts=dict(old_alert_map)
     sources=monitored_sources(); checked=healthy=unchanged=changed=failed=queued=0
     errors=[]; rows=[]; previous_host=""
     for src in sources:
@@ -130,6 +137,16 @@ def main():
                 row={"source_id":sid,"name":src.get("name",sid),"organization":src.get("organization"),"category":src.get("category","other"),"authority":src.get("authority","unknown"),"url":url,"content_hash":digest,"content_text":text,"etag":headers["etag"],"last_modified":headers["last_modified"],"content_type":headers["content_type"],"last_checked_at":started,"status":"healthy","last_error":None,"last_changed_at":old.get("last_changed_at")}
                 if changed_now:
                     delta=delta_text(old.get("content_text",""),text); row["last_changed_at"]=started; changed+=1
+                    verified_id=str(src.get("verified_record_id") or "")
+                    if verified_id:
+                        for published in verified:
+                            if str(published.get("id") or "")==verified_id and published.get("status")=="verified" and str(published.get("application_status","")).lower() in ("open","upcoming"):
+                                reason="The monitored publisher page changed. Re-check the exact current opportunity, application status and deadline before restoring it."
+                                published["previous_application_status"]=published.get("application_status")
+                                published["application_status"]="review_required"
+                                published["review_required_at"]=started
+                                published["review_required_reason"]=reason
+                                active_alerts[verified_id]={"record_id":verified_id,"title":published.get("title"),"source_url":published.get("source_url"),"reason":reason,"flagged_at":started,"application_status":"review_required"}
                     if SIGNALS.search(delta) or SIGNALS.search(text[:3000]):
                         item={"url":url,"title":title or src.get("name","Source update"),"snippets":[delta],"published_at":None,"providers":["OfficialSourceMonitor"],"queries":[f"Changed page: {src.get('name',sid)}"],"query_category":src.get("category","other"),"force_recheck":True,"source_id":sid,"source_authority":src.get("authority","unknown"),"change_hash":digest,"previous_change_hash":old.get("content_hash"),"change_detected_at":started,"change_summary":delta[:800],"authority_note":"A change signal, not proof of an open opportunity. Verify original organiser page and every field."}
                         if queue_change(queue,item): queued+=1
@@ -148,9 +165,11 @@ def main():
     counts={"total":len(queue),"queued":sum(x.get("status")=="queued" for x in queue),"retry_wait":sum(x.get("status")=="retry_wait" for x in queue),"manual_review":sum(x.get("status")=="manual_review" for x in queue)}
     summary={"ran_at":started,"configured_sources":len(sources),"checked":checked,"healthy":healthy,"unchanged":unchanged,"changed":changed,"failed":failed,"new_queue_items":queued,"queue_total":len(queue),"errors":errors[:40],"source_rows":rows[:160]}
     history=read(LOG,[]); history=history if isinstance(history,list) else []; history.insert(0,summary)
+    active_alerts=list(active_alerts.values())[-500:]
     write(STATE,state); write(QUEUE,queue); write(LOG,history[:45])
+    write(verified_path,verified); write(alerts_path,active_alerts)
     status=read(STATUS,{}); status=status if isinstance(status,dict) else {}
-    status.update({"schema_version":1,"updated_at":started,"source_monitor":{"ran_at":started,"configured_sources":len(sources),"checked":checked,"healthy":healthy,"unchanged":unchanged,"changed":changed,"failed":failed,"new_queue_items":queued,"source_rows":rows[:160]},"queue":counts,"source_summary":{"configured":len(sources),"checked":checked,"healthy":healthy,"changed":changed,"failed":failed},"alerts":[{"type":"source_error","message":x,"at":started} for x in errors[:20]]})
+    status.update({"schema_version":1,"updated_at":started,"source_monitor":{"ran_at":started,"configured_sources":len(sources),"checked":checked,"healthy":healthy,"unchanged":unchanged,"changed":changed,"failed":failed,"new_queue_items":queued,"source_rows":rows[:160]},"queue":counts,"source_summary":{"configured":len(sources),"checked":checked,"healthy":healthy,"changed":changed,"failed":failed},"alerts":[{"type":"source_error","message":x,"at":started} for x in errors[:20]],"status_alerts":active_alerts})
     write(STATUS,status)
     summary_file=os.environ.get("GITHUB_STEP_SUMMARY")
     if summary_file:
