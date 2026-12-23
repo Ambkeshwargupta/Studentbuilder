@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T09:19:08Z",
+  "updated_at": "2026-12-23T09:21:10Z",
   "discovery": {
     "ran_at": "2026-12-23T09:19:08Z",
     "queries_requested": 6,
@@ -395,7 +395,13 @@
       }
     ]
   },
-  "status_refresh": null,
+  "status_refresh": {
+    "ran_at": "2026-12-23T09:21:10Z",
+    "checked_verified_records": 0,
+    "newly_flagged_or_still_flagged": 0,
+    "active_alerts": 0,
+    "note": "Expired or stale records are hidden from public results until a human re-verifies them."
+  },
   "queue": {
     "total": 78,
     "queued": 72,
