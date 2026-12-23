@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Conservatively flag stale or date-expired verified records for human re-check."""
+"""Conservatively flag stale or date-expired verified records for human re-check.
+
+This worker never declares a listing closed; it hides stale entries until a
+human checks the organiser's current page and explicitly restores the status.
+"""
 from __future__ import annotations
 import json, re
 from datetime import date, datetime, timedelta, timezone
