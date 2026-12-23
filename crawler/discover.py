@@ -661,7 +661,6 @@ def main() -> int:
     candidates = merge_candidates(raw_candidates)
 
     # Persist every unique search/feeds candidate before spending scrape or LLM credits.
-    queue_by_key = {str(row.get("_queue_key") or ""): row for row in queue if row.get("_queue_key")}
     queue_added = 0
     newly_seen = set()
     for candidate in candidates:
@@ -685,6 +684,7 @@ def main() -> int:
             continue
         if url in newly_seen:
             continue
+        key = "search:" + url
         row = {
             **candidate,
             "url": url,
