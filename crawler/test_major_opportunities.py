@@ -49,14 +49,14 @@ class MajorOpportunityDataTests(unittest.TestCase):
             date = item.get("deadline_date")
             if date is not None:
                 with self.subTest(item=item.get("id")):
-                    self.assertRegex(date, r"^\\d{4}-\\d{2}-\\d{2}$")
+                    self.assertRegex(date, r"^\d{4}-\d{2}-\d{2}$")
                     self.assertTrue(item.get("deadline_label"))
             else:
                 self.assertIn("not announced", item.get("deadline_label", "").lower())
 
     def test_curated_data_is_checked_and_timed_in_india(self):
         self.assertEqual(self.data.get("timezone"), "Asia/Kolkata")
-        self.assertRegex(self.data.get("updated_at", ""), r"^\\d{4}-\\d{2}-\\d{2}$")
+        self.assertRegex(self.data.get("updated_at", ""), r"^\d{4}-\d{2}-\d{2}$")
         self.assertGreaterEqual(sum(1 for item in self.items if item.get("status") == "open"), 5)
 
 
