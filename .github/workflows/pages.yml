@@ -1,8 +1,8 @@
 name: Deploy StudentBuilder to GitHub Pages
 
+# Vercel is the production host. Keep GitHub Pages as an explicit opt-in
+# workflow only; this avoids failing on every push when Pages is not enabled.
 on:
-  push:
-    branches: ["main"]
   workflow_dispatch:
 
 permissions:
