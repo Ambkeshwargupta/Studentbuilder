@@ -785,9 +785,11 @@ def main() -> int:
             record = make_record(candidate, extraction, markdown, metadata)
             if candidate.get("force_recheck"):
                 digest = str(candidate.get("change_hash") or hashlib.sha256(markdown.encode("utf-8")).hexdigest())
+                is_initial_scan = bool(candidate.get("initial_scan"))
                 record["id"] = hashlib.sha256((url + "#" + digest).encode("utf-8")).hexdigest()[:16]
                 record.update({
-                    "is_update_review": True,
+                    "is_update_review": not is_initial_scan,
+                    "is_initial_source_scan": is_initial_scan,
                     "source_id": candidate.get("source_id"),
                     "source_authority": candidate.get("source_authority"),
                     "change_detected_at": candidate.get("change_detected_at"),
@@ -797,15 +799,18 @@ def main() -> int:
                     "authority_note": candidate.get("authority_note"),
                 })
                 record["review_warnings"].append(
+                    "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+                    if is_initial_scan else
                     "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
                 )
-                matching_verified = next(
-                    (row for row in verified if normalize_url(str(row.get("source_url") or "")) == url),
-                    None
-                )
-                if matching_verified:
-                    record["supersedes_verified_id"] = matching_verified.get("id")
-                recheck_leads += 1
+                if not is_initial_scan:
+                    matching_verified = next(
+                        (row for row in verified if normalize_url(str(row.get("source_url") or "")) == url),
+                        None
+                    )
+                    if matching_verified:
+                        record["supersedes_verified_id"] = matching_verified.get("id")
+                    recheck_leads += 1
             pending.append(record)
             inserted += 1
             candidate["status"] = "processed"
