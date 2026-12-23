@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from discover import normalize_url
+from discover import normalize_url, parse_llm_json
 from monitor_sources import parse_page, delta_text, queue_change
 from refresh_status import parse_exact_date
 
@@ -50,6 +50,23 @@ class CrawlerReliabilityTests(unittest.TestCase):
         self.assertEqual(parse_exact_date("2027-03-31"), parse_exact_date("31/03/2027"))
         self.assertIsNone(parse_exact_date("March 31, 2027"))
         self.assertIsNone(parse_exact_date("TBD"))
+
+    def test_llm_parser_accepts_markdown_fenced_json(self):
+        response = {
+            "choices": [{
+                "message": {
+                    "content": 'Preface: ```json\\n{"is_opportunity": false, "evidence": []}\\n```'
+                }
+            }]
+        }
+        result = parse_llm_json(response, "test-provider", "test-model")
+        self.assertFalse(result["is_opportunity"])
+        self.assertEqual(result["_llm_provider"], "test-provider")
+
+    def test_llm_parser_rejects_non_json_completion(self):
+        response = {"choices": [{"message": {"content": "I cannot provide JSON."}}]}
+        with self.assertRaises(RuntimeError):
+            parse_llm_json(response, "test-provider", "test-model")
 
 
 if __name__ == "__main__":
