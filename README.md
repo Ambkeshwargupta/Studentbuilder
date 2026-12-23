@@ -6,7 +6,7 @@ StudentBuilder is an independent, official-source-first student opportunity inde
 
 ## What is live in this repository
 
-- An editorial-style static website with a source map and an opportunity listings page.
+- A premium, responsive static website with a custom animated discovery homepage, source map and opportunity listings page.
 - A rotating search worker using Tavily and Exa, Firecrawl page extraction, Groq structured extraction and OpenRouter fallback.
 - A curated registry of official and discovery sources in `sources/monitor.json`, checked on a six-hour schedule with low-cost conditional HTTP requests and page-content hashes.
 - RSS/Atom feed ingestion from `sources/feeds.json`.
@@ -21,7 +21,9 @@ The worker creates **review leads**, not verified listings. It does not decide t
 
 ## Pages
 
-- `index.html` — homepage and quick search
+- `index.html` — premium animated homepage and quick search
+- `assets/css/premium.css` / `assets/css/home-premium.css` — responsive visual system and homepage motion
+- `assets/js/premium-ui.js` — accessible reveal motion and live monitored-source count
 - `explore.html` — source map and publisher directory
 - `opportunities.html` — human-reviewed, current opportunity listings
 - `sources.html` — source watchlist
