@@ -133,6 +133,10 @@ def main():
                     if SIGNALS.search(delta) or SIGNALS.search(text[:3000]):
                         item={"url":url,"title":title or src.get("name","Source update"),"snippets":[delta],"published_at":None,"providers":["OfficialSourceMonitor"],"queries":[f"Changed page: {src.get('name',sid)}"],"query_category":src.get("category","other"),"force_recheck":True,"source_id":sid,"source_authority":src.get("authority","unknown"),"change_hash":digest,"previous_change_hash":old.get("content_hash"),"change_detected_at":started,"change_summary":delta[:800],"authority_note":"A change signal, not proof of an open opportunity. Verify original organiser page and every field."}
                         if queue_change(queue,item): queued+=1
+                elif not previous_hash and src.get("seed_initial_scan", True):
+                    # Baseline each official page once so current calls are not missed before the first page change.
+                    item={"url":url,"title":title or src.get("name","Source baseline"),"snippets":[text[:2200]],"published_at":None,"providers":["OfficialSourceMonitorBaseline"],"queries":[f"Initial baseline scan: {src.get('name',sid)}"],"query_category":src.get("category","other"),"force_recheck":True,"initial_scan":True,"source_id":sid,"source_authority":src.get("authority","unknown"),"change_hash":digest,"previous_change_hash":None,"change_detected_at":started,"change_summary":"Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.","authority_note":"Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."}
+                    if queue_change(queue,item): queued+=1
                 else: unchanged+=1
                 state[sid]=row
             healthy+=1; cur=state[sid]
