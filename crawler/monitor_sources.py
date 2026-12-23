@@ -130,13 +130,23 @@ def main():
             if old.get("last_checked_at"):
                 last=datetime.fromisoformat(str(old["last_checked_at"]).replace("Z","+00:00"))
                 if datetime.now(timezone.utc)-last < timedelta(hours=interval):
+                    if old.get("status")=="error" and any(term in str(old.get("last_error","")).lower() for term in ("robots.txt","no readable text","pdf skipped")):
+                        old["status"]="manual_check_only"
+                        state[sid]=old
                     rows.append({"id":sid,"name":src.get("name",sid),"authority":src.get("authority","unknown"),"status":old.get("status","healthy"),"last_checked_at":old.get("last_checked_at"),"last_changed_at":old.get("last_changed_at"),"last_error":old.get("last_error")})
                     continue
             checked+=1
             host=urllib.parse.urlsplit(url).netloc.lower()
             if host==previous_host: time.sleep(0.7)
             previous_host=host
-            if not robots_allowed(url): raise RuntimeError("robots.txt disallows crawling or could not be checked")
+            if not robots_allowed(url):
+                # Respect access policy. Keep the source visible as manual-check-only
+                # instead of repeatedly treating a policy block as a transport outage.
+                reason="robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
+                old.update({"last_checked_at":started,"status":"manual_check_only","last_error":reason})
+                state[sid]=old
+                rows.append({"id":sid,"name":src.get("name",sid),"authority":src.get("authority","unknown"),"status":"manual_check_only","last_checked_at":started,"last_changed_at":old.get("last_changed_at"),"last_error":reason})
+                continue
             title,text,headers,result=fetch(url,old)
             if result=="not_modified":
                 old.update({"last_checked_at":started,"status":"healthy","last_error":None}); state[sid]=old; unchanged+=1
@@ -170,14 +180,19 @@ def main():
             healthy+=1; cur=state[sid]
             rows.append({"id":sid,"name":src.get("name",sid),"authority":src.get("authority","unknown"),"status":cur.get("status","healthy"),"last_checked_at":cur.get("last_checked_at"),"last_changed_at":cur.get("last_changed_at")})
         except Exception as e:
-            failed+=1; err=f"{sid}: {type(e).__name__}: {str(e)[:160]}"; errors.append(err)
-            old.update({"last_checked_at":started,"status":"error","last_error":err}); state[sid]=old
-            rows.append({"id":sid,"name":src.get("name",sid),"authority":src.get("authority","unknown"),"status":"error","last_checked_at":started,"last_changed_at":old.get("last_changed_at"),"last_error":err})
+            err=f"{sid}: {type(e).__name__}: {str(e)[:160]}"
+            manual_only=any(term in str(e).lower() for term in ("no readable text","pdf source skipped","robots.txt"))
+            status_value="manual_check_only" if manual_only else "error"
+            if not manual_only:
+                errors.append(err)
+            old.update({"last_checked_at":started,"status":status_value,"last_error":err}); state[sid]=old
+            rows.append({"id":sid,"name":src.get("name",sid),"authority":src.get("authority","unknown"),"status":status_value,"last_checked_at":started,"last_changed_at":old.get("last_changed_at"),"last_error":err})
     # Report current known source health, including pages not due in this six-hour window.
     healthy=sum(1 for item in rows if item.get("status")=="healthy")
     failed=sum(1 for item in rows if item.get("status")=="error")
+    manual_only=sum(1 for item in rows if item.get("status")=="manual_check_only")
     counts={"total":len(queue),"queued":sum(x.get("status")=="queued" for x in queue),"retry_wait":sum(x.get("status")=="retry_wait" for x in queue),"manual_review":sum(x.get("status")=="manual_review" for x in queue)}
-    summary={"ran_at":started,"configured_sources":len(sources),"checked":checked,"healthy":healthy,"unchanged":unchanged,"changed":changed,"failed":failed,"new_queue_items":queued,"queue_total":len(queue),"errors":errors[:40],"source_rows":rows[:160]}
+    summary={"ran_at":started,"configured_sources":len(sources),"checked":checked,"healthy":healthy,"manual_check_only":manual_only,"unchanged":unchanged,"changed":changed,"failed":failed,"new_queue_items":queued,"queue_total":len(queue),"errors":errors[:40],"source_rows":rows[:160]}
     history=read(LOG,[]); history=history if isinstance(history,list) else []; history.insert(0,summary)
     active_alerts=list(active_alerts.values())[-500:]
     write(STATE,state); write(QUEUE,queue); write(LOG,history[:45])
@@ -189,13 +204,13 @@ def main():
          "last_checked_at":row.get("last_checked_at"),"at":started}
         for row in rows if row.get("status")=="error"
     ]
-    status.update({"schema_version":1,"updated_at":started,"source_monitor":{"ran_at":started,"configured_sources":len(sources),"checked":checked,"healthy":healthy,"unchanged":unchanged,"changed":changed,"failed":failed,"new_queue_items":queued,"source_rows":rows[:160]},"queue":counts,"source_summary":{"configured":len(sources),"checked":checked,"healthy":healthy,"changed":changed,"failed":failed},"alerts":active_source_alerts[:40],"status_alerts":active_alerts})
+    status.update({"schema_version":1,"updated_at":started,"source_monitor":{"ran_at":started,"configured_sources":len(sources),"checked":checked,"healthy":healthy,"unchanged":unchanged,"changed":changed,"failed":failed,"manual_check_only":manual_only,"new_queue_items":queued,"source_rows":rows[:160]},"queue":counts,"source_summary":{"configured":len(sources),"checked":checked,"healthy":healthy,"changed":changed,"failed":failed,"manual_check_only":manual_only},"alerts":active_source_alerts[:40],"status_alerts":active_alerts})
     write(STATUS,status)
     summary_file=os.environ.get("GITHUB_STEP_SUMMARY")
     if summary_file:
         with open(summary_file,"a",encoding="utf-8") as f:
             f.write("## StudentBuilder source monitoring\n\n")
-            f.write(f"- Sources configured: **{len(sources)}**\n- Checked: **{checked}**\n- Healthy: **{healthy}** · unchanged: **{unchanged}** · changed: **{changed}**\n- Failed: **{failed}** · new queue entries: **{queued}**\n- Outstanding queue: **{len(queue)}**\n")
+            f.write(f"- Sources configured: **{len(sources)}**\n- Checked: **{checked}**\n- Healthy: **{healthy}** · manual-check-only: **{manual_only}** · unchanged: **{unchanged}** · changed: **{changed}**\n- Failed: **{failed}** · new queue entries: **{queued}**\n- Outstanding queue: **{len(queue)}**\n")
             if errors: f.write("\n### Source errors\n\n"+"\n".join("- "+x for x in errors[:20])+"\n")
             f.write("\nAll detections remain review leads; nothing is published automatically.\n")
     if os.environ.get("GITHUB_OUTPUT"):
