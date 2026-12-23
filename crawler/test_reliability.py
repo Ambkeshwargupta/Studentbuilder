@@ -88,6 +88,15 @@ class CrawlerReliabilityTests(unittest.TestCase):
         self.assertEqual(tier, "sparse_lead")
         self.assertTrue(any("original organiser" in item for item in factors))
 
+    def test_missing_eligibility_cannot_receive_complete_lead_tier(self):
+        evidence = [{"field": "title", "quote": "Example summer internship"},
+                    {"field": "deadline", "quote": "Apply by 31 March"}]
+        _score, tier, _factors = score_lead_completeness(
+            "official", evidence, None, "https://example.org/apply",
+            "2027-03-31", None, None, "Example Institute", "Research internship"
+        )
+        self.assertEqual(tier, "partially_complete")
+
 
 if __name__ == "__main__":
     unittest.main()
