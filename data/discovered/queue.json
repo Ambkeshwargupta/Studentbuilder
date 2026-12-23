@@ -16,9 +16,9 @@
     "_queue_key": "search:https://psigenei.com/resources/research-internships-india",
     "status": "retry_wait",
     "attempts": 1,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-24T09:09:47Z",
     "last_error": "Extraction: RuntimeError: OpenRouter failed: OpenRouter did not return valid JSON",
     "last_attempt_at": "2026-12-23T09:09:47Z"
@@ -40,9 +40,9 @@
     "_queue_key": "search:https://www.freejobalert.com/articles/iit-indore-junior-research-fellow-jrf-recruitment-2026-3091179",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -62,9 +62,9 @@
     "_queue_key": "search:https://sageuniversity.in/blogs/best-btech-colleges-madhya-pradesh",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -84,9 +84,9 @@
     "_queue_key": "search:https://admissioncore.com/colleges/amity-university-madhya-pradesh",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -106,9 +106,9 @@
     "_queue_key": "search:https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -128,9 +128,9 @@
     "_queue_key": "search:https://unstop.com/hackathons/skill-hackathon-2027-symbiosis-skill-hackathon-20-ssh-2027-symbiosis-university-of-applied-sciences-suas-indo-1770707/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -150,9 +150,9 @@
     "_queue_key": "search:https://techsnap.in/hackathons/innovators-hub-hackathon-2k27-1e92db5d",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -172,9 +172,9 @@
     "_queue_key": "search:https://innovate.mponline.gov.in/assets/user_manual-Cc6rrHKO.pdf",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -194,9 +194,9 @@
     "_queue_key": "search:https://internshala.com/competitions/mponline-idea-innovation-hackathon-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -216,9 +216,9 @@
     "_queue_key": "search:https://apjraise.org/blog/research-internships-for-undergraduates-india",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -238,9 +238,9 @@
     "_queue_key": "search:https://www.masaischool.com/blog/iisc-iiser-summer-internship-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -260,9 +260,9 @@
     "_queue_key": "search:https://lowjeerankcolleges.com/iit-summer-internship-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -282,9 +282,9 @@
     "_queue_key": "search:https://www.csestack.org/summer-internship-iit-nit-iiit-apply",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -304,9 +304,9 @@
     "_queue_key": "search:https://www.instagram.com/popular/iit-summer-internship-application-process",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -326,9 +326,9 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/b-tech-vs-bca-which-is-better-in-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -348,9 +348,9 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/btech-lateral-entry-admission-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -370,9 +370,9 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/btech-cse-ai-ml-vs-btech-it-which-is-better-choice-in-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -392,9 +392,9 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/best-engineering-branch-for-future-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -414,9 +414,9 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/1st-year-engineering-subjects-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -436,9 +436,9 @@
     "_queue_key": "search:https://www.indiascienceandtechnology.gov.in/listingpage/internships",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -458,9 +458,9 @@
     "_queue_key": "search:http://drdo.gov.in/drdo/en",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -480,9 +480,9 @@
     "_queue_key": "search:https://www.barristery.in/2026/12/drdo-paid-student-internship-program.html",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -502,9 +502,9 @@
     "_queue_key": "search:https://www.barristery.in/2026/12/drdo-sag-paid-internship-2027.html",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -524,9 +524,9 @@
     "_queue_key": "search:https://www.instagram.com/popular/drdo-internship-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -546,9 +546,9 @@
     "_queue_key": "search:https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -568,9 +568,9 @@
     "_queue_key": "search:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -590,9 +590,9 @@
     "_queue_key": "search:https://developers.googleblog.com/using-decision-models-with-a2ui",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -612,9 +612,9 @@
     "_queue_key": "search:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -634,9 +634,9 @@
     "_queue_key": "search:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -656,9 +656,9 @@
     "_queue_key": "search:https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -678,9 +678,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -700,9 +700,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -722,9 +722,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -744,9 +744,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -766,9 +766,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -788,9 +788,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -810,9 +810,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -832,9 +832,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -854,9 +854,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -876,9 +876,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -898,9 +898,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -920,9 +920,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -942,9 +942,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -964,9 +964,9 @@
     "_queue_key": "search:https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -986,9 +986,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -1008,9 +1008,9 @@
     "_queue_key": "search:https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -1030,9 +1030,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -1052,9 +1052,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
   },
   {
@@ -1145,11 +1145,13 @@
     "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
     "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
     "_queue_key": "monitor:nsp-home",
-    "status": "queued",
-    "attempts": 0,
+    "status": "retry_wait",
+    "attempts": 1,
     "first_seen_at": "2026-12-23T09:11:25Z",
     "last_seen_at": "2026-12-23T09:11:25Z",
-    "next_retry_at": "2026-12-23T09:11:25Z"
+    "next_retry_at": "2026-12-24T09:15:24Z",
+    "last_error": "Extraction: RuntimeError: OpenRouter failed: OpenRouter did not return a JSON object (finish_reason='length', message_keys=['content', 'reasoning', 'reasoning_details', 'refusal', 'role'], content_preview='",
+    "last_attempt_at": "2026-12-23T09:15:24Z"
   },
   {
     "url": "https://scholarships.gov.in/Students",
@@ -1175,11 +1177,13 @@
     "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
     "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
     "_queue_key": "monitor:nsp-students",
-    "status": "queued",
-    "attempts": 0,
+    "status": "retry_wait",
+    "attempts": 1,
     "first_seen_at": "2026-12-23T09:11:27Z",
     "last_seen_at": "2026-12-23T09:11:27Z",
-    "next_retry_at": "2026-12-23T09:11:27Z"
+    "next_retry_at": "2026-12-24T09:15:24Z",
+    "last_error": "Extraction: RuntimeError: OpenRouter failed: OpenRouter did not return a JSON object (finish_reason='length', message_keys=['content', 'reasoning', 'reasoning_details', 'refusal', 'role'], content_preview='",
+    "last_attempt_at": "2026-12-23T09:15:24Z"
   },
   {
     "url": "https://innovateindia.mygov.in/",
@@ -1948,9 +1952,9 @@
     "_queue_key": "search:https://www.eduska.com/engineering-college-available-in-madhya-pradesh",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-23T09:12:51Z",
-    "last_seen_at": "2026-12-23T09:12:51Z",
+    "last_seen_at": "2026-12-23T09:15:24Z",
     "next_retry_at": "2026-12-23T09:12:51Z"
   },
   {

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T09:14:27Z",
+  "updated_at": "2026-12-23T09:15:24Z",
   "discovery": {
-    "ran_at": "2026-12-23T09:12:51Z",
+    "ran_at": "2026-12-23T09:15:24Z",
     "queries_requested": 6,
     "query_rotation_slot": 41620,
     "query_categories": [
@@ -12,9 +12,9 @@
     "search_provider_calls_succeeded": 6,
     "feed_items_found": 24,
     "unique_candidates_found": 49,
-    "new_queue_items": 1,
+    "new_queue_items": 0,
     "queue_processed": 0,
-    "queue_remaining": 78,
+    "queue_remaining": 81,
     "new_page_scrape_attempts": 2,
     "new_pages_scraped": 2,
     "ai_extraction_attempts": 2,
@@ -26,8 +26,8 @@
     "skipped": 2,
     "pending_total": 0,
     "errors": [
-      "Extract internship.aicte-india.org: OpenRouter failed: OpenRouter did not return a JSON object",
-      "Extract internship.aicte-india.org: OpenRouter failed: OpenRouter did not return a JSON object"
+      "Extract scholarships.gov.in: OpenRouter failed: OpenRouter did not return a JSON object (finish_reason='length', message_keys=['content', 'reasoning', 'reasoning_details', 'refusal', 'role'], content_preview='')",
+      "Extract scholarships.gov.in: OpenRouter failed: OpenRouter did not return a JSON object (finish_reason='length', message_keys=['content', 'reasoning', 'reasoning_details', 'refusal', 'role'], content_preview='')"
     ]
   },
   "source_monitor": {
@@ -357,8 +357,8 @@
   "status_refresh": null,
   "queue": {
     "total": 81,
-    "queued": 78,
-    "retry_wait": 3,
+    "queued": 76,
+    "retry_wait": 5,
     "manual_review": 0
   },
   "source_summary": {
