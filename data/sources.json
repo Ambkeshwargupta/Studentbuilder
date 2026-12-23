@@ -725,5 +725,153 @@
       "Official source",
       "Monitored"
     ]
+  },
+  {
+    "name": "IIT Kharagpur GRISHMA Undergraduate Research Programme",
+    "organization": "IIT Kharagpur",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "INSTITUTE RESEARCH PROGRAMME",
+    "monogram": "IITKGP",
+    "description": "IIT Kharagpur's mentored undergraduate summer research programme. The published 2026 cycle has ended and its page stated eligibility for third-year-and-above UG students; monitor the official page for the next cycle and re-check its terms.",
+    "url": "https://kriti.iitkgp.ac.in/programs/grishma",
+    "tags": [
+      "IIT",
+      "Research",
+      "UG year 3+ in 2026 cycle",
+      "Official source",
+      "Cycle watch"
+    ]
+  },
+  {
+    "name": "IISc Centre for Networked Intelligence Research Intern",
+    "organization": "Indian Institute of Science",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH INTERNSHIP",
+    "monogram": "IISc",
+    "description": "A specialised full-time, in-person research internship for undergraduate or graduate students in relevant engineering disciplines. The official page requires strong Linux/Unix, systems, networking and programming skills; its Spring 2027 intake is marked filled, and applicants should wait for the official Summer 2027 online application link.",
+    "url": "https://cni.iisc.ac.in/opportunities/research-intern/",
+    "tags": [
+      "IISc",
+      "Research",
+      "CS / ECE related",
+      "Advanced technical skills",
+      "Official source"
+    ]
+  },
+  {
+    "name": "MoSPI National Internship in Official Statistics",
+    "organization": "Ministry of Statistics and Programme Implementation",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "GOVERNMENT INTERNSHIP",
+    "monogram": "MoSPI",
+    "description": "Government internship in official statistics. Published undergraduate eligibility requires at least one Statistics or Mathematics paper and completion or appearance in second-year / fourth-semester exams, along with the stated Class 12 marks condition. Verify the active phase and current notification before applying.",
+    "url": "https://www.internship.mospi.gov.in/",
+    "tags": [
+      "Government of India",
+      "Statistics",
+      "Math prerequisite",
+      "Official source"
+    ]
+  },
+  {
+    "name": "Digital India Internship Scheme",
+    "organization": "Ministry of Electronics and Information Technology",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "GOVERNMENT INTERNSHIP",
+    "monogram": "MeitY",
+    "description": "MeitY's Digital India Internship Scheme. The published 2026 eligibility required the second-last year of study and specified degree disciplines, including CS, IT, Electronics and Communications for most areas; the 2026 schedule has passed, so monitor for a new cycle.",
+    "url": "https://intern.meity.gov.in/",
+    "tags": [
+      "MeitY",
+      "Digital India",
+      "Second-last year in 2026 scheme",
+      "Official source",
+      "Cycle watch"
+    ]
+  },
+  {
+    "name": "Mera Yuva Madhya Pradesh",
+    "organization": "Government of Madhya Pradesh",
+    "category": "Learning & benefits",
+    "categoryKey": "learning",
+    "kindLabel": "STATE YOUTH PORTAL",
+    "monogram": "MP",
+    "description": "Madhya Pradesh's youth portal for information on jobs, skill development, vocational training, employment, self-employment and higher education. Individual programme eligibility and application windows must be checked on the linked official scheme pages.",
+    "url": "https://www.merayuva.mp.gov.in/",
+    "tags": [
+      "Madhya Pradesh",
+      "Youth",
+      "Skills",
+      "Higher education",
+      "Government"
+    ]
+  },
+  {
+    "name": "MP Council of Science and Technology",
+    "organization": "Government of Madhya Pradesh",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "STATE SCIENCE & TECHNOLOGY COUNCIL",
+    "monogram": "MPCST",
+    "description": "Official state science and technology council. Monitor its announcements and linked programmes for research, innovation, student science activities and young-scientist support; each call has its own eligibility.",
+    "url": "https://mpcost.gov.in/",
+    "tags": [
+      "Madhya Pradesh",
+      "Research",
+      "Science & technology",
+      "Government"
+    ]
+  },
+  {
+    "name": "MP Mission Excellence — Anusandhan",
+    "organization": "MP Council of Science and Technology / Government of Madhya Pradesh",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "STATE RESEARCH SUPPORT",
+    "monogram": "ME",
+    "description": "Madhya Pradesh programme describing support for young scientists and research work at national research institutions, laboratories and universities. Monitor announcements; do not assume every sub-programme is open to all undergraduate students.",
+    "url": "https://mpmissionexcellence.org/",
+    "tags": [
+      "Madhya Pradesh",
+      "Anusandhan",
+      "Research support",
+      "Eligibility varies"
+    ]
+  },
+  {
+    "name": "Madhya Pradesh Young Scientist Congress",
+    "organization": "MP Council of Science and Technology",
+    "category": "Events & communities",
+    "categoryKey": "events",
+    "kindLabel": "STATE RESEARCH CONGRESS",
+    "monogram": "MPYSC",
+    "description": "Annual research congress organised by the Madhya Pradesh Council of Science and Technology. Its programme describes research encouragement and training-fellowship support; check each year's call for participant eligibility, disciplines and submission dates.",
+    "url": "https://www.mpysc.in/aboutysp.php",
+    "tags": [
+      "Madhya Pradesh",
+      "Research papers",
+      "Young scientists",
+      "Annual call"
+    ]
+  },
+  {
+    "name": "RGPV Career and Campus Placement Portal",
+    "organization": "Rajiv Gandhi Proudyogiki Vishwavidyalaya",
+    "category": "Events & communities",
+    "categoryKey": "events",
+    "kindLabel": "STATE UNIVERSITY CAREER PORTAL",
+    "monogram": "RGPV",
+    "description": "RGPV's central career and placement platform for students at affiliated technical institutes across Madhya Pradesh. It publishes employer recruitment activity, campus and off-campus drives and career guidance; confirm institute participation and student eligibility.",
+    "url": "https://career.rgpv.ac.in/",
+    "tags": [
+      "Madhya Pradesh",
+      "Technical institutes",
+      "Recruitment drives",
+      "Career portal"
+    ]
   }
 ]
