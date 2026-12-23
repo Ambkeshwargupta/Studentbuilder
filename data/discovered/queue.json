@@ -1952,5 +1952,95 @@
     "first_seen_at": "2026-12-23T09:12:51Z",
     "last_seen_at": "2026-12-23T09:12:51Z",
     "next_retry_at": "2026-12-23T09:12:51Z"
+  },
+  {
+    "url": "https://www.mygov.in/home/do",
+    "title": "Task | MyGov",
+    "snippets": [
+      "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram MyGov Linkedin MyGov Whatsapp Search by Title All Categories Do/Tasks Discuss Poll/Survey Blog Talk Quiz Prime Campaigns Pledge Podcast Media Periodicals X Recent Searches Close Groups Do/Tasks Discuss Poll/Survey Blog Talk Quiz MG Prime Campaigns Pledge Podcast Media Periodicals ✦ Beyond Engagement Real Impact Andaman & Nicobar Islands Arunachal Pradesh Assam Chandigarh Chhattisgarh Dadra and Nagar Haveli and Daman and Diu Goa Gujarat Haryana Himachal Pradesh Jammu And Kashmir Jharkhand Karnataka Ladakh Madhya Pradesh Maharashtra Manipur Mizoram Nagaland Rajasthan Tamil Nadu Tripura Uttar Pradesh Uttarakhand Lakshadweep Odisha Puducherry Sikkim ✦ From State to Nation Together Blog Campus Innovate India Pledge Quiz Saathi Self4Society Transforming India PM Events ✦ Explore What Matters In One Place MyGov: An Overview Associate with MyGov Work at MyGov Circulars Pulse Newsletter Tenders Weekly Newsletter Meity Dashboard Sectors Skills Area of Interest Age Group National Events Archive Sites ✦ Knowledge for Every Citizen Contact Us FAQ Feedback Help Link To Us Public Grievance Site Map Terms & Conditions Usage of Aadhaar Web Information Manager ICC MyGov Social Points and Badges Website Policies ✦ Your Feedback Matters Together, Let's Engage In Good Governance Login/Register Group Autonomous Bodies Bhabha Atomic Research Centre Constitutional Bodies Honourable Judicial Bodies of "
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: MyGov Official Tasks and Competitions"
+    ],
+    "query_category": "events",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "mygov-task",
+    "source_authority": "official",
+    "change_hash": "6536c08fc1d28db38ab7cce21f9a1d2a18483657391617b091baaa511351aefa",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:14:27Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:mygov-task",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:14:31Z",
+    "last_seen_at": "2026-12-23T09:14:31Z",
+    "next_retry_at": "2026-12-23T09:14:31Z"
+  },
+  {
+    "url": "https://www.nccs.gov.in/",
+    "title": "NCCS - Home",
+    "snippets": [
+      "NCCS - Home भारत सरकार GOVERNMENT OF INDIA संचार मंत्रालय MINISTRY OF COMMUNICATIONS Skip To Main Content A- A A+ National Centre for Communication Security Department of Telecommunications Close Important Notice: NCCS Portal migration scheduled from 24 December 2026 to 28 December 2026. Click here for details. Hon'ble PM Shri Narendra Modi Hon'ble MoC Shri Jyotiraditya M Scindia Hon'ble MoS Dr.Pemmasani Chandra Sekhar What's New Seeking inputs/suggestions on the Draft for Comment (DFC) of Indian Telecom Security Assurance Requirements (ITSAR) for On-Board Unit of Intelligent Transport System. Seeking inputs/suggestions on the Draft for Comment (DFC) of Indian Telecom Security Assurance Requirements (ITSAR) for Satellite Modem Hiring of Research Associates in NCCS Bengaluru Exemption of Cloud implemented IP Routers and Wi-Fi CPEs from Security Certification – Reg. (till June 2027) Extension of Last date for receipt of Applications in response to NCCS Vacancy circular for the posts of Junior Engineer (T), Telecom Assistant (TA) and Lower Division Clerk (LDC) posts in the O/o Sr. DDG, NCCS, Bengaluru on deputation basis Statistics Telecom Security Test Labs 9 Security Certificate 284 Released ITSARs 62 SNo. Title File Date 1 Seeking inputs/suggestions on the Draft for Comment (DFC) of Indian Telecom Security Assurance Requirements (ITSAR) for On-Board Unit of Intelligent Transport System. Download (pdf) ( 1478.09 KB) 22 December 2026 2 Seeking inputs/suggestions on the Draft for Comment (DFC) of Indian Telecom Security Assurance Requirements (ITSAR) for Satellite Modem Download (pdf) ( 1155.83 KB) 22 December 2026 3 Hiring of Research Associates in NCCS Bengaluru Download (pdf) ( 898.56 KB) 16 December 2026 4 Exemption of Cloud implemented IP Routers and Wi-Fi CPEs from Security Certification – Reg. (till June 2027) Download (pdf) ( 147.72 KB) 15 December 2026 5 Extension of Last date for receipt of Applications in response to NCCS Vacancy circular for the posts of Junior Engineer (T), Telecom Assistant (TA) and Lower Division Clerk (LDC) posts in the O/o Sr. DDG, NCCS, Bengaluru on deputation basis Download (pdf) ( 828.43 KB) 15 December 2026 6 Calling of applica"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: NCCS Official Announcements and Internship Notices"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "nccs-updates",
+    "source_authority": "official",
+    "change_hash": "b44ac430c0db94e80eb47626ac91aaf69824aa7f5726e5d5f9840d67f47fdf4d",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:14:27Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:nccs-updates",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:14:33Z",
+    "last_seen_at": "2026-12-23T09:14:33Z",
+    "next_retry_at": "2026-12-23T09:14:33Z"
+  },
+  {
+    "url": "https://cse.iitgn.ac.in/academics/srip",
+    "title": "SRIP",
+    "snippets": [
+      "SRIP Skip to content Computer Science & Engineering Menu Search the site ✕ Search pages and programs Vision Department overview Administration Department leadership and committee responsibilities Facilities Labs, classrooms, and computing infrastructure Visit Us Plan a visit to our campus on the banks of the Sabarmati Careers Open positions and how to join us Contact Reach out to the department Faculty Core, affiliated, visiting, and guest faculty Research Scholars Doctoral researchers in CSE and AI Postdoctoral researchers Postdoctoral researchers and fellows Staff Administrative and technical staff Alumni Public alumni trajectories and achievements Visitors Seminar visitors and invited speakers BTech Undergraduate programs in CSE, AI, and ICDT MTech Masters and dual-degree programs in CSE, AI, and ICDT EMasters Executive masters programs in data analytics PhD Graduate programs in CSE and AI SRIP Flagship summer internship program VSRP Visiting students semester program Student Openings Internship, JRF and SRF positions Courses Course catalogue and schedules Research areas Theory, systems, and AI & machine learning AI & Machine Learning Deep learning, NLP, computer vision Theory Algorithms, complexity, graph theory Systems Computer architecture and embedded systems Publications Recent papers and articles Projects Funded research projects and collaborations Patents Intellectual property and technology transfer Blog Articles and perspectives News Announcements and highlights Awards & fellowships Student, faculty and alumni recognitions Seminars Talks and lecture series Deadlines Upcoming important dates Outreach Making developments in computing accessible to all Events Schools, conferences and workshops No matching pages. Try “faculty”, “courses”, or “seminars”. Department of Computer Science & Engineering, IIT Gandhinagar Summer Research Internship Program IITGN's flagship summer research internship program for motivated undergraduate and masters students. More information SRIP information portal -> SRIP 2026 portal -> Academics Overview SRIP offers students from other institutions the opportunity to work on summer research projects with IIT Gandhinagar faculty "
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: IIT Gandhinagar SRIP Information Page"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "iitgn-srip-info",
+    "source_authority": "official",
+    "change_hash": "bb0696606e32fd344bef8641efebc07ecc4abc03e88d03b3b4c5f812d59b5421",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:14:27Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:iitgn-srip-info",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:14:33Z",
+    "last_seen_at": "2026-12-23T09:14:33Z",
+    "next_retry_at": "2026-12-23T09:14:33Z"
   }
 ]

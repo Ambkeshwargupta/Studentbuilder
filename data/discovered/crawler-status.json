@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T09:12:51Z",
+  "updated_at": "2026-12-23T09:14:27Z",
   "discovery": {
     "ran_at": "2026-12-23T09:12:51Z",
     "queries_requested": 6,
@@ -31,14 +31,14 @@
     ]
   },
   "source_monitor": {
-    "ran_at": "2026-12-23T09:11:06Z",
-    "configured_sources": 38,
-    "checked": 38,
-    "healthy": 29,
+    "ran_at": "2026-12-23T09:14:27Z",
+    "configured_sources": 39,
+    "checked": 3,
+    "healthy": 32,
     "unchanged": 0,
     "changed": 0,
-    "failed": 9,
-    "new_queue_items": 29,
+    "failed": 7,
+    "new_queue_items": 3,
     "source_rows": [
       {
         "id": "aicte-internships",
@@ -82,10 +82,10 @@
       },
       {
         "id": "mygov-task",
-        "name": "MyGov Tasks",
+        "name": "MyGov Official Tasks and Competitions",
         "authority": "official",
-        "status": "error",
-        "last_checked_at": "2026-12-23T09:11:06Z",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:14:27Z",
         "last_changed_at": null
       },
       {
@@ -242,10 +242,10 @@
       },
       {
         "id": "nccs-updates",
-        "name": "National Centre for Communication Security Updates",
+        "name": "NCCS Official Announcements and Internship Notices",
         "authority": "official",
-        "status": "error",
-        "last_checked_at": "2026-12-23T09:11:06Z",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:14:27Z",
         "last_changed_at": null
       },
       {
@@ -343,69 +343,31 @@
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:11:06Z",
         "last_changed_at": null
+      },
+      {
+        "id": "iitgn-srip-info",
+        "name": "IIT Gandhinagar SRIP Information Page",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:14:27Z",
+        "last_changed_at": null
       }
     ]
   },
   "status_refresh": null,
   "queue": {
-    "total": 78,
-    "queued": 75,
+    "total": 81,
+    "queued": 78,
     "retry_wait": 3,
     "manual_review": 0
   },
   "source_summary": {
-    "configured": 38,
-    "checked": 38,
-    "healthy": 29,
+    "configured": 39,
+    "checked": 3,
+    "healthy": 32,
     "changed": 0,
-    "failed": 9
+    "failed": 7
   },
-  "alerts": [
-    {
-      "type": "source_error",
-      "message": "nats: RuntimeError: robots.txt disallows crawling or could not be checked",
-      "at": "2026-12-23T09:11:06Z"
-    },
-    {
-      "type": "source_error",
-      "message": "mygov-task: RuntimeError: HTTP 404",
-      "at": "2026-12-23T09:11:06Z"
-    },
-    {
-      "type": "source_error",
-      "message": "moefcc-internship: RuntimeError: robots.txt disallows crawling or could not be checked",
-      "at": "2026-12-23T09:11:06Z"
-    },
-    {
-      "type": "source_error",
-      "message": "cfp: RuntimeError: robots.txt disallows crawling or could not be checked",
-      "at": "2026-12-23T09:11:06Z"
-    },
-    {
-      "type": "source_error",
-      "message": "inspire: RuntimeError: robots.txt disallows crawling or could not be checked",
-      "at": "2026-12-23T09:11:06Z"
-    },
-    {
-      "type": "source_error",
-      "message": "iitgn-srip: RuntimeError: No readable text",
-      "at": "2026-12-23T09:11:06Z"
-    },
-    {
-      "type": "source_error",
-      "message": "iirs-internship: RuntimeError: robots.txt disallows crawling or could not be checked",
-      "at": "2026-12-23T09:11:06Z"
-    },
-    {
-      "type": "source_error",
-      "message": "drdo: RuntimeError: robots.txt disallows crawling or could not be checked",
-      "at": "2026-12-23T09:11:06Z"
-    },
-    {
-      "type": "source_error",
-      "message": "nccs-updates: RuntimeError: HTTP 404",
-      "at": "2026-12-23T09:11:06Z"
-    }
-  ],
+  "alerts": [],
   "status_alerts": []
 }

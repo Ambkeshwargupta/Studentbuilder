@@ -497,5 +497,53 @@
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
+  },
+  "mygov-task": {
+    "source_id": "mygov-task",
+    "name": "MyGov Official Tasks and Competitions",
+    "organization": "MyGov / Government of India",
+    "category": "events",
+    "authority": "official",
+    "url": "https://www.mygov.in/home/do",
+    "content_hash": "6536c08fc1d28db38ab7cce21f9a1d2a18483657391617b091baaa511351aefa",
+    "etag": "W/\"1798016935\"",
+    "last_modified": "Wed, 23 Dec 2026 09:08:55 GMT",
+    "content_type": "text/html; charset=utf-8",
+    "last_checked_at": "2026-12-23T09:14:27Z",
+    "status": "healthy",
+    "last_error": null,
+    "last_changed_at": null
+  },
+  "nccs-updates": {
+    "source_id": "nccs-updates",
+    "name": "NCCS Official Announcements and Internship Notices",
+    "organization": "Department of Telecommunications",
+    "category": "research",
+    "authority": "official",
+    "url": "https://www.nccs.gov.in/",
+    "content_hash": "b44ac430c0db94e80eb47626ac91aaf69824aa7f5726e5d5f9840d67f47fdf4d",
+    "etag": "",
+    "last_modified": "",
+    "content_type": "text/html;charset=utf-8",
+    "last_checked_at": "2026-12-23T09:14:27Z",
+    "status": "healthy",
+    "last_error": null,
+    "last_changed_at": null
+  },
+  "iitgn-srip-info": {
+    "source_id": "iitgn-srip-info",
+    "name": "IIT Gandhinagar SRIP Information Page",
+    "organization": "IIT Gandhinagar",
+    "category": "research",
+    "authority": "official",
+    "url": "https://cse.iitgn.ac.in/academics/srip",
+    "content_hash": "bb0696606e32fd344bef8641efebc07ecc4abc03e88d03b3b4c5f812d59b5421",
+    "etag": "",
+    "last_modified": "",
+    "content_type": "text/html; charset=utf-8",
+    "last_checked_at": "2026-12-23T09:14:27Z",
+    "status": "healthy",
+    "last_error": null,
+    "last_changed_at": null
   }
 }
