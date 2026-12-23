@@ -623,5 +623,107 @@
       "Official source",
       "Monitored"
     ]
+  },
+  {
+    "name": "IIT Jodhpur SURAJ Summer Research Programme",
+    "organization": "IIT Jodhpur",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "INSTITUTE PROGRAMME",
+    "monogram": "SURAJ",
+    "description": "Official institute research programme page monitored by StudentBuilder for the next application cycle. Eligibility and dates differ by programme and year; verify the current call directly before applying.",
+    "url": "https://iitj.ac.in/suraj/",
+    "tags": [
+      "IIT",
+      "Research",
+      "Undergraduate",
+      "Official source",
+      "Monitored"
+    ]
+  },
+  {
+    "name": "IIT Hyderabad SURE Internships",
+    "organization": "IIT Hyderabad",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "INSTITUTE PROGRAMME",
+    "monogram": "SURE",
+    "description": "Official institute research programme page monitored by StudentBuilder for the next application cycle. Eligibility and dates differ by programme and year; verify the current call directly before applying.",
+    "url": "https://www.iith.ac.in/news/2026/03/10/Summer-Undergraduate-Research-Exposure/",
+    "tags": [
+      "IIT",
+      "Research",
+      "Undergraduate",
+      "Official source",
+      "Monitored"
+    ]
+  },
+  {
+    "name": "IIT Madras Summer Fellowship — Engineering Design",
+    "organization": "IIT Madras",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "INSTITUTE PROGRAMME",
+    "monogram": "IITM",
+    "description": "Official institute research programme page monitored by StudentBuilder for the next application cycle. Eligibility and dates differ by programme and year; verify the current call directly before applying.",
+    "url": "https://ed.iitm.ac.in/summerfellowship.html",
+    "tags": [
+      "IIT",
+      "Research",
+      "Undergraduate",
+      "Official source",
+      "Monitored"
+    ]
+  },
+  {
+    "name": "IIT Roorkee SPARK Internship Programme",
+    "organization": "IIT Roorkee",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "INSTITUTE PROGRAMME",
+    "monogram": "SPARK",
+    "description": "Official institute research programme page monitored by StudentBuilder for the next application cycle. Eligibility and dates differ by programme and year; verify the current call directly before applying.",
+    "url": "https://spark.iitr.ac.in/",
+    "tags": [
+      "IIT",
+      "Research",
+      "Undergraduate",
+      "Official source",
+      "Monitored"
+    ]
+  },
+  {
+    "name": "IIT Kanpur SURGE Undergraduate Research Programme",
+    "organization": "IIT Kanpur",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "INSTITUTE PROGRAMME",
+    "monogram": "SURGE",
+    "description": "Official institute research programme page monitored by StudentBuilder for the next application cycle. Eligibility and dates differ by programme and year; verify the current call directly before applying.",
+    "url": "https://www.iitk.ac.in/surge/",
+    "tags": [
+      "IIT",
+      "Research",
+      "Undergraduate",
+      "Official source",
+      "Monitored"
+    ]
+  },
+  {
+    "name": "IIT Kanpur RISE Research Internship",
+    "organization": "IIT Kanpur",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "INSTITUTE PROGRAMME",
+    "monogram": "RISE",
+    "description": "Official institute research programme page monitored by StudentBuilder for the next application cycle. Eligibility and dates differ by programme and year; verify the current call directly before applying.",
+    "url": "https://www.iitk.ac.in/oir/iitk-rise",
+    "tags": [
+      "IIT",
+      "Research",
+      "Undergraduate",
+      "Official source",
+      "Monitored"
+    ]
   }
 ]
