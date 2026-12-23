@@ -493,5 +493,115 @@
     "check_interval_hours": 12,
     "enabled": true,
     "seed_initial_scan": true
+  },
+  {
+    "id": "iitkgp-grishma",
+    "name": "IIT Kharagpur GRISHMA Undergraduate Research Programme",
+    "organization": "IIT Kharagpur",
+    "category": "research",
+    "authority": "official",
+    "url": "https://kriti.iitkgp.ac.in/programs/grishma",
+    "check_interval_hours": 12,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "iisc-cni-research-intern",
+    "name": "IISc Centre for Networked Intelligence Research Intern",
+    "organization": "Indian Institute of Science",
+    "category": "research",
+    "authority": "official",
+    "url": "https://cni.iisc.ac.in/opportunities/research-intern/",
+    "check_interval_hours": 12,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "mospi-nios",
+    "name": "MoSPI National Internship in Official Statistics",
+    "organization": "Ministry of Statistics and Programme Implementation",
+    "category": "research",
+    "authority": "official",
+    "url": "https://www.internship.mospi.gov.in/",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "meity-diis-eligibility",
+    "name": "MeitY Digital India Internship — Eligibility",
+    "organization": "Ministry of Electronics and Information Technology",
+    "category": "research",
+    "authority": "official",
+    "url": "https://intern.meity.gov.in/know_your_eligibility",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "meity-diis-schedule",
+    "name": "MeitY Digital India Internship — Schedule",
+    "organization": "Ministry of Electronics and Information Technology",
+    "category": "research",
+    "authority": "official",
+    "url": "https://intern.meity.gov.in/schedules",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "mp-merayuva",
+    "name": "Mera Yuva Madhya Pradesh",
+    "organization": "Government of Madhya Pradesh",
+    "category": "learning",
+    "authority": "official",
+    "url": "https://www.merayuva.mp.gov.in/",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "mpcost-main",
+    "name": "Madhya Pradesh Council of Science and Technology",
+    "organization": "MP Council of Science and Technology",
+    "category": "research",
+    "authority": "official",
+    "url": "https://mpcost.gov.in/",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "mp-mission-excellence",
+    "name": "Madhya Pradesh Mission Excellence — Anusandhan",
+    "organization": "MP Council of Science and Technology / Government of Madhya Pradesh",
+    "category": "research",
+    "authority": "official",
+    "url": "https://mpmissionexcellence.org/",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "mp-young-scientist-congress",
+    "name": "Madhya Pradesh Young Scientist Congress",
+    "organization": "MP Council of Science and Technology",
+    "category": "events",
+    "authority": "official",
+    "url": "https://www.mpysc.in/aboutysp.php",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "rgpv-career",
+    "name": "RGPV Career and Campus Placement Portal",
+    "organization": "Rajiv Gandhi Proudyogiki Vishwavidyalaya",
+    "category": "other",
+    "authority": "official",
+    "url": "https://career.rgpv.ac.in/",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
   }
 ]
