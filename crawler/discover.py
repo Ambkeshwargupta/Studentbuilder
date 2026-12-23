@@ -857,17 +857,37 @@ def main() -> int:
             scrape_count += 1
         except Exception as exc:
             skipped += 1
-            attempts = int(candidate.get("attempts", 0)) + 1
-            delay_hours = min(24 * (2 ** min(attempts - 1, 7)), 168)
-            candidate.update({
-                "status": "retry_wait",
-                "attempts": attempts,
-                "last_error": f"Scrape: {type(exc).__name__}: {str(exc)[:180]}",
-                "last_attempt_at": NOW_ISO,
-                "next_retry_at": (NOW + __import__("datetime").timedelta(hours=delay_hours)).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
-            })
-            run_errors.append(f"Scrape {url_domain(url)}: {exc}")
-            log(f"Queued retry for {url}: {exc}")
+            reason = str(exc)
+            permanent_manual = any(token in reason.lower() for token in (
+                "robots.txt", "disallowed by robots", "pdf skipped",
+                "http 401", "http 403", "http 404", "http 410"
+            ))
+            if permanent_manual:
+                candidate.update({
+                    "status": "manual_review",
+                    "attempts": int(candidate.get("attempts", 0)) + 1,
+                    "last_error": f"Manual review required: {type(exc).__name__}: {reason[:180]}",
+                    "manual_review_reason": "Automated fetching is disallowed, unavailable, or the page is not a supported HTML page. Open the publisher page manually and verify its terms and current opportunity.",
+                    "last_attempt_at": NOW_ISO,
+                })
+                queue_history.insert(0, {
+                    "url": url, "title": candidate.get("title"),
+                    "outcome": "manual_review_required", "processed_at": NOW_ISO,
+                    "reason": candidate.get("last_error"),
+                })
+                log(f"Moved {url} to manual review instead of retrying a blocked page.")
+            else:
+                attempts = int(candidate.get("attempts", 0)) + 1
+                delay_hours = min(24 * (2 ** min(attempts - 1, 7)), 168)
+                candidate.update({
+                    "status": "retry_wait",
+                    "attempts": attempts,
+                    "last_error": f"Scrape: {type(exc).__name__}: {reason[:180]}",
+                    "last_attempt_at": NOW_ISO,
+                    "next_retry_at": (NOW + __import__("datetime").timedelta(hours=delay_hours)).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
+                })
+                run_errors.append(f"Scrape {url_domain(url)}: {exc}")
+                log(f"Queued retry for {url}: {exc}")
             continue
 
         try:
