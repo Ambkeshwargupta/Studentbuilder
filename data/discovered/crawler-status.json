@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T09:28:11Z",
+  "updated_at": "2026-12-23T09:33:06Z",
   "discovery": {
     "ran_at": "2026-12-23T09:28:11Z",
     "queries_requested": 6,
@@ -30,15 +30,15 @@
     "errors": []
   },
   "source_monitor": {
-    "ran_at": "2026-12-23T09:23:13Z",
-    "configured_sources": 45,
-    "checked": 6,
-    "healthy": 37,
+    "ran_at": "2026-12-23T09:33:06Z",
+    "configured_sources": 55,
+    "checked": 10,
+    "healthy": 44,
     "unchanged": 0,
     "changed": 0,
     "failed": 0,
-    "manual_check_only": 8,
-    "new_queue_items": 5,
+    "manual_check_only": 11,
+    "new_queue_items": 7,
     "source_rows": [
       {
         "id": "aicte-internships",
@@ -397,7 +397,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:23:13Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iith-sure",
@@ -405,7 +406,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:23:13Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iitm-sfp-ed",
@@ -413,7 +415,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:23:13Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iitr-spark",
@@ -430,7 +433,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:23:13Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iitk-rise",
@@ -438,6 +442,90 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-23T09:23:13Z",
+        "last_changed_at": null,
+        "last_error": null
+      },
+      {
+        "id": "iitkgp-grishma",
+        "name": "IIT Kharagpur GRISHMA Undergraduate Research Programme",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:33:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "iisc-cni-research-intern",
+        "name": "IISc Centre for Networked Intelligence Research Intern",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:33:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "mospi-nios",
+        "name": "MoSPI National Internship in Official Statistics",
+        "authority": "official",
+        "status": "manual_check_only",
+        "last_checked_at": "2026-12-23T09:33:06Z",
+        "last_changed_at": null,
+        "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
+      },
+      {
+        "id": "meity-diis-eligibility",
+        "name": "MeitY Digital India Internship — Eligibility",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:33:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "meity-diis-schedule",
+        "name": "MeitY Digital India Internship — Schedule",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:33:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "mp-merayuva",
+        "name": "Mera Yuva Madhya Pradesh",
+        "authority": "official",
+        "status": "manual_check_only",
+        "last_checked_at": "2026-12-23T09:33:06Z",
+        "last_changed_at": null,
+        "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
+      },
+      {
+        "id": "mpcost-main",
+        "name": "Madhya Pradesh Council of Science and Technology",
+        "authority": "official",
+        "status": "manual_check_only",
+        "last_checked_at": "2026-12-23T09:33:06Z",
+        "last_changed_at": null,
+        "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
+      },
+      {
+        "id": "mp-mission-excellence",
+        "name": "Madhya Pradesh Mission Excellence — Anusandhan",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:33:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "mp-young-scientist-congress",
+        "name": "Madhya Pradesh Young Scientist Congress",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:33:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "rgpv-career",
+        "name": "RGPV Career and Campus Placement Portal",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:33:06Z",
         "last_changed_at": null
       }
     ]
@@ -450,18 +538,18 @@
     "note": "Expired or stale records are hidden from public results until a human re-verifies them."
   },
   "queue": {
-    "total": 75,
-    "queued": 65,
+    "total": 82,
+    "queued": 72,
     "retry_wait": 10,
     "manual_review": 0
   },
   "source_summary": {
-    "configured": 45,
-    "checked": 6,
-    "healthy": 37,
+    "configured": 55,
+    "checked": 10,
+    "healthy": 44,
     "changed": 0,
     "failed": 0,
-    "manual_check_only": 8
+    "manual_check_only": 11
   },
   "alerts": [],
   "status_alerts": []

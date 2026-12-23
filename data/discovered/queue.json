@@ -1876,5 +1876,215 @@
     "first_seen_at": "2026-12-23T09:23:50Z",
     "last_seen_at": "2026-12-23T09:23:50Z",
     "next_retry_at": "2026-12-23T09:23:50Z"
+  },
+  {
+    "url": "https://kriti.iitkgp.ac.in/programs/grishma",
+    "title": "Undergraduate Summer Research Program — KRITI Portal",
+    "snippets": [
+      "Undergraduate Summer Research Program — KRITI Portal Program Details Applications are closed. Browse open projects Questions? Contact page → Program Details Applications are closed. Browse open projects Navigation Questions? contact.kriti@iitkgp.ac.in Contact page → GRISHMA — UG Internship Undergraduate summer research program Duration 8 Weeks 16 May – 10 Jul 2026 Cohort capacity 180–200 participants Undergraduate students from institutions across India (other than IIT Kharagpur) Overview GRISHMA is designed to introduce UG students to the practice of scientific and scholarly research. The program offers students from institutions across India the opportunity to undertake mentored research across science, engineering, technology, and the humanities, working within faculty-led groups to gain first-hand experience in formulating, investigating, and communicating research problems. Eligibility 1 UG students in science, engineering, medicine, and humanities disciplines 2 Strong academic background and interest in research 3 Only non-IIT Kharagpur students are eligible Important dates Milestone Date Applications Open 5 Apr 2026 Applications Close 18 Apr 2026 Results Results announced on 28 April 2026. Selected candidates have been notified. Program dates 16 May – 10 Jul 2026 Duration 8 Weeks Fellowship support GRISHMA Fellows receive financial support to cover essential expenses during the programme. Fellowship of up to INR 22,000 per month Fellowship covers mandatory hostel accommodation, meals, travel, and contingencies Disbursed on a daily pro-rata basis, aligned with the duration of participation Program Structure Participants work within faculty-led research groups, gaining experience in formulating, investigating, and communicating research problems. Core pillar Mentored research project Work with IIT Kharagpur faculty, postdocs, or doctoral researchers on a defined project—experimental, computational, design, or humanities—aligned with your ranked preferences and program matching. Seminars & workshops Weekly multidisciplinary sessions and technical workshops to broaden perspective beyond your immediate project. Final deliverables Prepare a report and present y"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: IIT Kharagpur GRISHMA Undergraduate Research Programme"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "iitkgp-grishma",
+    "source_authority": "official",
+    "change_hash": "5ad5c311cd25e5df72687b9f229669cdfc6d42916613490a0f4779d1fba3c9fc",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:33:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:iitkgp-grishma",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:33:08Z",
+    "last_seen_at": "2026-12-23T09:33:08Z",
+    "next_retry_at": "2026-12-23T09:33:08Z"
+  },
+  {
+    "url": "https://cni.iisc.ac.in/opportunities/research-intern",
+    "title": "Research Intern | CNI",
+    "snippets": [
+      "Research Intern | CNI Research Intern Opportunity Position: Research Intern The internships for Spring-2027 semester are already filled up. We'll not consider any new applications for Spring-2027 internship. Please do not email applications for Summer-2027 internship. We do not have a mechanism to process applications received over email. If you're interested, please check this page later for the online application link for Summer Internship. The selected interns will work on one of the following: Sustainable computing for model-training and inference in machine learning (ML). Distributed ML over heterogeneous compute environments. Network transport protocols optimized for Data Center workloads. Please note: We do not have any projects on applying machine learning (ML/AI) models and developing ML applications. We work on the underlying systems and networks. Please apply only if you have hands-on experience of setting-up/modifying Linux/Unix operating system (OS), and deep understanding of OS, computer architecture, and computer networks. You will be shortlisted only if you provide an evidence through github repo, URL of past projects, open-source contributions, or peer-reviewed publications. Applicants must possess solid quantitative skills and must be well-acquainted with programming, systems architecture (Linux operating system, shell commands and scripting, networks, and computer architecture). Above all, they must have a flair for self-learning new techniques during the course of the internship. The research internship at CNI follows a goal-driven intensive schedule, with an aim of achieving research publications and working prototypes. Please apply only if you are willing to put in additional efforts in learning required skills and delivering on the planned experiments. The reward is the authorship on the publication(s) and software you contributed, which is a valuable endorsement to your CV for higher studies or industry job. Past CNI interns have managed to get admissions to high-ranked universities abroad or get jobs in reputed companies. The interns will be working within a team with senior research staff, PhD scholars, and IISc faculty. Location: India"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: IISc Centre for Networked Intelligence Research Intern"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "iisc-cni-research-intern",
+    "source_authority": "official",
+    "change_hash": "2c9896db916cd4f9322fb13e512f2a26bbdeea9535e4f40654d4cec4c69b7b91",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:33:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:iisc-cni-research-intern",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:33:10Z",
+    "last_seen_at": "2026-12-23T09:33:10Z",
+    "next_retry_at": "2026-12-23T09:33:10Z"
+  },
+  {
+    "url": "https://intern.meity.gov.in/know_your_eligibility",
+    "title": "Know Your Eligibility | Digital India Internship Portal",
+    "snippets": [
+      "Know Your Eligibility | Digital India Internship Portal इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY Digital India Internship Portal About Scheme Know your Eligibility Time Schedule Track Application User Manual for Internship Contact Us List of Selected Candidates Register Login Know Your Eligibility 1. ELIGIBILITY Indian students from recognized universities in India who have secured at least 60% marks in the last held degree or certificate examination and pursuing: For all areas except (ii) & (iii) below: B.E/B.Tech/M.E/M.Tech/M.Sc. (Computer Science/ Information Technology/ Electronics/ Communications) MCA/DOEACC ‘B’ level For areas \"Public policy on Internet\"; and \"Policy on Online Gaming\" LL.B For area \"Digital Economy\" Bachelors in Economics and Statistics Note:- The students who are in the last semester or who will pass out in summer 2026 will not be eligible for the internship. Only students who are in the second last year will be eligible. Possessing minimum qualifications as above shall not guarantee internship in this Ministry. Candidates having exposure in the area of intended internship with good academic background and having higher qualification, based on need shall be given preference. Content on this website is owned & provided by Ministry of Electronics & Information Technology (MeitY) . Designed, Developed and Hosted by National Informatics Centre ."
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: MeitY Digital India Internship — Eligibility"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "meity-diis-eligibility",
+    "source_authority": "official",
+    "change_hash": "c4a9561bb15eb884140d187d96b6b0156bdbbd68fa002a9605f472a3c4d82395",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:33:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:meity-diis-eligibility",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:33:23Z",
+    "last_seen_at": "2026-12-23T09:33:23Z",
+    "next_retry_at": "2026-12-23T09:33:23Z"
+  },
+  {
+    "url": "https://intern.meity.gov.in/schedules",
+    "title": "Schedule for Digital India Internship Scheme 2026 | Digital India Internship Portal",
+    "snippets": [
+      "Schedule for Digital India Internship Scheme 2026 | Digital India Internship Portal इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY Digital India Internship Portal About Scheme Know your Eligibility Time Schedule Track Application User Manual for Internship Contact Us List of Selected Candidates Register Login DIGITAL INDIA INTERNSHIP SCHEME 2026 Time Schedule of various activities Sl. No. Task / Activity Date(s) 1 Launch Date 10th April 2026 2 Submission of application online by candidates 10th April to 29th April 2026 3 Selection/scrutiny of applications 30th April to 12th May 2026 4 Result of selected interns 19th May 2026 5 Offer of Internship (by Admin) 19th May 2026 6 Candidates to confirm for Internship 19th to 21th May 2026 7 Selection/scrutiny of wait listed applications 22nd to 25th May 2026 8 Result of selected interns (from wait list) 26th May 2026 9 Offer of Internship (by Admin) to waitlisted candidates 26th May 2026 10 Waitlisted candidates to confirm for Internship 26th to 28th May 2026 11 Commencement date of Internship 1st June 2026 12 Completion date of Internship 31st July 2026 13 Submission of Report by Intern 31st July to 7th August 2026 14 Report to be accepted and upload by individual GC 1st to 11th August 2026 15 Issuance of Completion Certificate (By Admin) 12th to 18th August 2026 Content on this website is owned & provided by Ministry of Electronics & Information Technology (MeitY) . Designed, Developed and Hosted by National Informatics Centre ."
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: MeitY Digital India Internship — Schedule"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "meity-diis-schedule",
+    "source_authority": "official",
+    "change_hash": "92a5717bf52f77bcceb4997515f386cf7f68388165a3d12b398cd959b67c193b",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:33:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:meity-diis-schedule",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:33:25Z",
+    "last_seen_at": "2026-12-23T09:33:25Z",
+    "next_retry_at": "2026-12-23T09:33:25Z"
+  },
+  {
+    "url": "https://mpmissionexcellence.org/",
+    "title": "MPCST | Vigyan Manthan Yatra",
+    "snippets": [
+      "MPCST | Vigyan Manthan Yatra Mission Excellence Mission excellence is most ambitious & challenging programme of Govt. of Madhya Pradesh under 11th five year plan, with the target to identify & nurturing more than 10 lakhs students & youths. The programme aim to identify scientific talent from the target group of school and college going students, and young scientists & nurture them in selected field of science & technology. Aim of Mission Excellence To promote excellence, Innovation, Awarness about Science, Enterpreneurship and Skill Development. The programme has two composition to achieve aims. Vigyan Manthan Anusandhan Vigyan Manthan Vigyan Manthan-- Bright students thrive on praise and recognition. Through identification, recognition, information, nurturing, challenging educational programs and reward, MP Council of Science & Technology (MPSCT) offers support to the brightest students of state through \"Vigyan-Manthan\" Seeing is Believing, exposure of Innovative Ideas; Recent Happenings and hands on Experiments etc have become easy tools for Nurturing students. The aim is to let these students get a unique exposure to scientific & Technological field & vivacious work going on in Nationally reputed research labs established in the Cities of the country, the opportunity to interact with renowned scientist working in national labs. & also face to face interaction with eminent scientist, of national & international frame, understading their work, feel of their ideas which will inspire them for achieving greater knowledge. Selection Process Student studying in Class 8th to 12th and Class 11th and 12th with science stream from any schools of M.P. of M.P. Board, CBSE & ICSE Board with 75% minimum marks in previous year examination are eligible for filling online application through council website. Nurturing of talent, development of scientific aptitude and temperament amongst the students & guidance is done by science teachers selected from schools of M.P. for this interactive tour. Teachers from science stream can apply online for selection through council website. Journey To Experience Science The journey starts from MPCST after nurturing. IRCTC arrange coaches t"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Madhya Pradesh Mission Excellence — Anusandhan"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "mp-mission-excellence",
+    "source_authority": "official",
+    "change_hash": "ea6ffcf147665067c264f6b338ef207fcb9f5703f3d033cfaa74a53a3ee18a9b",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:33:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:mp-mission-excellence",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:33:39Z",
+    "last_seen_at": "2026-12-23T09:33:39Z",
+    "next_retry_at": "2026-12-23T09:33:39Z"
+  },
+  {
+    "url": "https://www.mpysc.in/aboutysp.php",
+    "title": "42nd M.P. Young Scientist Congress Awards - M.P. Council of Science and Technology",
+    "snippets": [
+      "42nd M.P. Young Scientist Congress Awards - M.P. Council of Science and Technology M.P. Council of Science and Technology An Autonomous Organisation of Govt. of Madhya Pradesh About Young Scientist Program M. P. Council of Science and Technology is promoting the young talents of the State by organizing Young Scientist Congress every year. The Congress aims at identifying budding scientists and providing encouragement to their research plans and programs. This Program has attracted considerable attention and achieved appreciable success since its inception in the year 1986. The Council has organized fourty one M.P. Young Scientist Congress so far, in different parts of the state. All the Participants of MPYSC are encouraged by Awarding fellowship for training in any National Institute under of Council's Scheme \"Fellowship for Training of Young Scientist\" to be availed within one year of participation in MPYSC. YEAR HOST ORGANIZATION 2026 M.P. Council of Science and Technology,Bhopal 2025 Vikram University, Ujjain 2024 Madhav Institute of Technology, Gwalior 2023 Samrat Ashok Technological Institute, Vidisha 2022 Mahatma Gandhi Chitrakoot Gramodaya Vishwavidyalaya, Chitrakoot 2021 Vikram University, Ujjain 2020 Shri G.S. Institute of Technology and Science, Indore 2019 Rajiv Gandhi Technological University, Bhopal 2018 Rani Durgavati University, Jabalpur 2017 M.P. Council of Science and Technology,Bhopal 2016 M.P. Council of Science and Technology,Bhopal 2014 M.P. Council of Science and Technology,Bhopal 2013 M.P. Council of Science and Technology,Bhopal 2012 M.P. Council of Science and Technology,Bhopal 2011 Jawaharlal Nehru Agricultural University, Jabalpur 2010 M.P. Council of Science and Technology, Bhopal 2009 M.P. Council of Science and Technology, Bhopal 2008 M.P. Council of Science and Technology, Bhopal 2007 Samrat Ashok Technological Institute, Vidisha 2006 Awadhesh Pratap Singh University, Rewa 2005 Vikram University, Ujjain 2004 Dr. Hari Singh Gour University, Sagar 2003 M.P. Bhoj (Open) University, Bhopal 2002 Mahatma Gandhi Chitrakoot Gramodaya Vishwavidyalaya, Chitrakoot 2001 Devi Ahilya University, Indore 2000 Rajiv Gandhi Technological University,"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Madhya Pradesh Young Scientist Congress"
+    ],
+    "query_category": "events",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "mp-young-scientist-congress",
+    "source_authority": "official",
+    "change_hash": "c059556434567a830a34bcc53fc1ca4fad4f0b4c13a3c8347554c63e60081c72",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:33:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:mp-young-scientist-congress",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:33:41Z",
+    "last_seen_at": "2026-12-23T09:33:41Z",
+    "next_retry_at": "2026-12-23T09:33:41Z"
+  },
+  {
+    "url": "https://career.rgpv.ac.in/",
+    "title": "RGPV Career Portal",
+    "snippets": [
+      "RGPV Career Portal Skip to Main Content Portal Login CPO Login TPO Login Student Login RGPV Career Portal Rajiv Gandhi Proudyogiki Vishwavidyalaya State Technological University of Madhya Pradesh, India Toggle navigation About Us Career Portal VC Message Our Institutions Career Opportunities Campus Drive Trainings Entrepreneurship Employer Services New Employer Registration Already Registered Employer Registration Status Knowledge Center E-Cell Alumni Media News Photo Gallery Video Gallery Contact Us Let's Build Success Together Empowering Talent, Connecting Careers Centralized placement and career guidance platform for students of RGPV affiliated technical institutes across Madhya Pradesh. Empowering Students Careers Across All Over India RGPV Career Portal is a centralized placement and career guidance platform designed to connect students from affiliated technical institutes across Madhya Pradesh with employment opportunities. The portal ensures equal access to placement drives, streamlines recruiter interactions, and enables efficient student verification and institute-level data management. By digitizing placement activities, RGPV has created a unified ecosystem that benefits students, institutions, and recruiters alike. 00 + Passout Students RGPV University 00 + Registered Agencies Online Record Verification 00 + Affiliated Technical Institutes Connected with RGPV Prof. Alok Sharma Vice Chancellor Rajiv Gandhi Proudyogiki Vishwavidyalaya Dear Students, Faculty Members, Staff, Alumni, Industry Partners, and all Stakeholders of Rajiv Gandhi Proudyogiki Vishwavidyalaya It is a matter of great honour and deep responsibility for me to assume the office of Vice Chancellor of Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), the State Technological University of Madhya Pradesh. I join this esteemed University with humility, gratitude, and a strong commitment to serve. RGPV is not merely an institution; it is a large academic family, a symbol of hope for lakhs of students, and a powerful force shaping the technological future of Madhya Pradesh and beyond. Read More.. News & Events News & Events. Latest Campus Drive In On-Campus placement drives, companies visit col"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: RGPV Career and Campus Placement Portal"
+    ],
+    "query_category": "other",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "rgpv-career",
+    "source_authority": "official",
+    "change_hash": "a1b6cec324a6bf11d55d5c9651a6d190a1cb9821596559993789d3dbee598782",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:33:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:rgpv-career",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:33:43Z",
+    "last_seen_at": "2026-12-23T09:33:43Z",
+    "next_retry_at": "2026-12-23T09:33:43Z"
   }
 ]
