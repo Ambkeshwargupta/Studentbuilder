@@ -16,12 +16,15 @@
     "_queue_key": "search:https://psigenei.com/resources/research-internships-india",
     "status": "retry_wait",
     "attempts": 1,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
     "next_retry_at": "2026-12-24T09:09:47Z",
     "last_error": "Extraction: RuntimeError: OpenRouter failed: OpenRouter did not return valid JSON",
-    "last_attempt_at": "2026-12-23T09:09:47Z"
+    "last_attempt_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.freejobalert.com/articles/iit-indore-junior-research-fellow-jrf-recruitment-2026-3091179",
@@ -40,10 +43,13 @@
     "_queue_key": "search:https://www.freejobalert.com/articles/iit-indore-junior-research-fellow-jrf-recruitment-2026-3091179",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://sageuniversity.in/blogs/best-btech-colleges-madhya-pradesh",
@@ -62,10 +68,13 @@
     "_queue_key": "search:https://sageuniversity.in/blogs/best-btech-colleges-madhya-pradesh",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://admissioncore.com/colleges/amity-university-madhya-pradesh",
@@ -84,10 +93,13 @@
     "_queue_key": "search:https://admissioncore.com/colleges/amity-university-madhya-pradesh",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68",
@@ -106,10 +118,13 @@
     "_queue_key": "search:https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://unstop.com/hackathons/skill-hackathon-2027-symbiosis-skill-hackathon-20-ssh-2027-symbiosis-university-of-applied-sciences-suas-indo-1770707/amp",
@@ -128,10 +143,13 @@
     "_queue_key": "search:https://unstop.com/hackathons/skill-hackathon-2027-symbiosis-skill-hackathon-20-ssh-2027-symbiosis-university-of-applied-sciences-suas-indo-1770707/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://techsnap.in/hackathons/innovators-hub-hackathon-2k27-1e92db5d",
@@ -150,10 +168,13 @@
     "_queue_key": "search:https://techsnap.in/hackathons/innovators-hub-hackathon-2k27-1e92db5d",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://innovate.mponline.gov.in/assets/user_manual-Cc6rrHKO.pdf",
@@ -172,10 +193,13 @@
     "_queue_key": "search:https://innovate.mponline.gov.in/assets/user_manual-Cc6rrHKO.pdf",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://internshala.com/competitions/mponline-idea-innovation-hackathon-2026",
@@ -194,10 +218,13 @@
     "_queue_key": "search:https://internshala.com/competitions/mponline-idea-innovation-hackathon-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://apjraise.org/blog/research-internships-for-undergraduates-india",
@@ -546,10 +573,13 @@
     "_queue_key": "search:https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
@@ -568,10 +598,13 @@
     "_queue_key": "search:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://developers.googleblog.com/using-decision-models-with-a2ui",
@@ -590,10 +623,13 @@
     "_queue_key": "search:https://developers.googleblog.com/using-decision-models-with-a2ui",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
@@ -612,10 +648,13 @@
     "_queue_key": "search:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
@@ -634,10 +673,13 @@
     "_queue_key": "search:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
@@ -656,10 +698,13 @@
     "_queue_key": "search:https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
@@ -678,10 +723,13 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
@@ -700,10 +748,13 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
@@ -722,10 +773,13 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
@@ -744,10 +798,13 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
@@ -766,10 +823,13 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
@@ -788,10 +848,13 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening",
@@ -810,10 +873,13 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions",
@@ -832,10 +898,13 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding",
@@ -942,10 +1011,13 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
@@ -964,10 +1036,13 @@
     "_queue_key": "search:https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
@@ -986,10 +1061,13 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
@@ -1008,10 +1086,13 @@
     "_queue_key": "search:https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
@@ -1030,10 +1111,13 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
@@ -1052,10 +1136,13 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://internship.aicte-india.org/internships",
@@ -1346,96 +1433,6 @@
     "last_attempt_at": "2026-12-23T09:24:09Z"
   },
   {
-    "url": "https://builder.aws.com/community/student-builder-groups",
-    "title": "Student Builder Groups | Community | AWS Builder Center",
-    "snippets": [
-      "Student Builder Groups | Community | AWS Builder Center Builder Center More AWS Student Builder Groups Connect with other students on campus Join a Student Group Start a Student Group About the program AWS Student Builder Groups (formerly AWS Cloud Clubs) are vibrant, student-led communities on post-secondary school campuses. Students come together to explore cloud technology, build innovative projects, and grow their technical skills. Membership is open to any learner actively enrolled in a post-secondary institution aged 18+ who's ready to build their future. Every group is led by Student Builder Group Leaders (formerly AWS Cloud Club Captains) who are passionate about bringing their communities to life. With support from AWS, these leaders are responsible for growing their groups, organizing inspiring events, and championing local initiatives that matter to their peers. Don't see a Student Builder Group in your area? You can be the one to start it! Apply now to launch a new group on your campus. Check out our FAQs for more information on the program and leadership. Find an AWS Student Builder Group or Leader Country All countries AWS Student Builder Group at S.B. Patil College of Engineering, Indapur Join Pune, India Led by ganeshskadam AWS Student Builder Group at - State University of Ceara - Itaperi Campus Join Fortaleza, Brazil Led by swilliam AWS Student Builder Group at 1337 Coding School - Khouribga Campus Join Ben Guerir, Morocco AWS Student Builder Group at 42 Sao Paulo - Sao Paulo Campus Join Sao Paulo, Brazil Led by andremarques9 AWS Student Builder Group at A. P. Shah Institute of Technology Join Thane, India Led by aryahegiste AWS Student Builder Group at A.G.M. Rural College of Engineering and Technology Join Hubballi, India Led by nachiket0823 AWS Student Builder Group at Aalim Muhammed Salegh College of Engineering Join Chennai, India Led by maajid AWS Student Builder Group at Aarupadai Veedu Institute of Technology Join Paiyanur, India Led by ratnamala09 AWS Student Builder Group at Abasyn University - Islamabad Campus Join Islamabad, Pakistan Led by abdullahkhan123 AWS Student Builder Group at Abbottabad University of Science and Technology "
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: AWS Student Builder Groups"
-    ],
-    "query_category": "leadership",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "aws-student-builder-groups",
-    "source_authority": "official",
-    "change_hash": "ad3290fe58386844072b2f8fefb3af36c94275a4ff093a656e9207ab09a48a80",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:aws-student-builder-groups",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-23T09:12:26Z",
-    "last_seen_at": "2026-12-23T09:12:26Z",
-    "next_retry_at": "2026-12-23T09:12:26Z"
-  },
-  {
-    "url": "https://developers.google.com/program",
-    "title": "Google Developer Program | Google for Developers",
-    "snippets": [
-      "Google Developer Program | Google for Developers Skip to main content / English Deutsch Español Español – América Latina Français Indonesia Italiano Polski Português – Brasil Tiếng Việt Türkçe Русский עברית العربيّة فارسی हिंदी বাংলা ภาษาไทย 中文 – 简体 中文 – 繁體 日本語 한국어 Sign in Home Google Developer Program Developer Program Send feedback Stay organized with collections Save and categorize content based on your preferences. Learn. Build. Grow. Centralize your workflows with the Builders Hub. Build with AI tools, explore hands-on codelabs, and connect with a global developer community. Join the program Learn. Build. Grow. Centralize your workflows with the Builders Hub. Build with AI tools, explore hands-on codelabs, and connect with a global developer community. Access Builders Hub Overview For you Projects Opportunities Communities Join Customize your experience The \"For you\" tab integrates your current projects, tools, and more into a single, real-time feed. Recommended documentation, learning opportunities, and the latest news are automatically surfaced based on your Google developer profile input. Manage projects and workflows Import your existing work from Google Cloud, AI Studio, and Firebase, and develop new workflows within the Google AI ecosystem from a unified dashboard. Get developer benefits to take your builds to the next level. Build skills, scale projects The no-cost Google Developer Program combines hands-on training, premium benefits, and expert-led instruction to advance your career. Ship enterprise-grade agents with GEAR Take your agents from sandbox to live production with 35 monthly Google Skills credits for agentic learning paths. Deep dive into curated codelabs, deployment toolkits, and more. Learn more keyboard_arrow_right Unlock more with your Google AI plan Link your Google AI Pro or Ultra plan to receive monthly Google Cloud credits, higher Antigravity quotas, and enhanced Gemini Pro access. Learn more keyboard_arrow_right Get hands-on AI training near you Learn AI skills with your local developer community. Join hands-on Build with AI workshops in 100+ countries to get real-world experience using Google's latest AI models. Learn more key"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: Google Developer Program"
-    ],
-    "query_category": "learning",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "google-developer-program",
-    "source_authority": "official",
-    "change_hash": "948d023b4cfea91d955fdc3bf6ea5ffcbccea86367834e4338e3104cb36247cc",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:google-developer-program",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-23T09:12:26Z",
-    "last_seen_at": "2026-12-23T09:12:26Z",
-    "next_retry_at": "2026-12-23T09:12:26Z"
-  },
-  {
-    "url": "https://gdg.community.dev/",
-    "title": "Google Developer Groups",
-    "snippets": [
-      "Google Developer Groups Skip to main content Connect with local developers Join a Google Developer Group to build new skills and connect with local developers, online and in person. Whether you're a beginner or a pro, all interested in technology are welcome in this inclusive community. Sign up Find an event near you View all events ​ Explore our local communities Explore by Region Northern America Latin America Europe, Middle East & North Africa Africa (Sub-Saharan) Asia, Oceania DevComOps Test Chapter, WA United States GDG Acapulco, Gro. Mexico GDG Ajax, ON Canada GDG Albuquerque, NM United States GDG Ann Arbor, MI United States GDG Annapolis, MD United States GDG Athens, GA United States GDG Atlanta, GA United States GDG Austin, TX United States GDG Baltimore, MD United States GDG Bethesda, MD United States GDG Boston, MA United States GDG Brentwood, CA United States GDG Brooklyn, NY United States GDG Broward County - FL United States GDG Brunswick, GA United States GDG Burnaby, BC Canada GDG Cambridge, MA United States GDG Capital Region, NY United States GDG Central Florida, FL United States GDG Chapel Hill, NC United States GDG Charleston, SC United States GDG Chicago, IL United States GDG Cincinnati, OH United States GDG Cloud Calgary, AB Canada GDG Cloud Edmonton, AB Canada GDG Cloud Indy, IN United States GDG Cloud San Fernando Valley, CA United States GDG Cloud San Jose, CA United States GDG Cloud Sherbrooke, QC Canada GDG Cloud Southlake, TX United States GDG Cloud Toronto, ON Canada GDG College Park, MD United States GDG Columbia, SC United States GDG Columbus, OH United States GDG Culver City, CA United States GDG Dallas, TX United States GDG Daytona Beach, FL United States GDG Denver, CO United States GDG Detroit, MI United States GDG El Paso, TX United States GDG Fremont, CA United States GDG Fresno, CA United States GDG Frisco, TX United States GDG Grand Rapids, MI United States GDG Halifax, NS Canada GDG Hamilton, ON Canada GDG Hudson, NY United States GDG Jacksonville, FL United States GDG Kansas City, MO United States GDG Kenora, ON Canada GDG Lawrence, MA United States GDG Lethbridge, AB Canada GDG Lindon, UT United States GDG London, ON Cana"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: Google Developer Groups"
-    ],
-    "query_category": "events",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "gdg-community",
-    "source_authority": "official",
-    "change_hash": "66168feffa7c296f1aa27e32d145d696a45cbca13cc4cb0e091d417ec0f9ba0d",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:gdg-community",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-23T09:12:29Z",
-    "last_seen_at": "2026-12-23T09:12:29Z",
-    "next_retry_at": "2026-12-23T09:12:29Z"
-  },
-  {
     "url": "https://devfolio.co/hackathons",
     "title": "Hackathons | Devfolio",
     "snippets": [
@@ -1632,40 +1629,13 @@
     "_queue_key": "search:https://www.eduska.com/engineering-college-available-in-madhya-pradesh",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 9,
+    "seen_count": 10,
     "first_seen_at": "2026-12-23T09:12:51Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:12:51Z"
-  },
-  {
-    "url": "https://www.mygov.in/home/do",
-    "title": "Task | MyGov",
-    "snippets": [
-      "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram MyGov Linkedin MyGov Whatsapp Search by Title All Categories Do/Tasks Discuss Poll/Survey Blog Talk Quiz Prime Campaigns Pledge Podcast Media Periodicals X Recent Searches Close Groups Do/Tasks Discuss Poll/Survey Blog Talk Quiz MG Prime Campaigns Pledge Podcast Media Periodicals ✦ Beyond Engagement Real Impact Andaman & Nicobar Islands Arunachal Pradesh Assam Chandigarh Chhattisgarh Dadra and Nagar Haveli and Daman and Diu Goa Gujarat Haryana Himachal Pradesh Jammu And Kashmir Jharkhand Karnataka Ladakh Madhya Pradesh Maharashtra Manipur Mizoram Nagaland Rajasthan Tamil Nadu Tripura Uttar Pradesh Uttarakhand Lakshadweep Odisha Puducherry Sikkim ✦ From State to Nation Together Blog Campus Innovate India Pledge Quiz Saathi Self4Society Transforming India PM Events ✦ Explore What Matters In One Place MyGov: An Overview Associate with MyGov Work at MyGov Circulars Pulse Newsletter Tenders Weekly Newsletter Meity Dashboard Sectors Skills Area of Interest Age Group National Events Archive Sites ✦ Knowledge for Every Citizen Contact Us FAQ Feedback Help Link To Us Public Grievance Site Map Terms & Conditions Usage of Aadhaar Web Information Manager ICC MyGov Social Points and Badges Website Policies ✦ Your Feedback Matters Together, Let's Engage In Good Governance Login/Register Group Autonomous Bodies Bhabha Atomic Research Centre Constitutional Bodies Honourable Judicial Bodies of "
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: MyGov Official Tasks and Competitions"
-    ],
-    "query_category": "events",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "mygov-task",
-    "source_authority": "official",
-    "change_hash": "6536c08fc1d28db38ab7cce21f9a1d2a18483657391617b091baaa511351aefa",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:14:27Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:mygov-task",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-23T09:14:31Z",
-    "last_seen_at": "2026-12-23T09:14:31Z",
-    "next_retry_at": "2026-12-23T09:14:31Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:12:51Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.nccs.gov.in/",
@@ -1885,10 +1855,12 @@
     ],
     "published_at": null,
     "providers": [
-      "OfficialSourceMonitorBaseline"
+      "OfficialSourceMonitorBaseline",
+      "Tavily"
     ],
     "queries": [
-      "Initial baseline scan: IIT Kharagpur GRISHMA Undergraduate Research Programme"
+      "Initial baseline scan: IIT Kharagpur GRISHMA Undergraduate Research Programme",
+      "site:kriti.iitkgp.ac.in/programs/grishma IIT Kharagpur GRISHMA undergraduate summer research programme next cycle applications eligibility"
     ],
     "query_category": "research",
     "force_recheck": true,
@@ -1904,8 +1876,12 @@
     "status": "queued",
     "attempts": 0,
     "first_seen_at": "2026-12-23T09:33:08Z",
-    "last_seen_at": "2026-12-23T09:33:08Z",
-    "next_retry_at": "2026-12-23T09:33:08Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:33:08Z",
+    "seen_count": 2,
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://cni.iisc.ac.in/opportunities/research-intern",
@@ -1915,10 +1891,12 @@
     ],
     "published_at": null,
     "providers": [
-      "OfficialSourceMonitorBaseline"
+      "OfficialSourceMonitorBaseline",
+      "Tavily"
     ],
     "queries": [
-      "Initial baseline scan: IISc Centre for Networked Intelligence Research Intern"
+      "Initial baseline scan: IISc Centre for Networked Intelligence Research Intern",
+      "site:cni.iisc.ac.in/opportunities/research-intern IISc Centre for Networked Intelligence research intern undergraduate application Summer 2027"
     ],
     "query_category": "research",
     "force_recheck": true,
@@ -1934,8 +1912,12 @@
     "status": "queued",
     "attempts": 0,
     "first_seen_at": "2026-12-23T09:33:10Z",
-    "last_seen_at": "2026-12-23T09:33:10Z",
-    "next_retry_at": "2026-12-23T09:33:10Z"
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T09:33:10Z",
+    "seen_count": 2,
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://intern.meity.gov.in/know_your_eligibility",
@@ -2086,5 +2068,355 @@
     "first_seen_at": "2026-12-23T09:33:43Z",
     "last_seen_at": "2026-12-23T09:33:43Z",
     "next_retry_at": "2026-12-23T09:33:43Z"
+  },
+  {
+    "url": "https://unstop.com/internships/rd-engineering-internship-valeo-1825178/amp",
+    "title": "R&D Engineering Intern - Valeo - Chennai",
+    "snippets": [
+      "12 days left # R&D Engineering Internship ## Valeo Application Deadline Eligibility Undergraduate Postgraduate Engineering Students Arts, Commerce, Sciences & Others Fresher ## Details Valeo is hiring for the role of R&D Engineering Intern! Responsibilities of the Intern: [...] - Currently pursuing a Bachelor's or Master's degree in Engineering (e.g., Mechanical, Electrical, Electronics, Computer Science) or a related technical field. - Strong academic record. - Basic understanding of engineering principles and research methodologies. [...] ## Important dates & deadlines? - 9 Dec'26, 09:36 PM IST Registration Deadline ## Additional Information ### Job Location(s) Chennai ### Stipend Salary: Not Disclosed ### Work Detail Working Days: 5 Days ### Job Type/Timing Job Type: In Office Job Timing: Full Time"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/internships undergraduate engineering research internships India paid stipend application deadline 2027 -site:api.unstop.com"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/internships/rd-engineering-internship-valeo-1825178/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://unstop.com/internships/engineering-intern-1-lam-research-lm-1769514/amp",
+    "title": "Engineering Intern 1 - LAM Research (LM) - Bangalore",
+    "snippets": [
+      "# Engineering Intern 1 ## LAM Research (LM) Application Deadline 11 days left Undergraduate Postgraduate Engineering Students Management Arts, Commerce, Sciences & Others Law Medical ## Refer & Win MacBook, iPhone, Apple Watch, Cash and more! Refer now Know more ## Details Lam Research is hiring for the role ofEngineering Intern 1! Responsibilities of the Intern: [...] * B.E. / B. Tech in Electrical Engineering or Electrical & Electronics Engineering with minimum 65% aggregate * Graduating in 2027 without any backlogs * Hands-on projects that include prototyping and assembly. * Understanding electrical symbols and development of schematic using any CAD package. * Use of electrical circuit & simulation software. [...] ## Featured Opportunities ### Eurogrip TORQ 4.0 and Creator Challenge 17407 Registered Online Free ### HP Power Lab 3.0 34782 Registered 14 days left Online Free ### Pep Supply Chain Stars 6568 Registered 4 days left Online Free ### Google Cloud: Learn with Communities 150"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/internships undergraduate engineering research internships India paid stipend application deadline 2027 -site:api.unstop.com"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/internships/engineering-intern-1-lam-research-lm-1769514/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://unstop.com/internships/sde-internship-alcovia-1862735/amp",
+    "title": "SDE Intern (AI Agents & Internal Systems) - Alcovia - Gurgaon",
+    "snippets": [
+      "2 days left # SDE Internship ## Alcovia Application Deadline Eligibility Undergraduate Postgraduate Engineering Students Fresher ## Recruitment Process ## Details Duration : 6 months, with PPO opportunity based on performance · Compensation: ₹30,000 per month About Alcovia: [...] Selection flow Application Submission → Assignment (build a small agent) → Technical interviews → Offer Compensation: Stipend: ₹30,000 per month If an employer asks you to pay any kind of fee, please notify us immediately. unstop does not charge any fee from the applicants and we do not allow other companies also to do so."
+    ],
+    "published_at": "Mon, 14 Dec 2026 13:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/internships undergraduate engineering research internships India paid stipend application deadline 2027 -site:api.unstop.com"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/internships/sde-internship-alcovia-1862735/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://unstop.com/internships/internship-staples-india-business-innovation-hub-private-limited-1743682/amp",
+    "title": "Intern - Staples India Business Innovation Hub Private Limited - Chennai",
+    "snippets": [
+      "7 Sep'26, 12:00 AM IST Application Deadline Eligibility Undergraduate Postgraduate Engineering Students Fresher ## Details Staples India Business Innovation Hub Private Limited is hiring for the role of Intern! Responsibilities of the Intern: [...] - Currently pursuing BE/B.Tech Degree in Computer Science/IT/ECE/Mech/EEE or related field - Must have at least 1 semester/term remaining following the completion of the internship - Strong analytical and problem-solving abilities, with capacity to learn new concepts and tools quickly. - Basic familiarity with coding, AI and or willingness to learn under guidance. [...] - Effective written and verbal communication skills for collaborating with faculty, researchers, and peers. - Ability to work both independently and in teams, manage time well, and meet agreed timelines in a full-time setup. - Enrolment in or completion of a relevant undergraduate program (such as Computer Science, Engineering, Sciences, or related fields) is preferred."
+    ],
+    "published_at": "Tue, 25 Aug 2026 07:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/internships undergraduate engineering research internships India paid stipend application deadline 2027 -site:api.unstop.com"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/internships/internship-staples-india-business-innovation-hub-private-limited-1743682/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://unstop.com/internships/ai-engineering-internship-neuramachai-1504023",
+    "title": "AI Engineer Internship in Pune at Neuramach.AI | Unstop",
+    "snippets": [
+      "# AI Engineer Internship in Pune at Neuramach.AI / Unstop Login Image 2: colored_in_officeIn Office # AI Engineer Internship ## Neuramach.AI Location_Pune_ Number of Openings2 Application Deadline 01 Jul 25, 11:30 AM CUT Artificial Intelligence (AI)Machine Learning Image 3: AI Engineer Internship / jobs ## Eligibility Engineering Students Undergraduate Fresher ## Details Function: Engineering → Artificial Intelligence / Machine Learning Location: Onsite only – Pune [...] Duration: 3–6 months, 6 days a week | Stipend: ₹15,000 – ₹30,000/month Start Date: Immediate Eligibility: BE/B.Tech – CS/IT or ECE Positions Available: 2"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/internships undergraduate engineering research internships India paid stipend application deadline 2027 -site:api.unstop.com"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/internships/ai-engineering-internship-neuramachai-1504023",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://unstop.com/jobs/software-engineer-aiml-google-1697127/amp",
+    "title": "Software Engineer, AI/ML - Google - Bangalore",
+    "snippets": [
+      "# Software Engineer, AI/ML ## Important dates & deadlines? * 23 Jun'26, 12:00 AM IST Registration Deadline ## Additional Information ### Job Location(s) Bangalore ### Salary Salary: Not Disclosed ### Work Detail Working Days: 5 Days ### Job Type/Timing Job Type: In Office Job Timing: Full Time ### Perks Learning Allowance Office Library Flexible Hours [...] ## Featured Opportunities ### Building India Case Study Competition 2027 4233 Registered 23 days left Online Free ### Pep Sales Stars 50348 Registered 22 days left Online Free ### VOYAGEHACK 4.0 13726 Registered 4 days left Online Free ### Asian Paints Alchemy 2026 31123 Registered 17 days left Online Free ### SupeRR Selector Season 2: Help Shape Rajasthan Royals' IPL 2027 Auction Strategy 8879 Registered 8 days left Online Free ### Eurogrip TORQ Challenge 4.0 54399 Registered 14 days left [...] ## Voice your opinion by leaving a feedback & your rating ## Similar Opportunities ### Data and AI Engineer #### Google ### User Experience"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/jobs software engineering AI ML data science internships students fresher India deadline 2027 -site:api.unstop.com"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/jobs/software-engineer-aiml-google-1697127/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://unstop.com/jobs/campus-advanced-beginner-hcl-technologies-limited-hcl-1756173/amp",
+    "title": "Campus-Advanced Beginner - HCL Technologies Limited (HCL) - Noida",
+    "snippets": [
+      "# Campus-Advanced Beginner ## Details - We are seeking enthusiastic and highly motivated Fresher AIML Developer to join our innovative technology team. This role is designed for recent B. Tech graduates specializing in Artificial Intelligence, Machine Learning and Data Science. You will contribute to the entire lifecycle of our Software and AI products, from data collection and cleaning to model development, deployment, and monitoring. This is an excellent opportunity to apply your academic knowledge"
+    ],
+    "published_at": "Fri, 18 Sep 2026 14:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/jobs software engineering AI ML data science internships students fresher India deadline 2027 -site:api.unstop.com"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/jobs/campus-advanced-beginner-hcl-technologies-limited-hcl-1756173/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://unstop.com/jobs/software-craftsperson-internship-incubyte-1826189/amp",
+    "title": "Software Craftsperson Internship - Incubyte - Ahmedabad",
+    "snippets": [
+      "# Software Craftsperson Internship ## Details About us Incubyte is a remote-first software engineering company. We believe HOW software is built matters as much as WHAT is built, and we follow Software Craftsmanship values and Extreme Programming practices. - Internship details Duration: 6 months, full time, starting January 2027 Eligibility: 2026 or 2027 graduates only Location: 1 month onsite training in Pune/Ahmedabad, then 5 months remote Stipend: Rs. 25,000/month Full-time offer (6-8 LPA) based on performance"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/jobs software engineering AI ML data science internships students fresher India deadline 2027 -site:api.unstop.com"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/jobs/software-craftsperson-internship-incubyte-1826189/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://unstop.com/jobs/aiml-engineer-artpark-iisc-bangalore-1719493/amp",
+    "title": "AI/ML Engineer - ARTPARK, IISc Bangalore - Bangalore",
+    "snippets": [
+      "Registration Closed # AI/ML Engineer ## ARTPARK, IISc Bangalore Application Deadline 30 Jul'26, 12:00 AM IST Eligibility Fresher ## Refer & Win MacBook, iPhone, Apple Watch, Cash and more! Refer now Know more ## Details ArtPark is hiring for the role of AI/ML Engineers! Responsibilities of the Candidate: [...] ## Important dates & deadlines? * 30 Jul'26, 12:00 AM IST Registration Deadline [...] ## Additional Information ### Job Location(s) Bangalore ### Salary Salary: Not Disclosed ### Work Detail Working Days: 5 Days ### Job Type/Timing Job Type: Hybrid Job Timing: Full Time ## Featured Opportunities Online Free ### Tek-Qubit: Women of Impact 2026 2659 Registered 1 day left Online Free ### Building India Case Study Competition 2027 3636 Registered 26 days left Online Free ### Pep Sales Stars 50056 Registered 25 days left Online Free"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/jobs software engineering AI ML data science internships students fresher India deadline 2027 -site:api.unstop.com"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/jobs/aiml-engineer-artpark-iisc-bangalore-1719493/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://unstop.com/jobs/data-engineer-ai-baxter-international-857646/amp",
+    "title": "Data Engineer - A.I. by Baxter International!",
+    "snippets": [
+      "# Data Engineer - A.I. ## Featured Opportunities ### Building India Case Study Competition 2027 1157 Registered 1 month left Online Free ### Eurogrip TORQ Challenge 4.0 16830 Registered 12 days left Online Free ### Prompt to Podium: Research. Create. Present. 2564 Registered 26 days left Online Free ### Asian Paints Alchemy 2026 29671 Registered 12 days left Online Free ### HDFC Life's Aspire 3.0 4998 Registered 6 days left [...] ## Voice your opinion by leaving a feedback & your rating ## Related Opportunities ### Reliance Industries Limited - Graduate Engineer Trainee (GET) All India Hiring 2027 #### Reliance Industries Limited (RIL) ### The Lakhpati Internship #### Unstop ### Growth Hack Internship #### Unstop ### Video Content Creating Internship #### The Cyberhost Give Feedback Powered By"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/jobs software engineering AI ML data science internships students fresher India deadline 2027 -site:api.unstop.com"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/jobs/data-engineer-ai-baxter-international-857646/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25",
+    "title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+    "snippets": [
+      "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25, which include bug fixes from the PostgreSQL community and Aurora-specific enhancements. We recommend upgrading to the latest minor versions to benefit from these improvements and address Common Vulnerabilities and Exposures (CVEs), as detailed in the release notes . You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at scale, enable automatic minor version upgrades and use the AWS Organizations Upgrade Rollout Policy to orchestrate multiple upgrades in phases, validating on lower-priority environments before upgrading your most critical ones. For more information, see Upgrading Amazon Aurora PostgreSQL DB clusters . Amazon Aurora is designed for high performance and availability at global scale w"
+    ],
+    "published_at": "Wed, 23 Dec 2026 17:00:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions",
+    "title": "Amazon EC2 M9g instances are now available in additional regions",
+    "snippets": [
+      "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9g, powered by AWS Graviton5 processors, are available in Europe (Stockholm. London, Paris). AWS Graviton5 processors are the fifth generation of custom-designed CPUs, delivering the best price performance for memory-intensive workloads running on Amazon EC2. M9g instances deliver up to 25% better performance compared to AWS Graviton4-based M8g instances. They are up to 30% faster for databases. These instances are built on the sixth-generation AWS Nitro System and are the first to feature the Nitro Isolation Engine , harnessing formal verification to provide mathematical assurance that customer workloads are isolated from each other and AWS operators, pioneering a new standard for mathematically proven cloud security. M9g instances are ideal for workloads such as open-source databases, in-memory caches, big data analytics, and m"
+    ],
+    "published_at": "Wed, 23 Dec 2026 16:36:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions",
+    "title": "Amazon EC2 C9g instances are now available in additional regions",
+    "snippets": [
+      "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Europe (Stockholm. London), US West (N. California) regions. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2. C9g instances deliver up to 25% better compute performance than AWS Graviton4-based C8g instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% faster for machine learning. These instances are built on the sixth-generation AWS Nitro System and are the first to feature the Nitro Isolation Engine . The Isolation Engine uses formal verification to provide mathematical assurance that customer workloads are isolated from each other and from AWS operators, pioneering a new standard for mathematically"
+    ],
+    "published_at": "Wed, 23 Dec 2026 16:26:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions",
+    "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+    "snippets": [
+      "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions: Africa (Cape Town), Asia Pacific (Hong Kong), Asia Pacific (Taipei), Asia Pacific (Hyderabad), Asia Pacific (Jakarta), Asia Pacific (Melbourne), Asia Pacific (Malaysia), Asia Pacific (New Zealand), Asia Pacific (Thailand), Canada West (Calgary), Europe (Zurich), Europe (Milan), Europe (Spain), Israel (Tel Aviv), and Mexico (Central). AWS Systems Manager Quick Setup simplifies the configuration of AWS services and resources by providing pre-built automation templates that help you deploy best practices across your AWS environment in minutes. With this launch, organizations operating in these AWS Regions can now leverage AWS Systems Manager Quick Setup to configure AWS services such as AWS Systems Manager, AWS Config, and AWS Resource Explorer across multiple accounts and AWS Regions simultaneously. This is part"
+    ],
+    "published_at": "Wed, 23 Dec 2026 08:00:06 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "next_retry_at": "2026-12-23T20:42:02Z"
   }
 ]

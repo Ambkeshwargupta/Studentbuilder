@@ -1,5 +1,170 @@
 [
   {
+    "id": "8b36ca6805a699c0",
+    "title": "AWS Student Builder Groups",
+    "organization": "AWS",
+    "description": "AWS Student Builder Groups (formerly AWS Cloud Clubs) are vibrant, student-led communities on post-secondary school campuses. Students come together to explore cloud technology, build innovative projects, and grow their technical skills.",
+    "category": "leadership",
+    "programme_type": "student leadership programme",
+    "eligibility": "Membership is open to any learner actively enrolled in a post-secondary institution aged 18+ who's ready to build their future.",
+    "academic_year": null,
+    "location": "Post-secondary school campuses globally",
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://pulse.amazon/application/CG90HN2N",
+    "source_url": "https://builder.aws.com/community/student-builder-groups",
+    "source_domain": "builder.aws.com",
+    "source_authority": "official",
+    "source_page_title": "Student Builder Groups | Community | AWS Builder Center",
+    "published_at_from_search": null,
+    "lead_completeness_score": 92,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "AWS Student Builder Groups",
+        "source_url": "https://builder.aws.com/community/student-builder-groups"
+      },
+      {
+        "field": "description",
+        "quote": "AWS Student Builder Groups (formerly AWS Cloud Clubs) are vibrant, student-led communities on post-secondary school campuses. Students come together to explore cloud technology, build innovative projects, and grow their technical skills.",
+        "source_url": "https://builder.aws.com/community/student-builder-groups"
+      },
+      {
+        "field": "category",
+        "quote": "Every group is led by Student Builder Group Leaders (formerly AWS Cloud Club Captains) who are passionate about bringing their communities to life.",
+        "source_url": "https://builder.aws.com/community/student-builder-groups"
+      },
+      {
+        "field": "eligibility",
+        "quote": "Membership is open to any learner actively enrolled in a post-secondary institution aged 18+ who's ready to build their future.",
+        "source_url": "https://builder.aws.com/community/student-builder-groups"
+      },
+      {
+        "field": "application_url",
+        "quote": "Apply now",
+        "source_url": "https://builder.aws.com/community/student-builder-groups"
+      },
+      {
+        "field": "location",
+        "quote": "post-secondary school campuses",
+        "source_url": "https://builder.aws.com/community/student-builder-groups"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: AWS Student Builder Groups"
+    ],
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_checked_at": "2026-12-23T20:42:02Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "aws-student-builder-groups",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "ad3290fe58386844072b2f8fefb3af36c94275a4ff093a656e9207ab09a48a80",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "0db475aa20e81955",
+    "title": "Google Developer Program",
+    "organization": "Google",
+    "description": "The no-cost Google Developer Program combines hands-on training, premium benefits, and expert-led instruction to advance your career.",
+    "category": "learning",
+    "programme_type": "learning",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://me.developers.google.com/",
+    "source_url": "https://developers.google.com/program",
+    "source_domain": "developers.google.com",
+    "source_authority": "official",
+    "source_page_title": "Google Developer Program | Google for Developers",
+    "published_at_from_search": null,
+    "lead_completeness_score": 77,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Google Developer Program",
+        "source_url": "https://developers.google.com/program"
+      },
+      {
+        "field": "organization",
+        "quote": "Google",
+        "source_url": "https://developers.google.com/program"
+      },
+      {
+        "field": "description",
+        "quote": "The no-cost Google Developer Program combines hands-on training, premium benefits, and expert-led instruction to advance your career.",
+        "source_url": "https://developers.google.com/program"
+      },
+      {
+        "field": "category",
+        "quote": "The no-cost Google Developer Program combines hands-on training, premium benefits, and expert-led instruction to advance your career.",
+        "source_url": "https://developers.google.com/program"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: Google Developer Program"
+    ],
+    "first_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_checked_at": "2026-12-23T20:42:02Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "google-developer-program",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "948d023b4cfea91d955fdc3bf6ea5ffcbccea86367834e4338e3104cb36247cc",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
     "id": "7f546bc7cb912024",
     "title": "Google Summer of Code 2027 is here!",
     "organization": null,
