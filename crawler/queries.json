@@ -126,5 +126,45 @@
   {
     "category": "research",
     "query": "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY {next_year} eligibility cycle"
+  },
+  {
+    "category": "events",
+    "source": "unstop",
+    "query": "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January {next_year} -site:api.unstop.com"
+  },
+  {
+    "category": "events",
+    "source": "unstop",
+    "query": "site:unstop.com/hackathons university student hackathons India open registration prize pool {next_year} -site:api.unstop.com"
+  },
+  {
+    "category": "research",
+    "source": "unstop",
+    "query": "site:unstop.com/internships undergraduate engineering research internships India paid stipend application deadline {next_year} -site:api.unstop.com"
+  },
+  {
+    "category": "research",
+    "source": "unstop",
+    "query": "site:unstop.com/jobs software engineering AI ML data science internships students fresher India deadline {next_year} -site:api.unstop.com"
+  },
+  {
+    "category": "scholarships",
+    "source": "unstop",
+    "query": "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline {academic_year} -site:api.unstop.com"
+  },
+  {
+    "category": "leadership",
+    "source": "unstop",
+    "query": "site:unstop.com campus ambassador student partner campus leader programmes India applications {next_year} -site:api.unstop.com"
+  },
+  {
+    "category": "events",
+    "source": "unstop",
+    "query": "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open {next_year} -site:api.unstop.com"
+  },
+  {
+    "category": "learning",
+    "source": "unstop",
+    "query": "site:unstop.com/workshops student bootcamp free technology AI cloud certification learning programme India {next_year} -site:api.unstop.com"
   }
 ]
