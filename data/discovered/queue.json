@@ -1056,5 +1056,875 @@
     "first_seen_at": "2026-12-23T09:09:47Z",
     "last_seen_at": "2026-12-23T09:09:47Z",
     "next_retry_at": "2026-12-23T09:09:47Z"
+  },
+  {
+    "url": "https://internship.aicte-india.org/internships",
+    "title": "Browse Internships | National Internship Portal",
+    "snippets": [
+      "Browse Internships | National Internship Portal भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of Maharashtra Internship Find your thing All Internships Every live opening across Bharat Remote & Hybrid Work from your hostel room Highest Stipend Best-paid postings first Closing This Week Apply before the gate shuts Browse by State Pick your state, then your district AI / ML & Data The most-applied domain of 2026 Flagship national missions & state portals Indian Army Internship Cyber defence & engineering cell TULIP Smart Cities Internship Ministry of Housing & Urban Affairs CPWD Internship Central Public Works Department — MoHUA National Highways Authority of India Internship NHAI — MoRTH Highways & Infrastructure Panchayati Raj & Rural Internship 2.5 Lakh Gram Panchayats & Jal Jeevan AMRUT 2.0 Water Mission Internship MoHUA Urban Water & Sanitation Mission C-DAC Dashboard Internships via C-DAC, NIELIT & ERNET MoRTH Road Transport Internship Road safety, VAHAN & green mobility Land Ports Authority Internship Integrated Check Posts & border trade Government of Maharashtra Internship Higher & Technical Education Dept (HTED) Internship Report 2025-26 National placement & state metrics Selected Interns Meet who made it this season Impact Reports Placement data, state by state Amrit Sarovar Geotagged Submissions Interactive GIS Water Conservation Map AMRUTAM 2.0 Pin Well Login Well Management Web Admin Portal AICTE Super Admin Nation"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: AICTE National Internship Portal — Listings"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "aicte-internships",
+    "source_authority": "official",
+    "change_hash": "8c18d7d83d927e1837c851d200423d1579ff3a7e0759493d2e1d781889d3110a",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:aicte-internships",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:11:09Z",
+    "last_seen_at": "2026-12-23T09:11:09Z",
+    "next_retry_at": "2026-12-23T09:11:09Z"
+  },
+  {
+    "url": "https://internship.aicte-india.org/",
+    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+    "snippets": [
+      "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students. भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of Maharashtra Internship Find your thing All Internships Every live opening across Bharat Remote & Hybrid Work from your hostel room Highest Stipend Best-paid postings first Closing This Week Apply before the gate shuts Browse by State Pick your state, then your district AI / ML & Data The most-applied domain of 2026 Flagship national missions & state portals Indian Army Internship Cyber defence & engineering cell TULIP Smart Cities Internship Ministry of Housing & Urban Affairs CPWD Internship Central Public Works Department — MoHUA National Highways Authority of India Internship NHAI — MoRTH Highways & Infrastructure Panchayati Raj & Rural Internship 2.5 Lakh Gram Panchayats & Jal Jeevan AMRUT 2.0 Water Mission Internship MoHUA Urban Water & Sanitation Mission C-DAC Dashboard Internships via C-DAC, NIELIT & ERNET MoRTH Road Transport Internship Road safety, VAHAN & green mobility Land Ports Authority Internship Integrated Check Posts & border trade Government of Maharashtra Internship Higher & Technical Education Dept (HTED) Internship Report 2025-26 National placement & state metrics Selected Interns Meet who made it this season Impact Reports Placement data, state by state Amrit Sarovar Geotagged Submissions Interactive GIS Water Conservation M"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: AICTE National Internship Portal"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "aicte-home",
+    "source_authority": "official",
+    "change_hash": "639a0736e471db49b3587bfe5d46f517f7c52676064c1bed7da9e8c48943ac1a",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:aicte-home",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:11:11Z",
+    "last_seen_at": "2026-12-23T09:11:11Z",
+    "next_retry_at": "2026-12-23T09:11:11Z"
+  },
+  {
+    "url": "https://scholarships.gov.in/",
+    "title": "NSP : National Scholarship Portal",
+    "snippets": [
+      "NSP : National Scholarship Portal Government of India Ministry of Electronics & Information Technology Academic Year 2026-27 Student Institute Officer Students Students Apply For One Time Registration (OTR) Apply For Scholarship Schemes on NSP Scholarship Eligibility Track Your Payment Aadhaar Seva Kendra Check Aadhaar Seeding Status NSP OTR APP Check UDID details How to seed Aadhaar with the Bank Account Institute Institutes How to fill Registration Form Registration Form Login Know your AISHE Code Get AISHE code UDISE+ website details Officers Officers Login Nodal Officers (Scheme-wise) Grievance Redressal Officers (GROs) Public Public Dashboard Find Institutes on NSP List of Applicants Processed for Scholarships Nodal Officers (Scheme-wise) Nodal Officers (District-wise ) NSP Helpdesk PFMS Helpdesk Grievance Registration CSC Login About NSP Contact us Site map FAQs Student Institute Officer Announcements Student Institute Officer Helpdesk NSP Helpdesk. PFMS Helpdesk VANI - Virtual Assistance By NIC I am still learning.Please forgive me if you find any answer to be inappropriate. Please Select Language × English Hindi Gujarati Tamil OK Close Accessibility Controls Reset Filter Resize Text Dark Contrast Light Contrast Invert Saturation Text Size Increase Text Size Decrease Highlight Links Unhighlight Links Hide Images Show Images Default Cursor Increased Cursor Size Previous Next Students Institutions Officers Public Fellowship Announcements The PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) scheme is now open for fresh applications. Last date to submit applications by student is 31-12-2026. The PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students is now open for receiving Fresh applications. Students who do not belong to Rajasthan, Keralam and Karnataka can submit their applications. Students from these three states (Rajasthan, Keralam and Karnataka) need to wait for some time more. All disabled students must first login in the UDID portal and provide consent to share their UDID details and then submit application in NSP. Otherwise, they will not be able to submit their appli"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: National Scholarship Portal"
+    ],
+    "query_category": "scholarships",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "nsp-home",
+    "source_authority": "official",
+    "change_hash": "9355b67fcd09ffb4a05772d483ba83e628679f94eef78b3b6739a51117f82fb2",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:nsp-home",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:11:25Z",
+    "last_seen_at": "2026-12-23T09:11:25Z",
+    "next_retry_at": "2026-12-23T09:11:25Z"
+  },
+  {
+    "url": "https://scholarships.gov.in/Students",
+    "title": "NSP : National Scholarship Portal NSP : National Scholarship Portal",
+    "snippets": [
+      "NSP : National Scholarship Portal NSP : National Scholarship Portal Government of India Ministry of Electronics & Information Technology Academic Year 2026-27 Student Institute Officer Students Students Apply For One Time Registration (OTR) Apply For Scholarship Schemes on NSP Scholarship Eligibility Track Your Payment Aadhaar Seva Kendra Check Aadhaar Seeding Status NSP OTR APP Check UDID details How to seed Aadhaar with the Bank Account Institute Institutes How to fill Registration Form Registration Form Login Know your AISHE Code Get AISHE code UDISE+ website details Officers Officers Login Nodal Officers (Scheme-wise) Grievance Redressal Officers (GROs) Public Public Dashboard Find Institutes on NSP List of Applicants Processed for Scholarships Nodal Officers (Scheme-wise) Nodal Officers (District-wise ) NSP Helpdesk PFMS Helpdesk Grievance Registration CSC Login About NSP Contact us Site map FAQs Student Institute Officer Announcements Student Institute Officer Helpdesk NSP Helpdesk. PFMS Helpdesk VANI - Virtual Assistance By NIC I am still learning.Please forgive me if you find any answer to be inappropriate. Please Select Language × English Hindi Gujarati Tamil OK Close Accessibility Controls Reset Filter Resize Text Dark Contrast Light Contrast Invert Saturation Text Size Increase Text Size Decrease Highlight Links Unhighlight Links Hide Images Show Images Default Cursor Increased Cursor Size Students Announcements Renewal applications for the \"PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)\" and \"PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh (Merit Based Scheme)\" is currently open in NSP. Closing dates for student application is 31-10-2026 and closing date for institute verification is : 15-11-2026 and closing date for L2 verification is : 30/11/2026 The Portal is open for Academic year 2026-27 from 1'st June 2026 onwards. Students may apply for one merit-based scholarship scheme and one or more welfare-based scholarship schemes from AY 2026–27, as per scheme eligibility criteria. One Time Registration (OTR) is mandatory to avail scholarships. It is a unique number allotted t"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: National Scholarship Portal — Student Schemes"
+    ],
+    "query_category": "scholarships",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "nsp-students",
+    "source_authority": "official",
+    "change_hash": "a207edd473dfa0a5975c965f64da6c40e075f9b92a4d165b4eb63c7f1da85b30",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:nsp-students",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:11:27Z",
+    "last_seen_at": "2026-12-23T09:11:27Z",
+    "next_retry_at": "2026-12-23T09:11:27Z"
+  },
+  {
+    "url": "https://innovateindia.mygov.in/",
+    "title": "Innovate India",
+    "snippets": [
+      "Innovate India GOVERNMENT OF INDIA Skip to main content English हिन्दी - Hindi অসমীয়া - Assamese বাংলা - Bengali ગુજરાતી - Gujarati ಕನ್ನಡ - Kannada മലയാളം - Malayalam मराठी - Marathi ଓଡ଼ିଆ - Odia ਪੰਜਾਬੀ - Punjabi தமிழ் - Tamil తెలుగు - Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Text Spacing Others Big Cursor Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram MyGov Linkedin MyGov Whatsapp Latest INITIATIVES Select Ministry -- Select Ministry -- Department of Atomic Energy Ministry of Agriculture and Farmers Welfare Ministry of AYUSH Ministry of Chemicals and Fertilizers Ministry of Civil Aviation Ministry of Coal Ministry of Commerce and Industry Ministry of Communications Ministry of Consumer Affairs, Food and Public Distribution Ministry of Cooperation Ministry of Corporate Affairs Ministry of Culture Ministry of Defence Ministry of Development of North Eastern Region Ministry of Earth Sciences Ministry of Education Ministry of Electronics and Information Technology Ministry of Environment, Forest and Climate Change Ministry of External Affairs Ministry of Finance Ministry of Fisheries, Animal Husbandry and Dairying Ministry of Food Processing Industries Ministry of Health and Family Welfare Ministry of Heavy Industries Ministry of Home Affairs Ministry of Housing and Urban Affairs Ministry of Information and Broadcasting Ministry of Jal Shakti Ministry of Labour and Employment Ministry of Law and Justice Ministry of Micro, Small & Medium Enterprises Ministry of Mines Ministry of Minority Affairs Ministry of New and Renewable Energy Ministry of Panchayati Raj Ministry of Parliamentary Affairs Ministry of Personnel, Public Grievances and Pensions Ministry of Petroleum and Natural Gas Ministry of Ports, Shipping and Waterways Ministry of Power Ministry of Railways Ministry of Road Transport and Highways Ministry of Rural Development Ministry of Science and Technology Ministry of Skill Dev"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Innovate India Challenges"
+    ],
+    "query_category": "events",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "innovate-india",
+    "source_authority": "official",
+    "change_hash": "c56c16781b922f42e233da56fea76d462d0c628363601f3903181c4f189116fe",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:innovate-india",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:11:38Z",
+    "last_seen_at": "2026-12-23T09:11:38Z",
+    "next_retry_at": "2026-12-23T09:11:38Z"
+  },
+  {
+    "url": "https://nptel.ac.in/internship",
+    "title": "NPTEL Summer/ Winter Internship · NPTEL",
+    "snippets": [
+      "NPTEL Summer/ Winter Internship · NPTEL Skip to content Enrolments for Jan 2027 are live! Click here to browse courses Explore courses Certification For institutions About About NPTEL About Us NPTEL Coordinators NPTEL Chair Professors Careers NPTEL Documents FAQ Statistics NPTEL Blog Courses Medical Courses SWAYAM & NPTEL NPTEL Domain Certification Browse our Domain & Courses NPTEL+ Information on NPTEL semesters Examination Code of Conduct and Instructions Certification courses offered by Industry International NPTEL Learners Courses on YT Books based on NPTEL courses Initiatives Learn about NPTEL Local Chapters Industry Associate Translation GATE Preparation AICTE FDP NPTEL Summer/ Winter Internship PreDoc Fellowship NPTEL Workshop CSR Special Lecture Series Conferences from IITs, IISc and partner institutes Conference Sponsorship Programme Details on SWAYAM-NPTEL Local Chapter Discipline Wise course list Inspired Learners NPTEL Stars NPTEL Testimonials Light Dark Ask NPTEL Coming soon Log in NPTEL Summer/ Winter Internship On this page · 18 About Us PRE INTERNSHIP DURING THE INTERNSHIP POST INTERNSHIP SAMPLE CERTIFICATE TI INTERNSHIP Summary Internships - Summary Statistics Summary of Internships Across Institutes (2018-2026) Applications, joinings and completions by cycle Interns hosted by institute Interns per year Feedback Winter Internship 2025 – Candidate Feedback Summer Internship 2026 – Candidate Feedback Completed FAQ Contact Us ↑ Back to top About Us NPTEL provides an opportunity to its learners to have research experiences with the faculty from IITs/IISc/IISER/IIIT/other course offering institutes. NPTEL internship opportunities are available under the supervision of the course instructors at the course-offering institutes. The internships are generally offered during the summer (May/Jun/Jul) and winter (Nov/Dec/Jan) semester breaks depending on the availability of resources. The eligible candidates of Jan-Apr semester will be considered for the winter internships, and the eligible candidates of Jul-Oct semesters for the summer internship opportunity. PRE INTERNSHIP Eligibility NPTEL course toppers and candidates passing the certification exam in th"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: NPTEL Summer / Winter Internship"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "nptel-internship",
+    "source_authority": "official",
+    "change_hash": "3be38a6cb68b2e585ef1bd22624878a44c61397c054b1ec89513474d1abfb265",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:nptel-internship",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:11:40Z",
+    "last_seen_at": "2026-12-23T09:11:40Z",
+    "next_retry_at": "2026-12-23T09:11:40Z"
+  },
+  {
+    "url": "https://c2s.gov.in/internship.jsp",
+    "title": "C2S",
+    "snippets": [
+      "C2S Ministry of Electronics and Information Technology (MeitY) Chips to Startup C2S Chips to Startup C2S Loading... Home → Internship Opportunities Internship Opportunities (Applicable only for C2S funded institutions) 1. Hardware & Software Engineering Roles (Inviting Applications for ARM Internships under the C2S Programme) BUILD WHAT'S NEXT. Ministry of Electronics and Information Technology (Government of India) - ARM | C2S INTERNSHIP PROGRAM 2027. Nomination of students are invited only from 100 academic institutions which are financially supported for implementing approved R&D projects. Location Bangalore Duration BTech / BE: 6 to 11 Month Internships MTech / ME: 11 Month Internships Start Date July 2027 Eligibility Hardware Roles: Pursuing bachelors/masters in ECE or EEE. Software Roles: Pursuing bachelors/masters in ECE, CSE or EEE. 70% across 10th and 12th; greater than 7 CGPA across UG and PG. Applicants should not have any active backlogs Stipend INR 50,000 / month Last date to apply 13 th Dec, 2026 Overall Process A maximum of 5 student nominations will be accepted per university across all roles. Each eligible candidate will be invited to participate in online assessments, students who clear the assessment will be invited for further technical interviews. Final round of interviews may require travel to Bangalore. *Please note that the travel and accommodation should be arranged by the candidate on their own. Job description for Hardware Engineering & Software Engineering HARDWARE ENGINEERING Eligible disciplines: ECE / EEE ROLES & RESPONSIBILITIES: Develop high-performance, power-efficient IP with design teams. Analyze existing tools for enhancements and automation; trial new tools. Verify IP using constrained random simulation with SystemVerilog testbenches, emulation, FPGA platforms and formal methods. Implement Arm IP in silicon process nodes using design automation tools. Develop Arm IP-based system solutions for mobile, IoT, data centres and other markets. Write IP and system specifications; analyze trade-offs using software or hardware models. Provide verification and implementation support throughout the design lifecycle up to customer delive"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Chips to Startup Internship Opportunities"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "c2s-internship",
+    "source_authority": "official",
+    "change_hash": "ccdf65a13f52aeb0360f1f8418a00fde251b0ce51d9cc8962995f55ad0470fed",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:c2s-internship",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:11:44Z",
+    "last_seen_at": "2026-12-23T09:11:44Z",
+    "next_retry_at": "2026-12-23T09:11:44Z"
+  },
+  {
+    "url": "https://internship.mea.gov.in/",
+    "title": "MEA Internship Portal",
+    "snippets": [
+      "MEA Internship Portal MEA Internship Portal About MEA Internship Programme is aimed towards continuing the aim of the Ministry to bring in more focus on MEA to provide value to the interns; to ensure better gender inclusivity and to increase diversity in terms of qualifications, domicile and socio-economic status amongst the cohort of interns engaged by the Ministry. An honorarium of INR 10,000 per month will be paid to each intern to defray basic costs. Cost of one-time to and fro air travel subject to a ceiling of the prevailing economy class air fare between the State capital and Delhi, from the domicile State or from the college / university of the selected candidates will be provided. The interns would be responsible for their board and lodging in Delhi during the period of their internship."
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Ministry of External Affairs Internship"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "mea-internship",
+    "source_authority": "official",
+    "change_hash": "71e0d541e67928e14c51897f5b5e2b730592b17f29dd820a1dba2a74d7e05054",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:mea-internship",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:11:46Z",
+    "last_seen_at": "2026-12-23T09:11:46Z",
+    "next_retry_at": "2026-12-23T09:11:46Z"
+  },
+  {
+    "url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship",
+    "title": "IITB Internship",
+    "snippets": [
+      "IITB Internship About The Awards: IITB Research Internship Award is designed to be an educational and professional research experience. These awards are available for specific research projects. The details of these projects are made available to the candidates so that they can apply for projects of their interest and can prepare themselves well for a rigorous selection procedure. The number of interns will be restricted to the number of projects available. The selected interns are required to work full time for four to six months on the project and will be given a fixed stipend of Rs. 15,000/- per month. Campus accommodation on sharing basis is subject to availability and applicable for non Mumbai candidates. Kindly visit the \" How To Apply \" page for applying. Click on the following link: Login here for submitting application form Important Dates: Task Tentative Timeline Start and Last Date for submission of Application form Extended till 5.30 PM, September 29 th , 2026 Shortlisted Candidate Details 24 th October, 2026 onwards. Dates for Interview 29 th October to 06 th November, 2026 Selection Process Results will be declared by December 10 th , 2026 Joining of Internship 4 th week of January 2027 Duration of Internship 4 to 6 months About IITB: IIT Bombay has made concerted efforts to align its R&D focus with the national goal of achieving technological self-reliance. Students and faculty conduct research projects in thrust areas of science and engineering. Its preeminent position at the cutting-edge of research is reflected in its impressive list of research projects, which cater to both our national needs and global developments. Education and research are the twin pillars of IITB and the ambience is one in which new ideas and creativity can flourish. A key goal of the Institute is to provide a creative atmosphere in which higher studies and research thrive amongst the students and the faculty. IIT Bombay's commitment to merging education with the creation of knowledge provides a fertile ground for productive research that has led to a range of scientific and technological achievements. We feel that the main ingredient for successful R & D is enthusiastic "
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: IIT Bombay Research Internship Awards"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "iitb-ircc",
+    "source_authority": "official",
+    "change_hash": "150f2360ab69b3fae5820baf93921b635315ec7adc932a7d331f863b719af2df",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:iitb-ircc",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:11:52Z",
+    "last_seen_at": "2026-12-23T09:11:52Z",
+    "next_retry_at": "2026-12-23T09:11:52Z"
+  },
+  {
+    "url": "https://srfp.iitd.ac.in/srf",
+    "title": "Summer Research Fellowship Program 2026 at IIT Delhi",
+    "snippets": [
+      "Summer Research Fellowship Program 2026 at IIT Delhi INDIAN INSTITUTE OF TECHNOLOGY DELHI Summer Research Fellowship Program 2026 For Undergraduate and Postgraduate Students Contact Us IIT Delhi has instituted a prestigious Summer Research Fellowship Programme . It provides an opportunity to exceptionally qualified undergraduate and postgraduate students to execute innovative research and development projects under the guidance of IIT Delhi faculty. The students at different engineering institutes except IIT Delhi in India or abroad, who are within Top ten ranks in their respective programme/branch, are eligible to apply. About the Fellowship 📅 Duration The Fellowship work can be done in a period of 8 weeks during the institute vacation period Fellowship Period: 13th May 2026 - 13th July 2026 💰 Support & Benefits Travel Allowance: Cost of travel (Sleeper class) within the country, to and from IIT Delhi Accommodation: Free boarding and lodging in Institute hostels during the visit Fellowship Amount: ₹2000/- per week as stipend Registration: No registration fees for visiting students The selected fellow will be required to get insured against any eventuality for the period of stay. The student will have to bear the insurance charges (covering accident and accidental death). Eligibility Criteria 🎓 Undergraduate Students Students from engineering institutes (except IIT Delhi) Completed at least 2 years of study Within top ten ranks in respective programme/branch 📚 Postgraduate Students (M.Tech/M.E.) Students from institutes (except IIT Delhi) Completed at least 1st Semester of study Within top ten ranks AND at least 70% or CGPA 7.00 (on 10-point scale) How to Apply 📌 Online Application Portal: https://srfp.iitd.ac.in/srf/login.php 📎 Required Documents to Upload: Photograph - JPG format, 200x230 pixels, maximum size 100KB Consolidated Grade Card - PDF format Rank Certificate - PDF format No Objection Certificate (NOC) - PDF format from parent institution stating the starting and ending dates for carrying out full-time research work at IIT Delhi The uploaded documents should be clear and legible, without which the application is liable to be rejected. Note: The candid"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: IIT Delhi Summer Research Fellowship"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "iitd-srfp",
+    "source_authority": "official",
+    "change_hash": "89dcd11046f7d73c3a638d7a422d7ba366147853af0a0dc4d53946c3720c275c",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:iitd-srfp",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:11:56Z",
+    "last_seen_at": "2026-12-23T09:11:56Z",
+    "next_retry_at": "2026-12-23T09:11:56Z"
+  },
+  {
+    "url": "https://vsscinternship.vssc.gov.in/HRDD_LOGIN/beforeLoginPage.jsp",
+    "title": "HRDD-VSSC HRDD-VSSC",
+    "snippets": [
+      "HRDD-VSSC HRDD-VSSC INTERNSHIP CURRENT INTERNSHIP SLOT : Online application submission for INT 08: 1 st NOVEMBER 2026 - 31 st JANUARY 2027 is closed NEXT INTERNSHIP SLOT: INT 09- 01 st May 2027 to 31 st July 2027 Application Submission Window: 15 th February 2027 10AM to 15 th March 2027 11.59PM INTERNSHIP INSTRUCTIONS For any queries, please send mail to o_hrdd@vssc.gov.in ACADEMIC PROJECT WORK 1. For BE/ BTech/ BSc/ Diploma: Please click the link for downloading form. (Downloaded form is to be duly filled up, approved and sent to the mail ID mentioned in the application form, before due date.) Application submission closed for the project slot 01 st January 2027 - 31 st March 2027 Next Slot: 01 st April 2027 - 30 th June 2027 Last date for application submission 15 th February 2027 2. For M E/M Tech/Integrated MTech/M Sc/ Integrated M Sc/BS-MS Online application submission window closed for the project slot 01 st January 2027 - 30 th June 2027 Next Slot: 1 st July 2027 - 31 th December 2027 Online application submission window: 14 th April 2027 10:00 AM to 14 th May 2027 11.59 PM PROJECT WORK INSTRUCTIONS 3. For PhD: Please click the link for downloading form. (Downloaded form is to be duly filled up, approved and sent to the mail ID mentioned in the application form.) Please Note: Online application is for M E/M Tech, MSc & Integrated ME/M.Tech/ MSc and BS-MS applicants only. Applicants of other courses (BE/ BTech/ BSc/ Diploma and PhD) are requested to sent the duly filled downloaded form to the mail id mentioned in the form. Online Application for Project Work (ME/M Tech/Integrated ME/Integrated M Tech/M Sc/Integrated M Sc/BS-MS)"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: VSSC Internship and Project Work"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "vssc-internship",
+    "source_authority": "official",
+    "change_hash": "450c41906f89c4ff24451776adb9960ef9fd721b65e0b43d8f8bf979d7b2e50b",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:vssc-internship",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:11:59Z",
+    "last_seen_at": "2026-12-23T09:11:59Z",
+    "next_retry_at": "2026-12-23T09:11:59Z"
+  },
+  {
+    "url": "https://www.ursc.gov.in/hrd/students.jsp",
+    "title": "Students Endeavour",
+    "snippets": [
+      "Students Endeavour Skip to Main Content हिन्दी में External Websites e-Procurement ISRO HQ Kannada Website TOLIC Employees Corner CHSS UPAGRAHA Sahayak Pensioners' Portal Home : HRD : Students Endeavour Last updated on: 02-Nov-2026 Students Endeavour As part of the holistic education concept of NEP-2020, students will be provided opportunity for internships at industry/organisation in order to help them get exposure to practical side of learning. URSC, one of the leading Centres of ISRO, provides opportunity for student's community to carry out Internship as well as project work as part of their academic curriculum. Internship Scheme: Internship Opportunity is provided UG/PG/PhD student. The period of Internship will be for a minimum period of 15 days and maximum period of 45 days. Following are the guidelines for pursuing Internship in URSC: The candidate should be Citizen of India The candidate should be pursuing UG/PG/PhD from a recognized University/Institution (India/Abroad) OR The candidate should have completed UG/PG from a recognized University/Institution, seeking internship opportunity within 6 months from the date of completion of Course. The candidate should be a student enrolled for regular on-campus programme in a recognized University/Institution OR The candidate should have completed UG/PG/PhD as a regular on campus student No Stipend, transport & canteen facility will be provided during the training Please note: The students should have possessed aggregate of minimum 60% or CGPA 6.32 on a scale of 10. Students will be allotted internship work at URSC based on the availability of projects, facilities and suitability of student's course to the work carried out at URSC. The allotment of internship will be on first come first serve basis only and the availability of number of slots per year is limited. Students studying in 5 th Semester or 3 rd Year onwards are eligible for applying. The interns will not be provided any kind of financial assistance like stipends and accommodation. Documents to be uploaded while applying for internship: Marksheets of all previous semesters Resume Request/Permisson letter from Principal / HOD for carrying out internsh"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: URSC Student Endeavour"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "ursc-students",
+    "source_authority": "official",
+    "change_hash": "2a4bd09b1dc39ddad689be13a4dd4a8c33645fb40bd0184227c80bcef68ac69e",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:ursc-students",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:11:59Z",
+    "last_seen_at": "2026-12-23T09:11:59Z",
+    "next_retry_at": "2026-12-23T09:11:59Z"
+  },
+  {
+    "url": "https://www.istrac.gov.in/Student_Internship.html",
+    "title": "ISTRAC - Students Internship",
+    "snippets": [
+      "﻿ ISTRAC - Students Internship Home Organization Missions Photos Contact us A+ A- English / हिन्‍दी Skip to main content < < Go Back Get in touch Email: Address: Plot no.12&13, 3rd main, 2nd phase, Peenya Industrial Area, Bengaluru, Karnataka, India 560058 Phone: +91 80 2809 4528 Fax: +91 80 2809 4021 Designed by: PPEG/ISTRAC © 2018-2024 All Rights Reserved Related Links ISRO website Pensioner's Portal Student Internship Apprenticeship Training YUVIKA-2024 Azadi Ka Amrit Mahotsav Tenders Hyperlinking Policy Privacy Policy Right to Information Terms of Use Careers Swachh Sagar Sitemap Help"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: ISTRAC Student Internship"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "istrac-internship",
+    "source_authority": "official",
+    "change_hash": "7e81061e1e7936963ea38d4d4dbda3670d81b65a1d0922a8eb2ec95518383181",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:istrac-internship",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:03Z",
+    "last_seen_at": "2026-12-23T09:12:03Z",
+    "next_retry_at": "2026-12-23T09:12:03Z"
+  },
+  {
+    "url": "https://www.isro.gov.in/Careers.html",
+    "title": "Careers | ISRO, Department of Space",
+    "snippets": [
+      "Careers | ISRO, Department of Space Careers Home / Careers About Current Opportunities Read more Current opportunities Read more Career Progression The career progression in DoS is captured Click here to view career progression in DOS/ISRO. Live Registration for Ph.D Scholars Read more FAQs on Careers Read more Old question papers Please see this page for consolidated links to old question papers Read more Fellowships DoS offers fellowships like JRF, SRF, Research Associateship etc., the details of which can be obtained here Notice Recruitment Notice Selection Panel for the post of Scientist/ Engineer- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026 Read More Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines Read More Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A against the advertisement No. URSC:04:2026 dated 24.10.2026 is scheduled on 31 st December 2026 (Thursday). Read More Advt No. NESAC/RMT-TEMP/WI-03/2026 Dated: 15.12.2026: Recruitment to the temporary positions of Project Scientist-C, Research Scientist, Junior Research Fellow, Project Assocaite-II and Project Associate-I. Read More Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received Read More Extension of time for receipt of applications to the post of Accounts Officer (Finance) - Advt No. A.26012/1/2023-I (Vol.II) Dated 26.10.2026 Read More Advt No.ISTRAC:02:2026 dated 27.06.2026 - Download Skill Test Admit Card for shortlisted candidates Read More Advt No.ISRO:ICRB:02(EMC-CEPO):2026 dated 28.07.2026 - Results of the interviews for CEPO posts Read More Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: ISRO Careers and Opportunities"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "isro-careers",
+    "source_authority": "official",
+    "change_hash": "1b50b8990029765ef0e11f77853146321dfa422c7d7897ce47626f1657460ded",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:isro-careers",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:04Z",
+    "last_seen_at": "2026-12-23T09:12:04Z",
+    "next_retry_at": "2026-12-23T09:12:04Z"
+  },
+  {
+    "url": "https://anrfonline.in/",
+    "title": "The Electronic Project Proposal Management System, For ANRF The Electronic Project Proposal Management System, For ANRF",
+    "snippets": [
+      "The Electronic Project Proposal Management System, For ANRF Skip to main content Text Size A- A A+ Theme Light Dark अनुसंधान नेशनल रिसर्च फाउंडेशन Anusandhan National Research Foundation The Electronic Project Proposal Management System, For ANRF Latest News Research Development and Innovation Fund(RDI Fund) \"The scientific community of the country should have faith that there will be no dearth of resources for their endeavours.\" Hon'ble Prime Minister, in the first meeting of the Governing Board of Anusandhan National Research Foundation, held on 10 September, 2024 Previous Next ANRF Anusandhan National Research Foundation (ANRF) - established through an Act of Parliament: ANRF Act, 2023, to provide high-level strategic directions for research, innovation, and entrepreneurship in the fields of natural sciences, including mathematical sciences, engineering and technology, environmental and earth sciences, health and agriculture, and scientific and technological interfaces of humanities and social sciences. ANRF has been established to promote research and development and foster a culture of research and innovation throughout India’s Universities, Colleges, Research Institutions, and R&D laboratories. ANRF acts as an apex body to provide high-level strategic direction of scientific research in the country as per recommendations of the National Education Policy. ANRF forges collaborations among the industry, academia, and government departments and research institutions. “ANRF strategies should align with the goals of Viksit Bharat 2047 and implementation should follow global best practices adopted by research and development agencies across the world” – ANRF Governing Board Read More Sign IN / Register Security verification switched to captcha mode. Please complete the captcha below. USERNAME PASSWORD Forgot Password ? Captcha New User Note: Already registered PIs with the SERBONLINE portal (www.serbonline.in) may login using the same credentials. ANRF Programs 1 ANRF MAHA Renewable Energy Program 2 ANRF Impact Centres of Excellence 3 ANRF MAHA Water Program 4 ANRF Catalytic Partnership Program 5 Anrf Translational Research and Innovation (ATRI) 6 Critical Raw Ma"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Anusandhan National Research Foundation"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "anrf",
+    "source_authority": "official",
+    "change_hash": "9a91c27c03d4e94e7cb8f53f2a90030abeea6896b7167b338faf47a5e7babb55",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:anrf",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:13Z",
+    "last_seen_at": "2026-12-23T09:12:13Z",
+    "next_retry_at": "2026-12-23T09:12:13Z"
+  },
+  {
+    "url": "https://www.csir.res.in/",
+    "title": "CSIR Announcements",
+    "snippets": [
+      "पेंशनर्स कॉर्नर कर्मचारी कॉर्नर खोज साइट मैप स्क्रीन रीडर एक्सेस मुख्य सामग्री पर जाएं A- A A+ A A English Hindi वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research विज्ञान एवं प्रौद्योगिकी मंत्रालय Ministry of Science & Technology सीएसआईआर में आपका स्वागत है Welcome to CSIR वेबसाइट में प्रवेश करने के लिए अपनी पसंदीदा भाषा का चयन करें Select your Preferred Language to Enter the Website हिन्दी English वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research वैज्ञानिक और औद्योगिक अनुसंधान विभाग Department of Scientific and Industrial Research (विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार) Ministry of Science & Technology, Govt. of India मुख्य पृष्ठ हमारे बारे में सीएसआईआर के बारे में विजन और मिशन प्रोफ़ाइल संगठनात्मक संरचना सीएसआईआर नेटवर्क मानचित्र सीएसआईआर लीडर्स सीएसआईआर डायरेक्टरी विज्ञान, प्रौद्योगिकी एवं नवोन्‍मेष प्रबन्‍धन संरचना केन्‍द्रीय येाजना निदेशालय सीपीडी का मैंडेट एवं गतिविधियाँ अधिकारियों और कर्मचारियों का विवरण नवोन्‍मेष प्रबन्‍धन निदेशालय आईएमडी का मैनडेट निदेशालय के कर्मचारियों का विवरण आईएमडी की गतिविधियां एचसीपी और एमएलपी परियोजनाएं मिशन मोड प्रोजेक्ट फास्ट ट्रैक अनुवाद और फास्ट ट्रैक व्यावसायीकरण परियोजनाएं नवाचार संरक्षण इकाई (आईपीयू) प्रौद्योगिकी प्रबंधन निदेशालय सूचना उत्पाद अनुसंधान एवं विकास यूनिट (यूआरडीआईपी) सीएसआईआर-अंतर्राष्‍ट्रीय विज्ञान एवं प्रौद्योगिकी कार्य निदेशालय इस्‍टैड के बारे में सीएसआईआर-इस्‍टैड फॉर्म अक्सर पूछे जाने वाले प्रश्न/कार्यालय ज्ञापन/प्रक्रियात्मक जानकारी सामान्य प्रश्न इस्‍टैड की प्रक्रियात्मक जानकारी अंतर्राष्ट्रीय सहयोग से संबंधित ओएम अंतर्राष्ट्रीय अनुसंधान एवं विकास अद्यतन प्रस्तावों के लिए कॉल/घोषणाएँ टीम इस्‍टैड और निर्देशिका साइंस डिप्लोमेसी जर्नल सीएसआईआर आउटरीच विज्ञान संचार और प्रसार निदेशालय (एससीडीडी) एससीडीडी का अधिदेश अधिकारियों और कर्मचारियों का विवरण महानिदेशक के कार्यकारी निदेशालय सीएसआईआर-इनोवेशन कॉम्प्लेक्स मुंबई (सी-आईसीएम) CSIR – Business Development Group About CSIR-BDG Activities of CSIR-BDG Advantage of CSIR-BDG सीएसआईआर वार्षिक लेखा वार्षिक विवरण सीएसआईआर वार्षिक अनुदान/बजट पूर्व निदेशक जेनरल सामान्य प्रश्न शोक सन्देश नियम और विनियम तथा उपविधियाँ सीएसआईआर - एमबीएसए बुकिंग आर एंड डी गतिविधियॉ और आउटपुट सीएसआईआर थीम डायेरेक्टोरेट्"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: CSIR Announcements"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "csir",
+    "source_authority": "official",
+    "change_hash": "1d2f980150420f82bd1d109845535477376cc5f66486421002e5c37876d808af",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:csir",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:19Z",
+    "last_seen_at": "2026-12-23T09:12:19Z",
+    "next_retry_at": "2026-12-23T09:12:19Z"
+  },
+  {
+    "url": "https://csirhrdg.res.in/",
+    "title": "Select Language",
+    "snippets": [
+      "Select Language सीएसआईआर-मानव संसाधन विकास समूह CSIR-Human Resource Development Group सीएसआईआर- मानव संसाधन विकास समूह में आपका स्वागत है Welcome to CSIR-Human Resource Development Group वेबसाइट में प्रवेश करने के लिए अपनी पसंदीदा भाषा का चयन करें Select your Preferred Language to Enter the Website हिंदी English"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: CSIR Human Resource Development Group"
+    ],
+    "query_category": "scholarships",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "csir-hrdg",
+    "source_authority": "official",
+    "change_hash": "928014b002543152828b684e1cea819dfa48e3efb43b92e24196c3390caeb7b9",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:csir-hrdg",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:22Z",
+    "last_seen_at": "2026-12-23T09:12:22Z",
+    "next_retry_at": "2026-12-23T09:12:22Z"
+  },
+  {
+    "url": "https://summerofcode.withgoogle.com/",
+    "title": "Home | Google Summer of Code",
+    "snippets": [
+      "Home | Google Summer of Code Before submitting a pull request, read the organization's contribution guidelines and AI policy. What is Google Summer of Code? Google Summer of Code is a global, online program focused on bringing new contributors into open source software development. GSoC Contributors work with an open source organization on a 12+ week programming project under the guidance of mentors. Learn more New Contributors Countries Lines of Code Open Source Organizations Mentors Years Become a GSoC contributor Are you new to open source and want to learn more about some interesting projects that you can contribute to? Join GSoC where mentors will help guide you on your journey! It is very important to reach out to the organizations that you are interested in as soon as possible. The more conversations you have with the community before you submit your proposal the better your chances of being selected into the GSoC. play_circle_outline Want to learn more about Google Summer of Code? Watch video people_alt Open source organizations are ready to welcome new, excited contributors into their communities Watch video lightbulb Learn how to apply to be a GSoC contributor Watch video Open source organizations Over 1,000 open source organizations have mentored 21,000+ new GSoC contributors since 2005. Our mentoring organizations are eager to teach newcomers to open source about their communities and the thrill of open source development. Learn why your organization should participate in GSoC play_circle Watch video Interested in being a GSoC Mentor? play_circle Watch video text_snippet Read mentor guide Organization registration closed Latest News Google Open Source Blog View all news"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Google Summer of Code"
+    ],
+    "query_category": "opensource",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "google-summer-code",
+    "source_authority": "official",
+    "change_hash": "395b849fa24fc24c6650b4947c6756768b91072569f90e2d8dcc087fefabe11f",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:google-summer-code",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:25Z",
+    "last_seen_at": "2026-12-23T09:12:25Z",
+    "next_retry_at": "2026-12-23T09:12:25Z"
+  },
+  {
+    "url": "https://github.com/education/students/campus-expert",
+    "title": "Campus Experts",
+    "snippets": [
+      "Campus Experts Navigation Menu Sign in Search / Sign in Sign up GitHub Education Enrich your college technology community Learn the skills to build and grow diverse technology communities on campus with training, mentorship, and support from GitHub. Become a campus expert Students guiding students Students guiding students Campus Experts are bridging the gap between industry and academia for their local communities, and doing so by recognizing the inherent struggles many students face in learning industry best practices. Campus Experts are students that are passionate about learning opportunities beyond just a classroom; that’s why they work together to bring tech community events to as many of their peers as possible. Hackathons, meetups, and more Whether online, in person, or hybrid - through workshops, guest lectures, webinars, hackathons, and more - GitHub Campus Experts are architecting multiple ways for students to learn what is too often left out of the modern higher learning curriculum. Campus Experts receive training in how to deliver these events and work together to create the best experience for every attendee. Growing skills by teaching Every Campus Expert is dedicated to a growth mindset and a belief that one learns best by teaching. By creating engaging events, with a little help from GitHub staff, Campus Experts are consistently growing their own public speaking, organizational, and tech skills while they help others to build their own necessary career skills. Find your closest Campus Expert Campus experts support other students with Git and GitHub. Find the closes Campus Expert that can help. See the map Join the students leading tomorrow’s developers Join the students leading tomorrow’s developers Become a campus expert Discover the Student Developer Pack Go further with these About Campus Expert Everything you need to know about each step of the journey, from application to your first event. Learn more Community Discussion Have questions or need help? Join in on the conversation and meet fellow verified students. View Github Education discussions Get the Student Developer Pack The very first step to being a Campus Expert is applying for the St"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: GitHub Campus Experts"
+    ],
+    "query_category": "leadership",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "github-campus-experts",
+    "source_authority": "official",
+    "change_hash": "29e2a2caaff79fd55da62bef035a29574c4721e6886ad01500923f20a19e8937",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:github-campus-experts",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:25Z",
+    "last_seen_at": "2026-12-23T09:12:25Z",
+    "next_retry_at": "2026-12-23T09:12:25Z"
+  },
+  {
+    "url": "https://mvp.microsoft.com/en-US/studentambassadors",
+    "title": "Microsoft Student Ambassadors",
+    "snippets": [
+      "Microsoft Student Ambassadors"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Microsoft Learn Student Ambassadors"
+    ],
+    "query_category": "leadership",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "microsoft-student-ambassadors",
+    "source_authority": "official",
+    "change_hash": "10c4631d94de7d61ac11cfc630d084a604d4c3717110aeff8bb2870f86d19c89",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:microsoft-student-ambassadors",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:25Z",
+    "last_seen_at": "2026-12-23T09:12:25Z",
+    "next_retry_at": "2026-12-23T09:12:25Z"
+  },
+  {
+    "url": "https://builder.aws.com/community/student-builder-groups",
+    "title": "Student Builder Groups | Community | AWS Builder Center",
+    "snippets": [
+      "Student Builder Groups | Community | AWS Builder Center Builder Center More AWS Student Builder Groups Connect with other students on campus Join a Student Group Start a Student Group About the program AWS Student Builder Groups (formerly AWS Cloud Clubs) are vibrant, student-led communities on post-secondary school campuses. Students come together to explore cloud technology, build innovative projects, and grow their technical skills. Membership is open to any learner actively enrolled in a post-secondary institution aged 18+ who's ready to build their future. Every group is led by Student Builder Group Leaders (formerly AWS Cloud Club Captains) who are passionate about bringing their communities to life. With support from AWS, these leaders are responsible for growing their groups, organizing inspiring events, and championing local initiatives that matter to their peers. Don't see a Student Builder Group in your area? You can be the one to start it! Apply now to launch a new group on your campus. Check out our FAQs for more information on the program and leadership. Find an AWS Student Builder Group or Leader Country All countries AWS Student Builder Group at S.B. Patil College of Engineering, Indapur Join Pune, India Led by ganeshskadam AWS Student Builder Group at - State University of Ceara - Itaperi Campus Join Fortaleza, Brazil Led by swilliam AWS Student Builder Group at 1337 Coding School - Khouribga Campus Join Ben Guerir, Morocco AWS Student Builder Group at 42 Sao Paulo - Sao Paulo Campus Join Sao Paulo, Brazil Led by andremarques9 AWS Student Builder Group at A. P. Shah Institute of Technology Join Thane, India Led by aryahegiste AWS Student Builder Group at A.G.M. Rural College of Engineering and Technology Join Hubballi, India Led by nachiket0823 AWS Student Builder Group at Aalim Muhammed Salegh College of Engineering Join Chennai, India Led by maajid AWS Student Builder Group at Aarupadai Veedu Institute of Technology Join Paiyanur, India Led by ratnamala09 AWS Student Builder Group at Abasyn University - Islamabad Campus Join Islamabad, Pakistan Led by abdullahkhan123 AWS Student Builder Group at Abbottabad University of Science and Technology "
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: AWS Student Builder Groups"
+    ],
+    "query_category": "leadership",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "aws-student-builder-groups",
+    "source_authority": "official",
+    "change_hash": "ad3290fe58386844072b2f8fefb3af36c94275a4ff093a656e9207ab09a48a80",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:aws-student-builder-groups",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:26Z",
+    "last_seen_at": "2026-12-23T09:12:26Z",
+    "next_retry_at": "2026-12-23T09:12:26Z"
+  },
+  {
+    "url": "https://developers.google.com/program",
+    "title": "Google Developer Program | Google for Developers",
+    "snippets": [
+      "Google Developer Program | Google for Developers Skip to main content / English Deutsch Español Español – América Latina Français Indonesia Italiano Polski Português – Brasil Tiếng Việt Türkçe Русский עברית العربيّة فارسی हिंदी বাংলা ภาษาไทย 中文 – 简体 中文 – 繁體 日本語 한국어 Sign in Home Google Developer Program Developer Program Send feedback Stay organized with collections Save and categorize content based on your preferences. Learn. Build. Grow. Centralize your workflows with the Builders Hub. Build with AI tools, explore hands-on codelabs, and connect with a global developer community. Join the program Learn. Build. Grow. Centralize your workflows with the Builders Hub. Build with AI tools, explore hands-on codelabs, and connect with a global developer community. Access Builders Hub Overview For you Projects Opportunities Communities Join Customize your experience The \"For you\" tab integrates your current projects, tools, and more into a single, real-time feed. Recommended documentation, learning opportunities, and the latest news are automatically surfaced based on your Google developer profile input. Manage projects and workflows Import your existing work from Google Cloud, AI Studio, and Firebase, and develop new workflows within the Google AI ecosystem from a unified dashboard. Get developer benefits to take your builds to the next level. Build skills, scale projects The no-cost Google Developer Program combines hands-on training, premium benefits, and expert-led instruction to advance your career. Ship enterprise-grade agents with GEAR Take your agents from sandbox to live production with 35 monthly Google Skills credits for agentic learning paths. Deep dive into curated codelabs, deployment toolkits, and more. Learn more keyboard_arrow_right Unlock more with your Google AI plan Link your Google AI Pro or Ultra plan to receive monthly Google Cloud credits, higher Antigravity quotas, and enhanced Gemini Pro access. Learn more keyboard_arrow_right Get hands-on AI training near you Learn AI skills with your local developer community. Join hands-on Build with AI workshops in 100+ countries to get real-world experience using Google's latest AI models. Learn more key"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Google Developer Program"
+    ],
+    "query_category": "learning",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "google-developer-program",
+    "source_authority": "official",
+    "change_hash": "948d023b4cfea91d955fdc3bf6ea5ffcbccea86367834e4338e3104cb36247cc",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:google-developer-program",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:26Z",
+    "last_seen_at": "2026-12-23T09:12:26Z",
+    "next_retry_at": "2026-12-23T09:12:26Z"
+  },
+  {
+    "url": "https://gdg.community.dev/",
+    "title": "Google Developer Groups",
+    "snippets": [
+      "Google Developer Groups Skip to main content Connect with local developers Join a Google Developer Group to build new skills and connect with local developers, online and in person. Whether you're a beginner or a pro, all interested in technology are welcome in this inclusive community. Sign up Find an event near you View all events ​ Explore our local communities Explore by Region Northern America Latin America Europe, Middle East & North Africa Africa (Sub-Saharan) Asia, Oceania DevComOps Test Chapter, WA United States GDG Acapulco, Gro. Mexico GDG Ajax, ON Canada GDG Albuquerque, NM United States GDG Ann Arbor, MI United States GDG Annapolis, MD United States GDG Athens, GA United States GDG Atlanta, GA United States GDG Austin, TX United States GDG Baltimore, MD United States GDG Bethesda, MD United States GDG Boston, MA United States GDG Brentwood, CA United States GDG Brooklyn, NY United States GDG Broward County - FL United States GDG Brunswick, GA United States GDG Burnaby, BC Canada GDG Cambridge, MA United States GDG Capital Region, NY United States GDG Central Florida, FL United States GDG Chapel Hill, NC United States GDG Charleston, SC United States GDG Chicago, IL United States GDG Cincinnati, OH United States GDG Cloud Calgary, AB Canada GDG Cloud Edmonton, AB Canada GDG Cloud Indy, IN United States GDG Cloud San Fernando Valley, CA United States GDG Cloud San Jose, CA United States GDG Cloud Sherbrooke, QC Canada GDG Cloud Southlake, TX United States GDG Cloud Toronto, ON Canada GDG College Park, MD United States GDG Columbia, SC United States GDG Columbus, OH United States GDG Culver City, CA United States GDG Dallas, TX United States GDG Daytona Beach, FL United States GDG Denver, CO United States GDG Detroit, MI United States GDG El Paso, TX United States GDG Fremont, CA United States GDG Fresno, CA United States GDG Frisco, TX United States GDG Grand Rapids, MI United States GDG Halifax, NS Canada GDG Hamilton, ON Canada GDG Hudson, NY United States GDG Jacksonville, FL United States GDG Kansas City, MO United States GDG Kenora, ON Canada GDG Lawrence, MA United States GDG Lethbridge, AB Canada GDG Lindon, UT United States GDG London, ON Cana"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Google Developer Groups"
+    ],
+    "query_category": "events",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "gdg-community",
+    "source_authority": "official",
+    "change_hash": "66168feffa7c296f1aa27e32d145d696a45cbca13cc4cb0e091d417ec0f9ba0d",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:gdg-community",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:29Z",
+    "last_seen_at": "2026-12-23T09:12:29Z",
+    "next_retry_at": "2026-12-23T09:12:29Z"
+  },
+  {
+    "url": "https://devfolio.co/hackathons",
+    "title": "Hackathons | Devfolio",
+    "snippets": [
+      "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons ETHChiangmai & Longevity Hackathon 2026 Hackathon Theme Blockchain AI HealthTech + 500 participating Offline Open Starts 26/12/26 Apply now Hacksprint 3.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 05/02/27 Apply now hack-mas Hackathon Theme No Restrictions + 100 participating Online Open Starts 30/12/26 Apply now Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 Apply now GOA BUILDATHON 27 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 16/01/27 Apply now HACK WITH GDG S4 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Apply now Techacks 5.0 Hackathon Theme AI HealthTech Hardware + 500 participating Offline Open Starts 15/01/27 Apply now Hack Nexus 2027 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 24/01/27 Apply now Startup Sengal 2027 Hackathon Theme No Restrictions Offline Open Starts 06/01/27 Apply now HACK 6.0 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 22/01/27 Apply now Makeathon 9.0 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 30/01/27 Apply now SKYVEX'27 Hackathon Theme AI HealthTech + 100 participating Online Open Live Apply now haxfinity Hackathon Theme FinTech AI HealthTech + 500 participating Offline Open Starts 04/02/27 Apply now PeakHacks 2027 Hackathon Theme No Restrictions Offline Open Starts 16/01/27 Apply now Convergence-1.0 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 05/02/27 Apply now doubleSlash 5.0 Hackathon Theme No Restrictions + 250 participating Offline Open Starts 27/02/27 Apply now Minefesto 2K27 Hackathon Theme Blockchain AI + 500 participating Offline Open Starts 13/02/27 Apply now Electrothon 9.0 Hackathon Theme No Restrictions Offline Open Starts 05/03/27 Apply now DevNexus Vidisha Hackathon Theme No R"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Devfolio Hackathons"
+    ],
+    "query_category": "events",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "devfolio",
+    "source_authority": "discovery_platform",
+    "change_hash": "58f4592f99b376c68e34b55dd90c891571779404c5f728c5bb6af48eb502d97c",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:devfolio",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:31Z",
+    "last_seen_at": "2026-12-23T09:12:31Z",
+    "next_retry_at": "2026-12-23T09:12:31Z"
+  },
+  {
+    "url": "https://unstop.com/",
+    "title": "Unstop - Competitions, Quizzes, Hackathons, Scholarships and Internships for Students and Corporates",
+    "snippets": [
+      "Unstop - Competitions, Quizzes, Hackathons, Scholarships and Internships for Students and Corporates Please Wait Error: Cookies Disabled Cookies are disabled in your browser settings. To fully access our website and its features, please enable cookies and Refresh the page . Privacy Policy Best viewed in latest versions of Mozilla, Chrome, Opera & Safari."
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Unstop Opportunities and Competitions"
+    ],
+    "query_category": "events",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "unstop",
+    "source_authority": "discovery_platform",
+    "change_hash": "bfc763519a5bfc4817e0ff99813f801cbe3f2bd5c9ff3d512c2496a7c0560d06",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:unstop",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:32Z",
+    "last_seen_at": "2026-12-23T09:12:32Z",
+    "next_retry_at": "2026-12-23T09:12:32Z"
+  },
+  {
+    "url": "https://www.hackerearth.com/challenges",
+    "title": "Compete | HackerEarth",
+    "snippets": [
+      "Compete | HackerEarth Toggle Sidebar Dashboard Learn Practice AI Interviews Compete Jobs VibeCode Arena Resume Builder Leaderboard Theme Feedback Support Log in Sign up Compete Sharpen your skills with coding events from top companies. Company Type Status 2 2 Sort Status: Upcoming Status: Live Reset For organizations Host your own hackathon Source top engineering talent and surface bold ideas with branded, best-in-class coding events. Custom branded Global talent Learn more"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: HackerEarth Challenges"
+    ],
+    "query_category": "events",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "hackerearth",
+    "source_authority": "discovery_platform",
+    "change_hash": "4942d388aa82e2d98e1576d0a899963cc40e56f4ad9a78244ced6fb69dc3110a",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:hackerearth",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:34Z",
+    "last_seen_at": "2026-12-23T09:12:34Z",
+    "next_retry_at": "2026-12-23T09:12:34Z"
+  },
+  {
+    "url": "https://hack2skill.com/",
+    "title": "Hack2skill | Organize best hackathons and tech camps",
+    "snippets": [
+      "Hack2skill | Organize best hackathons and tech camps Host AI Hackathons to identify the best AI use case 75K+ Innovators trained 5K+ Enterprises engaged Know more We have incubated 5000+ ideas for over 200 organisations Identified 5000+ solutions for over 200+ organisations worldwide Explore more... Flagship Innovation Challenges Our Initiatives 79% of companies ranked innovation in their top 3 priorities , have you? - by BCG (Boston Consulting Group) We offically broke the GUINNESS WORLD RECORD TM title for the most participants in an Agentic AI hackathon with 1941+ developers on ground for 30 hours . Establish Your Brand as an Innovation Leader 10 million + Innovators 10,000 + Partnered Institutes (including IITs and NITs) 10,000 + Partnered Startups Targeted outreach campaigns to reach the most promising talent and drive game-changing innovation. In innovation, one size does not fit all Innovate effortlessly. Our leading innovation management platform and a network of 10+ million innovators will help you find the perfect solutions and bring them to market faster. Don't just take our word for it, take theirs We deliver results, not presentations Our customizable platform empowers you with the flexibility to achieve your unique innovation objectives. Innovative companies are 10x faster in product development and 6x better at scaling new ventures - by McKinsey Report Experience the impact firsthand. Begin Today Inspiring Innovation Stories Book your Demo How Would You Like to Proceed? Organize Community Hackathon Enterprise Enquiry (For Businesses) Accept the use of cookies We use cookies to improve your browsing experience, serve personalized content, and analyze our traffic. By clicking Accept all Cookies, you agree to the storing of cookies on your device. You can customize your settings by clicking Manage Preferences . For more information, please review our Cookies Policy and Privacy Policy . Accept Recommended Cookies Accept All Cookies We use cookies to ensure this website works properly and to enhance your experience. Some cookies are essential for basic functionality and cannot be disabled, while others help us understand how the site is used, remember "
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Hack2skill Events"
+    ],
+    "query_category": "events",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "hack2skill",
+    "source_authority": "discovery_platform",
+    "change_hash": "aaa906d1b6a8942fd24c57de5849fe2bd1dd1e521680cd48e42b88f17f459b2d",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:hack2skill",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:36Z",
+    "last_seen_at": "2026-12-23T09:12:36Z",
+    "next_retry_at": "2026-12-23T09:12:36Z"
+  },
+  {
+    "url": "https://internshala.com/internships",
+    "title": "6216 Internships in India - Paid Summer Internships in December 2026",
+    "snippets": [
+      "6216 Internships in India - Paid Summer Internships in December 2026 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placement Assistance Courses Online Degrees Universal AI by MIT Open Learning Contact Us Register - As a Student Register - As an Employer Login One time offer Sign up now to unlock FREE AI Career Guide worth ₹599 Custom job alerts delivered to your inbox By signing up, you agree to our Terms and Conditions . Sign up with Google OR Sign up with Email Filters Profile Location Work from home Part-time Desired minimum monthly stipend (₹) ₹ 2000 ₹ 4000 ₹ 6000 ₹ 8000 ₹ 10000 View more filters Starting from (or after) d M' y Max. duration (months) 1 Months 2 Months 3 Months 4 Months 6 Months 12 Months 24 Months 36 Months Internships with job offer Fast response Early applicant Internships for women Clear All Apply Keyword Search Home Internships Filters As per my preferences Profile Location Work from home Part Time Stipend Salary Experience As per my preferences Profile Location Work from home Part Time Stipend Salary Experience All Filters Save this search as alert 6216 Total Internships Latest Summer Internships Save this search as alert Filters Profile Engineering Business/MBA Computer Science Humanities Media Creative Writing Graphic Design Finance Civil Engineering Chemical Engineering Location Mumbai Bangalore Delhi Hyderabad Pune Chennai Kolkata Ahmedabad Work from home Part-time Desired minimum monthly stipend (₹) 0 2K 4K 6K 8K 10K View more filters Starting from (or after) Choose"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Internshala Internship Listings"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "internshala",
+    "source_authority": "discovery_platform",
+    "change_hash": "66e1e0bd5744f5397fed21f2079fb60c7b92c93bd73a5565b15dcfec30b29d73",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:internshala",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:37Z",
+    "last_seen_at": "2026-12-23T09:12:37Z",
+    "next_retry_at": "2026-12-23T09:12:37Z"
+  },
+  {
+    "url": "https://mlh.io/seasons/2027/events",
+    "title": "2027 Season Schedule | Major League Hacking MLH Logo",
+    "snippets": [
+      "2027 Season Schedule | Major League Hacking Skip to main content Participate Organizers Community About DEV Attend For Businesses Sign In 2027 Find, compete, and earn points at the largest, most diverse hacker events in the world. Filter events This Month Next Month Diversity Focused Region Sort: Date Sponsored Upcoming Events 2027 Montreal , Quebec BrébeufHx 10.0 JAN 08 - 09 Montreal, Quebec, CA In-Person Beginner Toronto , Ontario Hack Canada 2027 JAN 08 - 10 Toronto, Ontario, CA In-Person Hardware London , Ontario SheHacks+ 11 JAN 08 - 10 London, Ontario, CA In-Person Diversity Hamilton , Ontario DeltaHacks JAN 09 - 10 Hamilton, Ontario, CA In-Person Chennai , Tamil Nadu DeFy'27 JAN 09 - 10 Chennai, Tamil Nadu, IN In-Person Isla Vista , CA SB Hacks XIII JAN 09 - 10 Isla Vista, CA, US In-Person Hardware Rajpura , Punjab Techacks 5.0 JAN 15 - 16 Rajpura, Punjab, IN In-Person Beginner AI Toronto , Ontario UofTHacks JAN 15 - 17 Toronto, Ontario, CA In-Person Ottawa , Ontario uOttaHack 9 JAN 15 - 17 Ottawa, Ontario , CA In-Person Santa Cruz , California Cruzhacks JAN 15 - 17 Santa Cruz, California, US In-Person Beginner AI Philadelphia , Pennsylvania DragonHacks JAN 16 - 17 Philadelphia, Pennsylvania, US In-Person Hardware Beginner AI +2 : Healthcare, Cybersecurity La Jolla , California DataHacks JAN 16 - 17 La Jolla, California, US In-Person Montreal , Quebec McHacks 14 JAN 16 - 17 Montreal, Quebec, CA In-Person Vancouver , British Columbia nwHacks JAN 16 - 17 Vancouver, British Columbia, CA In-Person Los Angeles , CA QWER Hacks JAN 16 - 17 Los Angeles, CA, US In-Person Diversity Alexandria , Virginia HackBI X JAN 16 - 17 Alexandria, Virginia, US In-Person High School Jaipur , Rajasthan LNMHacks 9.0 JAN 22 - 24 Jaipur, Rajasthan, IN In-Person Washington , DC Hoya Hacks JAN 22 - 24 Washington, DC, US In-Person West Lafayette , Indiana Boilermake XIV JAN 22 - 24 West Lafayette, Indiana, US In-Person Waterloo , Ontario TechNova JAN 22 - 24 Waterloo, Ontario, CA In-Person Hardware Diversity Beginner +1 : AI Pune , maharashtra Innerve 11.0 JAN 29 - 30 Pune, maharashtra, IN In-Person Hardware AI Healthcare North York , Ontario ElleHacks JAN 29 - 31 North York, Ontario,"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "queries": [
+      "Initial baseline scan: Major League Hacking Events"
+    ],
+    "query_category": "events",
+    "force_recheck": true,
+    "initial_scan": true,
+    "source_id": "mlh-events",
+    "source_authority": "discovery_platform",
+    "change_hash": "d2c96dc52f2dfd1d1a5c3356e726c8faa84c45d6a851338d3fd98ec8a9c697f4",
+    "previous_change_hash": null,
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "_queue_key": "monitor:mlh-events",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-23T09:12:37Z",
+    "last_seen_at": "2026-12-23T09:12:37Z",
+    "next_retry_at": "2026-12-23T09:12:37Z"
   }
 ]

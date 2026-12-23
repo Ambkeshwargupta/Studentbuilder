@@ -1,1 +1,330 @@
-[]
+[
+  {
+    "ran_at": "2026-12-23T09:11:06Z",
+    "configured_sources": 38,
+    "checked": 38,
+    "healthy": 29,
+    "unchanged": 0,
+    "changed": 0,
+    "failed": 9,
+    "new_queue_items": 29,
+    "queue_total": 77,
+    "errors": [
+      "nats: RuntimeError: robots.txt disallows crawling or could not be checked",
+      "mygov-task: RuntimeError: HTTP 404",
+      "moefcc-internship: RuntimeError: robots.txt disallows crawling or could not be checked",
+      "cfp: RuntimeError: robots.txt disallows crawling or could not be checked",
+      "inspire: RuntimeError: robots.txt disallows crawling or could not be checked",
+      "iitgn-srip: RuntimeError: No readable text",
+      "iirs-internship: RuntimeError: robots.txt disallows crawling or could not be checked",
+      "drdo: RuntimeError: robots.txt disallows crawling or could not be checked",
+      "nccs-updates: RuntimeError: HTTP 404"
+    ],
+    "source_rows": [
+      {
+        "id": "aicte-internships",
+        "name": "AICTE National Internship Portal — Listings",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "aicte-home",
+        "name": "AICTE National Internship Portal",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "nats",
+        "name": "National Apprenticeship Training Scheme",
+        "authority": "official",
+        "status": "error",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "nsp-home",
+        "name": "National Scholarship Portal",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "nsp-students",
+        "name": "National Scholarship Portal — Student Schemes",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "mygov-task",
+        "name": "MyGov Tasks",
+        "authority": "official",
+        "status": "error",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "innovate-india",
+        "name": "Innovate India Challenges",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "nptel-internship",
+        "name": "NPTEL Summer / Winter Internship",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "moefcc-internship",
+        "name": "MoEFCC Internship Scheme",
+        "authority": "official",
+        "status": "error",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "c2s-internship",
+        "name": "Chips to Startup Internship Opportunities",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "mea-internship",
+        "name": "Ministry of External Affairs Internship",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "cfp",
+        "name": "Common Fellowship Portal",
+        "authority": "official",
+        "status": "error",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "inspire",
+        "name": "INSPIRE Programme Portal",
+        "authority": "official",
+        "status": "error",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "iitgn-srip",
+        "name": "IIT Gandhinagar SRIP",
+        "authority": "official",
+        "status": "error",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "iitb-ircc",
+        "name": "IIT Bombay Research Internship Awards",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "iitd-srfp",
+        "name": "IIT Delhi Summer Research Fellowship",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "iirs-internship",
+        "name": "IIRS External Student Internship",
+        "authority": "official",
+        "status": "error",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "vssc-internship",
+        "name": "VSSC Internship and Project Work",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "ursc-students",
+        "name": "URSC Student Endeavour",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "istrac-internship",
+        "name": "ISTRAC Student Internship",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "isro-careers",
+        "name": "ISRO Careers and Opportunities",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "anrf",
+        "name": "Anusandhan National Research Foundation",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "drdo",
+        "name": "DRDO Announcements",
+        "authority": "official",
+        "status": "error",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "csir",
+        "name": "CSIR Announcements",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "csir-hrdg",
+        "name": "CSIR Human Resource Development Group",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "nccs-updates",
+        "name": "National Centre for Communication Security Updates",
+        "authority": "official",
+        "status": "error",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "google-summer-code",
+        "name": "Google Summer of Code",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "github-campus-experts",
+        "name": "GitHub Campus Experts",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "microsoft-student-ambassadors",
+        "name": "Microsoft Learn Student Ambassadors",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "aws-student-builder-groups",
+        "name": "AWS Student Builder Groups",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "google-developer-program",
+        "name": "Google Developer Program",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "gdg-community",
+        "name": "Google Developer Groups",
+        "authority": "official",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "devfolio",
+        "name": "Devfolio Hackathons",
+        "authority": "discovery_platform",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "unstop",
+        "name": "Unstop Opportunities and Competitions",
+        "authority": "discovery_platform",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "hackerearth",
+        "name": "HackerEarth Challenges",
+        "authority": "discovery_platform",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "hack2skill",
+        "name": "Hack2skill Events",
+        "authority": "discovery_platform",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "internshala",
+        "name": "Internshala Internship Listings",
+        "authority": "discovery_platform",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      },
+      {
+        "id": "mlh-events",
+        "name": "Major League Hacking Events",
+        "authority": "discovery_platform",
+        "status": "healthy",
+        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_changed_at": null
+      }
+    ]
+  }
+]
