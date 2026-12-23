@@ -7,7 +7,8 @@
     "authority": "official",
     "url": "https://internship.aicte-india.org/internships",
     "check_interval_hours": 6,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "aicte-home",
@@ -17,7 +18,8 @@
     "authority": "official",
     "url": "https://internship.aicte-india.org/",
     "check_interval_hours": 6,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "nats",
@@ -27,7 +29,8 @@
     "authority": "official",
     "url": "https://nats.education.gov.in/",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "nsp-home",
@@ -37,7 +40,8 @@
     "authority": "official",
     "url": "https://scholarships.gov.in/",
     "check_interval_hours": 6,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "nsp-students",
@@ -47,7 +51,8 @@
     "authority": "official",
     "url": "https://scholarships.gov.in/Students",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "mygov-task",
@@ -57,7 +62,8 @@
     "authority": "official",
     "url": "https://www.mygov.in/task/",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "innovate-india",
@@ -67,7 +73,8 @@
     "authority": "official",
     "url": "https://innovateindia.mygov.in/",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "nptel-internship",
@@ -77,7 +84,8 @@
     "authority": "official",
     "url": "https://nptel.ac.in/internship",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "moefcc-internship",
@@ -87,7 +95,8 @@
     "authority": "official",
     "url": "https://www.portals.moef.gov.in/internship/eligibility",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "c2s-internship",
@@ -97,7 +106,8 @@
     "authority": "official",
     "url": "https://c2s.gov.in/internship.jsp",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "mea-internship",
@@ -107,7 +117,8 @@
     "authority": "official",
     "url": "https://internship.mea.gov.in/",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "cfp",
@@ -117,7 +128,8 @@
     "authority": "official",
     "url": "https://fellowships.gov.in/",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "inspire",
@@ -127,7 +139,8 @@
     "authority": "official",
     "url": "https://online-inspire.gov.in/",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "iitgn-srip",
@@ -137,7 +150,8 @@
     "authority": "official",
     "url": "https://srip.iitgn.ac.in/",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "iitb-ircc",
@@ -147,7 +161,8 @@
     "authority": "official",
     "url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "iitd-srfp",
@@ -157,7 +172,8 @@
     "authority": "official",
     "url": "https://srfp.iitd.ac.in/srf/",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "iirs-internship",
@@ -167,7 +183,8 @@
     "authority": "official",
     "url": "https://www.iirs.gov.in/content/external-student-internship",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "vssc-internship",
@@ -177,7 +194,8 @@
     "authority": "official",
     "url": "https://vsscinternship.vssc.gov.in/HRDD_LOGIN/beforeLoginPage.jsp",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "ursc-students",
@@ -187,7 +205,8 @@
     "authority": "official",
     "url": "https://www.ursc.gov.in/hrd/students.jsp",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "istrac-internship",
@@ -197,7 +216,8 @@
     "authority": "official",
     "url": "https://www.istrac.gov.in/Student_Internship.html",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "isro-careers",
@@ -207,7 +227,8 @@
     "authority": "official",
     "url": "https://www.isro.gov.in/Careers.html",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "anrf",
@@ -217,7 +238,8 @@
     "authority": "official",
     "url": "https://anrfonline.in/",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "drdo",
@@ -227,7 +249,8 @@
     "authority": "official",
     "url": "https://drdo.gov.in/drdo/",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "csir",
@@ -237,7 +260,8 @@
     "authority": "official",
     "url": "https://www.csir.res.in/",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "csir-hrdg",
@@ -247,7 +271,8 @@
     "authority": "official",
     "url": "https://csirhrdg.res.in/",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "nccs-updates",
@@ -257,7 +282,8 @@
     "authority": "official",
     "url": "https://nccs.gov.in/public/latest_updates",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "google-summer-code",
@@ -267,7 +293,8 @@
     "authority": "official",
     "url": "https://summerofcode.withgoogle.com/",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "github-campus-experts",
@@ -277,7 +304,8 @@
     "authority": "official",
     "url": "https://github.com/education/students/campus-expert",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "microsoft-student-ambassadors",
@@ -287,7 +315,8 @@
     "authority": "official",
     "url": "https://mvp.microsoft.com/en-US/studentambassadors",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "aws-student-builder-groups",
@@ -297,7 +326,8 @@
     "authority": "official",
     "url": "https://builder.aws.com/community/student-builder-groups",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "google-developer-program",
@@ -307,7 +337,8 @@
     "authority": "official",
     "url": "https://developers.google.com/program",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "gdg-community",
@@ -317,7 +348,8 @@
     "authority": "official",
     "url": "https://gdg.community.dev/",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "devfolio",
@@ -327,7 +359,8 @@
     "authority": "discovery_platform",
     "url": "https://devfolio.co/hackathons",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "unstop",
@@ -337,7 +370,8 @@
     "authority": "discovery_platform",
     "url": "https://unstop.com/",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "hackerearth",
@@ -347,7 +381,8 @@
     "authority": "discovery_platform",
     "url": "https://www.hackerearth.com/challenges/",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "hack2skill",
@@ -357,7 +392,8 @@
     "authority": "discovery_platform",
     "url": "https://hack2skill.com/",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "internshala",
@@ -367,7 +403,8 @@
     "authority": "discovery_platform",
     "url": "https://internshala.com/internships/",
     "check_interval_hours": 12,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   },
   {
     "id": "mlh-events",
@@ -377,6 +414,7 @@
     "authority": "discovery_platform",
     "url": "https://mlh.io/seasons/2027/events",
     "check_interval_hours": 24,
-    "enabled": true
+    "enabled": true,
+    "seed_initial_scan": true
   }
 ]
