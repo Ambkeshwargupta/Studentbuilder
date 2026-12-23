@@ -130,7 +130,7 @@ def main():
             if old.get("last_checked_at"):
                 last=datetime.fromisoformat(str(old["last_checked_at"]).replace("Z","+00:00"))
                 if datetime.now(timezone.utc)-last < timedelta(hours=interval):
-                    rows.append({"id":sid,"name":src.get("name",sid),"authority":src.get("authority","unknown"),"status":old.get("status","healthy"),"last_checked_at":old.get("last_checked_at"),"last_changed_at":old.get("last_changed_at")})
+                    rows.append({"id":sid,"name":src.get("name",sid),"authority":src.get("authority","unknown"),"status":old.get("status","healthy"),"last_checked_at":old.get("last_checked_at"),"last_changed_at":old.get("last_changed_at"),"last_error":old.get("last_error")})
                     continue
             checked+=1
             host=urllib.parse.urlsplit(url).netloc.lower()
@@ -172,7 +172,7 @@ def main():
         except Exception as e:
             failed+=1; err=f"{sid}: {type(e).__name__}: {str(e)[:160]}"; errors.append(err)
             old.update({"last_checked_at":started,"status":"error","last_error":err}); state[sid]=old
-            rows.append({"id":sid,"name":src.get("name",sid),"authority":src.get("authority","unknown"),"status":"error","last_checked_at":started,"last_changed_at":old.get("last_changed_at")})
+            rows.append({"id":sid,"name":src.get("name",sid),"authority":src.get("authority","unknown"),"status":"error","last_checked_at":started,"last_changed_at":old.get("last_changed_at"),"last_error":err})
     # Report current known source health, including pages not due in this six-hour window.
     healthy=sum(1 for item in rows if item.get("status")=="healthy")
     failed=sum(1 for item in rows if item.get("status")=="error")
@@ -183,7 +183,13 @@ def main():
     write(STATE,state); write(QUEUE,queue); write(LOG,history[:45])
     write(verified_path,verified); write(alerts_path,active_alerts)
     status=read(STATUS,{}); status=status if isinstance(status,dict) else {}
-    status.update({"schema_version":1,"updated_at":started,"source_monitor":{"ran_at":started,"configured_sources":len(sources),"checked":checked,"healthy":healthy,"unchanged":unchanged,"changed":changed,"failed":failed,"new_queue_items":queued,"source_rows":rows[:160]},"queue":counts,"source_summary":{"configured":len(sources),"checked":checked,"healthy":healthy,"changed":changed,"failed":failed},"alerts":[{"type":"source_error","message":x,"at":started} for x in errors[:20]],"status_alerts":active_alerts})
+    active_source_alerts=[
+        {"type":"source_error","source_id":row.get("id"),"source_name":row.get("name"),
+         "message":row.get("last_error") or f"Source check failed for {row.get('name', row.get('id'))}.",
+         "last_checked_at":row.get("last_checked_at"),"at":started}
+        for row in rows if row.get("status")=="error"
+    ]
+    status.update({"schema_version":1,"updated_at":started,"source_monitor":{"ran_at":started,"configured_sources":len(sources),"checked":checked,"healthy":healthy,"unchanged":unchanged,"changed":changed,"failed":failed,"new_queue_items":queued,"source_rows":rows[:160]},"queue":counts,"source_summary":{"configured":len(sources),"checked":checked,"healthy":healthy,"changed":changed,"failed":failed},"alerts":active_source_alerts[:40],"status_alerts":active_alerts})
     write(STATUS,status)
     summary_file=os.environ.get("GITHUB_STEP_SUMMARY")
     if summary_file:
