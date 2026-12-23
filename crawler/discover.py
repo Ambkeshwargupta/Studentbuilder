@@ -697,7 +697,6 @@ def main() -> int:
             "next_retry_at": NOW_ISO,
         }
         queue.append(row)
-        queue_by_key[key] = row
         newly_seen.add(url)
         queue_added += 1
 
