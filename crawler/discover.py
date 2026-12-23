@@ -420,12 +420,27 @@ def parse_llm_json(data: dict[str, Any], provider: str, model: str) -> dict[str,
     content = message.get("content", "")
     if isinstance(content, list):
         content = "".join(str(part.get("text", "")) if isinstance(part, dict) else str(part) for part in content)
+    raw = str(content or "").strip()
+    # Free-model endpoints sometimes wrap otherwise valid JSON in Markdown fences
+    # or add a short preamble. Accept only a single parseable JSON object.
+    if raw.startswith("```"):
+        raw = re.sub(r"^\\`\\`\\`(?:json)?\\s*|\\s*\\`\\`\\`$", "", raw, flags=re.IGNORECASE).strip()
     try:
-        result = json.loads(str(content))
-    except json.JSONDecodeError as exc:
-        raise RuntimeError(f"{provider} did not return valid JSON") from exc
+        result = json.loads(raw)
+    except json.JSONDecodeError:
+        start, end = raw.find("{"), raw.rfind("}")
+        if start < 0 or end <= start:
+            raise RuntimeError(f"{provider} did not return a JSON object")
+        try:
+            result = json.loads(raw[start:end + 1])
+        except json.JSONDecodeError as exc:
+            raise RuntimeError(f"{provider} did not return valid JSON") from exc
     if not isinstance(result, dict):
         raise RuntimeError(f"{provider} returned an unexpected extraction shape")
+    if not isinstance(result.get("is_opportunity"), bool):
+        raise RuntimeError(f"{provider} omitted the required is_opportunity boolean")
+    if not isinstance(result.get("evidence", []), list):
+        raise RuntimeError(f"{provider} returned an invalid evidence field")
     result["_llm_provider"] = provider
     result["_llm_model"] = model
     return result
