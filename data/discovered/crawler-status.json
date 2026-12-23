@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T09:24:09Z",
+  "updated_at": "2026-12-23T09:25:36Z",
   "discovery": {
-    "ran_at": "2026-12-23T09:24:09Z",
+    "ran_at": "2026-12-23T09:25:36Z",
     "queries_requested": 6,
     "query_rotation_slot": 41620,
     "query_categories": [
@@ -13,22 +13,21 @@
     "feed_items_found": 24,
     "unique_candidates_found": 49,
     "new_queue_items": 0,
-    "queue_processed": 0,
-    "queue_remaining": 83,
+    "queue_processed": 2,
+    "queue_remaining": 81,
     "new_page_scrape_attempts": 2,
     "new_pages_scraped": 2,
     "ai_extraction_attempts": 2,
-    "ai_extractions": 0,
-    "llm_provider_counts": {},
+    "ai_extractions": 2,
+    "llm_provider_counts": {
+      "OpenRouter": 2
+    },
     "new_review_leads": 0,
     "update_review_leads": 0,
-    "non_opportunities": 0,
-    "skipped": 2,
+    "non_opportunities": 2,
+    "skipped": 0,
     "pending_total": 3,
-    "errors": [
-      "Extract vsscinternship.vssc.gov.in: OpenRouter failed: HTTP 429 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a",
-      "Extract www.ursc.gov.in: OpenRouter failed: HTTP 429 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.a"
-    ]
+    "errors": []
   },
   "source_monitor": {
     "ran_at": "2026-12-23T09:23:13Z",
@@ -451,8 +450,8 @@
     "note": "Expired or stale records are hidden from public results until a human re-verifies them."
   },
   "queue": {
-    "total": 83,
-    "queued": 73,
+    "total": 81,
+    "queued": 71,
     "retry_wait": 10,
     "manual_review": 0
   },

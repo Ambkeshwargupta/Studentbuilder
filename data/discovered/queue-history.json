@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.isro.gov.in/Careers.html",
+    "title": "Careers | ISRO, Department of Space",
+    "outcome": "not_an_opportunity",
+    "processed_at": "2026-12-23T09:25:36Z",
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ]
+  },
+  {
+    "url": "https://www.istrac.gov.in/Student_Internship.html",
+    "title": "ISTRAC - Students Internship",
+    "outcome": "not_an_opportunity",
+    "processed_at": "2026-12-23T09:25:36Z",
+    "providers": [
+      "OfficialSourceMonitorBaseline"
+    ]
+  },
+  {
     "url": "https://internship.mea.gov.in/",
     "title": "MEA Internship Portal",
     "outcome": "review_lead_created",
