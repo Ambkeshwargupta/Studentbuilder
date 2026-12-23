@@ -51,3 +51,5 @@
 .pipeline-footnote b{color:var(--ink)}
 @media(max-width:760px){.pipeline-hero{grid-template-columns:1fr;padding-top:58px;gap:28px}.pipeline-stamp{max-width:none;min-height:130px}.metric-grid{grid-template-columns:repeat(2,1fr)}.pipeline-columns{grid-template-columns:1fr}.pipeline-section-head{display:block}.pipeline-section-head>p{margin-top:14px}.pipeline-panel{padding:20px}.run-row{grid-template-columns:85px 1fr auto;gap:8px}.metric-card{padding:17px;min-height:128px}.metric-card b{font-size:34px}}
 @media(max-width:390px){.metric-grid{grid-template-columns:1fr 1fr}.metric-card span{font-size:8px}.run-row{grid-template-columns:1fr auto}.run-kind{grid-column:1/-1}}
+
+.health-badge.manual:before{background:#c39b44}
