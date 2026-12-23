@@ -1,27 +1,36 @@
 # StudentBuilder design principles
 
-## Direction: Editorial intelligence
+## Direction: premium opportunity intelligence
 
-StudentBuilder should feel like a carefully edited opportunity journal combined with a precise research tool. The visual language is original and uses editorial typography, a warm paper palette, dark ink panels, cobalt wayfinding and a lime signal accent.
+StudentBuilder should feel like a polished student discovery product: clear like a modern SaaS workspace, visually expressive like a high-quality product launch, and trustworthy like a research index. The interface pairs a midnight-blue discovery canvas with crisp white and soft-blue surfaces, confident cobalt navigation, restrained mint accents and highly legible typography.
+
+## Visual language
+
+- Manrope for display headings, DM Sans for interface and reading text, and DM Mono for compact metadata.
+- Midnight navy, cobalt blue, cool white and soft mint; reserve gradients for focal surfaces rather than every card.
+- Custom vector, CSS and SVG graphics that explain discovery categories and the source network.
+- Clear grids, strong spacing, readable body copy, calm contrast and a consistent card system.
+- Category-specific visual motifs so the interface communicates through graphics as well as labels.
+
+## Motion and interaction
+
+- Use restrained orbital motion, connected-node animations, floating category cards, hover responses and scroll reveals to make the product feel alive.
+- Motion must support meaning. Do not animate every element or sacrifice reading comfort.
+- Respect `prefers-reduced-motion`; preserve keyboard navigation, visible focus states and touch-friendly targets.
+- Keep animations lightweight and avoid unnecessary runtime libraries or heavy media.
 
 ## Avoid
 
-- Generic gradients and generic AI-generated hero art.
-- Repeated rounded cards without information hierarchy.
-- Stock-photo filler.
-- False counts, social proof or fabricated testimonials.
-- Unlabelled demo data or invented application details.
-- Overuse of motion, shadows and decorative elements.
-
-## Prefer
-
-- Strong type hierarchy: Instrument Serif for selected editorial emphasis, DM Sans for interface text, DM Mono for metadata.
-- Asymmetric grid layouts and quiet whitespace.
-- Custom vector marks, CSS drawings and typographic elements.
-- Details that make the source, status and next action obvious.
-- Responsive layouts that remain useful on small screens.
-- Reduced-motion support and keyboard-accessible controls.
+- Generic AI-generated-looking filler art or stock-photo decoration.
+- Repeated cards without information hierarchy.
+- Low-contrast grey text, tiny body copy or text placed over noisy visuals.
+- Fake metrics, fake social proof, fabricated testimonials or unlabelled sample listings.
+- Motion that blocks reading, causes layout shifts or harms mobile performance.
 
 ## Product truth
 
-The foundation release is a source directory and product shell. It is not yet a live crawler, application tracker, or user-account system. Any sample or editorial opportunity callout must be backed by a current first-party source and dated. Never represent a source as an active opportunity unless the current cycle is confirmed.
+The source directory and opportunity listings have different jobs. Source cards link to publishers; public opportunities must pass human review against an original organiser page. A discovery lead, source monitor status or AI extraction is not proof that an application is open. Never invent stipend, deadline, eligibility, location or application links. Keep unavailable values unknown, distinguish monitored sources from verified opportunities, and make the original source easy to inspect.
+
+## Responsive quality
+
+The home page, directory, opportunity listings, method, contribution and pipeline pages must remain readable and usable at desktop, tablet and mobile widths. Maintain logical heading order, semantic controls, focus visibility, reduced-motion support and clear link labels.
