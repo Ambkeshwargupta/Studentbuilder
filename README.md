@@ -11,7 +11,8 @@ StudentBuilder is an independent, official-source-first student opportunity inde
 - A curated registry of official and discovery sources in `sources/monitor.json`, checked on a six-hour schedule with low-cost conditional HTTP requests and page-content hashes.
 - RSS/Atom feed ingestion from `sources/feeds.json`.
 - A durable candidate queue in `data/discovered/queue.json`, with retries and bounded processing so unused discoveries are not discarded when daily API limits are reached.
-- A human-review queue in `data/discovered/pending.json`, plus a public crawler status dashboard at `crawler.html`.
+- A human-review queue in `data/discovered/pending.json`, with source-authority classification and an explicitly heuristic lead-completeness score to help reviewers prioritise evidence gaps.
+- A public crawler status dashboard at `crawler.html`.
 - A daily freshness checker that temporarily hides verified listings when an explicit numeric deadline has passed or a human re-check is overdue.
 - A public opportunity page backed by a same-origin Vercel Function at `/api/opportunities`; the endpoint reads **only** `data/discovered/verified.json` and filters to human-verified open/upcoming records.
 - A daily GitHub Actions workflow and a manual workflow trigger.
