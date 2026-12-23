@@ -654,7 +654,8 @@ def score_lead_completeness(
         factors.append("A direct application URL was not found verbatim in the source page.")
     if not (deadline or opening_date or closing_date):
         factors.append("No explicit application date was extracted.")
-    tier = "complete_lead" if score >= 80 else "partially_complete" if score >= 55 else "sparse_lead"
+    has_current_action_fields = bool(eligibility and application_url and (deadline or opening_date or closing_date))
+    tier = "complete_lead" if score >= 80 and has_current_action_fields and len(evidence) >= 2 else "partially_complete" if score >= 50 or evidence else "sparse_lead"
     return score, tier, factors
 
 
@@ -680,6 +681,18 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
 
     category = extraction.get("category") if extraction.get("category") in CATEGORY_KEYS else "other"
     title = nullable_text(extraction.get("title"), 220) or candidate.get("title") or "Untitled opportunity"
+    cycle_text = " ".join(str(extraction.get(key) or "") for key in (
+        "title", "academic_year", "opening_date", "closing_date", "application_deadline"
+    ))
+    past_cycle_years = sorted({
+        int(year) for year in re.findall(r"\b(20\d{2})\b", cycle_text)
+        if NOW.year - 5 <= int(year) < NOW.year
+    })
+    if past_cycle_years:
+        warnings.append(
+            "The extracted title or date fields include an earlier cycle year "
+            f"({', '.join(map(str, past_cycle_years))}); confirm this is a current call, not an archived cycle."
+        )
     organization = nullable_text(extraction.get("organization"), 180)
     description = nullable_text(extraction.get("description"), 800)
     eligibility = nullable_text(extraction.get("eligibility"), 1200)
