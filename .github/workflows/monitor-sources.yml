@@ -53,7 +53,7 @@ jobs:
           git push
 
       - name: Create or update source-monitor health alert
-        if: always() && (steps.monitor.outcome == 'failure' || steps.monitor.outputs.has_errors == 'true')
+        if: always() && (failure() || steps.monitor.outputs.has_errors == 'true')
         uses: actions/github-script@v7
         with:
           script: |
@@ -77,6 +77,5 @@ jobs:
             } else {
               await github.rest.issues.create({
                 owner: context.repo.owner, repo: context.repo.repo, title, body,
-                labels: ["crawler", "health"]
               });
             }
