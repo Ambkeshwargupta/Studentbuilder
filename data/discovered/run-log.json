@@ -1,5 +1,34 @@
 [
   {
+    "ran_at": "2026-12-23T09:22:30Z",
+    "queries_requested": 6,
+    "query_rotation_slot": 41620,
+    "query_categories": [
+      "events",
+      "research"
+    ],
+    "search_provider_calls_succeeded": 6,
+    "feed_items_found": 24,
+    "unique_candidates_found": 49,
+    "new_queue_items": 0,
+    "queue_processed": 0,
+    "queue_remaining": 78,
+    "new_page_scrape_attempts": 2,
+    "new_pages_scraped": 2,
+    "ai_extraction_attempts": 2,
+    "ai_extractions": 0,
+    "llm_provider_counts": {},
+    "new_review_leads": 0,
+    "update_review_leads": 0,
+    "non_opportunities": 0,
+    "skipped": 2,
+    "pending_total": 3,
+    "errors": [
+      "Extract www.ircc.iitb.ac.in: OpenRouter failed: HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: meta-llama/llama-3.3-70b-instruct\",\"code\":404},\"user_id\":\"user_3Nq5zyfMzguS6Owgq7wVpK1f6M5\"}",
+      "Extract srfp.iitd.ac.in: OpenRouter failed: HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: meta-llama/llama-3.3-70b-instruct\",\"code\":404},\"user_id\":\"user_3Nq5zyfMzguS6Owgq7wVpK1f6M5\"}"
+    ]
+  },
+  {
     "ran_at": "2026-12-23T09:19:08Z",
     "queries_requested": 6,
     "query_rotation_slot": 41620,
