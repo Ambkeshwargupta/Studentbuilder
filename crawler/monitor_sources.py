@@ -141,6 +141,7 @@ def main():
             if result=="not_modified":
                 old.update({"last_checked_at":started,"status":"healthy","last_error":None}); state[sid]=old; unchanged+=1
             else:
+                # Keep only a hash and response metadata in the public repo, not copied page text.
                 digest=hashlib.sha256(text.encode()).hexdigest()
                 previous_hash=str(old.get("content_hash") or "")
                 changed_now=bool(previous_hash and previous_hash!=digest)
