@@ -1,6 +1,11 @@
 name: Monitor official opportunity sources
 
 on:
+  push:
+    branches: ["main"]
+    paths:
+      - "sources/monitor.json"
+      - "crawler/monitor_sources.py"
   schedule:
     # Lightweight page checks every six hours, independent of search/LLM credits.
     - cron: "0 */6 * * *"
