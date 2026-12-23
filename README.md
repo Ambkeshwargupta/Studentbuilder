@@ -65,7 +65,7 @@ Optional repository secrets:
 Optional repository variables:
 
 - `GROQ_MODEL` — defaults to `openai/gpt-oss-120b`.
-- `OPENROUTER_MODEL` — fallback model, defaults to `openrouter/free`.
+- `OPENROUTER_MODEL` — fallback model, defaults to `meta-llama/llama-3.3-70b-instruct:free`.
 
 See [docs/api-setup.md](docs/api-setup.md) for setup and [docs/review-workflow.md](docs/review-workflow.md) for publishing rules. Never commit real API keys, share them in Issues, or place them in browser-side JavaScript.
 
