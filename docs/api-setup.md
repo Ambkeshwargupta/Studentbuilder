@@ -22,7 +22,7 @@ The default model is `openai/gpt-oss-120b`. Groq currently documents support for
 - Rate limits: https://console.groq.com/docs/rate-limits
 - API reference: https://console.groq.com/docs/api-reference
 
-Groq's published free-plan limit table currently lists GPT-OSS 120B at 10 requests/minute, 100 requests/day, 8,000 tokens/minute and 200,000 tokens/day. These are provider-side limits and may change; the exact values for this organisation are shown in the Groq console. The crawler therefore defaults to only two AI extraction attempts per daily run and spaces them out. Do not upgrade or enable paid spend just to run this prototype.
+Groq's published limits are provider-side and may change; check the current values in the Groq console before changing crawler budgets. The crawler defaults to two AI extraction attempts per run and spaces requests out to keep the free-tier workload conservative. Do not enable paid spend just to run this prototype.
 
 ### OpenRouter fallback
 
@@ -93,7 +93,7 @@ AI discoveries are not automatically published. Inspect the original organiser's
 
 ## Important hosting distinction
 
-GitHub Actions secrets are available to the workflow because it explicitly maps them into its environment. They are not automatically sent to Vercel and cannot be accessed by browser-side JavaScript. The Vercel project is deployed from repository snapshots and is not connected to GitHub auto-deploys. The public Vercel Function has no provider key; it only reads the public, human-verified JSON file.
+GitHub Actions secrets are available to the workflow because it explicitly maps them into its environment. They are not automatically sent to Vercel and cannot be accessed by browser-side JavaScript. The Vercel production site uses explicit deployments from the GitHub main branch, but the project is not connected for automatic Git-triggered redeploys. The public Vercel Function has no provider key; it only reads the public, human-verified JSON file.
 
 ## Other services not required for this milestone
 
