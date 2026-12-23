@@ -491,48 +491,79 @@ def extract_with_groq(title: str, source_url: str, snippet: str, markdown: str) 
 
 def extract_with_openrouter(title: str, source_url: str, snippet: str, markdown: str) -> dict[str, Any]:
     key = os.environ["OPENROUTER_API_KEY"].strip()
-    model = os.environ.get("OPENROUTER_MODEL", "google/gemma-4-26b-a4b-it:free").strip() or "google/gemma-4-26b-a4b-it:free"
-    payload = {
-        "model": model,
-        "messages": build_extraction_messages(title, source_url, snippet, markdown),
-        "temperature": 0,
-        "max_tokens": 2500,
-        "reasoning_effort": "none",
-        "response_format": {
-            "type": "json_schema",
-            "json_schema": {"name": "student_opportunity", "strict": True, "schema": EXTRACTION_SCHEMA}
-        }
-    }
+    primary_model = os.environ.get(
+        "OPENROUTER_MODEL", "google/gemma-4-26b-a4b-it:free"
+    ).strip() or "google/gemma-4-26b-a4b-it:free"
     headers = {
         "Authorization": f"Bearer {key}",
         "HTTP-Referer": "https://studentbuilder.vercel.app",
-        "X-Title": "StudentBuilder Discovery"
+        "X-Title": "StudentBuilder Discovery",
     }
-    try:
-        data = request_json("https://openrouter.ai/api/v1/chat/completions", headers, payload)
-    except RuntimeError as exc:
-        reason = str(exc).lower()
-        compatibility_issue = "http 400" in reason or any(token in reason for token in (
-            "json_schema", "response_format", "structured output", "not supported"
-        ))
-        if not compatibility_issue:
-            raise
-        fallback = dict(payload)
-        fallback["response_format"] = {"type": "json_object"}
+    messages = build_extraction_messages(title, source_url, snippet, markdown)
+
+    def complete_with_model(model: str) -> dict[str, Any]:
+        payload = {
+            "model": model,
+            "messages": messages,
+            "temperature": 0,
+            "max_tokens": 2500,
+            "reasoning_effort": "none",
+            "response_format": {
+                "type": "json_schema",
+                "json_schema": {
+                    "name": "student_opportunity",
+                    "strict": True,
+                    "schema": EXTRACTION_SCHEMA,
+                },
+            },
+        }
         try:
-            data = request_json("https://openrouter.ai/api/v1/chat/completions", headers, fallback)
-        except RuntimeError as fallback_exc:
-            fallback_reason = str(fallback_exc).lower()
-            if "http 400" not in fallback_reason and not any(token in fallback_reason for token in (
+            return request_json(
+                "https://openrouter.ai/api/v1/chat/completions", headers, payload
+            )
+        except RuntimeError as exc:
+            reason = str(exc).lower()
+            compatibility_issue = "http 400" in reason or any(token in reason for token in (
                 "json_schema", "response_format", "structured output", "not supported"
-            )):
+            ))
+            if not compatibility_issue:
                 raise
-            # Some free provider routes do not implement response_format even when
-            # the router advertises structured output. Keep the JSON-only instruction.
-            fallback.pop("response_format", None)
-            fallback.pop("reasoning_effort", None)
-            data = request_json("https://openrouter.ai/api/v1/chat/completions", headers, fallback)
-    return parse_llm_json(data, "OpenRouter", model)
+            fallback = dict(payload)
+            fallback["response_format"] = {"type": "json_object"}
+            try:
+                return request_json(
+                    "https://openrouter.ai/api/v1/chat/completions", headers, fallback
+                )
+            except RuntimeError as fallback_exc:
+                fallback_reason = str(fallback_exc).lower()
+                if "http 400" not in fallback_reason and not any(token in fallback_reason for token in (
+                    "json_schema", "response_format", "structured output", "not supported"
+                )):
+                    raise
+                # Retain the strict JSON-only prompt when an upstream route
+                # rejects both OpenRouter response_format modes.
+                fallback.pop("response_format", None)
+                fallback.pop("reasoning_effort", None)
+                return request_json(
+                    "https://openrouter.ai/api/v1/chat/completions", headers, fallback
+                )
+
+    errors: list[str] = []
+    # The fixed free endpoint is preferred for repeatable extraction. If it is
+    # unavailable or rate-limited, OpenRouter's free router can select another
+    # currently available free model that supports the requested response mode.
+    fallback_models = [primary_model]
+    if primary_model != "openrouter/free":
+        fallback_models.append("openrouter/free")
+
+    for model in fallback_models:
+        try:
+            data = complete_with_model(model)
+            return parse_llm_json(data, "OpenRouter", model)
+        except Exception as exc:
+            errors.append(f"{model}: {type(exc).__name__}: {str(exc)[:240]}")
+            log(f"OpenRouter model {model} failed; trying fallback when available ({type(exc).__name__}).")
+    raise RuntimeError("OpenRouter extraction failed: " + " | ".join(errors))
 
 
 def extract_with_ai(title: str, source_url: str, snippet: str, markdown: str) -> dict[str, Any]:
