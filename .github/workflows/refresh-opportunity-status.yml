@@ -1,6 +1,11 @@
 name: Refresh verified opportunity status
 
 on:
+  push:
+    branches: ["main"]
+    paths:
+      - "data/discovered/verified.json"
+      - "crawler/refresh_status.py"
   schedule:
     # 06:00 IST every day.
     - cron: "30 0 * * *"
