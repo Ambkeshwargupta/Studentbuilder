@@ -78,5 +78,13 @@
   {
     "category": "other",
     "query": "international undergraduate student research internship fellowship open to India {next_year} official"
+  },
+  {
+    "category": "research",
+    "query": "Madhya Pradesh first year BTech engineering undergraduate internships research fellowships student programmes {academic_year} {next_year} official"
+  },
+  {
+    "category": "events",
+    "query": "Madhya Pradesh student hackathons university innovation challenges engineering competitions registrations {next_year} official"
   }
 ]
