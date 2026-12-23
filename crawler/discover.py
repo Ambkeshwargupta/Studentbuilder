@@ -424,7 +424,7 @@ def parse_llm_json(data: dict[str, Any], provider: str, model: str) -> dict[str,
     # Free-model endpoints sometimes wrap otherwise valid JSON in Markdown fences
     # or add a short preamble. Accept only a single parseable JSON object.
     if raw.startswith("```"):
-        raw = re.sub(r"^\\`\\`\\`(?:json)?\\s*|\\s*\\`\\`\\`$", "", raw, flags=re.IGNORECASE).strip()
+        raw = re.sub(r"^```(?:json)?\\s*|\\s*```$", "", raw, flags=re.IGNORECASE).strip()
     try:
         result = json.loads(raw)
     except json.JSONDecodeError:
