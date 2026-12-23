@@ -7,6 +7,7 @@ on:
       - "crawler/**"
       - "sources/**"
       - "data/discovered/*.json"
+      - "data/major-opportunities.json"
       - ".github/workflows/**"
       - "assets/js/**"
       - "assets/css/**"
@@ -17,8 +18,11 @@ on:
       - "crawler/**"
       - "sources/**"
       - "data/discovered/*.json"
+      - "data/major-opportunities.json"
       - ".github/workflows/**"
       - "assets/js/**"
+      - "assets/css/**"
+      - "*.html"
       - "api/**"
 
 permissions:
@@ -38,11 +42,12 @@ jobs:
 
       - name: Validate crawler syntax, configuration and tests
         run: |
-          python -m py_compile crawler/discover.py crawler/monitor_sources.py crawler/refresh_status.py crawler/test_reliability.py crawler/test_site_ui.py
+          python -m py_compile crawler/discover.py crawler/monitor_sources.py crawler/refresh_status.py crawler/test_reliability.py crawler/test_site_ui.py crawler/test_unstop_discovery.py crawler/test_major_opportunities.py
           python -m json.tool crawler/queries.json > /dev/null
           python -m json.tool sources/monitor.json > /dev/null
           python -m json.tool sources/feeds.json > /dev/null
           python -m json.tool data/sources.json > /dev/null
+          python -m json.tool data/major-opportunities.json > /dev/null
           python -m json.tool data/discovered/pending.json > /dev/null
           python -m json.tool data/discovered/verified.json > /dev/null
           python -m json.tool data/discovered/expired.json > /dev/null
@@ -60,4 +65,5 @@ jobs:
           node --check assets/js/opportunities.js
           node --check assets/js/crawler.js
           node --check assets/js/premium-ui.js
+          node --check assets/js/major-opportunities.js
           node --check api/opportunities.mjs

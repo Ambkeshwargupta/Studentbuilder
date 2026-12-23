@@ -13,9 +13,12 @@ StudentBuilder is an independent, official-source-first student opportunity inde
 - A durable candidate queue in `data/discovered/queue.json`, with retries and bounded processing so unused discoveries are not discarded when daily API limits are reached.
 - A human-review queue in `data/discovered/pending.json`, with source-authority classification and an explicitly heuristic lead-completeness score to help reviewers prioritise evidence gaps.
 - A public crawler status dashboard at `crawler.html`.
+- A separate Major Opportunity Radar at `major-opportunities.html`, with 13 curated picks, source-quality badges, deadline-aware status, searchable category/source filters and clear eligibility/benefit details. Unstop discoveries are labelled as platform listings and never masquerade as official approvals.
 - A daily freshness checker that temporarily hides verified listings when an explicit numeric deadline has passed or a human re-check is overdue.
 - A public opportunity page backed by a same-origin Vercel Function at `/api/opportunities`; the endpoint reads **only** `data/discovered/verified.json` and filters to human-verified open/upcoming records.
 - A daily GitHub Actions workflow and a manual workflow trigger.
+
+The Major Opportunity Radar is a curated editorial shortlist with explicit source badges and India-time deadline expiry. It is separate from the verified-only public feed; Unstop listings remain platform-sourced and carry a clear organiser-recheck warning.
 
 The worker creates **review leads**, not verified listings. It does not decide that an application is open, and it never publishes AI-extracted records to the public verified list. A person must inspect the original organiser page and move a record into the verified file under the rules in [docs/review-workflow.md](docs/review-workflow.md).
 
@@ -26,6 +29,8 @@ The worker creates **review leads**, not verified listings. It does not decide t
 - `assets/js/premium-ui.js` — accessible reveal motion and live monitored-source count
 - `explore.html` — source map and publisher directory
 - `opportunities.html` — human-reviewed, current opportunity listings
+- `major-opportunities.html` — curated high-impact picks from official sources and labelled Unstop organiser listings
+- `data/major-opportunities.json` — source-attributed editorial shortlist; separate from the verified-only public feed
 - `sources.html` — source watchlist
 - `method.html` — discovery and verification standard
 - `contribute.html` — suggest a source through a pre-filled GitHub issue
@@ -33,7 +38,7 @@ The worker creates **review leads**, not verified listings. It does not decide t
 
 ## Discovery pipeline
 
-1. Rotate through category-specific search queries so a bounded search budget covers research, government/private internships, scholarships, hackathons, student leadership, open source and benefits over successive runs.
+1. Rotate through category-specific search queries so a bounded search budget covers research, government/private internships, scholarships, hackathons, student leadership, open source and benefits over successive runs. Two of the six searches per run are reserved for Unstop-specific public listing discovery; the total search budget is unchanged.
 2. Read RSS/Atom feeds and monitor the curated publisher registry. Official pages are checked every six hours; already verified opportunity pages are added to the watchlist automatically.
 3. Use ETag / Last-Modified where available and compare normalized page-content hashes when servers do not support conditional requests.
 4. Add first-time source baselines and meaningful page changes to a durable queue. Existing source URLs are not treated as proof that a page has not changed.

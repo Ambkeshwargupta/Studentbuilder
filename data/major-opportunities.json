@@ -1,0 +1,503 @@
+{
+  "updated_at": "2026-12-23",
+  "timezone": "Asia/Kolkata",
+  "title": "Major opportunities radar",
+  "editorial_note": "A curated shortlist of high-impact student opportunities, scholarships, competitions, research programmes and early-career roles. Every card links to its cited source. Eligibility is programme-specific; read the original terms before applying.",
+  "unstop_note": "Unstop is a discovery and listing platform, not the organiser for every opportunity shown here. Cards marked UNSTOP LISTING are based on the organiser's Unstop listing and should be rechecked with the organiser before you share personal documents or make commitments. Never pay an application or selection fee unless the official organiser terms explicitly establish a legitimate fee.",
+  "items": [
+    {
+      "id": "ideationx-3-sbi-life",
+      "rank": 1,
+      "featured": true,
+      "title": "IdeationX 3.0",
+      "organization": "SBI Life",
+      "category": "competitions",
+      "category_label": "FLAGSHIP BUSINESS INNOVATION CHALLENGE",
+      "status": "open",
+      "source_quality": "unstop_listing",
+      "source_badge": "UNSTOP LISTING · SBI LIFE ORGANISER",
+      "description": "SBI Life's flagship business ideation challenge invites student teams to reimagine the future of life insurance. Submit a concise idea pitch, then progress through detailed solution, zonal semi-final and grand-finale stages.",
+      "eligibility": "Students of any college, specialisation or passing-out year. Teams of 2–4; cross-year, cross-specialisation and cross-college teams are permitted. All members must be currently enrolled. Students whose parent(s) work at SBI Life are not eligible.",
+      "benefit": "Winner: ₹10,00,000; first runner-up: ₹2,00,000; second runner-up: ₹1,00,000, plus certificates and goodies.",
+      "deadline_date": "2026-12-25",
+      "deadline_label": "Registration closes 25 Dec 2026 · 11:59 PM IST",
+      "milestones": [
+        {
+          "date": "2026-12-25",
+          "label": "Registration deadline"
+        }
+      ],
+      "mode": "India-wide · online pitch, later in-person rounds",
+      "highlights": [
+        "All disciplines",
+        "Cross-college teams",
+        "Life-insurance innovation"
+      ],
+      "application_url": "https://unstop.com/competitions/crp-ideationx-30-sbi-life-1826000",
+      "source_url": "https://unstop.com/competitions/crp-ideationx-30-sbi-life-1826000",
+      "organiser_url": "https://ideationx3.com/",
+      "source_label": "SBI Life organiser listing on Unstop",
+      "checked_at": "2026-12-23",
+      "notes": "The public listing says the submission focuses on the life-insurance industry. Check the organiser's own event site and the Unstop rules before preparing your entry."
+    },
+    {
+      "id": "pm-usp-csss-2026-27",
+      "rank": 2,
+      "featured": true,
+      "title": "PM-USP Central Sector Scholarship (CSSS)",
+      "organization": "Ministry of Education · Government of India",
+      "category": "scholarships",
+      "category_label": "NATIONAL MERIT SCHOLARSHIP",
+      "status": "open",
+      "source_quality": "official",
+      "source_badge": "OFFICIAL GOVERNMENT SCHEME",
+      "description": "A national merit-based scholarship for eligible college and university students. The National Scholarship Portal lists fresh AY 2026–27 student applications through 31 December 2026.",
+      "eligibility": "Generally requires a student above the 80th percentile of successful Class XII candidates in the relevant stream, pursuing a regular degree at a recognised institution, with gross family income up to ₹4.5 lakh per year. Applicants must not be receiving another specified merit/state scholarship or fee waiver. Read the full scheme rules.",
+      "benefit": "For eligible B.Tech students, the published guidelines state ₹12,000 per year for the first three years and ₹20,000 for the fourth year, subject to scheme conditions.",
+      "deadline_date": "2026-12-31",
+      "deadline_label": "Student application closes 31 Dec 2026",
+      "milestones": [
+        {
+          "date": "2026-12-31",
+          "label": "Fresh student application deadline"
+        },
+        {
+          "date": "2027-01-15",
+          "label": "Institute / defective application verification deadline"
+        }
+      ],
+      "mode": "India · online application via NSP",
+      "highlights": [
+        "AY 2026–27",
+        "Merit-based",
+        "Regular degree students"
+      ],
+      "application_url": "https://scholarships.gov.in/",
+      "source_url": "https://scholarships.gov.in/All-Scholarships",
+      "organiser_url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+      "source_label": "National Scholarship Portal and official CSSS guidelines",
+      "checked_at": "2026-12-23",
+      "notes": "Do not rely on board percentage alone: the scheme uses the relevant board/stream percentile condition. Check your board's cut-off and all exclusions."
+    },
+    {
+      "id": "aicte-swanath-degree-2026-27",
+      "rank": 3,
+      "featured": true,
+      "title": "AICTE Swanath Scholarship · Technical Degree",
+      "organization": "AICTE · Government of India",
+      "category": "scholarships",
+      "category_label": "TARGETED TECHNICAL EDUCATION SCHOLARSHIP",
+      "status": "open",
+      "source_quality": "official",
+      "source_badge": "OFFICIAL GOVERNMENT SCHEME",
+      "description": "A targeted scholarship for eligible students in AICTE-approved technical programmes. NSP lists AY 2026–27 student applications open through 31 December 2026.",
+      "eligibility": "For eligible categories including orphans; students whose parent(s) died due to COVID-19; wards of Armed Forces/CAPF personnel martyred in action; and specified parent critical-disease or severe accident-disability cases. Family income must not exceed ₹8 lakh; the student must be in a regular AICTE-approved degree/diploma course and must not receive another Central/State/AICTE-sponsored scholarship.",
+      "benefit": "₹50,000 per year under the published AICTE guidelines, subject to eligibility and remaining course duration.",
+      "deadline_date": "2026-12-31",
+      "deadline_label": "Student application closes 31 Dec 2026",
+      "milestones": [
+        {
+          "date": "2026-12-31",
+          "label": "Student application deadline"
+        },
+        {
+          "date": "2027-01-15",
+          "label": "Institute verification deadline"
+        }
+      ],
+      "mode": "India · online application via NSP",
+      "highlights": [
+        "AICTE-approved technical course",
+        "Special eligibility categories",
+        "₹50,000 per year"
+      ],
+      "application_url": "https://scholarships.gov.in/",
+      "source_url": "https://scholarships.gov.in/All-Scholarships",
+      "organiser_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3039_G.pdf",
+      "source_label": "National Scholarship Portal and AICTE Swanath guidelines",
+      "checked_at": "2026-12-23",
+      "notes": "This is not a general scholarship. All special-category, income, course and no-other-government-scholarship conditions must be met."
+    },
+    {
+      "id": "aicte-pragati-degree-2026-27",
+      "rank": 4,
+      "featured": false,
+      "title": "AICTE Pragati Scholarship · Technical Degree",
+      "organization": "AICTE · Government of India",
+      "category": "scholarships",
+      "category_label": "GIRLS IN TECHNICAL EDUCATION",
+      "status": "open",
+      "source_quality": "official",
+      "source_badge": "OFFICIAL GOVERNMENT SCHEME",
+      "description": "A merit-based support scheme for girls entering AICTE-approved technical degree programmes. NSP lists AY 2026–27 student applications through 31 December 2026.",
+      "eligibility": "Girl students admitted to the first year of an AICTE-approved degree course, or second year through lateral entry. Up to two girl children per family may qualify. Family income must not exceed ₹8 lakh. Other scheme terms and exclusions apply.",
+      "benefit": "The published AICTE guidelines state ₹50,000 per year, subject to current scheme rules and verification.",
+      "deadline_date": "2026-12-31",
+      "deadline_label": "Student application closes 31 Dec 2026",
+      "milestones": [
+        {
+          "date": "2026-12-31",
+          "label": "Student application deadline"
+        }
+      ],
+      "mode": "India · online application via NSP",
+      "highlights": [
+        "First-year degree entry",
+        "Lateral-entry second year",
+        "₹50,000 per year"
+      ],
+      "application_url": "https://scholarships.gov.in/",
+      "source_url": "https://scholarships.gov.in/All-Scholarships",
+      "organiser_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf",
+      "source_label": "National Scholarship Portal and AICTE Pragati guidelines",
+      "checked_at": "2026-12-23",
+      "notes": "The published AICTE guideline says no other scholarship/stipend assistance may be received during the course. Reconfirm the currently applicable conditions on NSP."
+    },
+    {
+      "id": "aicte-saksham-degree-2026-27",
+      "rank": 5,
+      "featured": false,
+      "title": "AICTE Saksham Scholarship · Technical Degree",
+      "organization": "AICTE · Government of India",
+      "category": "scholarships",
+      "category_label": "ACCESSIBILITY & TECHNICAL EDUCATION",
+      "status": "open",
+      "source_quality": "official",
+      "source_badge": "OFFICIAL GOVERNMENT SCHEME",
+      "description": "A technical-education scholarship for eligible specially-abled students. NSP lists AY 2026–27 student applications through 31 December 2026.",
+      "eligibility": "Students with at least 40% disability, admitted to the first year of an AICTE-approved degree course or second year through lateral entry. Family income must not exceed ₹8 lakh. Additional current scheme conditions and exclusions apply.",
+      "benefit": "₹50,000 per year under the published AICTE guidelines, subject to eligibility and remaining course duration.",
+      "deadline_date": "2026-12-31",
+      "deadline_label": "Student application closes 31 Dec 2026",
+      "milestones": [
+        {
+          "date": "2026-12-31",
+          "label": "Student application deadline"
+        }
+      ],
+      "mode": "India · online application via NSP",
+      "highlights": [
+        "40% or higher disability",
+        "AICTE-approved degree",
+        "₹50,000 per year"
+      ],
+      "application_url": "https://scholarships.gov.in/",
+      "source_url": "https://scholarships.gov.in/All-Scholarships",
+      "organiser_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2012_G.pdf",
+      "source_label": "National Scholarship Portal and AICTE Saksham guidelines",
+      "checked_at": "2026-12-23",
+      "notes": "This is a targeted scheme, not a general scholarship. The published guidelines also specify that overlapping scholarship/stipend assistance can affect eligibility."
+    },
+    {
+      "id": "ey-techathon-7",
+      "rank": 6,
+      "featured": true,
+      "title": "EY Techathon 7.0 · AI for a Billion Voices",
+      "organization": "EY India",
+      "category": "hackathons",
+      "category_label": "FLAGSHIP CORPORATE INNOVATION CHALLENGE",
+      "status": "open",
+      "source_quality": "official",
+      "source_badge": "OFFICIAL ORGANISER SOURCE",
+      "description": "Build practical, voice-first AI solutions for citizens, frontline workers or businesses. EY's flagship campus innovation challenge accepts cross-discipline and cross-college teams.",
+      "eligibility": "Undergraduate and postgraduate students (part-time or full-time) from any discipline at an Indian college. Indian citizens residing in India, aged 18+ on the participation date. Teams of 1–5; cross-college teams allowed.",
+      "benefit": "₹3,00,000 winner prize; ₹2,00,000 runner-up prize, mentoring and possible pre-placement interview consideration for national finalists under EY's criteria.",
+      "deadline_date": "2027-01-15",
+      "deadline_label": "Registration closes 15 Jan 2027",
+      "milestones": [
+        {
+          "date": "2027-01-15",
+          "label": "Registration deadline"
+        },
+        {
+          "date": "2027-01-17",
+          "label": "Round 1 idea submission deadline"
+        },
+        {
+          "date": "2027-01-26",
+          "label": "Round 2 solution development opens"
+        }
+      ],
+      "mode": "India-wide · team-based",
+      "highlights": [
+        "AI for Every Citizen",
+        "AI for Every Worker",
+        "AI for Every Business"
+      ],
+      "application_url": "https://www.ey.com/en_in/techathon-7",
+      "source_url": "https://www.ey.com/en_in/newsroom/2026/12/ey-launches-techathon-7-challenging-students-to-build-voice-first-ai-solutions-for-india",
+      "organiser_url": "https://www.ey.com/en_in/techathon-7",
+      "secondary_url": "https://unstop.com/competitions/crp-ey-techathon-70-ey-1839992",
+      "source_label": "EY official programme page and 9 Dec 2026 announcement",
+      "checked_at": "2026-12-23",
+      "notes": "Register by 15 January, then submit the idea by 17 January. Read EY's three mission briefs before choosing a team idea."
+    },
+    {
+      "id": "mits-acm-codenite-2027",
+      "rank": 7,
+      "featured": true,
+      "title": "ACM CodeNite 2027",
+      "organization": "ACM Student Chapter · MITS-DU Gwalior",
+      "category": "hackathons",
+      "category_label": "CENTRAL INDIA · NATIONAL-LEVEL HACKATHON",
+      "status": "open",
+      "source_quality": "unstop_listing",
+      "source_badge": "UNSTOP LISTING · MITS ORGANISER POST",
+      "description": "A national-level 12-hour hackathon with an online idea-screening round and an offline finale at MITS Gwalior. Tracks include AI, cybersecurity, agriculture, smart cities, manufacturing and open innovation.",
+      "eligibility": "Undergraduate, engineering and postgraduate students. Teams of 3–4. Online PPT screening; the top 40 teams are invited to the offline finale at MITS Gwalior.",
+      "benefit": "Prizes worth ₹50,000+; cash prizes up to ₹15,000, certificates, food and networking with mentors and judges.",
+      "deadline_date": "2027-01-03",
+      "deadline_label": "Registration closes 3 Jan 2027",
+      "milestones": [
+        {
+          "date": "2027-01-03",
+          "label": "Registration deadline"
+        },
+        {
+          "date": "2027-01-17",
+          "label": "Offline grand finale at MITS Gwalior"
+        }
+      ],
+      "mode": "Online PPT round + offline 12-hour finale · Gwalior",
+      "highlights": [
+        "Top 40 teams invited to campus",
+        "AI & cybersecurity tracks",
+        "Central India"
+      ],
+      "application_url": "https://unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
+      "source_url": "https://unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
+      "organiser_url": "https://mitsgwalior.in/",
+      "source_label": "MITS-DU organiser listing on Unstop",
+      "checked_at": "2026-12-23",
+      "notes": "The listing says the top 40 teams reach the offline stage. Confirm the exact PPT format and current rules in the organiser's attached documents."
+    },
+    {
+      "id": "examate-genai-trainer-2027",
+      "rank": 8,
+      "featured": false,
+      "title": "Generative AI Training Engineer Internship",
+      "organization": "Examate",
+      "category": "internships",
+      "category_label": "PAID GENAI TRAINER INTERNSHIP",
+      "status": "open",
+      "source_quality": "unstop_listing",
+      "source_badge": "UNSTOP LISTING · EMPLOYER POST",
+      "description": "A hands-on Generative AI and Python training role covering LLMs, prompt engineering and student mentoring. It combines technical instruction with practical AI demonstrations.",
+      "eligibility": "The listing says batches 2023–2026 and 2027 final-year students may apply; all academic disciplines are listed as eligible, with preference for M.Tech AI/ML/Data Science. Strong Python, GenAI/LLM and communication skills are expected.",
+      "benefit": "₹20,000–₹30,000 per month based on performance. Approximately 3 months; on-site at assigned college locations, six working days per week. Food/accommodation/travel support is subject to company policy.",
+      "deadline_date": "2027-01-07",
+      "deadline_label": "Registration closes 7 Jan 2027",
+      "milestones": [
+        {
+          "date": "2027-01-07",
+          "label": "Registration deadline"
+        }
+      ],
+      "mode": "On-site · assigned college locations in India",
+      "highlights": [
+        "GenAI & Python training",
+        "Student mentoring",
+        "Batch 2027: final-year only"
+      ],
+      "application_url": "https://unstop.com/jobs/generative-ai-training-engineer-internship-examate-1848043",
+      "source_url": "https://unstop.com/jobs/generative-ai-training-engineer-internship-examate-1848043",
+      "source_label": "Examate employer listing on Unstop",
+      "checked_at": "2026-12-23",
+      "notes": "The listing requires travel/relocation to assigned locations and substantial teaching hours. Read the full schedule and selection process before applying; selection is not guaranteed."
+    },
+    {
+      "id": "cedat-junior-ai-engineer-2027",
+      "rank": 9,
+      "featured": false,
+      "title": "Junior AI Engineer · Entry-Level",
+      "organization": "CEDAT NEXUS",
+      "category": "jobs",
+      "category_label": "REMOTE ENTRY-LEVEL AI ROLE",
+      "status": "open",
+      "source_quality": "unstop_listing",
+      "source_badge": "UNSTOP LISTING · EMPLOYER POST",
+      "description": "An India-wide remote role involving LLM integrations, RAG pipelines, backend APIs, agent workflows and AI feature testing.",
+      "eligibility": "B.Tech/B.E./MCA/M.Sc. in CS, IT, Electronics or related areas—or strong self-taught proof of work. The listing asks for Python, data structures, REST APIs, Git and practical AI/ML or LLM projects. It describes a 0–1 year experience role.",
+      "benefit": "Salary/stipend not stated in the listing. Employment type is described in the detail section as full-time.",
+      "deadline_date": "2027-01-05",
+      "deadline_label": "Registration closes 5 Jan 2027",
+      "milestones": [
+        {
+          "date": "2027-01-05",
+          "label": "Registration deadline"
+        }
+      ],
+      "mode": "Remote · All India",
+      "highlights": [
+        "LLM APIs",
+        "RAG pipelines",
+        "Python / FastAPI / Git"
+      ],
+      "application_url": "https://unstop.com/internships/artifical-inteligence-internship-cedat-nexus-1882609",
+      "source_url": "https://unstop.com/internships/artifical-inteligence-internship-cedat-nexus-1882609",
+      "source_label": "CEDAT NEXUS employer listing on Unstop",
+      "checked_at": "2026-12-23",
+      "notes": "Important listing inconsistency: the listing headline calls this an AI internship, but its details describe a full-time Junior AI Engineer role. Confirm the job type and compensation directly with CEDAT NEXUS before proceeding."
+    },
+    {
+      "id": "hero-campus-challenge-s11",
+      "rank": 10,
+      "featured": true,
+      "title": "Hero Campus Challenge · Season 11 E-Track",
+      "organization": "Hero MotoCorp",
+      "category": "corporate-challenges",
+      "category_label": "FLAGSHIP CORPORATE CAMPUS CHALLENGE",
+      "status": "open",
+      "source_quality": "unstop_listing",
+      "source_badge": "UNSTOP LISTING · HERO MOTOCORP ORGANISER",
+      "description": "Hero MotoCorp's flagship academic innovation challenge. Teams progress through an online assessment, AI-led discussion, solution submissions and a presentation to senior leadership.",
+      "eligibility": "B.Tech/B.E./M.E./M.Tech and dual-degree students from all years. Teams of 1–3; all members must be from the same institute. All members must attempt the online assessment.",
+      "benefit": "E-Track winner: ₹2,50,000, PPI opportunity and listed vehicle reward; first runner-up: ₹1,50,000 and PPI; second runner-up: ₹1,00,000 and PPI. Finalist benefits are subject to organiser terms.",
+      "deadline_date": "2027-01-26",
+      "deadline_label": "Registration closes 26 Jan 2027",
+      "milestones": [
+        {
+          "date": "2027-01-26",
+          "label": "Registration deadline"
+        },
+        {
+          "date": "2027-01-27",
+          "label": "Online assessment window ends"
+        },
+        {
+          "date": "2027-03-04",
+          "label": "Grand finale begins in Delhi/NCR"
+        }
+      ],
+      "mode": "Online rounds + in-person finale · Delhi/NCR",
+      "highlights": [
+        "All engineering years",
+        "Teams of 1–3",
+        "PPI opportunities for top teams"
+      ],
+      "application_url": "https://unstop.com/competitions/crp-hero-campus-challenge-season-11-e-track-hero-campus-challenge-season-11-hero-motocorp-limited-1847518",
+      "source_url": "https://unstop.com/competitions/crp-hero-campus-challenge-season-11-e-track-hero-campus-challenge-season-11-hero-motocorp-limited-1847518",
+      "organiser_url": "https://www.heromotocorp.com/en-in.html",
+      "source_label": "Hero MotoCorp E-Track organiser listing on Unstop",
+      "checked_at": "2026-12-23",
+      "notes": "The listing states all engineering years are eligible, but teams must be from the same institute. Read Hero's terms carefully; the listing says submitted ideas/solutions become Hero MotoCorp's property."
+    },
+    {
+      "id": "propel-pitchfest27",
+      "rank": 11,
+      "featured": false,
+      "title": "Propel Pitchfest27",
+      "organization": "ACIC–BMU Propel · BML Munjal University",
+      "category": "startup",
+      "category_label": "STARTUP & FOUNDER OPPORTUNITY",
+      "status": "open",
+      "source_quality": "unstop_listing",
+      "source_badge": "UNSTOP LISTING · ORGANISER POST",
+      "description": "A pitch and incubation opportunity for early-stage startups and community innovators, with access to investors, mentors, industry networks and possible incubation support.",
+      "eligibility": "Individuals or teams of up to 5. A founder or co-founder must pitch, and the startup should be under 5 years old. Not a general student internship or idea contest without a venture.",
+      "benefit": "Access to 25+ investors/VCs with a collective investment appetite exceeding USD 5 million; investment is not guaranteed and depends on investor decisions. Incubation, mentorship and partner credits are also described.",
+      "deadline_date": "2027-01-07",
+      "deadline_label": "Registration closes 7 Jan 2027 · 11:59 PM IST",
+      "milestones": [
+        {
+          "date": "2027-01-07",
+          "label": "Registration deadline"
+        }
+      ],
+      "mode": "India · startup teams",
+      "highlights": [
+        "Deep tech",
+        "Clean tech",
+        "Mobility",
+        "Community innovation"
+      ],
+      "application_url": "https://unstop.com/competitions/crp-propel-pitchfest27-bml-munjal-university-bmu-gurgaon-1841678",
+      "source_url": "https://unstop.com/competitions/crp-propel-pitchfest27-bml-munjal-university-bmu-gurgaon-1841678",
+      "organiser_url": "https://www.bmu.edu.in/",
+      "source_label": "ACIC–BMU Propel organiser listing on Unstop",
+      "checked_at": "2026-12-23",
+      "notes": "The USD 5 million figure is collective investor appetite, not a prize pool or guaranteed funding. Founder/startup eligibility is essential."
+    },
+    {
+      "id": "gsoc-2027",
+      "rank": 12,
+      "featured": false,
+      "title": "Google Summer of Code 2027",
+      "organization": "Google Open Source",
+      "category": "opensource",
+      "category_label": "GLOBAL OPEN-SOURCE PROGRAMME",
+      "status": "upcoming",
+      "source_quality": "official",
+      "source_badge": "OFFICIAL PROGRAMME TIMELINE",
+      "description": "A global, mentored programme where contributors work with open-source organisations on real projects. Begin exploring organisations and making contributions before applications open.",
+      "eligibility": "Global programme. Check the current GSoC contributor rules for age, residence and contributor eligibility; acceptance depends on a proposal and mentoring-organisation selection.",
+      "benefit": "Mentor-guided open-source project experience and a stipend under the programme rules; amount depends on the official location/size scheme.",
+      "start_date": "2027-03-15",
+      "deadline_date": "2027-03-30",
+      "deadline_label": "Contributor applications: 15–30 Mar 2027 · 18:00 UTC close",
+      "milestones": [
+        {
+          "date": "2027-02-18",
+          "label": "Accepted mentoring organisations published"
+        },
+        {
+          "date": "2027-02-18",
+          "label": "Contributor discussions begin"
+        },
+        {
+          "date": "2027-03-15",
+          "label": "Contributor applications open"
+        },
+        {
+          "date": "2027-03-30",
+          "label": "Contributor application deadline"
+        }
+      ],
+      "mode": "Global · online",
+      "highlights": [
+        "Mentor-guided projects",
+        "12+ week coding period",
+        "Start discussing project ideas in February"
+      ],
+      "application_url": "https://summerofcode.withgoogle.com/",
+      "source_url": "https://developers.google.com/open-source/gsoc/timeline",
+      "source_label": "Google for Developers · official 2027 timeline",
+      "checked_at": "2026-12-23",
+      "notes": "Contributor applications are not open yet. January dates in the GSoC timeline are for mentoring organisations, not student applications."
+    },
+    {
+      "id": "iit-roorkee-spark-2027",
+      "rank": 13,
+      "featured": false,
+      "title": "IIT Roorkee SPARK 2027",
+      "organization": "Indian Institute of Technology Roorkee",
+      "category": "research",
+      "category_label": "RESEARCH FELLOWSHIP WATCH",
+      "status": "upcoming",
+      "source_quality": "official",
+      "source_badge": "OFFICIAL INSTITUTE PROGRAMME",
+      "description": "IIT Roorkee's institute-funded summer research internship programme. The official programme page says the 2027 cycle will launch early next year; application dates have not yet been announced.",
+      "eligibility": "The published programme information requires at least two completed undergraduate semesters. CGPA thresholds listed are 7.5 for IITs/IISc, 8.0 for NITs/IISERs/NISER, and 8.5 for other institutes. Recheck the 2027 call before relying on these thresholds.",
+      "benefit": "The published programme page lists a ₹3,000 per week fellowship, subject to the 2027 call.",
+      "deadline_date": null,
+      "deadline_label": "2027 call expected early next year · date not announced",
+      "milestones": [
+        {
+          "date": "2027-01-01",
+          "label": "Watch the official programme page for the 2027 call"
+        }
+      ],
+      "mode": "On-campus research internship · IIT Roorkee",
+      "highlights": [
+        "Institute-funded",
+        "Research experience",
+        "Requires two completed semesters"
+      ],
+      "application_url": "https://spark.iitr.ac.in/",
+      "source_url": "https://spark.iitr.ac.in/",
+      "source_label": "IIT Roorkee official SPARK page",
+      "checked_at": "2026-12-23",
+      "notes": "Not open yet. Do not interpret this as a live application or assume first-year eligibility before completing two semesters."
+    }
+  ]
+}

@@ -49,6 +49,7 @@ def load_search_queries() -> list[dict[str, str]]:
         query = str(item.get("query", "")).strip()
         return {
             "category": str(item.get("category", "other")),
+            "source": str(item.get("source", "general")).strip().lower() or "general",
             "query": query.replace("{current_year}", str(current_year))
                 .replace("{next_year}", str(next_year))
                 .replace("{academic_year}", academic_year)
@@ -59,6 +60,31 @@ def load_search_queries() -> list[dict[str, str]]:
         if isinstance(item, dict) and str(item.get("query", "")).strip()
     ]
     return valid or [expand(item) for item in DEFAULT_SEARCH_QUERIES]
+
+
+def select_search_queries(
+    search_queries: list[dict[str, str]],
+    max_queries: int,
+    run_slot: int,
+    unstop_budget: int = 2,
+) -> list[dict[str, str]]:
+    """Reserve part of each bounded search run for Unstop without raising provider-call budgets."""
+    if not search_queries:
+        return []
+    total = max(1, min(int(max_queries), len(search_queries)))
+    unstop = [item for item in search_queries if item.get("source") == "unstop"]
+    general = [item for item in search_queries if item.get("source") != "unstop"]
+    reserved = min(max(0, int(unstop_budget)), max(0, total - 1), len(unstop))
+    general_budget = total - reserved
+    selected: list[dict[str, str]] = []
+    if general and general_budget:
+        start = (max(0, int(run_slot)) * general_budget) % len(general)
+        selected.extend(general[(start + offset) % len(general)] for offset in range(general_budget))
+    if unstop and reserved:
+        start = (max(0, int(run_slot)) * reserved) % len(unstop)
+        selected.extend(unstop[(start + offset) % len(unstop)] for offset in range(reserved))
+    return selected
+
 
 CATEGORY_KEYS = {"research", "leadership", "opensource", "events", "learning", "scholarships", "other"}
 ROBOTS_CACHE: dict[str, urllib.robotparser.RobotFileParser | None] = {}
@@ -309,7 +335,8 @@ def merge_candidates(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
             merged[url] = {
                 "url": url, "title": item.get("title") or url_domain(url),
                 "snippets": [], "published_at": item.get("published_at"),
-                "providers": [], "queries": [], "query_category": item.get("query_category", "other")
+                "providers": [], "queries": [], "query_category": item.get("query_category", "other"),
+                "query_sources": []
             }
         row = merged[url]
         if item.get("snippet"):
@@ -324,6 +351,9 @@ def merge_candidates(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
             row["queries"].append(item["query"])
         if item.get("query_category") and row["query_category"] == "other":
             row["query_category"] = item["query_category"]
+        query_source = str(item.get("query_source") or "general")
+        if query_source not in row["query_sources"]:
+            row["query_sources"].append(query_source)
     return list(merged.values())
 
 
@@ -734,6 +764,7 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
         "status_claim_from_page": nullable_text(extraction.get("status_claim"), 120),
         "evidence": evidence, "evidence_status": "quote_checked" if evidence else "missing",
         "review_warnings": warnings, "discovery_methods": candidate.get("providers", []),
+        "discovery_sources": candidate.get("query_sources", []),
         "search_queries": candidate.get("queries", [])[:4],
         "first_seen_at": NOW_ISO, "last_seen_at": NOW_ISO,
         "last_checked_at": NOW_ISO, "seen_count": 1
@@ -768,10 +799,11 @@ def main() -> int:
     max_queries = max(1, min(int(os.environ.get("MAX_SEARCH_QUERIES", "6")), len(search_queries)))
     max_scrapes = max(1, min(int(os.environ.get("MAX_SCRAPES_PER_RUN", "12")), 30))
     max_ai = max(1, min(int(os.environ.get("MAX_AI_EXTRACTIONS", "4")), 10))
-    # Rotate through the query bank so a small per-run budget still covers every topic.
+    # Keep provider calls bounded while guaranteeing two Unstop-focused queries per run.
     run_slot = int(NOW.timestamp() // (12 * 60 * 60))
-    start_index = (run_slot * max_queries) % len(search_queries)
-    selected_queries = [search_queries[(start_index + i) % len(search_queries)] for i in range(max_queries)]
+    unstop_budget = max(0, min(int(os.environ.get("MAX_UNSTOP_SEARCH_QUERIES", "2")), max_queries - 1))
+    selected_queries = select_search_queries(search_queries, max_queries, run_slot, unstop_budget)
+    unstop_queries_selected = sum(1 for item in selected_queries if item.get("source") == "unstop")
 
     discovered_dir = ROOT / "data" / "discovered"
     pending_path = discovered_dir / "pending.json"
@@ -806,7 +838,10 @@ def main() -> int:
         query = item["query"]
         try:
             results = search_tavily(query)
-            raw_candidates.extend([{**result, "query_category": item["category"]} for result in results])
+            raw_candidates.extend([{
+                **result, "query_category": item["category"],
+                "query_source": item.get("source", "general")
+            } for result in results])
             provider_successes += 1
             log(f"Tavily: {len(results)} results for '{item['category']}'.")
         except Exception as exc:
@@ -815,7 +850,10 @@ def main() -> int:
         if os.environ.get("EXA_API_KEY", "").strip():
             try:
                 results = search_exa(query)
-                raw_candidates.extend([{**result, "query_category": item["category"]} for result in results])
+                raw_candidates.extend([{
+                    **result, "query_category": item["category"],
+                    "query_source": item.get("source", "general")
+                } for result in results])
                 provider_successes += 1
                 log(f"Exa: {len(results)} results for '{item['category']}'.")
             except Exception as exc:
@@ -847,6 +885,7 @@ def main() -> int:
             existing_row["last_seen_at"] = NOW_ISO
             existing_row["seen_count"] = int(existing_row.get("seen_count", 1)) + 1
             existing_row["providers"] = sorted(set(existing_row.get("providers", [])) | set(candidate.get("providers", [])))
+            existing_row["query_sources"] = sorted(set(existing_row.get("query_sources", [])) | set(candidate.get("query_sources", [])))
             existing_row["queries"] = list(dict.fromkeys((existing_row.get("queries", []) + candidate.get("queries", []))))[:12]
             continue
         if url in newly_seen:
@@ -1032,6 +1071,13 @@ def main() -> int:
         "queries_requested": max_queries,
         "query_rotation_slot": run_slot,
         "query_categories": sorted(set(item["category"] for item in selected_queries)),
+        "query_sources": sorted(set(item.get("source", "general") for item in selected_queries)),
+        "unstop_search_queries_requested": unstop_queries_selected,
+        "unstop_result_urls": len({
+            normalize_url(str(item.get("url") or ""))
+            for item in raw_candidates
+            if item.get("query_source") == "unstop" and normalize_url(str(item.get("url") or ""))
+        }),
         "search_provider_calls_succeeded": provider_successes,
         "feed_items_found": len(feed_candidates),
         "unique_candidates_found": len(candidates),
@@ -1084,6 +1130,7 @@ def main() -> int:
             handle.write(f"- New review leads: **{inserted}** (page-change updates: {recheck_leads})\n")
             handle.write(f"- New queue items: **{queue_added}** · processed: **{len(processed_keys)}** · remaining: **{len(queue)}**\n")
             handle.write(f"- Search queries: {max_queries} across categories: {', '.join(run_record['query_categories'])}\n")
+            handle.write(f"- Unstop-focused queries: {unstop_queries_selected} · result URLs: {run_record['unstop_result_urls']} (review leads only).\n")
             handle.write(f"- Page scrape attempts: {scrape_attempts} (successful: {scrape_count})\n")
             handle.write(f"- AI extractions: {extraction_count} / {ai_attempts}\n")
             if llm_provider_counts:
