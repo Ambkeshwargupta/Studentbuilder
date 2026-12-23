@@ -65,7 +65,7 @@ jobs:
           git push
 
       - name: Create or update crawler health alert
-        if: always() && steps.discover.outcome == 'failure'
+        if: always() && failure()
         uses: actions/github-script@v7
         with:
           script: |
@@ -90,6 +90,5 @@ jobs:
             } else {
               await github.rest.issues.create({
                 owner: context.repo.owner, repo: context.repo.repo, title, body,
-                labels: ["crawler", "health"]
               });
             }
