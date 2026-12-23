@@ -497,6 +497,7 @@ def extract_with_openrouter(title: str, source_url: str, snippet: str, markdown:
         "messages": build_extraction_messages(title, source_url, snippet, markdown),
         "temperature": 0,
         "max_tokens": 2500,
+        "reasoning": {"effort": "low"},
         "response_format": {
             "type": "json_schema",
             "json_schema": {"name": "student_opportunity", "strict": True, "schema": EXTRACTION_SCHEMA}
@@ -529,6 +530,7 @@ def extract_with_openrouter(title: str, source_url: str, snippet: str, markdown:
             # Some free provider routes do not implement response_format even when
             # the router advertises structured output. Keep the JSON-only instruction.
             fallback.pop("response_format", None)
+            fallback.pop("reasoning", None)
             data = request_json("https://openrouter.ai/api/v1/chat/completions", headers, fallback)
     return parse_llm_json(data, "OpenRouter", model)
 
