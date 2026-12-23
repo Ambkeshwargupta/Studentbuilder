@@ -216,3 +216,10 @@
 @media(prefers-reduced-motion:reduce){
  .major-page *, .major-page *:before, .major-page *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+/* Shared navigation spacing after adding the Major Picks destination. */
+@media(min-width:761px){
+  .main-nav{gap:clamp(10px,1.5vw,21px)}
+  .nav-link{font-size:11px}
+}
+.major-home-kicker{display:flex;align-items:center;gap:10px;font:9px "DM Mono",monospace;letter-spacing:.13em;color:#65738d}
+.major-home-kicker span{display:inline-grid;place-items:center;padding:5px 8px;border-radius:999px;background:#e8efff;color:#4262dc;font-size:8px;letter-spacing:.08em}
