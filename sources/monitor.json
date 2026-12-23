@@ -427,5 +427,71 @@
     "check_interval_hours": 12,
     "enabled": true,
     "seed_initial_scan": true
+  },
+  {
+    "id": "iitj-suraj",
+    "name": "IIT Jodhpur SURAJ Summer Research Programme",
+    "organization": "IIT Jodhpur",
+    "category": "research",
+    "authority": "official",
+    "url": "https://iitj.ac.in/suraj/",
+    "check_interval_hours": 12,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "iith-sure",
+    "name": "IIT Hyderabad SURE Internships",
+    "organization": "IIT Hyderabad",
+    "category": "research",
+    "authority": "official",
+    "url": "https://www.iith.ac.in/news/2026/03/10/Summer-Undergraduate-Research-Exposure/",
+    "check_interval_hours": 12,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "iitm-sfp-ed",
+    "name": "IIT Madras Summer Fellowship — Engineering Design",
+    "organization": "IIT Madras",
+    "category": "research",
+    "authority": "official",
+    "url": "https://ed.iitm.ac.in/summerfellowship.html",
+    "check_interval_hours": 12,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "iitr-spark",
+    "name": "IIT Roorkee SPARK Internship Programme",
+    "organization": "IIT Roorkee",
+    "category": "research",
+    "authority": "official",
+    "url": "https://spark.iitr.ac.in/",
+    "check_interval_hours": 12,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "iitk-surge",
+    "name": "IIT Kanpur SURGE Undergraduate Research Programme",
+    "organization": "IIT Kanpur",
+    "category": "research",
+    "authority": "official",
+    "url": "https://www.iitk.ac.in/surge/",
+    "check_interval_hours": 12,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "iitk-rise",
+    "name": "IIT Kanpur RISE Research Internship",
+    "organization": "IIT Kanpur",
+    "category": "research",
+    "authority": "official",
+    "url": "https://www.iitk.ac.in/oir/iitk-rise",
+    "check_interval_hours": 12,
+    "enabled": true,
+    "seed_initial_scan": true
   }
 ]
