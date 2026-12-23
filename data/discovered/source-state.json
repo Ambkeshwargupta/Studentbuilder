@@ -68,11 +68,6 @@
     "last_error": null,
     "last_changed_at": null
   },
-  "mygov-task": {
-    "last_checked_at": "2026-12-23T09:11:06Z",
-    "status": "error",
-    "last_error": "mygov-task: RuntimeError: HTTP 404"
-  },
   "innovate-india": {
     "source_id": "innovate-india",
     "name": "Innovate India Challenges",
@@ -310,11 +305,6 @@
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
-  },
-  "nccs-updates": {
-    "last_checked_at": "2026-12-23T09:11:06Z",
-    "status": "error",
-    "last_error": "nccs-updates: RuntimeError: HTTP 404"
   },
   "google-summer-code": {
     "source_id": "google-summer-code",
