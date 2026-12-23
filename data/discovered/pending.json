@@ -99,7 +99,7 @@
     "source_page_title": "Innovate India",
     "published_at_from_search": null,
     "lead_completeness_score": 85,
-    "lead_completeness_tier": "complete_lead",
+    "lead_completeness_tier": "partially_complete",
     "lead_completeness_factors": [
       "Eligibility is not explicit in the extracted page evidence."
     ],
@@ -142,7 +142,8 @@
     ],
     "evidence_status": "quote_checked",
     "review_warnings": [
-      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here.",
+      "The title contains the 2024 cycle year while the page claims a 2026 closing date; confirm that the organiser has extended the same call and that the opportunity is still valid."
     ],
     "discovery_methods": [
       "OfficialSourceMonitorBaseline"
@@ -185,7 +186,7 @@
     "source_page_title": "NPTEL Summer/ Winter Internship · NPTEL",
     "published_at_from_search": null,
     "lead_completeness_score": 80,
-    "lead_completeness_tier": "complete_lead",
+    "lead_completeness_tier": "partially_complete",
     "lead_completeness_factors": [
       "A direct application URL was not found verbatim in the source page.",
       "No explicit application date was extracted."
