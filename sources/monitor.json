@@ -56,11 +56,11 @@
   },
   {
     "id": "mygov-task",
-    "name": "MyGov Tasks",
+    "name": "MyGov Official Tasks and Competitions",
     "organization": "MyGov / Government of India",
     "category": "events",
     "authority": "official",
-    "url": "https://www.mygov.in/task/",
+    "url": "https://www.mygov.in/home/do",
     "check_interval_hours": 12,
     "enabled": true,
     "seed_initial_scan": true
@@ -276,11 +276,11 @@
   },
   {
     "id": "nccs-updates",
-    "name": "National Centre for Communication Security Updates",
+    "name": "NCCS Official Announcements and Internship Notices",
     "organization": "Department of Telecommunications",
     "category": "research",
     "authority": "official",
-    "url": "https://nccs.gov.in/public/latest_updates",
+    "url": "https://www.nccs.gov.in/",
     "check_interval_hours": 24,
     "enabled": true,
     "seed_initial_scan": true
@@ -414,6 +414,17 @@
     "authority": "discovery_platform",
     "url": "https://mlh.io/seasons/2027/events",
     "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "iitgn-srip-info",
+    "name": "IIT Gandhinagar SRIP Information Page",
+    "organization": "IIT Gandhinagar",
+    "category": "research",
+    "authority": "official",
+    "url": "https://cse.iitgn.ac.in/academics/srip/",
+    "check_interval_hours": 12,
     "enabled": true,
     "seed_initial_scan": true
   }
