@@ -32,7 +32,7 @@ OpenRouter is retained as a backup, not called in parallel with Groq when Groq s
 - Free models: https://openrouter.ai/collections/free-models
 - API docs: https://openrouter.ai/docs/
 
-The default fallback identifier is `meta-llama/llama-3.3-70b-instruct:free`. OpenRouter free-model availability and request limits vary by model and account. Check your current dashboard before depending on the fallback.
+The default fallback identifier is `google/gemma-4-26b-a4b-it:free`. OpenRouter free-model availability and request limits vary by model and account. Check your current dashboard before depending on the fallback.
 
 ## Save the keys in GitHub
 
@@ -57,7 +57,7 @@ At least one LLM key is required: `GROQ_API_KEY` or `OPENROUTER_API_KEY`. If bot
 Under **Settings → Secrets and variables → Actions → Variables**, you can add:
 
 - `GROQ_MODEL` — defaults to `openai/gpt-oss-120b`. Do not change it unless the new model supports the worker's schema format.
-- `OPENROUTER_MODEL` — defaults to `meta-llama/llama-3.3-70b-instruct:free`.
+- `OPENROUTER_MODEL` — defaults to `google/gemma-4-26b-a4b-it:free`.
 
 ## Local development
 
