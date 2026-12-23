@@ -69,21 +69,23 @@ python crawler/discover.py
 
 The `.env` file is ignored by Git. Never commit it. The worker uses Python's standard library and requires Python 3.10 or newer.
 
-## What the workflow does
+## What the workflows do
 
-- Runs once daily at 08:47 India Standard Time, and can also be started manually.
-- Runs up to six search query calls per configured search provider.
-- Attempts no more than eight Firecrawl page scrapes and two LLM extractions per run by default.
-- Reads the RSS/Atom URLs listed in `sources/feeds.json`.
-- Checks robots.txt before reading feeds and scraping candidate pages; skips a page when disallowed or when the policy cannot be checked.
-- Skips PDF pages in this first implementation to keep parsing costs predictable.
-- Uses Groq GPT-OSS 120B first when `GROQ_API_KEY` is present; falls back to OpenRouter if Groq is unavailable or rejects the request.
-- Adds `llm_provider` and `llm_model` to each review lead for model-use traceability.
-- Stores unreviewed discoveries in `data/discovered/pending.json`.
-- Stores run metrics and errors in `data/discovered/run-log.json`.
-- Never exposes API keys in logs or frontend code.
+- **Discover student opportunities** runs twice daily at 08:47 and 20:47 India Standard Time. It rotates through the query bank, reads RSS feeds, saves every new unique candidate to the durable queue, then processes a bounded batch.
+- The default per-run budget is six search queries per configured provider, eight Firecrawl page-scrape attempts and two LLM extraction attempts. Items not processed remain in `data/discovered/queue.json` and retry with exponential backoff.
+- **Monitor official opportunity sources** runs every six hours. It reads `sources/monitor.json`, uses robots.txt plus conditional HTTP headers (ETag / Last-Modified) where available, and compares page-content hashes when needed. It performs first-time baseline scans and queues meaningful page changes without requiring API keys.
+- Already verified listing pages are added to the monitor dynamically. A changed page temporarily changes its verified listing to `application_status: review_required` until a person checks the current organiser page.
+- **Refresh verified opportunity status** runs daily at 06:00 IST. It flags records with an explicitly parsed numeric deadline in the past or a human verification timestamp older than 14 days. It never declares a listing closed on its own.
+- All three workflows can also be started manually from GitHub Actions.
+- All workers check robots.txt and skip pages when access rules disallow crawling or the policy cannot be checked. They do not bypass logins, paywalls, CAPTCHAs or access controls.
+- PDF pages are skipped by automated page scraping/monitoring to keep parsing costs predictable; PDF notices can still be found by search, but they require manual review.
+- Groq GPT-OSS 120B is attempted first when `GROQ_API_KEY` is present; OpenRouter is the fallback if Groq is unavailable or rejects a request.
+- Each AI-created review lead includes `llm_provider` and `llm_model` for model-use traceability. These fields do not prove that the extracted facts are correct.
+- Unreviewed discoveries stay in `data/discovered/pending.json`. Only human-verified `open` or `upcoming` records are returned by the public opportunities API.
+- Crawler runs, source health, queue counts and freshness alerts are shown on `crawler.html` and recorded in `data/discovered/crawler-status.json`.
+- API keys are never written to crawler data, logs or frontend code. Source monitoring and freshness checks need no new API keys.
 
-To start a run, go to **Actions → Discover student opportunities → Run workflow**. The workflow summary and `run-log.json` contain the actual provider outcomes. A successful key setup cannot be inferred from the public website; a successful Actions run is the integration test.
+To start a run, go to **Actions** and select the workflow you need: **Discover student opportunities**, **Monitor official opportunity sources**, or **Refresh verified opportunity status**. Check the workflow summary and crawler dashboard for actual outcomes. A successful secret setup cannot be inferred from the public site; a successful Actions run is the integration test.
 
 ## Review before publication
 

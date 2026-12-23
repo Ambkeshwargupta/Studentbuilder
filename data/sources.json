@@ -231,5 +231,380 @@
       "Science degrees",
       "INSPIRE"
     ]
+  },
+  {
+    "name": "AICTE National Internship Portal — Listings",
+    "organization": "AICTE / Ministry of Education",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "AMO",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://internship.aicte-india.org/internships",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "National Apprenticeship Training Scheme",
+    "organization": "Ministry of Education",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "NATS",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://nats.education.gov.in/",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "National Scholarship Portal — Student Schemes",
+    "organization": "Government of India",
+    "category": "Scholarships & support",
+    "categoryKey": "scholarships",
+    "kindLabel": "SCHOLARSHIPS",
+    "monogram": "NSP",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://scholarships.gov.in/Students",
+    "tags": [
+      "scholarships",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "MyGov Tasks",
+    "organization": "MyGov / Government of India",
+    "category": "Events & communities",
+    "categoryKey": "events",
+    "kindLabel": "EVENTS / CHALLENGES",
+    "monogram": "MYGOV",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://www.mygov.in/task/",
+    "tags": [
+      "events",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "Innovate India Challenges",
+    "organization": "MyGov / Government of India",
+    "category": "Events & communities",
+    "categoryKey": "events",
+    "kindLabel": "EVENTS / CHALLENGES",
+    "monogram": "INNOV",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://innovateindia.mygov.in/",
+    "tags": [
+      "events",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "NPTEL Summer / Winter Internship",
+    "organization": "NPTEL",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "NPTEL",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://nptel.ac.in/internship",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "MoEFCC Internship Scheme",
+    "organization": "Ministry of Environment, Forest and Climate Change",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "MOEF",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://www.portals.moef.gov.in/internship/eligibility",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "Chips to Startup Internship Opportunities",
+    "organization": "Ministry of Electronics and IT",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "C2S",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://c2s.gov.in/internship.jsp",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "Ministry of External Affairs Internship",
+    "organization": "Ministry of External Affairs",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "MEA",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://internship.mea.gov.in/",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "Common Fellowship Portal",
+    "organization": "Government of India",
+    "category": "Scholarships & support",
+    "categoryKey": "scholarships",
+    "kindLabel": "SCHOLARSHIPS",
+    "monogram": "CFP",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://fellowships.gov.in/",
+    "tags": [
+      "scholarships",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "IIRS External Student Internship",
+    "organization": "IIRS / ISRO",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "IIRS",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://www.iirs.gov.in/content/external-student-internship",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "VSSC Internship and Project Work",
+    "organization": "Vikram Sarabhai Space Centre / ISRO",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "VSSC",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://vsscinternship.vssc.gov.in/HRDD_LOGIN/beforeLoginPage.jsp",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "URSC Student Endeavour",
+    "organization": "U R Rao Satellite Centre / ISRO",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "URSC",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://www.ursc.gov.in/hrd/students.jsp",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "ISTRAC Student Internship",
+    "organization": "ISTRAC / ISRO",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "ISTRAC",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://www.istrac.gov.in/Student_Internship.html",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "ISRO Careers and Opportunities",
+    "organization": "ISRO",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "ISRO",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://www.isro.gov.in/Careers.html",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "Anusandhan National Research Foundation",
+    "organization": "ANRF",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "ANRF",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://anrfonline.in/",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "DRDO Announcements",
+    "organization": "DRDO / Ministry of Defence",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "DRDO",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://drdo.gov.in/drdo/",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "CSIR Announcements",
+    "organization": "CSIR",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "CSIR",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://www.csir.res.in/",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "CSIR Human Resource Development Group",
+    "organization": "CSIR",
+    "category": "Scholarships & support",
+    "categoryKey": "scholarships",
+    "kindLabel": "SCHOLARSHIPS",
+    "monogram": "HRDG",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://csirhrdg.res.in/",
+    "tags": [
+      "scholarships",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "National Centre for Communication Security Updates",
+    "organization": "Department of Telecommunications",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "RESEARCH / INTERNSHIPS",
+    "monogram": "NCCS",
+    "description": "Official publisher page monitored by StudentBuilder for student opportunities and programme updates. A detected change is only a review lead; confirm the current cycle, eligibility and application route on the original page.",
+    "url": "https://nccs.gov.in/public/latest_updates",
+    "tags": [
+      "research",
+      "Official publisher",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "Devfolio Hackathons",
+    "organization": "Devfolio",
+    "category": "Events & communities",
+    "categoryKey": "events",
+    "kindLabel": "DISCOVERY PLATFORM",
+    "monogram": "D",
+    "description": "A discovery platform watched for student opportunities and event announcements. Treat each listing as a lead and verify the original organiser's page, eligibility and dates before publication.",
+    "url": "https://devfolio.co/hackathons",
+    "tags": [
+      "events",
+      "Discovery signal",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "HackerEarth Challenges",
+    "organization": "HackerEarth",
+    "category": "Events & communities",
+    "categoryKey": "events",
+    "kindLabel": "DISCOVERY PLATFORM",
+    "monogram": "HE",
+    "description": "A discovery platform watched for student opportunities and event announcements. Treat each listing as a lead and verify the original organiser's page, eligibility and dates before publication.",
+    "url": "https://www.hackerearth.com/challenges/",
+    "tags": [
+      "events",
+      "Discovery signal",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "Hack2skill Events",
+    "organization": "Hack2skill",
+    "category": "Events & communities",
+    "categoryKey": "events",
+    "kindLabel": "DISCOVERY PLATFORM",
+    "monogram": "H2S",
+    "description": "A discovery platform watched for student opportunities and event announcements. Treat each listing as a lead and verify the original organiser's page, eligibility and dates before publication.",
+    "url": "https://hack2skill.com/",
+    "tags": [
+      "events",
+      "Discovery signal",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "Internshala Internship Listings",
+    "organization": "Internshala",
+    "category": "Research & internships",
+    "categoryKey": "research",
+    "kindLabel": "DISCOVERY PLATFORM",
+    "monogram": "IN",
+    "description": "A discovery platform watched for student opportunities and event announcements. Treat each listing as a lead and verify the original organiser's page, eligibility and dates before publication.",
+    "url": "https://internshala.com/internships/",
+    "tags": [
+      "research",
+      "Discovery signal",
+      "Monitored source"
+    ]
+  },
+  {
+    "name": "Major League Hacking Events",
+    "organization": "Major League Hacking",
+    "category": "Events & communities",
+    "categoryKey": "events",
+    "kindLabel": "DISCOVERY PLATFORM",
+    "monogram": "MLH",
+    "description": "A discovery platform watched for student opportunities and event announcements. Treat each listing as a lead and verify the original organiser's page, eligibility and dates before publication.",
+    "url": "https://mlh.io/seasons/2027/events",
+    "tags": [
+      "events",
+      "Discovery signal",
+      "Monitored source"
+    ]
   }
 ]

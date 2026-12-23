@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "updated_at": null,
+  "discovery": null,
+  "source_monitor": null,
+  "status_refresh": null,
+  "queue": {
+    "total": 0,
+    "queued": 0,
+    "retry_wait": 0,
+    "manual_review": 0
+  },
+  "source_summary": {
+    "configured": 38,
+    "checked": 0,
+    "healthy": 0,
+    "changed": 0,
+    "failed": 0
+  },
+  "alerts": []
+}

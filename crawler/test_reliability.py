@@ -1,0 +1,56 @@
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from discover import normalize_url
+from monitor_sources import parse_page, delta_text, queue_change
+from refresh_status import parse_exact_date
+
+
+class CrawlerReliabilityTests(unittest.TestCase):
+    def test_url_normalization_removes_tracking(self):
+        self.assertEqual(
+            normalize_url("https://example.org/opening?utm_source=x&id=7#section"),
+            "https://example.org/opening?id=7",
+        )
+
+    def test_url_normalization_rejects_unsafe_schemes(self):
+        self.assertEqual(normalize_url("javascript:alert(1)"), "")
+        self.assertEqual(normalize_url("http://user:pass@example.org/"), "")
+        self.assertEqual(normalize_url("http://127.0.0.1/admin"), "")
+
+    def test_html_parser_extracts_visible_text_and_title(self):
+        title, text = parse_page(
+            b"<html><head><title>Student Internship</title></head>"
+            b"<body><nav>Navigation</nav><h1>Applications open</h1>"
+            b"<script>do not index</script><p>Deadline 31 March</p></body></html>"
+        )
+        self.assertEqual(title, "Student Internship")
+        self.assertIn("Applications open", text)
+        self.assertIn("Deadline 31 March", text)
+        self.assertNotIn("do not index", text)
+        self.assertNotIn("Navigation", text)
+
+    def test_change_detector_prefers_added_text(self):
+        delta = delta_text("Old page about students", "Old page about students Applications open for research interns")
+        self.assertIn("Applications open", delta)
+
+    def test_monitor_queue_deduplicates_by_source(self):
+        queue = []
+        first = {"source_id": "iit-srip", "url": "https://example.org", "change_hash": "a"}
+        second = {"source_id": "iit-srip", "url": "https://example.org", "change_hash": "b"}
+        self.assertTrue(queue_change(queue, first))
+        self.assertFalse(queue_change(queue, second))
+        self.assertEqual(len(queue), 1)
+        self.assertEqual(queue[0]["change_hash"], "b")
+        self.assertEqual(queue[0]["attempts"], 0)
+
+    def test_exact_date_parser_is_conservative(self):
+        self.assertEqual(parse_exact_date("2027-03-31"), parse_exact_date("31/03/2027"))
+        self.assertIsNone(parse_exact_date("March 31, 2027"))
+        self.assertIsNone(parse_exact_date("TBD"))
+
+
+if __name__ == "__main__":
+    unittest.main()

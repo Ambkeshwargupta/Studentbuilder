@@ -5,12 +5,16 @@ on:
     branches: [main]
     paths:
       - "crawler/**"
+      - "sources/**"
+      - "data/discovered/*.json"
       - ".github/workflows/**"
       - "assets/js/**"
       - "api/**"
   pull_request:
     paths:
       - "crawler/**"
+      - "sources/**"
+      - "data/discovered/*.json"
       - ".github/workflows/**"
       - "assets/js/**"
       - "api/**"
@@ -30,17 +34,27 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Validate crawler syntax and configuration
+      - name: Validate crawler syntax, configuration and tests
         run: |
-          python -m py_compile crawler/discover.py
+          python -m py_compile crawler/discover.py crawler/monitor_sources.py crawler/refresh_status.py crawler/test_reliability.py
           python -m json.tool crawler/queries.json > /dev/null
-          python -m json.tool data/sources.json > /dev/null
+          python -m json.tool sources/monitor.json > /dev/null
           python -m json.tool sources/feeds.json > /dev/null
+          python -m json.tool data/sources.json > /dev/null
           python -m json.tool data/discovered/pending.json > /dev/null
           python -m json.tool data/discovered/verified.json > /dev/null
+          python -m json.tool data/discovered/expired.json > /dev/null
+          python -m json.tool data/discovered/queue.json > /dev/null
+          python -m json.tool data/discovered/source-state.json > /dev/null
+          python -m json.tool data/discovered/monitor-log.json > /dev/null
+          python -m json.tool data/discovered/queue-history.json > /dev/null
+          python -m json.tool data/discovered/status-alerts.json > /dev/null
+          python -m json.tool data/discovered/crawler-status.json > /dev/null
+          python -m unittest discover -s crawler -p "test_*.py" -v
 
       - name: Validate frontend JavaScript syntax
         run: |
           node --check assets/js/app.js
           node --check assets/js/opportunities.js
+          node --check assets/js/crawler.js
           node --check api/opportunities.mjs
