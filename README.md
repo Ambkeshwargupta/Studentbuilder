@@ -135,13 +135,15 @@ The `.env` file is ignored by Git. Never commit it. The worker uses Python's sta
 
 ## Deployment
 
-A static production snapshot has been deployed at:
+The live production site is:
 
 - https://studentbuilder.vercel.app/
 
-The Vercel project in this release is deployed from repository snapshots and is not yet connected to GitHub for automatic Vercel redeploys. New website-code commits therefore do **not** automatically update the Vercel site; deploy a fresh snapshot after frontend or API changes. The public opportunity data is fetched by `/api/opportunities` from the repository's verified JSON and is cached briefly at the Vercel edge, so editing `verified.json` does not require rebuilding the static pages.
+The production deployment was built from the merged GitHub `main` branch and the primary Vercel domain was assigned to that deployment. The existing Vercel project is still not linked for automatic Git-triggered deployments, so future frontend or API code changes need a fresh Vercel deployment from `main`. The public opportunity data is fetched by `/api/opportunities` from the repository's verified JSON and cached briefly at the Vercel edge, so updating `verified.json` does not require rebuilding the static pages.
 
-A GitHub Pages Actions workflow is also included at `.github/workflows/pages.yml`. To use it instead, open repository Settings → Pages and set the build and deployment source to **GitHub Actions**. Note that GitHub Pages deployment via the separate workflow is not automatic until Pages has been enabled.
+The Crawler Intelligence page is available at `/crawler.html`. It reads the latest committed public status snapshot; source checks and metrics appear after the GitHub Actions workers complete and commit their state.
+
+A GitHub Pages Actions workflow is retained as an optional manual alternative at `.github/workflows/pages.yml`. It is intentionally not triggered on every push because Vercel is the production host. To use GitHub Pages instead, first enable Pages in repository Settings → Pages with **GitHub Actions** as the source, then run that workflow manually.
 
 ## Verification principles
 
