@@ -1,6 +1,11 @@
 name: Discover student opportunities
 
 on:
+  push:
+    branches: ["main"]
+    paths:
+      - "crawler/queries.json"
+      - "crawler/discover.py"
   schedule:
     # Twice daily: 08:47 and 20:47 India Standard Time.
     - cron: "17 3,15 * * *"
