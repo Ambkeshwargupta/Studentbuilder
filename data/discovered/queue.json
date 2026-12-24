@@ -573,9 +573,9 @@
     "_queue_key": "search:https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -598,9 +598,9 @@
     "_queue_key": "search:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -623,9 +623,9 @@
     "_queue_key": "search:https://developers.googleblog.com/using-decision-models-with-a2ui",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -648,9 +648,9 @@
     "_queue_key": "search:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -673,9 +673,9 @@
     "_queue_key": "search:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -698,9 +698,9 @@
     "_queue_key": "search:https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -723,9 +723,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -748,9 +748,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -773,9 +773,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -798,9 +798,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -823,9 +823,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -848,9 +848,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1011,9 +1011,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1036,9 +1036,9 @@
     "_queue_key": "search:https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1061,9 +1061,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1086,9 +1086,9 @@
     "_queue_key": "search:https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1111,9 +1111,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1136,141 +1136,13 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
     ]
-  },
-  {
-    "url": "https://internship.aicte-india.org/internships",
-    "title": "Browse Internships | National Internship Portal",
-    "snippets": [
-      "Browse Internships | National Internship Portal भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of Maharashtra Internship Find your thing All Internships Every live opening across Bharat Remote & Hybrid Work from your hostel room Highest Stipend Best-paid postings first Closing This Week Apply before the gate shuts Browse by State Pick your state, then your district AI / ML & Data The most-applied domain of 2026 Flagship national missions & state portals Indian Army Internship Cyber defence & engineering cell TULIP Smart Cities Internship Ministry of Housing & Urban Affairs CPWD Internship Central Public Works Department — MoHUA National Highways Authority of India Internship NHAI — MoRTH Highways & Infrastructure Panchayati Raj & Rural Internship 2.5 Lakh Gram Panchayats & Jal Jeevan AMRUT 2.0 Water Mission Internship MoHUA Urban Water & Sanitation Mission C-DAC Dashboard Internships via C-DAC, NIELIT & ERNET MoRTH Road Transport Internship Road safety, VAHAN & green mobility Land Ports Authority Internship Integrated Check Posts & border trade Government of Maharashtra Internship Higher & Technical Education Dept (HTED) Internship Report 2025-26 National placement & state metrics Selected Interns Meet who made it this season Impact Reports Placement data, state by state Amrit Sarovar Geotagged Submissions Interactive GIS Water Conservation Map AMRUTAM 2.0 Pin Well Login Well Management Web Admin Portal AICTE Super Admin Nation"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: AICTE National Internship Portal — Listings"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "aicte-internships",
-    "source_authority": "official",
-    "change_hash": "8c18d7d83d927e1837c851d200423d1579ff3a7e0759493d2e1d781889d3110a",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:aicte-internships",
-    "status": "retry_wait",
-    "attempts": 1,
-    "first_seen_at": "2026-12-23T09:11:09Z",
-    "last_seen_at": "2026-12-23T09:11:09Z",
-    "next_retry_at": "2026-12-24T09:12:51Z",
-    "last_error": "Extraction: RuntimeError: OpenRouter failed: OpenRouter did not return a JSON object",
-    "last_attempt_at": "2026-12-23T09:12:51Z"
-  },
-  {
-    "url": "https://internship.aicte-india.org/",
-    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
-    "snippets": [
-      "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students. भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of Maharashtra Internship Find your thing All Internships Every live opening across Bharat Remote & Hybrid Work from your hostel room Highest Stipend Best-paid postings first Closing This Week Apply before the gate shuts Browse by State Pick your state, then your district AI / ML & Data The most-applied domain of 2026 Flagship national missions & state portals Indian Army Internship Cyber defence & engineering cell TULIP Smart Cities Internship Ministry of Housing & Urban Affairs CPWD Internship Central Public Works Department — MoHUA National Highways Authority of India Internship NHAI — MoRTH Highways & Infrastructure Panchayati Raj & Rural Internship 2.5 Lakh Gram Panchayats & Jal Jeevan AMRUT 2.0 Water Mission Internship MoHUA Urban Water & Sanitation Mission C-DAC Dashboard Internships via C-DAC, NIELIT & ERNET MoRTH Road Transport Internship Road safety, VAHAN & green mobility Land Ports Authority Internship Integrated Check Posts & border trade Government of Maharashtra Internship Higher & Technical Education Dept (HTED) Internship Report 2025-26 National placement & state metrics Selected Interns Meet who made it this season Impact Reports Placement data, state by state Amrit Sarovar Geotagged Submissions Interactive GIS Water Conservation M"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: AICTE National Internship Portal"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "aicte-home",
-    "source_authority": "official",
-    "change_hash": "639a0736e471db49b3587bfe5d46f517f7c52676064c1bed7da9e8c48943ac1a",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:aicte-home",
-    "status": "retry_wait",
-    "attempts": 1,
-    "first_seen_at": "2026-12-23T09:11:11Z",
-    "last_seen_at": "2026-12-23T09:11:11Z",
-    "next_retry_at": "2026-12-24T09:12:51Z",
-    "last_error": "Extraction: RuntimeError: OpenRouter failed: OpenRouter did not return a JSON object",
-    "last_attempt_at": "2026-12-23T09:12:51Z"
-  },
-  {
-    "url": "https://scholarships.gov.in/",
-    "title": "NSP : National Scholarship Portal",
-    "snippets": [
-      "NSP : National Scholarship Portal Government of India Ministry of Electronics & Information Technology Academic Year 2026-27 Student Institute Officer Students Students Apply For One Time Registration (OTR) Apply For Scholarship Schemes on NSP Scholarship Eligibility Track Your Payment Aadhaar Seva Kendra Check Aadhaar Seeding Status NSP OTR APP Check UDID details How to seed Aadhaar with the Bank Account Institute Institutes How to fill Registration Form Registration Form Login Know your AISHE Code Get AISHE code UDISE+ website details Officers Officers Login Nodal Officers (Scheme-wise) Grievance Redressal Officers (GROs) Public Public Dashboard Find Institutes on NSP List of Applicants Processed for Scholarships Nodal Officers (Scheme-wise) Nodal Officers (District-wise ) NSP Helpdesk PFMS Helpdesk Grievance Registration CSC Login About NSP Contact us Site map FAQs Student Institute Officer Announcements Student Institute Officer Helpdesk NSP Helpdesk. PFMS Helpdesk VANI - Virtual Assistance By NIC I am still learning.Please forgive me if you find any answer to be inappropriate. Please Select Language × English Hindi Gujarati Tamil OK Close Accessibility Controls Reset Filter Resize Text Dark Contrast Light Contrast Invert Saturation Text Size Increase Text Size Decrease Highlight Links Unhighlight Links Hide Images Show Images Default Cursor Increased Cursor Size Previous Next Students Institutions Officers Public Fellowship Announcements The PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) scheme is now open for fresh applications. Last date to submit applications by student is 31-12-2026. The PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students is now open for receiving Fresh applications. Students who do not belong to Rajasthan, Keralam and Karnataka can submit their applications. Students from these three states (Rajasthan, Keralam and Karnataka) need to wait for some time more. All disabled students must first login in the UDID portal and provide consent to share their UDID details and then submit application in NSP. Otherwise, they will not be able to submit their appli"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: National Scholarship Portal"
-    ],
-    "query_category": "scholarships",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "nsp-home",
-    "source_authority": "official",
-    "change_hash": "9355b67fcd09ffb4a05772d483ba83e628679f94eef78b3b6739a51117f82fb2",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:nsp-home",
-    "status": "retry_wait",
-    "attempts": 1,
-    "first_seen_at": "2026-12-23T09:11:25Z",
-    "last_seen_at": "2026-12-23T09:11:25Z",
-    "next_retry_at": "2026-12-24T09:15:24Z",
-    "last_error": "Extraction: RuntimeError: OpenRouter failed: OpenRouter did not return a JSON object (finish_reason='length', message_keys=['content', 'reasoning', 'reasoning_details', 'refusal', 'role'], content_preview='",
-    "last_attempt_at": "2026-12-23T09:15:24Z"
-  },
-  {
-    "url": "https://scholarships.gov.in/Students",
-    "title": "NSP : National Scholarship Portal NSP : National Scholarship Portal",
-    "snippets": [
-      "NSP : National Scholarship Portal NSP : National Scholarship Portal Government of India Ministry of Electronics & Information Technology Academic Year 2026-27 Student Institute Officer Students Students Apply For One Time Registration (OTR) Apply For Scholarship Schemes on NSP Scholarship Eligibility Track Your Payment Aadhaar Seva Kendra Check Aadhaar Seeding Status NSP OTR APP Check UDID details How to seed Aadhaar with the Bank Account Institute Institutes How to fill Registration Form Registration Form Login Know your AISHE Code Get AISHE code UDISE+ website details Officers Officers Login Nodal Officers (Scheme-wise) Grievance Redressal Officers (GROs) Public Public Dashboard Find Institutes on NSP List of Applicants Processed for Scholarships Nodal Officers (Scheme-wise) Nodal Officers (District-wise ) NSP Helpdesk PFMS Helpdesk Grievance Registration CSC Login About NSP Contact us Site map FAQs Student Institute Officer Announcements Student Institute Officer Helpdesk NSP Helpdesk. PFMS Helpdesk VANI - Virtual Assistance By NIC I am still learning.Please forgive me if you find any answer to be inappropriate. Please Select Language × English Hindi Gujarati Tamil OK Close Accessibility Controls Reset Filter Resize Text Dark Contrast Light Contrast Invert Saturation Text Size Increase Text Size Decrease Highlight Links Unhighlight Links Hide Images Show Images Default Cursor Increased Cursor Size Students Announcements Renewal applications for the \"PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)\" and \"PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh (Merit Based Scheme)\" is currently open in NSP. Closing dates for student application is 31-10-2026 and closing date for institute verification is : 15-11-2026 and closing date for L2 verification is : 30/11/2026 The Portal is open for Academic year 2026-27 from 1'st June 2026 onwards. Students may apply for one merit-based scholarship scheme and one or more welfare-based scholarship schemes from AY 2026–27, as per scheme eligibility criteria. One Time Registration (OTR) is mandatory to avail scholarships. It is a unique number allotted t"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: National Scholarship Portal — Student Schemes"
-    ],
-    "query_category": "scholarships",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "nsp-students",
-    "source_authority": "official",
-    "change_hash": "a207edd473dfa0a5975c965f64da6c40e075f9b92a4d165b4eb63c7f1da85b30",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:nsp-students",
-    "status": "retry_wait",
-    "attempts": 1,
-    "first_seen_at": "2026-12-23T09:11:27Z",
-    "last_seen_at": "2026-12-23T09:11:27Z",
-    "next_retry_at": "2026-12-24T09:15:24Z",
-    "last_error": "Extraction: RuntimeError: OpenRouter failed: OpenRouter did not return a JSON object (finish_reason='length', message_keys=['content', 'reasoning', 'reasoning_details', 'refusal', 'role'], content_preview='",
-    "last_attempt_at": "2026-12-23T09:15:24Z"
   },
   {
     "url": "https://c2s.gov.in/internship.jsp",
@@ -1927,10 +1799,12 @@
     ],
     "published_at": null,
     "providers": [
-      "OfficialSourceMonitorBaseline"
+      "OfficialSourceMonitorBaseline",
+      "Tavily"
     ],
     "queries": [
-      "Initial baseline scan: MeitY Digital India Internship — Eligibility"
+      "Initial baseline scan: MeitY Digital India Internship — Eligibility",
+      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech"
     ],
     "query_category": "research",
     "force_recheck": true,
@@ -1946,8 +1820,12 @@
     "status": "queued",
     "attempts": 0,
     "first_seen_at": "2026-12-23T09:33:23Z",
-    "last_seen_at": "2026-12-23T09:33:23Z",
-    "next_retry_at": "2026-12-23T09:33:23Z"
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-23T09:33:23Z",
+    "seen_count": 2,
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://intern.meity.gov.in/schedules",
@@ -2339,9 +2217,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -2364,9 +2242,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -2389,9 +2267,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -2447,5 +2325,730 @@
     "first_seen_at": "2026-12-24T03:47:42Z",
     "last_seen_at": "2026-12-24T03:47:42Z",
     "next_retry_at": "2026-12-24T03:47:42Z"
+  },
+  {
+    "url": "https://internship.mospi.gov.in/uploads/3308f180-25f8-4043-b920-a7554f7ae61c.pdf",
+    "title": "https://internship.mospi.gov.in/uploads/3308f180-25f8-4043-b920-a7554f7ae61c.pdf",
+    "snippets": [
+      "1 No. A-33022/1/2026-Trg भारत सरकार/Government of India सांि´यकì एवं कायªøम कायाªÆवयन मंýालय Ministry of Statistics & Programme Implementation ±मता िवकास ÿभाग/Capacity Development Division Subject: - National Internship in Official Statistics (NIOS), MoSPI– 2026-27 - Reg. [...] The Ministry of Statistics & Programme Implementation (MoSPI) would be implementing Phase I of the National Internship in Official Statistics (NIOS) 2026-27 for pursuing or completed undergraduate/graduate/post-graduate/research scholars in recognized institutes / universities / research institute with at least one paper in Statistics or Mathematics in their curriculum, within India or abroad. The scheme is as follows: 1. [...] 3. Eligibility: Bonafide students of any recognized University / Institution within India or abroad, fulfilling following conditions shall be eligible to apply for the internship: (a) Under-graduate students, having completed / appeared in the term end exams of second year / 4th semester"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:internship.mospi.gov.in National Internship in Official Statistics NIOS 2026-27 undergraduate eligibility application deadline"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://internship.mospi.gov.in/uploads/3308f180-25f8-4043-b920-a7554f7ae61c.pdf",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://internship.mospi.gov.in/",
+    "title": "Internship Portal",
+    "snippets": [
+      "You need to enable JavaScript to run this app."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:internship.mospi.gov.in National Internship in Official Statistics NIOS 2026-27 undergraduate eligibility application deadline"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://internship.mospi.gov.in/",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://intern.meity.gov.in/public/assets/Files/Digital_India_Internship_Scheme_for_Students_manual.pdf",
+    "title": "https://intern.meity.gov.in/public/assets/Files/Digital_India_Internship_Scheme_for_Students_manual.pdf",
+    "snippets": [
+      "Intended Audience: This document is designed to guide students through the application process for the Digital India Internship Scheme. Table of Contents 1. Home Page 2. Student Guidelines 3. Create New User Account: Intern Registration 4. Intern Login (For Registered Users) 5. Forgot Password 6. Application Form o 6.1. Personal Details o 6.2. Academic Details o 6.3. Reference Details o 6.4. Submit Application 7. Acknowledgement Letter 8. Track Application 9. Internship Offer Letter 10. [...] You will need to provide: • Father’s Name • Gender • Date of Birth • Mobile Number • Statement of Purpose • Applicant Address Additionally, upload the following image files: • Photograph • Signature (Accepted formats: JPG, JPEG, PNG – Maximum size: 50 KB) 6.2. [...] Academic Details Fill in your academic information, which includes: • Current Pursuing Degree • Current Pursuing Year • Stream • Name of the Board/Institute/University • Examination Passed • Year of Passing • Obtained Marks (Percentage"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://intern.meity.gov.in/public/assets/Files/Digital_India_Internship_Scheme_for_Students_manual.pdf",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://intern.meity.gov.in/track-application",
+    "title": "Track Your Applications | Digital India Internship Portal",
+    "snippets": [
+      "Government Emblem इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY # Digital India Internship Portal Government Emblem * About Scheme * Know your Eligibility * Time Schedule * Track Application * User Manual for Internship * Contact Us * List of Selected Candidates Content on this website is owned & provided by Ministry of Electronics & Information Technology (MeitY). Designed, Developed and Hosted by National Informatics Centre."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://intern.meity.gov.in/track-application",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://intern.meity.gov.in/",
+    "title": "Login | Digital India Internship Portal",
+    "snippets": [
+      "# Digital India Internship Portal * About Scheme * Know your Eligibility * Time Schedule * Track Application * User Manual for Internship * Contact Us * List of Selected Candidates [...] #### Purpose An internship is an opportunity for a student to secure first hand and practical work experience under the guidance of a qualified and experienced Supervisor/Mentor. It also aims at active participation in the learning process through experimentation and putting into practice the knowledge acquired in the classrooms. [...] For the larger benefit of the student community and with a view to enrich the management/implementation of its various schemes/programmes, the Ministry of Electronics and Information Technology has decided to notify these \"Internship Guidelines\", to provide a framework for engagement of Interns for a limited period. #### How to Apply Register yourself as an applicant (if not already registered). Click on Login Enter Email-ID, Password and Captcha code given and click on"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://intern.meity.gov.in/",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://intern.meity.gov.in/student/results",
+    "title": "Digital India Internship Portal",
+    "snippets": [
+      "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY Digital India Internship Portal About Scheme Know your Eligibility Time Schedule Track Application User Manual for Internship Contact Us List of Selected Candidates Register Login About Scheme Know your Eligibility Time Schedule Track Application User Manual for Internship Contact Us List of Selected Candidates Register Login 2026 Results Results List of Selected Candidates in Results 2025 Results"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://intern.meity.gov.in/student/results",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://www.merayuva.mp.gov.in/",
+    "title": "MERAYUVA | Home",
+    "snippets": [
+      "# Contact Us \"Mera Yuva Madhya Pradesh Web Portal\" is an initiative by the Government of Madhya Pradesh that provides youth with access to government schemes, career guidance, skill development, and employment opportunities. This platform aims to empower young people and help them become self-reliant and successful. Vishwas Kailash Sarang Minister Sports and Youth Welfare Department M.P. [...] Inspired by Prime Minister Shri Narendra Modi's vision of 'Developed India 2047' and the adept leadership of Chief Minister Dr. Mohan Yadav, the Department of Sports and Youth Welfare has developed the 'Mera Yuva Madhya Pradesh Web Portal.' This innovative platform will serve as a vital medium to connect youth with opportunities in sports, education, skill development, and employment, fostering holistic development of their personality and potential. [...] # Opportunities For Youth Employment Oriented Training of Cosmetology and Nutrition ###### Employment Oriented Training o... Skill development"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:merayuva.mp.gov.in Madhya Pradesh youth student skill development higher education internship opportunity"
+    ],
+    "query_category": "learning",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.merayuva.mp.gov.in/",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://merayuva.mp.gov.in/about-us",
+    "title": "MERAYUVA | About Us",
+    "snippets": [
+      "# About Us The \"Mera Yuva Madhya Pradesh\" web portal is a unique initiative launched by the Department of Sports and Youth Welfare, Government of Madhya Pradesh. This portal serves as a comprehensive platform to empower and make the youth of the state self-reliant. Through this portal, young individuals can access information and services related to government schemes, career guidance, skill development, employment opportunities, entrepreneurship, education, and health. [...] ## Mission The mission of the \"Mera Yuva Madhya Pradesh\" portal is to provide the youth of the state with the necessary resources, information, and opportunities to enhance their capabilities and skills. It acts as a platform that consolidates all government schemes and services in one place, making them easily accessible and effective for young individuals. [...] Opportunities to collaborate with other institutions and youth. Benefit from joint projects and collective efforts. ### How to Register on \"Mera Yuva Ma"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:merayuva.mp.gov.in Madhya Pradesh youth student skill development higher education internship opportunity"
+    ],
+    "query_category": "learning",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://merayuva.mp.gov.in/about-us",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "http://www.merayuva.mp.gov.in/scheme/mukhyamantri-meritorious-student-scheme",
+    "title": "MERAYUVA | Mukhyamantri Meritorious Student Scheme",
+    "snippets": [
+      "# Contact Us Technical Education, Skill Development and Employment Department Sports and Youth Welfare Mukhyamantri Meritorious Student Scheme #### Mukhyamantri Meritorious Student Scheme The Government of Madhya Pradesh will provide financial assistance of ₹1.5 lakh to meritorious students. Under this government scheme, the government will cover the full fee for medical, engineering, management, law, BA, BSc, BCom, nursing, polytechnic, and other graduation courses. [...] Other Higher Education Institutions: For premier institutions in Madhya Pradesh, like the School of Planning and Architecture (SPA) Bhopal, IIM Indore, and other government and state government institutions offering integrated post-graduate programs or similar courses, the entire fee will be borne by the state government. [...] Conditions to Avail Benefits: 1. The student must be a resident of Madhya Pradesh. 2. The annual income of the student's father/guardian must be less than ₹6 lakh. 3. The student must have sec"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:merayuva.mp.gov.in Madhya Pradesh youth student skill development higher education internship opportunity"
+    ],
+    "query_category": "learning",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:http://www.merayuva.mp.gov.in/scheme/mukhyamantri-meritorious-student-scheme",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://www.merayuva.mp.gov.in/scheme/employment-oriented-vocational-training-scheme",
+    "title": "MERAYUVA | Employment-Oriented Vocational Training Scheme",
+    "snippets": [
+      "# Contact Us * Address Tatya Tope Stadium, South TT Nagar, Bhopal, Madhya Pradesh 462003 * Mail to us dsywsportsmp@gmail.com Technical Education, Skill Development and Employment Department Employment/Self-Employment #### Employment-Oriented Vocational Training Scheme Under this scheme, short-term six-month training programs are conducted in various trades at designated Industrial Training Institutes (ITIs). Information about the Scheme: [...] Advertisements are issued through the Directorate via the Commissioner of Public Relations. Upon admission, the respective trainees must deposit ₹350/- at the institute. This scheme does not provide any scholarship. Eligibility Criteria for Availing the Benefits: [...] 1. The educational qualifications vary depending on the trade: * 8th grade for some trades * 10th grade for others * 12th grade for certain trades 2. Selection is based on merit. 3. Applicants must submit their applications to the respective ITIs. 4. Reservation benefits are provid"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:merayuva.mp.gov.in Madhya Pradesh youth student skill development higher education internship opportunity"
+    ],
+    "query_category": "learning",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.merayuva.mp.gov.in/scheme/employment-oriented-vocational-training-scheme",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://www.merayuva.mp.gov.in/register",
+    "title": "MERAYUVA | Register",
+    "snippets": [
+      "हिंदी Site Map Screen Reader Login Home About Us Mera Yuva Department For Youth Ideal Youth Youth Initiative Opportunity Real Life Success Stories Our Initiative Scheme Employment/Self-Employment Education and Scholarship Skill Development and Training Women Welfare Entrepreneurship and Startup Financial Assistance and Loan Sports and Youth Welfare Others Events Media Press Release Print Media Digital Media Gallery Photo Gallery Video Gallery Login Tatya Tope Stadium, South TT Nagar, Bhopal,"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:merayuva.mp.gov.in Madhya Pradesh youth student skill development higher education internship opportunity"
+    ],
+    "query_category": "learning",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.merayuva.mp.gov.in/register",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://mpcost.gov.in/scheme-program/m-p-young-scientist-congress",
+    "title": "M. P. Young Scientist Congress - M.P. Council of Science & Technology, Bhopal",
+    "snippets": [
+      "# About Young Scientist Program Young Scientist Congress-YSC;Young scientist Congress is a yearly programme held during National science day every year. Youth of the state are encouraged to present their original research paper in any branch of science & Technology and financial awards for best research papers with fellowship to all selected young researchers are provided, this programme is continuously held for the past four decades, giving national and international exposure to young and talented researchers of the state. [...] Fellowship to young Scientists-FTYS In continuation to above scheme of YSC, all selected researchers are provided with Fellowship, Travel Grant Assistance daily allowance and others. Financial assistance provided to young budding talent is to work with the latest equipment’s for expansion of their research plans and to work with distinguished scientists of the Country. [...] This will help the FTYS trainees to initiate independently advanced research programme"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:mpcost.gov.in student young scientist research fellowship internship Madhya Pradesh applications"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://mpcost.gov.in/scheme-program/m-p-young-scientist-congress",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://mpcost.gov.in/r-d-projects-programme",
+    "title": "Introduction - M.P. Council of Science & Technology, Bhopal",
+    "snippets": [
+      "# R & D Facilitation Scheme 1. Introduction - Introduction - Objective - Services & Programs (Research/Training) - Research Projects Format - Seminars / Symposium WorkShops - International Travel Grant - Fellowship of Training of Young Scientist (FTYS) - Youth Scientific Planning for Youth Scientists Conference and Training - Silver Jubilee Fellowship - Documentation Validation Transcription of Traditional Knowledge - Projects - Achievements - Photo Gallery - People [...] # Introduction It provides linkage with private sector Industries and provide platform to young scientists and researchers buy inviting eminent personalities of National and International fame, Noble Laureates and experts from various fields of science & technology. This not only helps in students to understand the intricacies of science & technology but also helps them to be updated with the present day scenario in Research and Development. [...] Further all the selected scholars are provided with Financial assistanc"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:mpcost.gov.in student young scientist research fellowship internship Madhya Pradesh applications"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://mpcost.gov.in/r-d-projects-programme",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://mpcost.gov.in/scheme-program/scheme-formats",
+    "title": "Scheme formats - M.P. Council of Science & Technology, Bhopal",
+    "snippets": [
+      "(QAL) Prof. T S Murthy Centre Patent Information Centre Centre for Creative Learning Space Science Research Centre Ujjain Taramandal Dongla Observatory Regional Science Centre Regional Extension Centre Scheme & Program Project Proposal Formats National & State Awards S&T Popularization Scheme Science for Socio Economic Development R & D Facilitation Scheme M. P. Young Scientist Congress Mission Excellence Programme Administration Human Resource Development(HRD) Planning & Monitoring Division [...] and Development (R&D Format) Documentation Validation Transcription of Traditional Knowledge (SVTK Format) Fellowship of Training of Young Scientist (FTYS Format) International Travel Grant (ITG Format) Seminars/Symposia/Workshop (SSW Format) SSW Format Science and Technology Popularization (S&TP Format) Science for Socio Economic Development (SSED Format) Contact Us M.P.Council of Science & Technology Vigyan Bhawan, Nehru Nagar, Bhopal - 462 003 0755-2671800; 2671689 0755-2671600 [...] P. Yo"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:mpcost.gov.in student young scientist research fellowship internship Madhya Pradesh applications"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://mpcost.gov.in/scheme-program/scheme-formats",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://mpcost.gov.in/",
+    "title": "Home - M.P. Council of Science & Technology, Bhopal",
+    "snippets": [
+      "# M. P. Council of Science & Technology MPCST was established under the Madhya Pradesh Society Registration ACT 1973 on 26th October 1981. The Director General, MPCST is the Scientific Advisor to the Govt. of M.P. [...] ## Young Scientist Program M. P. Council of Science and Technology is promoting the young talents of the State by organizing Young Scientist Congress every year. The Congress aims at identifying budding scientists and providing encouragement to their research plans and programs. This Program has attracted considerable attention and achieved appreciable success since its inception in the year 1986. The Council has organized forty M.P. Young Scientist Congress so far, in different parts of the State. [...] All the Participants of MPYSC are encouraged by Awarding fellowship for training in any National Institute under of Council's Scheme \"Fellowship for Training of Young Scientist\" to be availed within one year of participation in MPYSC Selected Participants 41st MPYSC 41s"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:mpcost.gov.in student young scientist research fellowship internship Madhya Pradesh applications"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://mpcost.gov.in/",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://mpcost.gov.in/silver-jubilee-fellowship",
+    "title": "Silver Jubilee Fellowship - M.P. Council of Science & Technology, Bhopal",
+    "snippets": [
+      "To commemorate its twenty fifth year of establishment, the Council initiated a scheme “Silver Jubilee Fellowship” in FY 2007-08. Under this scheme selected brilliant scientists/researchers/academicians, with proven track record, are provided special assistance and support to enable them to pursue fundamental research in priority areas of science and technology and to utilize their expertise in socio-economic development of Madhya Pradesh. [...] The fellowships are fellow specific and not institution specific and have full academic freedom with well-defined objectives and deliverables as identified by MPCST."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:mpcost.gov.in student young scientist research fellowship internship Madhya Pradesh applications"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://mpcost.gov.in/silver-jubilee-fellowship",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://unstop.com/scholarships/post-matric-scholarship-for-obc-students-delhi-2025-26-ministry-of-social-justice-and-empowerment-governmen-1608847",
+    "title": "Post-Matric Scholarship for OBC Students, Delhi (2025–26) - 2025",
+    "snippets": [
+      "# Post-Matric Scholarship for OBC Students, Delhi (2025–26) - 2025 Login Image 2: colored_locationOnline # Post-Matric Scholarship for OBC Students, Delhi (2025–26) ## Ministry of Social Justice and Empowerment, Government of India Team Size Individual Participation Image 3: Post-Matric Scholarship for OBC Students, Delhi (2025–26) / scholarships ## Eligibility School Students [...] ## All that you need to know about Post-Matric Scholarship for OBC Students, Delhi (2025–26) The Post-Matric Scholarship for OBC Students, Delhi (2025–26) is a centrally sponsored scheme funded by the Ministry of Social Justice and Empowerment and implemented by the Department of Welfare of SC/ST/OBC, Delhi. The scholarship supports OBC students pursuing post-matric/post-secondary education by offering monthly financial assistance and reimbursement of compulsory academic fees. [...] Applications are open until 31 March 2026. Selected students can receive up to ₹750 per month, along with full coverage of tui"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2026-27 -site:api.unstop.com"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/scholarships/post-matric-scholarship-for-obc-students-delhi-2025-26-ministry-of-social-justice-and-empowerment-governmen-1608847",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://unstop.com/scholarships/amp",
+    "title": "Got Dreams? Find International & National Scholarships",
+    "snippets": [
+      "Internships Jobs Competitions Quizzes Hackathons Cultural Events Scholarships Conferences Workshops College Festivals Mentorship Articles scholarships ## Under Graduate Scholarship Vahani Scholarship Trust 29 Registered 15 days left School Students Posted 12 Oct'26, 04:59 PM IST 1218 Impressions scholarships ## Kotak Kanya Scholarship 2026-27 Kotak Mahindra Group 3 hours left Undergraduate Postgraduate +5 [...] Posted 7 Oct'26, 03:33 PM IST 3134 Impressions scholarships 20000 ## Engineers' Ring of Honour 2026 IES University, Bhopal 18 Registered 4 days left Undergraduate Postgraduate +5 Posted 18 Sep'26, 12:02 AM IST 17669 Impressions scholarships ## DrillBit Original Voices Challenge - 2026 Drillbit SoftTech India Pvt. Ltd. 72 Registered 10 days left Undergraduate Postgraduate +5 Posted 16 Sep'26, 12:02 PM IST 22025 Impressions scholarships [...] # Sage IT Scholarship India - November 2026 Sage IT 8110 Registered 26 days left Engineering Students Undergraduate +5 Posted 19 May'26, 05:"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2026-27 -site:api.unstop.com"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/scholarships/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://unstop.com/scholarships/merit-scholarship-for-scstobc-students-collegeprofessional-institutions-delhi-2025-26-government-of-nct-of--1608878",
+    "title": "Merit Scholarship for SC/ST/OBC Students (College/Professional Institutions), Delhi (2025–26) - 2025 | 1608878 // Unstop",
+    "snippets": [
+      "# Merit Scholarship for SC/ST/OBC Students (College/Professional Institutions), Delhi (2025–26) The Merit Scholarship for SC/ST/OBC Students (College/Professional Institutions), Delhi (2025–26) is an initiative of the Department for the Welfare of SC/ST/OBC/Minority, Government of NCT of Delhi. The scheme provides financial assistance to meritorious students from SC, ST, OBC, and Minority communitiespursuing UG, PG, diploma, or certificate-level professional and technical courses. Selected students will receive an annual scholarship of up to ₹22,320. [...] Applications are open until 31 March 2026. Eligibility Criteria: Applicants must: * Be an Indian citizen and a domicile of Delhi * Belong to the SC/ST/OBC/Minority category * Have scored at least 60% marks in their previous examination * Have an annual family income less than ₹3,00,000 + (Income limit not applicable for SC/ST students) * Be enrolled in a UG, PG, diploma, or certificate course in a recognised institution (professional"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2026-27 -site:api.unstop.com"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/scholarships/merit-scholarship-for-scstobc-students-collegeprofessional-institutions-delhi-2025-26-government-of-nct-of--1608878",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://unstop.com/scholarships/education-future-international-scholarship-usa-non-usa-2026-education-future-international-scholarship-1665754/amp",
+    "title": "Education Future International Scholarship - USA & Non-USA 2026 - 2026",
+    "snippets": [
+      "# Education Future International Scholarship - USA & Non-USA 2026 ## All that you need to know about Education Future International Scholarship - USA & Non-USA 2026 Education Future International Scholarship - USA & Non-USA 2026 is offered for Bachelors, Masters degree in the field of all courses offered by the universities. The deadline for the sending your application is 20 Apr, 2026. This scholarship is provided by Education Future and the value of this scholarship is Partial Funding, INR 2 lakhs to INR 10 lakhs . This scholarship is open for: Open to Indian nationals. [...] - Degree: Bachelors, Masters - Provided by: Education Future - Deadline: 20 Apr, 2026 - Scholarship value: Partial Funding, INR 2 lakhs to INR 10 lakhs"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2026-27 -site:api.unstop.com"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/scholarships/education-future-international-scholarship-usa-non-usa-2026-education-future-international-scholarship-1665754/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://unstop.com/scholarships/education-future-international-scholarship-2026-education-future-1608864",
+    "title": "Education Future International Scholarship 2026 - 2025",
+    "snippets": [
+      "The Education Future International Scholarship 2026 is a merit-based global scholarship offered by the Education Future organisation. It supports high-achieving Indian students who wish to pursue undergraduate or postgraduate studies abroad at recognized international universities. Selected scholars will receive a financial award ranging from ₹2–10 lakhs to support their overseas education. [...] Applications are open on a rolling basis, with the course start date required to fall between 1 January and 31 October 2026. Eligibility Criteria: Applicants must: * Be an Indian citizen with a valid passport * Be enrolled in or applying for an undergraduate/postgraduate course abroad * Have scored at least 60% in both Class 10 and Class 12 * Demonstrate financial need or lack of sufficient funding for educati..."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2026-27 -site:api.unstop.com"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/scholarships/education-future-international-scholarship-2026-education-future-1608864",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://unstop.com/internships/campus-ambassador-program-samanvay-2026-department-of-management-studies-doms-indian-institute-of-technology-1748006/amp",
+    "title": "Campus Ambassador Program - Department of Management Studies (DoMS), Indian Institute of Technology (IIT), Madras",
+    "snippets": [
+      "Registration Closed # Campus Ambassador Program ## Department of Management Studies (DoMS), Indian Institute of Technology (IIT), Madras Application Deadline 3 Sep'26, 08:00 PM IST Undergraduate Postgraduate Engineering Students Management ## Refer & Win MacBook, iPhone, Apple Watch, Cash and more! Refer now Know more ## Details Become a Campus Ambassador for Samanvay — DoMS IIT Madras' Annual Business Fest! [...] This is an open program, every student who applies is onboarded as a Campus Ambassador and given the opportunity to lead, contribute, and earn recognition through the Registration Leaderboard.This is your chance to build leadership experience, earn a coveted Position of Responsibility (POR), and be part of one of the country's premier B-school fests, all while competing for exciting rewards on our Registration Leaderboard. Rewards & Recognition [...] * Open to all college students, no prior experience required * Solo participation only; no teams * Application window: Septembe"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2027 -site:api.unstop.com"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/internships/campus-ambassador-program-samanvay-2026-department-of-management-studies-doms-indian-institute-of-technology-1748006/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://unstop.com/internships/vbt26-campus-ambassador-opportunity-vision-beyond-tomorrow-avantika-university-1835477/amp",
+    "title": "VBT’26 Campus Ambassador Programme-Duplicate - Avantika University",
+    "snippets": [
+      "# VBT’26 Campus Ambassador Opportunity ## Details - Currently enrolled undergraduate or postgraduate student at a recognized college or university in India. - Students from all academic years and disciplines may apply. - Strong communication, networking, organization, and campus outreach abilities. - Active participation in campus communities, technical clubs, or social media is an advantage. - Prior event management, marketing, or student leadership experience is preferred but not mandatory."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2027 -site:api.unstop.com"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/internships/vbt26-campus-ambassador-opportunity-vision-beyond-tomorrow-avantika-university-1835477/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://unstop.com/internships/campus-ambassador-iit-bombay-1484773",
+    "title": "Campus Ambassador Internship Program at Indian Institute of Technology (IIT), Bombay | Remote",
+    "snippets": [
+      "# Campus Ambassador Internship Program ## Details Become a Campus Ambassador for E-Cell, IIT Bombay Join one of India’s most dynamic and driven entrepreneurship communities through this national-level program, and represent E-Cell, IIT Bombay at your college. ### What’s in it for you? * Student rewards and incentives from top brands like Upstox, StockEdge, VSkills, Digital Vidya, Greensole, and more * A prestigious Certificate of Excellence and Letter of Recommendation from E-Cell, IIT Bombay [...] * Valuable resume-building experience in marketing and leadership * Join a vibrant network of top-performing students and future entrepreneurs across India [...] ### What You'll Do: * Promote E-Cell’s national initiatives and events on your campus * Run engaging campaigns and lead on-ground promotions * Enhance your communication, social media, and leadership ski... Read More If an employer asks you to pay any kind of fee, please notify us immediately. Unstop does not charge any fee from the"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2027 -site:api.unstop.com"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/internships/campus-ambassador-iit-bombay-1484773",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://unstop.com/internships/campus-ambassador-spotlight-media-1837227/amp",
+    "title": "Campus Ambassador - Spotlight Media",
+    "snippets": [
+      "# Campus Ambassador ## Details About the Company Spotlight Media is a US-based news technology company building connections between technology, journalism and the communities that use digital news products. Its campus ambassador program invites university students across India to contribute local perspectives and help strengthen a student community around emerging news technology. Responsibilities [...] - Currently enrolled as an undergraduate or postgraduate student at a university in India; applicants from all academic backgrounds are welcome. - Interest in technology, AI, software, digital media, news technology, business, entrepreneurship, product development, data science, design, marketing or community building."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2027 -site:api.unstop.com"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/internships/campus-ambassador-spotlight-media-1837227/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://unstop.com/internships/campus-ambassador-intern-ofed-campus-lead-represent-ofed-at-your-college-remote-open-worldwide-ofpeople-foun-1848383/amp",
+    "title": "OfEd Campus Lead – Bring Faculty-Verified Internships to Your College | OfEd - Ofpeople Foundation",
+    "snippets": [
+      "# Campus Ambassador Intern (OfEd Campus Lead) – Represent OfEd at Your College / Remote · Open Worldwide ## Details OfPeople Foundation is a Section 8 nonprofit in India. It runs OfEd, where 950+ interns from 600+ colleges publish real work that their faculty review and that builds into a verified Student Passport. We are looking for one student at each college, in any country, to represent OfEd on campus. Responsibilities [...] Duration and hours 3 months, about 3 to 5 hours a week, remote. Start any day. Stipend This is an unpaid internship. Perks - A Campus Ambassador certificate and a letter of recommendation when you meet your goals. - A Campus Lead badge on your Student Passport. - Priority for the OfEd Fellowship (the stipend is for India only). [...] ## Important dates & deadlines? - 6 Jan'27, 12:00 AM IST Registration Deadline"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2027 -site:api.unstop.com"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/internships/campus-ambassador-intern-ofed-campus-lead-represent-ofed-at-your-college-remote-open-worldwide-ofpeople-foun-1848383/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode",
+    "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+    "snippets": [
+      "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to the Federal Risk and Authorization Management Program (FedRAMP), you can now use Service Connect to connect your services and encrypt the traffic between them using only FIPS-approved cipher suites. FIPS is a U.S. and Canadian government standard that specifies the security requirements for cryptographic modules that protect sensitive information. When your tasks use Service Connect TLS and run on FIPS-enabled compute, Amazon ECS automatically configures Service Connect to accept only FIPS-approved AES-GCM cipher suites. On Fargate, you turn on FIPS mode with the fargateFIPSMode account setting. On Managed Instances, you turn it on with the fi"
+    ],
+    "published_at": "Wed, 23 Dec 2026 22:23:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces",
+    "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+    "snippets": [
+      "AWS announces in-place upgrades for Windows 11&nbsp;Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade. The benefit for customers is a direct path to a current Windows release on the WorkSpaces they already run. Upgrades happen in place as new Windows versions arrive, keeping pace with Microsoft's release cadence. Users keep their apps and data during the upgrade, and user profiles and D: drive data are preserved so the work users have done stays with them. The in-place upgrade capability is available in all regions where Amazon WorkSpaces is available. For Windows 11 24H2 and later, you can use standard Microsoft-supported upgrade methods, such as Windows Update, SCCM, or an ISO. The legacy in-place process is optional. Customers who prefer it can still use it, for example to choose wheth"
+    ],
+    "published_at": "Wed, 23 Dec 2026 20:37:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions",
+    "title": "New AWS experience now places builders in four additional AWS Regions",
+    "snippets": [
+      "The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) ap-south-1, and Asia Pacific (Tokyo) ap-northeast-1. With this launch, you can start building in a Region closer to you and your users. When you sign up, AWS assigns your first project a home Region based on the country in your contact address. Until now, your projects were placed in one of three Regions: US East (Ohio) us-east-2, Europe (Stockholm) eu-north-1, or Asia Pacific (Sydney) ap-southeast-2. Starting today, if you are in Ireland, the United Kingdom, India, Japan, or one of 32 other countries and territories, your new projects are placed in a closer Region. You can find your project's home Region in your project settings under \"Additional info.\" For a complete list of country to Region assignment, see AWS Regions for your projects ."
+    ],
+    "published_at": "Wed, 23 Dec 2026 18:11:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "next_retry_at": "2026-12-24T10:24:06Z"
   }
 ]

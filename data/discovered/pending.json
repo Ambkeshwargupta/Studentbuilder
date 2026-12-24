@@ -1,5 +1,349 @@
 [
   {
+    "id": "aa2121607234d2ed",
+    "title": "Internship postings from National Internship Portal",
+    "organization": "All India Council for Technical Education (AICTE)",
+    "description": "National Internship Portal listing verified internship postings across India.",
+    "category": "other",
+    "programme_type": "internship",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://internship.aicte-india.org/internships",
+    "source_domain": "internship.aicte-india.org",
+    "source_authority": "official",
+    "source_page_title": "Browse Internships | National Internship Portal",
+    "published_at_from_search": null,
+    "lead_completeness_score": 65,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence.",
+      "A direct application URL was not found verbatim in the source page.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Canva Designer Intern — Experience One",
+        "source_url": "https://internship.aicte-india.org/internships"
+      },
+      {
+        "field": "organization",
+        "quote": "InternEzy",
+        "source_url": "https://internship.aicte-india.org/internships"
+      },
+      {
+        "field": "location",
+        "quote": "Chennai, Tamil Nadu",
+        "source_url": "https://internship.aicte-india.org/internships"
+      },
+      {
+        "field": "mode",
+        "quote": "Onsite",
+        "source_url": "https://internship.aicte-india.org/internships"
+      },
+      {
+        "field": "duration",
+        "quote": "2 Months",
+        "source_url": "https://internship.aicte-india.org/internships"
+      },
+      {
+        "field": "stipend",
+        "quote": "₹10,000/ month",
+        "source_url": "https://internship.aicte-india.org/internships"
+      },
+      {
+        "field": "seats",
+        "quote": "20 seats",
+        "source_url": "https://internship.aicte-india.org/internships"
+      },
+      {
+        "field": "deadline",
+        "quote": "2 days left",
+        "source_url": "https://internship.aicte-india.org/internships"
+      },
+      {
+        "field": "apply_url",
+        "quote": "https://internship.aicte-india.org/internships/1-INTERNSHIP_17980044676b2b5ef31e199",
+        "source_url": "https://internship.aicte-india.org/internships"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: AICTE National Internship Portal — Listings"
+    ],
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_checked_at": "2026-12-24T10:24:06Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "aicte-internships",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "8c18d7d83d927e1837c851d200423d1579ff3a7e0759493d2e1d781889d3110a",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "a10eeb81c6bab349",
+    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India",
+    "organization": "All India Council for Technical Education (AICTE), Ministry of Education, Government of India",
+    "description": "National Internship Portal connecting Indian students with verified internship opportunities across Government Internships (TULIP, Army, CDAC), Fortune 500 MNCs & Corporates, and MSMEs.",
+    "category": "other",
+    "programme_type": "internship portal",
+    "eligibility": "AICTE, UGC, IGNOU and other students",
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://internship.aicte-india.org/",
+    "source_url": "https://internship.aicte-india.org/",
+    "source_domain": "internship.aicte-india.org",
+    "source_authority": "official",
+    "source_page_title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+    "published_at_from_search": null,
+    "lead_completeness_score": 92,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "Open",
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "National Internship Portal by AICTE,Ministry of Education, Government of India.Internships for AICTE, UGC, IGNOUand other students.",
+        "source_url": "https://internship.aicte-india.org/"
+      },
+      {
+        "field": "description",
+        "quote": "Connecting Indian students with verified opportunities across Government Internships (TULIP, Army, CDAC), Fortune 500 MNCs & Corporates, and MSMEs.",
+        "source_url": "https://internship.aicte-india.org/"
+      },
+      {
+        "field": "eligibility",
+        "quote": "Internships for AICTE, UGC, IGNOU and other students.",
+        "source_url": "https://internship.aicte-india.org/"
+      },
+      {
+        "field": "status_claim",
+        "quote": "Open",
+        "source_url": "https://internship.aicte-india.org/"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: AICTE National Internship Portal"
+    ],
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_checked_at": "2026-12-24T10:24:06Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "aicte-home",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "639a0736e471db49b3587bfe5d46f517f7c52676064c1bed7da9e8c48943ac1a",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "96aea187c9664908",
+    "title": "National Scholarship Portal (NSP) - Scholarship Announcements",
+    "organization": "Ministry of Electronics & Information Technology, Government of India",
+    "description": "National Scholarship Portal for student scholarship applications, including PM-USP CSSS and PM YASASVI schemes for Academic Year 2026-27.",
+    "category": "scholarships",
+    "programme_type": "scholarship_portal",
+    "eligibility": null,
+    "academic_year": "2026-27",
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "source_domain": "scholarships.gov.in",
+    "source_authority": "official",
+    "source_page_title": "NSP : National Scholarship Portal",
+    "published_at_from_search": null,
+    "lead_completeness_score": 77,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "Portal open for Academic year 2026-27 from 1st June 2026 onwards; PM-USP CSSS open for fresh applications with last date",
+    "evidence": [
+      {
+        "field": "academic_year",
+        "quote": "Academic Year 2026-27",
+        "source_url": "https://scholarships.gov.in/"
+      },
+      {
+        "field": "status_claim",
+        "quote": "The PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) scheme is now open for fresh applications. Last date to submit applications by student is 31-12-2026.",
+        "source_url": "https://scholarships.gov.in/"
+      },
+      {
+        "field": "status_claim",
+        "quote": "The PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students is now open for receiving Fresh applications.",
+        "source_url": "https://scholarships.gov.in/"
+      },
+      {
+        "field": "status_claim",
+        "quote": "Renewal applications for the \"PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)\" and \"PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh (Merit Based Scheme)\" is currently open in NSP. Closing dates for student application is 31-12-2026 and closing date for institute verification is : 15-01-2027 and closing date for L2 verification is : 31-01-2027",
+        "source_url": "https://scholarships.gov.in/"
+      },
+      {
+        "field": "status_claim",
+        "quote": "The Portal is open for Academic year 2026-27 from 1'st June 2026 onwards.",
+        "source_url": "https://scholarships.gov.in/"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://scholarships.gov.in/",
+        "source_url": "https://scholarships.gov.in/"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: National Scholarship Portal"
+    ],
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_checked_at": "2026-12-24T10:24:06Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "nsp-home",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "9355b67fcd09ffb4a05772d483ba83e628679f94eef78b3b6739a51117f82fb2",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "ad046e87915c1a20",
+    "title": "NSP : National Scholarship Portal NSP : National Scholarship Portal",
+    "organization": "Government of India Ministry of Electronics & Information Technology",
+    "description": "Renewal applications for the \"PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)\" and \"PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh (Merit Based Scheme)\" is currently open in NSP.",
+    "category": "scholarships",
+    "programme_type": "scholarship",
+    "eligibility": "Students may apply for one merit-based scholarship scheme and one or more welfare-based scholarship schemes from AY 2026–27, as per scheme eligibility criteria.",
+    "academic_year": "2026-27",
+    "location": null,
+    "mode": "online",
+    "stipend_or_benefit": "scholarship",
+    "application_deadline": "31-10-2026",
+    "opening_date": "1'st June 2026",
+    "closing_date": "31-10-2026",
+    "application_url": "https://scholarships.gov.in/otrapplication/#/login-page",
+    "source_url": "https://scholarships.gov.in/Students",
+    "source_domain": "scholarships.gov.in",
+    "source_authority": "official",
+    "source_page_title": "NSP : National Scholarship Portal",
+    "published_at_from_search": null,
+    "lead_completeness_score": 100,
+    "lead_completeness_tier": "complete_lead",
+    "lead_completeness_factors": [],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "currently open",
+    "evidence": [
+      {
+        "field": "academic_year",
+        "quote": "The Portal is open for Academic year 2026-27 from 1'st June 2026 onwards.",
+        "source_url": "https://scholarships.gov.in/Students"
+      },
+      {
+        "field": "application_deadline",
+        "quote": "Closing dates for student application is 31-10-2026",
+        "source_url": "https://scholarships.gov.in/Students"
+      },
+      {
+        "field": "application_url",
+        "quote": "It is a unique number allotted to the candidate for the entire academic career and can be generated through [National Scholarship Portal OTR Registration](https://scholarships.gov.in/otrapplication/#/login-page).",
+        "source_url": "https://scholarships.gov.in/Students"
+      },
+      {
+        "field": "category",
+        "quote": "Renewal applications for the \"PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)\" and \"PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh (Merit Based Scheme)\" is currently open in NSP.",
+        "source_url": "https://scholarships.gov.in/Students"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: National Scholarship Portal — Student Schemes"
+    ],
+    "first_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_checked_at": "2026-12-24T10:24:06Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "nsp-students",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "a207edd473dfa0a5975c965f64da6c40e075f9b92a4d165b4eb63c7f1da85b30",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
     "id": "8b36ca6805a699c0",
     "title": "AWS Student Builder Groups",
     "organization": "AWS",
