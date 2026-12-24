@@ -1,5 +1,37 @@
 [
   {
+    "url": "https://vsscinternship.vssc.gov.in/HRDD_LOGIN/beforeLoginPage.jsp",
+    "title": "HRDD-VSSC Internship and Academic Project Work",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-24T20:39:33Z",
+    "record_id": "76ef8d78372ffd35",
+    "is_update_review": false
+  },
+  {
+    "url": "https://srfp.iitd.ac.in/srf",
+    "title": "Summer Research Fellowship Program 2026 at IIT Delhi",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-24T20:39:33Z",
+    "record_id": "ec4eb96dd6c7ce4e",
+    "is_update_review": false
+  },
+  {
+    "url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship",
+    "title": "IITB Internship",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-24T20:39:33Z",
+    "record_id": "a095795655719228",
+    "is_update_review": false
+  },
+  {
+    "url": "https://c2s.gov.in/internship.jsp",
+    "title": "Hardware & Software Engineering Roles (Inviting Applications for ARM Internships under the C2S Programme)",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-24T20:39:33Z",
+    "record_id": "c167633a75c7c9d7",
+    "is_update_review": false
+  },
+  {
     "url": "https://scholarships.gov.in/Students",
     "title": "NSP : National Scholarship Portal NSP : National Scholarship Portal",
     "outcome": "review_lead_created",

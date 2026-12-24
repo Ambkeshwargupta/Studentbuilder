@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T12:52:10Z",
+  "updated_at": "2026-12-24T20:39:33Z",
   "discovery": {
-    "ran_at": "2026-12-24T10:24:06Z",
+    "ran_at": "2026-12-24T20:39:33Z",
     "queries_requested": 6,
-    "query_rotation_slot": 41622,
+    "query_rotation_slot": 41623,
     "query_categories": [
-      "leadership",
+      "events",
       "learning",
-      "research",
-      "scholarships"
+      "other",
+      "research"
     ],
     "query_sources": [
       "general",
       "unstop"
     ],
     "unstop_search_queries_requested": 2,
-    "unstop_result_urls": 10,
+    "unstop_result_urls": 6,
     "search_provider_calls_succeeded": 6,
     "feed_items_found": 24,
-    "unique_candidates_found": 51,
-    "new_queue_items": 29,
+    "unique_candidates_found": 50,
+    "new_queue_items": 25,
     "queue_processed": 4,
-    "queue_remaining": 118,
+    "queue_remaining": 141,
     "new_page_scrape_attempts": 4,
     "new_pages_scraped": 4,
     "ai_extraction_attempts": 4,
@@ -34,7 +34,7 @@
     "update_review_leads": 0,
     "non_opportunities": 0,
     "skipped": 0,
-    "pending_total": 12,
+    "pending_total": 16,
     "errors": []
   },
   "source_monitor": {
@@ -533,9 +533,9 @@
     "note": "Expired or stale records are hidden from public results until a human re-verifies them."
   },
   "queue": {
-    "total": 120,
-    "queued": 114,
-    "retry_wait": 6,
+    "total": 141,
+    "queued": 139,
+    "retry_wait": 2,
     "manual_review": 0
   },
   "source_summary": {

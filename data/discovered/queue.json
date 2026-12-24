@@ -573,9 +573,9 @@
     "_queue_key": "search:https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -598,9 +598,9 @@
     "_queue_key": "search:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -623,9 +623,9 @@
     "_queue_key": "search:https://developers.googleblog.com/using-decision-models-with-a2ui",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -648,9 +648,9 @@
     "_queue_key": "search:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -673,9 +673,9 @@
     "_queue_key": "search:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -698,9 +698,9 @@
     "_queue_key": "search:https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -723,9 +723,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -748,9 +748,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -773,9 +773,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -798,9 +798,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -823,9 +823,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -848,9 +848,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1011,9 +1011,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1036,9 +1036,9 @@
     "_queue_key": "search:https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1061,9 +1061,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1086,9 +1086,9 @@
     "_queue_key": "search:https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1111,9 +1111,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1136,141 +1136,13 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 12,
+    "seen_count": 13,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
     ]
-  },
-  {
-    "url": "https://c2s.gov.in/internship.jsp",
-    "title": "C2S",
-    "snippets": [
-      "C2S Ministry of Electronics and Information Technology (MeitY) Chips to Startup C2S Chips to Startup C2S Loading... Home → Internship Opportunities Internship Opportunities (Applicable only for C2S funded institutions) 1. Hardware & Software Engineering Roles (Inviting Applications for ARM Internships under the C2S Programme) BUILD WHAT'S NEXT. Ministry of Electronics and Information Technology (Government of India) - ARM | C2S INTERNSHIP PROGRAM 2027. Nomination of students are invited only from 100 academic institutions which are financially supported for implementing approved R&D projects. Location Bangalore Duration BTech / BE: 6 to 11 Month Internships MTech / ME: 11 Month Internships Start Date July 2027 Eligibility Hardware Roles: Pursuing bachelors/masters in ECE or EEE. Software Roles: Pursuing bachelors/masters in ECE, CSE or EEE. 70% across 10th and 12th; greater than 7 CGPA across UG and PG. Applicants should not have any active backlogs Stipend INR 50,000 / month Last date to apply 13 th Dec, 2026 Overall Process A maximum of 5 student nominations will be accepted per university across all roles. Each eligible candidate will be invited to participate in online assessments, students who clear the assessment will be invited for further technical interviews. Final round of interviews may require travel to Bangalore. *Please note that the travel and accommodation should be arranged by the candidate on their own. Job description for Hardware Engineering & Software Engineering HARDWARE ENGINEERING Eligible disciplines: ECE / EEE ROLES & RESPONSIBILITIES: Develop high-performance, power-efficient IP with design teams. Analyze existing tools for enhancements and automation; trial new tools. Verify IP using constrained random simulation with SystemVerilog testbenches, emulation, FPGA platforms and formal methods. Implement Arm IP in silicon process nodes using design automation tools. Develop Arm IP-based system solutions for mobile, IoT, data centres and other markets. Write IP and system specifications; analyze trade-offs using software or hardware models. Provide verification and implementation support throughout the design lifecycle up to customer delive"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: Chips to Startup Internship Opportunities"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "c2s-internship",
-    "source_authority": "official",
-    "change_hash": "ccdf65a13f52aeb0360f1f8418a00fde251b0ce51d9cc8962995f55ad0470fed",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:c2s-internship",
-    "status": "retry_wait",
-    "attempts": 1,
-    "first_seen_at": "2026-12-23T09:11:44Z",
-    "last_seen_at": "2026-12-23T09:11:44Z",
-    "next_retry_at": "2026-12-24T09:19:08Z",
-    "last_error": "Extraction: RuntimeError: OpenRouter failed: OpenRouter did not return a JSON object (finish_reason='length', message_keys=['content', 'reasoning', 'reasoning_details', 'refusal', 'role'], content_preview='",
-    "last_attempt_at": "2026-12-23T09:19:08Z"
-  },
-  {
-    "url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship",
-    "title": "IITB Internship",
-    "snippets": [
-      "IITB Internship About The Awards: IITB Research Internship Award is designed to be an educational and professional research experience. These awards are available for specific research projects. The details of these projects are made available to the candidates so that they can apply for projects of their interest and can prepare themselves well for a rigorous selection procedure. The number of interns will be restricted to the number of projects available. The selected interns are required to work full time for four to six months on the project and will be given a fixed stipend of Rs. 15,000/- per month. Campus accommodation on sharing basis is subject to availability and applicable for non Mumbai candidates. Kindly visit the \" How To Apply \" page for applying. Click on the following link: Login here for submitting application form Important Dates: Task Tentative Timeline Start and Last Date for submission of Application form Extended till 5.30 PM, September 29 th , 2026 Shortlisted Candidate Details 24 th October, 2026 onwards. Dates for Interview 29 th October to 06 th November, 2026 Selection Process Results will be declared by December 10 th , 2026 Joining of Internship 4 th week of January 2027 Duration of Internship 4 to 6 months About IITB: IIT Bombay has made concerted efforts to align its R&D focus with the national goal of achieving technological self-reliance. Students and faculty conduct research projects in thrust areas of science and engineering. Its preeminent position at the cutting-edge of research is reflected in its impressive list of research projects, which cater to both our national needs and global developments. Education and research are the twin pillars of IITB and the ambience is one in which new ideas and creativity can flourish. A key goal of the Institute is to provide a creative atmosphere in which higher studies and research thrive amongst the students and the faculty. IIT Bombay's commitment to merging education with the creation of knowledge provides a fertile ground for productive research that has led to a range of scientific and technological achievements. We feel that the main ingredient for successful R & D is enthusiastic "
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: IIT Bombay Research Internship Awards"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "iitb-ircc",
-    "source_authority": "official",
-    "change_hash": "150f2360ab69b3fae5820baf93921b635315ec7adc932a7d331f863b719af2df",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:iitb-ircc",
-    "status": "retry_wait",
-    "attempts": 1,
-    "first_seen_at": "2026-12-23T09:11:52Z",
-    "last_seen_at": "2026-12-23T09:11:52Z",
-    "next_retry_at": "2026-12-24T09:22:30Z",
-    "last_error": "Extraction: RuntimeError: OpenRouter failed: HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: meta-llama/llama",
-    "last_attempt_at": "2026-12-23T09:22:30Z"
-  },
-  {
-    "url": "https://srfp.iitd.ac.in/srf",
-    "title": "Summer Research Fellowship Program 2026 at IIT Delhi",
-    "snippets": [
-      "Summer Research Fellowship Program 2026 at IIT Delhi INDIAN INSTITUTE OF TECHNOLOGY DELHI Summer Research Fellowship Program 2026 For Undergraduate and Postgraduate Students Contact Us IIT Delhi has instituted a prestigious Summer Research Fellowship Programme . It provides an opportunity to exceptionally qualified undergraduate and postgraduate students to execute innovative research and development projects under the guidance of IIT Delhi faculty. The students at different engineering institutes except IIT Delhi in India or abroad, who are within Top ten ranks in their respective programme/branch, are eligible to apply. About the Fellowship 📅 Duration The Fellowship work can be done in a period of 8 weeks during the institute vacation period Fellowship Period: 13th May 2026 - 13th July 2026 💰 Support & Benefits Travel Allowance: Cost of travel (Sleeper class) within the country, to and from IIT Delhi Accommodation: Free boarding and lodging in Institute hostels during the visit Fellowship Amount: ₹2000/- per week as stipend Registration: No registration fees for visiting students The selected fellow will be required to get insured against any eventuality for the period of stay. The student will have to bear the insurance charges (covering accident and accidental death). Eligibility Criteria 🎓 Undergraduate Students Students from engineering institutes (except IIT Delhi) Completed at least 2 years of study Within top ten ranks in respective programme/branch 📚 Postgraduate Students (M.Tech/M.E.) Students from institutes (except IIT Delhi) Completed at least 1st Semester of study Within top ten ranks AND at least 70% or CGPA 7.00 (on 10-point scale) How to Apply 📌 Online Application Portal: https://srfp.iitd.ac.in/srf/login.php 📎 Required Documents to Upload: Photograph - JPG format, 200x230 pixels, maximum size 100KB Consolidated Grade Card - PDF format Rank Certificate - PDF format No Objection Certificate (NOC) - PDF format from parent institution stating the starting and ending dates for carrying out full-time research work at IIT Delhi The uploaded documents should be clear and legible, without which the application is liable to be rejected. Note: The candid"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: IIT Delhi Summer Research Fellowship"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "iitd-srfp",
-    "source_authority": "official",
-    "change_hash": "89dcd11046f7d73c3a638d7a422d7ba366147853af0a0dc4d53946c3720c275c",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:iitd-srfp",
-    "status": "retry_wait",
-    "attempts": 1,
-    "first_seen_at": "2026-12-23T09:11:56Z",
-    "last_seen_at": "2026-12-23T09:11:56Z",
-    "next_retry_at": "2026-12-24T09:22:30Z",
-    "last_error": "Extraction: RuntimeError: OpenRouter failed: HTTP 404 from openrouter.ai: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: meta-llama/llama",
-    "last_attempt_at": "2026-12-23T09:22:30Z"
-  },
-  {
-    "url": "https://vsscinternship.vssc.gov.in/HRDD_LOGIN/beforeLoginPage.jsp",
-    "title": "HRDD-VSSC HRDD-VSSC",
-    "snippets": [
-      "HRDD-VSSC HRDD-VSSC INTERNSHIP CURRENT INTERNSHIP SLOT : Online application submission for INT 08: 1 st NOVEMBER 2026 - 31 st JANUARY 2027 is closed NEXT INTERNSHIP SLOT: INT 09- 01 st May 2027 to 31 st July 2027 Application Submission Window: 15 th February 2027 10AM to 15 th March 2027 11.59PM INTERNSHIP INSTRUCTIONS For any queries, please send mail to o_hrdd@vssc.gov.in ACADEMIC PROJECT WORK 1. For BE/ BTech/ BSc/ Diploma: Please click the link for downloading form. (Downloaded form is to be duly filled up, approved and sent to the mail ID mentioned in the application form, before due date.) Application submission closed for the project slot 01 st January 2027 - 31 st March 2027 Next Slot: 01 st April 2027 - 30 th June 2027 Last date for application submission 15 th February 2027 2. For M E/M Tech/Integrated MTech/M Sc/ Integrated M Sc/BS-MS Online application submission window closed for the project slot 01 st January 2027 - 30 th June 2027 Next Slot: 1 st July 2027 - 31 th December 2027 Online application submission window: 14 th April 2027 10:00 AM to 14 th May 2027 11.59 PM PROJECT WORK INSTRUCTIONS 3. For PhD: Please click the link for downloading form. (Downloaded form is to be duly filled up, approved and sent to the mail ID mentioned in the application form.) Please Note: Online application is for M E/M Tech, MSc & Integrated ME/M.Tech/ MSc and BS-MS applicants only. Applicants of other courses (BE/ BTech/ BSc/ Diploma and PhD) are requested to sent the duly filled downloaded form to the mail id mentioned in the form. Online Application for Project Work (ME/M Tech/Integrated ME/Integrated M Tech/M Sc/Integrated M Sc/BS-MS)"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: VSSC Internship and Project Work"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "vssc-internship",
-    "source_authority": "official",
-    "change_hash": "450c41906f89c4ff24451776adb9960ef9fd721b65e0b43d8f8bf979d7b2e50b",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:vssc-internship",
-    "status": "retry_wait",
-    "attempts": 1,
-    "first_seen_at": "2026-12-23T09:11:59Z",
-    "last_seen_at": "2026-12-23T09:11:59Z",
-    "next_retry_at": "2026-12-24T09:24:09Z",
-    "last_error": "Extraction: RuntimeError: OpenRouter failed: HTTP 429 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limit",
-    "last_attempt_at": "2026-12-23T09:24:09Z"
   },
   {
     "url": "https://www.ursc.gov.in/hrd/students.jsp",
@@ -1895,10 +1767,12 @@
     ],
     "published_at": null,
     "providers": [
-      "OfficialSourceMonitorBaseline"
+      "OfficialSourceMonitorBaseline",
+      "Tavily"
     ],
     "queries": [
-      "Initial baseline scan: Madhya Pradesh Young Scientist Congress"
+      "Initial baseline scan: Madhya Pradesh Young Scientist Congress",
+      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student"
     ],
     "query_category": "events",
     "force_recheck": true,
@@ -1914,8 +1788,12 @@
     "status": "queued",
     "attempts": 0,
     "first_seen_at": "2026-12-23T09:33:41Z",
-    "last_seen_at": "2026-12-23T09:33:41Z",
-    "next_retry_at": "2026-12-23T09:33:41Z"
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-23T09:33:41Z",
+    "seen_count": 2,
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://career.rgpv.ac.in/",
@@ -1925,10 +1803,12 @@
     ],
     "published_at": null,
     "providers": [
-      "OfficialSourceMonitorBaseline"
+      "OfficialSourceMonitorBaseline",
+      "Tavily"
     ],
     "queries": [
-      "Initial baseline scan: RGPV Career and Campus Placement Portal"
+      "Initial baseline scan: RGPV Career and Campus Placement Portal",
+      "site:career.rgpv.ac.in Madhya Pradesh technical university campus placement recruitment career opportunity students"
     ],
     "query_category": "other",
     "force_recheck": true,
@@ -1944,8 +1824,12 @@
     "status": "queued",
     "attempts": 0,
     "first_seen_at": "2026-12-23T09:33:43Z",
-    "last_seen_at": "2026-12-23T09:33:43Z",
-    "next_retry_at": "2026-12-23T09:33:43Z"
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-23T09:33:43Z",
+    "seen_count": 2,
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://unstop.com/internships/rd-engineering-internship-valeo-1825178/amp",
@@ -2217,9 +2101,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -2242,9 +2126,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -2996,9 +2880,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -3021,9 +2905,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -3046,9 +2930,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-24T10:24:06Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -3108,5 +2992,630 @@
     "first_seen_at": "2026-12-24T12:52:35Z",
     "last_seen_at": "2026-12-24T12:52:35Z",
     "next_retry_at": "2026-12-24T12:52:35Z"
+  },
+  {
+    "url": "https://www.mpysc.in/guideline.php",
+    "title": "41st M.P. Young Scientist Congress Awards - M.P. Council of Science and Technology",
+    "snippets": [
+      "# M.P. Council of Science and Technology ##### An Autonomous Organisation of Govt. of Madhya Pradesh - flexslider ### Guideline for Abstract / Paper Submission ##### GUIDELINES FOR PREPARING ABSTRACT ###### (Should be uploaded online and 4 hard copies) - Minimum 250 words and maximum 300 words. - The abstract must be written in English and its extent is limited to one A4 page in the following pattern. [...] ##### GUIDELINES FOR PREPARING FULL PAPER ###### (Submit 4 hard copies by Post and PDF file by email on mpysc.in@gmail.com) - Abstract - Introduction - Experimental details, methods, materials, etc. - Observations, Results and Discussion, Tables, Diagrams etc. - Conclusions - Acknowledgement - References as per internationally accepted style [...] ##### Our Contact M.P. Council of Science and Technology Vigyan Bhawan, Nehru Nagar, Bhopal - 462 003 Phone - +91 - 0755-2433162 E-mail - mpysc.in@gmail.com ##### Quick Links - Home - About MPCST - Photo Gallery - Contact ##### Young Scien"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.mpysc.in/guideline.php",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://www.mpysc.in/pdf/Revised_List_Selected_Participants_41stMPYSC.pdf",
+    "title": "https://www.mpysc.in/pdf/Revised_List_Selected_Participants_41stMPYSC.pdf",
+    "snippets": [
+      "Page 1 of 19 41st M.P. Young Scientist Congress February 26-28, 2026 The M.P. Council of Science and Technology (MPCST) has finalized the list of participants selected to present their research papers at the 41st M.P. Young Scientist Congress is scheduled to take place from February 26 to 28, 2026, in Bhopal. A sample copy of the Evaluation Sheet is available on website www.mpysc.in and also on portal \"M.P. [...] Young Scientist Congress\" at Council's website www.mpcost.gov.in , which provides the criteria for evaluation of research paper/presentation. The selected participants should prepare a power point presentation limiting to 10 minutes oral presentation followed by discussion/interaction. Please note that: 1. Photo Identity Card is mandatory to be shown at the time of registration and presentation. 2. [...] Free shared accommodation and reimbursement of actual train fare (limited to 3AC class) or bus fare will be provided to outstation participants attending the programme at Bhop"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.mpysc.in/pdf/Revised_List_Selected_Participants_41stMPYSC.pdf",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://www.mpysc.in/pdf/Abstract_Booklet-MPYSC_2025.pdf",
+    "title": "https://www.mpysc.in/pdf/Abstract_Booklet-MPYSC_2025.pdf",
+    "snippets": [
+      "The Madhya Pradesh Young Scientist Congress is being organized every year since 1986 with the objective of generating interest in research work among the meritorious young scientiﬁc talents of Madhya Pradesh and to encourage them in this direction. The Vikramotsav comprising of Rashtriya Vaigyanik Sammelan and 40th Madhya Pradesh Yuva Vaigyanik Sammelan is being organized by the Madhya Pradesh Council of Science and Technology at Ujjain during March 27-29, 2025. [...] The research papers in 17 S&T subjects are expected to be presented by the Yuva Vaigyanik of MP. On this occasion, meritorious young scientists will be identiﬁed and felicitated. I am sure that under the guidance of Honourable Chief Minister of Madhya Pradesh, Dr. [...] YOUNG SCIENTIST CONGRESS Science and innovation are the driving forces behind progress and nurturing young minds in this domain is crucial for a brighter future. The Madhya Pradesh Young Scientist Congress (MPYSC), organized annually by the Madhya Pradesh"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.mpysc.in/pdf/Abstract_Booklet-MPYSC_2025.pdf",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://www.mpysc.in/incentive.php",
+    "title": "41st M.P. Young Scientist Congress Awards - M.P. Council of Science and Technology",
+    "snippets": [
+      "# M.P. Council of Science and Technology ##### An Autonomous Organisation of Govt. of Madhya Pradesh * flexslider"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.mpysc.in/incentive.php",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "http://career.rgpv.ac.in/StaticPage/Frm_AboutUs.aspx",
+    "title": "About Us",
+    "snippets": [
+      "| | | | | | | | | | | | | | | | | | | | | | | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | placement is the endeavor to provide an equal opportunity to the students from all over the state. It is also an attempt to reduce the time and cost of the recruiters since the information about every student as well as the institute can be fetched and also complete educational verification of [...] each student from all over Madhya Pradesh is possible here itself. RGPV Career Portal is a main initiative of University. The main objective of the career portal is to automate the Placement Activities online including career guidance section for the students of RGPV. RGPV career portal will [...] and employer recruitment performance from the University can be viewed. Students can use this portal for making applications to employers, communicating with the University Placement department, participating in on-campu"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:career.rgpv.ac.in Madhya Pradesh technical university campus placement recruitment career opportunity students"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:http://career.rgpv.ac.in/StaticPage/Frm_AboutUs.aspx",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "http://career.rgpv.ac.in/staticpage/registeredalumni_display.aspx",
+    "title": "Alumni Details",
+    "snippets": [
+      "Skip to the main content Portal Login CPO Login TPO Login Student Login RGPV Career Portal Rajiv Gandhi Proudyogiki Vishwavidyalaya State Technological University of Madhya Pradesh, India Toggle navigation About Us Career Portal VC Message Our Instituitons Career Opportunities Campus Drive Trainings Entrepreneurship Employer Serivecs New Employer Registration Already Registered Employer Registration Status Knowledge Center E-Cell Alumni Media News Photo Gallery Video Gallery Contact Us Contact [...] Us Want to get in touch? We'd love to hear from you. Home Registered Alumni Alumni Select Institute \\School of Pharmaceutical Sciences, UTD, RGPV,Bhopal \\School of Information Technology, UTD, RGPV,Bhopal \\School of Energy & Environment Management, UTD,RGPV,Bhopal \\School of Bio-Technology,UTD, RGPV,Bhopal \\School of Nanotechnology, RGPV, UTD,Bhopal \\UNIVERSITY POLYTECHNIC,RGPV,Bhopal \\University Dual Degree Integrated PG Program,Bhopal \\School of Applied Management, RGPV, [...] \\Sagar Inst"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:career.rgpv.ac.in Madhya Pradesh technical university campus placement recruitment career opportunity students"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:http://career.rgpv.ac.in/staticpage/registeredalumni_display.aspx",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "http://career.rgpv.ac.in/StaticPage/Frm_ContactUs.aspx",
+    "title": "\"Contact Us\"",
+    "snippets": [
+      "| | | | | | | | | | | | | | | | | | | | | | | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | | | | | | | | | | | | | --- | | | | Contact Us | | | | Portal Administrator | | | | Dr. Shikha Agrawal Director Centre for University Placement, Training & Corporate Affairs Rajiv Gandhi Prodyogiki Vishwavidyalaya, MP (University of Technology of Madhya Pradesh) [...] Airport Bypass Road, Gandhi Nagar, Bhopal – 462 036 E-Mail – tpo[at]rgpv[dot]ac[dot]in --- Mr. Santosh Kumar Yadav Mobile No.-9074129183 E-Mail – tpo[at]rgpv[dot]ac[dot]in | | | | | | | | List of All Institute's Training & Placement Officer | | | | | | | | | | --- | --- [...] Shikha Agrawal Director Centre for University Placement, Training & Corporate Affairs Rajiv Gandhi Prodyogiki Vishwavidyalaya, MP (University of Technology of Madhya Pradesh) Airport Bypass Road, Gandhi Nagar, Bhopal – 462 036 E-Mail – tpo[at]rgpv[dot]ac[dot]in --- Mr."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:career.rgpv.ac.in Madhya Pradesh technical university campus placement recruitment career opportunity students"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:http://career.rgpv.ac.in/StaticPage/Frm_ContactUs.aspx",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "http://career.rgpv.ac.in/StaticPage/Frm_Utility_MoreDtls.aspx?CateId=XYZKKRYXRV",
+    "title": "Details",
+    "snippets": [
+      "Disclaimer: This is the University Trainning & Placement Service Portal (Career Portal) of RGPV, Bhopal, developed with an objective to enable a single window access to information and services being provided by Trainning & Placement Cell of University. This portal is managed by Centre for Research and Industrial Staff Performance ( CRISP ), Bhopal. Best viewed in IE 6.0 and above with monitor resolution 1024x768. The site is running on Beta Version . Disclaim"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:career.rgpv.ac.in Madhya Pradesh technical university campus placement recruitment career opportunity students"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:http://career.rgpv.ac.in/StaticPage/Frm_Utility_MoreDtls.aspx?CateId=XYZKKRYXRV",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://www.mpmissionexcellence.org/",
+    "title": "MPCST | Vigyan Manthan Yatra",
+    "snippets": [
+      "#### Aim of Mission Excellence To promote excellence, Innovation, Awarness about Science, Enterpreneurship and Skill Development. The programme has two composition to achieve aims. 1. Vigyan Manthan 2. Anusandhan [...] and many more astonishing science technologies at different cities of the country. #### Anusandhan Anusandhan encourage & support young scientists of the State, from all disciplines of Science & Technology to provide them support at different levels for undertaking research at National Level Research Institutions/ Research Laboratories/ Universities or for presenting their research work/model at national or international level. [...] #### Under Anusandhan * 5 students Palash Patodi, Manas Vaidya, Anubhav Yadav, Nidhi Jain and Shaista Sayyad from Mahakal Institute of Technology, Ujjain were selected by NASA to participate in the great Moonbugay race held in Huntsville, Albama USA. * Dishant Bisariya from Ujjain Engineering College was funded By MPCST for reading his resea"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "Madhya Pradesh college undergraduate engineering research support Anusandhan MPCST student call applications official"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.mpmissionexcellence.org/",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://tavily.com/knowledge/company/f37gtXuY4Aqq",
+    "title": "MPCST",
+    "snippets": [
+      "# MPCST Website: www.mpcost.gov.in Headquarters: Bhopal, Madhya Pradesh, India LinkedIn: www.linkedin.com/company/mpcst · 46 followers ## Products and services - Categories: science_and_education/science_and_education [...] ## Workforce - Alumni go to: MPSeDC - State IT Center (2), Alembic Pharmaceuticals Limited (1), FDA (1), Choksi Laboratories Limited (Official) (1), Rapture Biotech International Pvt Ltd (1), SUN PHARMA (1), NanoSafe Solutions Private Limited (1), THECYBERHOST® (1), AIG Hospitals (1), Emcure Pharmaceuticals Limited (1) [...] ## Locations - Headquarters: Vigyan Bhawan, Dhanvantari Marg, Nehru Nagar, Bhopal, Madhya Pradesh 462003, in - Offices: - Vigyan Bhawan, Dhanvantari Marg, Nehru Nagar, Bhopal, Madhya Pradesh 462003, in ## Similar companies Data Software Pvt Ltd (DSPL), Kitchen Grande, Cryogenic Engineering Centre, QUASESOFT TECHNOLOGIES PRIVATE LIMITED, THECYBERHOST®, MPSeDC - State IT Center, Bansal College of Pharmacy, Vaidik Ecosystems Pvt. Ltd. Last updated"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "Madhya Pradesh college undergraduate engineering research support Anusandhan MPCST student call applications official"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://tavily.com/knowledge/company/f37gtXuY4Aqq",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://www.manit.ac.in/sites/default/files/documents/MPCST_JRF_Advertisement_2025_ECE_MANIT.pdf",
+    "title": "https://www.manit.ac.in/sites/default/files/documents/MPCST_JRF_Advertisement_2025_ECE_MANIT.pdf",
+    "snippets": [
+      "िरुण बिाि (प्रिान अन्वेषक) क े ईमेि पते- varun.bajaj@manit.ac.in पि 31 मई 2026 तक या उससे पहिे भेिना होिा। सभी संिग्नकों क े सार्थ वनिाचरित प्रारूप में आिेदन की हाडच कॉपी भी 31 मई 2026 तक प्रिान अन्वेषक क े पते पि भेंिें । विफाफ े पि स्पष्ट रूप से (Application for JRF in MPCST-Government of Madhya Pradesh) विखा होना र्ावहए। ईमेि से वकए िए आिेदन भी स्वीकाि वकए िाए ंिे (varun.bajaj@manit.ac.in या varunbajaj056@gmail.com)। अिूिे आिेदन खारिि कि वदए िाए ंिे। आिेदन वनम्नविक्तखत पते पि भेंिें : डॉ. [...] Hard copies of application in the prescribed format along with all enclosures also should reach at Principal Investigator by 31 May 2026. Envelope should clearly mention (Application for JRF in MPCST-Government of Madhya Pradesh). Applications by email also will be entertained (varun.bajaj@manit.ac.in या varunbajaj056@gmail.com). Incomplete applications will be rejected. Applications should be sent to the following address: Dr. [...] 20,000/- per month as (As per applicable MPCST-Government o"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "Madhya Pradesh college undergraduate engineering research support Anusandhan MPCST student call applications official"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.manit.ac.in/sites/default/files/documents/MPCST_JRF_Advertisement_2025_ECE_MANIT.pdf",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://www.freejobalert.com/articles/manit-junior-research-fellow-recruitment-2026-apply-online-3074999",
+    "title": "MANIT Junior Research Fellow Recruitment 2026: Apply Online",
+    "snippets": [
+      "The Department of Electronics and Communication Engineering at Maulana Azad National Institute of Technology Bhopal (मौलाना आजाद राष्ट्रीय प्रौद्योगिकी संस्थान भोपाल) invites applications for one Junior Research Fellow (JRF) position under the Madhya Pradesh Council of Science & Technology (MPCST) sponsored project titled \"Design and Development of Artificial Intelligence based System for Depression Identification using Electroencephalogram Signals\" initially for 1 year (extendable up to 2 [...] # Who Can Apply Candidates should verify their eligibility from the official notification for discipline-specific requirements. ## Pay and Tenure The selected candidate will receive a fellowship of Rs. 20,000/- per month as per applicable MPCST-Government of Madhya Pradesh norms. No House Rent Allowance (HRA) will be provided. [...] # How to Apply for MANIT Junior Research Fellow 4. Email the completed application form along with all supporting documents to the Principal Investigator at varun.b"
+    ],
+    "published_at": "Thu, 22 Oct 2026 07:05:28 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "Madhya Pradesh college undergraduate engineering research support Anusandhan MPCST student call applications official"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.freejobalert.com/articles/manit-junior-research-fellow-recruitment-2026-apply-online-3074999",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://www.juet.ac.in/uploads/Ad_JRF_MPCST_2026.pdf",
+    "title": "https://www.juet.ac.in/uploads/Ad_JRF_MPCST_2026.pdf",
+    "snippets": [
+      "Pradesh Council of Science and Technology (MPCST), Bhopal-funded research project titled: “Fatigue Performance Analysis of Additively Manufactured PA-12 and PLA Porous Scaffolds Useful in Bone Tissue Engineering.” Essential Qualification  B.Tech./B.E. degree in Mechanical Engineering or Production and Industrial Engineering with a minimum of 60% marks (or CGPA equivalent to 60%).  GATE qualification will be an added advantage. Desirable Qualification  M.Tech./M.E. [...] How to Apply  Interested candidates may send their detailed Curriculum Vitae along with self-attested copies of relevant certificates/documents via email to Principal Investigator. Principal Investigator Dr. Yashwant Kumar Modi, Associate Professor Department of Mechanical Engineering Jaypee University of Engineering & Technology, Guna, Madhya Pradesh Email: yashwant.modi@juetguna.in Mobile: 9893304301 REGISTRAR"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "Madhya Pradesh college undergraduate engineering research support Anusandhan MPCST student call applications official"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.juet.ac.in/uploads/Ad_JRF_MPCST_2026.pdf",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://www.masaischool.com/blog/iit-summer-internship-2027",
+    "title": "IIT Summer Internship 2027: Programmes, Dates, Eligibility",
+    "snippets": [
+      "# IIT Summer Internship 2027: 10 Programmes, Dates and Eligibility ## The ten programmes at a glance | Programme | Who could apply last cycle | Last cycle's window | 2027 status | Where to apply | |---|---|---|---|---| | IIT Delhi SRF | Engineering UG, top ten, 2+ years done | 16 Mar to 3 Apr 2026 | Not announced | home.iitd.ac.in | | IIT Kharagpur GRISHMA | 3rd year and above, any discipline | 5 to 18 Apr 2026 | Not announced | kriti.iitkgp.ac.in | [...] ## Programme by programme ### IIT Kharagpur GRISHMA GRISHMA, run by IIT Kharagpur's KRITI, took third-year-and-above undergraduates in science, engineering, medicine or the humanities last cycle, from any institution except IIT Kharagpur. Applications ran from 5 to 18 April 2026, and the programme ran from 16 May to 10 July 2026 for a cohort of 180 to 200. The fellowship was up to Rs 22,000 a month, paid pro rata, and has to cover mandatory hostel, meals and travel. Selection weighed academics, a statement of purpose and recommendatio"
+    ],
+    "published_at": "Thu, 03 Dec 2026 10:35:06 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY 2027 eligibility cycle"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.masaischool.com/blog/iit-summer-internship-2027",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://www.talentd.in/articles/iit-kharagpur-grishma-internship",
+    "title": "IIT Kharagpur GRISHMA Internship: Eligibility, Stipend and Dates",
+    "snippets": [
+      "# IIT Kharagpur GRISHMA Internship: Eligibility, Stipend and Dates Applications for the 2026 cycle closed on April 18, 2026. The next cycle is expected to open around April 2027. In the meantime, review the eligibility criteria and start preparing your documents. This way, you will be ready to apply as soon as applications open. Program IIT Kharagpur GRISHMA Internship | Institute | Indian Institute of Technology Kharagpur | Program Type | Undergraduate Summer Research Internship | Duration | 8 Weeks"
+    ],
+    "published_at": "Fri, 10 Apr 2026 08:49:32 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY 2027 eligibility cycle"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.talentd.in/articles/iit-kharagpur-grishma-internship",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://www.talentd.in/articles/iit-tirupati-summer-internship-2025-star-pnt-ihub-eligibility-stipend-how-to-apply-domains",
+    "title": "IIT Internships: Guide to Programs Across All IITs",
+    "snippets": [
+      "Summer Internships IIT Kharagpur GRISHMA Internship: Eligibility, Stipend and Dates The IIT Kharagpur GRISHMA Internship is an 8-week undergraduate research program at IIT Kharagpur. Applications for the 2026 cycle closed on April 18, 2026. The next cycle is expected around April 2027. Review eligibility and prepare documents now. Radhika10 Apr 2026"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY 2027 eligibility cycle"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.talentd.in/articles/iit-tirupati-summer-internship-2025-star-pnt-ihub-eligibility-stipend-how-to-apply-domains",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://www.sightsinplus.com/news/iit-kharagpur-summer-internship-2026-stipend-22000-month",
+    "title": "IIT KHARAGPUR Summer Internship 2026, Stipend 22,000/month | SightsIn Plus",
+    "snippets": [
+      "SightsIn Plus Logo SightsIn Plus Logo # IIT KHARAGPUR Summer Internship 2026, Stipend 22,000/month Company Logo SightsIn Plus The Indian Institute of Technology Kharagpur has started applications for its undergraduate summer research programme, GRISHMA, Summer Internship 2026. This program gives students from across India a chance to work on research projects with guidance from experienced faculty. [...] ## Programme Overview GRISHMA is an eight-week summer internship program for undergraduate students. It is designed to help students understand how research works in real academic settings. Participants will join faculty-led research groups in areas like science, engineering, technology, medicine, and humanities. The program will run from May 16 to July 10, 2026. Around 180 to 200 students from different colleges across India will be selected, except those from IIT Kharagpur. [...] Students will learn how to define research problems, carry out studies, and present their work. ### Eligi"
+    ],
+    "published_at": "Thu, 09 Apr 2026 06:41:49 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY 2027 eligibility cycle"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.sightsinplus.com/news/iit-kharagpur-summer-internship-2026-stipend-22000-month",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://entri.app/blog/iit-research-internship-programmes",
+    "title": "IIT Research Internship Programmes",
+    "snippets": [
+      "# Key Takeaways - Top IITs run summer research internships for non‑IIT undergrad/postgrad students. - IIT Kharagpur’s GRISHMA pays up to ₹22,000/month (2026). - 2026 internships run May to July; next window Dec 2026 to Mar 2027. - IAS–INSA–NASI SRFP places students at IITs, IISc, IISERs, national labs. - Strong SOP and CGPA &gt; 8.0 required. - IIT Palakkad’s SUN is Kerala’s only IIT research internship. [...] # IIT Research Internship Programmes 2026: Complete Listings ## 3. SRFP – IIT Delhi However, selected fellows must arrange personal insurance covering accidents and accidental death for the 8-week stay at IIT Delhi, and the cost is borne by the student. ##### Apply Next Cycle: February–April 2027 ### 4. GRISHMA – IIT Kharagpur ##### Undergraduate Summer Research Programme (under KRITI) GRISHMA (Undergraduate Summer Research Programme) at IIT Kharagpur is organised under the institute’s broader academic initiatives. [...] ##### Eligibility Undergraduate students from institutions"
+    ],
+    "published_at": "Mon, 22 Jun 2026 09:18:23 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY 2027 eligibility cycle"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://entri.app/blog/iit-research-internship-programmes",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/udgam-2027-national-prototype-showcase-innovation-challenge-udgam-2027-iit-jammu-1826228/amp",
+    "title": "UDGAM 2027 – National Prototype Showcase & Innovation Challenge - 2026",
+    "snippets": [
+      "341 # UDGAM 2027 – National Prototype Showcase & Innovation Challenge ## Indian Institute of Technology (IIT), Jammu 18 days left 1 - 3 Members ## UDGAM 2027 – National Prototype Showcase & Innovation Challenge: Stages and Timelines ### Round 1 - Online Screening Submit both items on Unstop by 7 January 2027, 11:59 PM IST. [...] ## About UDGAM 2027 UDGAM 2027 is a national prototype showcase and innovation challenge for student teams. The competition begins with online screening and concludes with an offline finale at the Indian Institute of Technology Jammu on 6–7 February 2027. Shortlisted teams will pitch and demonstrate their working prototypes to a panel of faculty members and domain experts and display them at a public exhibition. [...] ## Rewards and Prizes? ### Second Runner-up 60,000 Indian Institute of Technology (IIT), Jammu. Unstop is not liable for any content mentioned in this opportunity or the process followed by the organizers for this opportunity. However, please rais"
+    ],
+    "published_at": "Tue, 24 Nov 2026 10:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/udgam-2027-national-prototype-showcase-innovation-challenge-udgam-2027-iit-jammu-1826228/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/crp-building-india-case-study-competition-2027-nationbuilding-foundation-of-india-1759161",
+    "title": "Building India Case Study Competition 2027 - 2026",
+    "snippets": [
+      "# Building India Case Study Competition 2027 ## All that you need to know about Building India Case Study Competition 2027 Building India Case Study Competition is the largest undergraduate case study competitionin India engaging students to solve challenging governance problem statements on Education, Sports, Public Health etc. Selected students get the opportunity to present their solutions in front of subject matter experts and government stakeholders. [...] ## Frequently Asked Questions/Discussions No post yet! Start a new discussion. Please login to start a comment. How can I participate in this competition? You can participate in this competition by clicking on the 'Register' button in the top right corner of the opportunity page. How to select the Campus name? You need to search your campus name, and if your campus is not listed, select “Others” and enter your campus name in the next field. Is this competition open to students from all universities and courses? [...] This compet"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/crp-building-india-case-study-competition-2027-nationbuilding-foundation-of-india-1759161",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/crp-building-india-case-study-competition-2027-nationbuilding-foundation-of-india-1759161/amp",
+    "title": "NationBuilding Case Study Competition 2026 - 2026",
+    "snippets": [
+      "# Building India Case Study Competition 2027 ## All that you need to know about Building India Case Study Competition 2027 Building India Case Study Competition is the largest undergraduate case study competition in India engaging students to solve challenging governance problem statements on Education, Sports, Public Health etc. Selected students get the opportunity to present their solutions in front of subject matter experts and government stakeholders. [...] - Participants should be currently enrolled in an undergraduate program in India. Participants are required to submit a scanned copy of their college ID at every round of the competition for verification purposes. - Participants can register individually or in teams of two. For team participation, both members must belong to the same college. - Cross-specialisation and cross-year teams are permitted. - Each student is allowed to be a member of only one team. [...] Note: Only the final year students from the teams reaching in Na"
+    ],
+    "published_at": "Thu, 08 Oct 2026 18:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/crp-building-india-case-study-competition-2027-nationbuilding-foundation-of-india-1759161/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/the-innovation-challenge-building-india-inc-2026-dms-iit-delhi-1637966",
+    "title": "Aarambh'26 - The Innovation Challenge - 2026",
+    "snippets": [
+      "# Aarambh'26 - The Innovation Challenge ## Department of Management Studies (DMS), Indian Institute of Technology (IIT), Delhi Registration Deadline 10 Mar 26, 06:29 PM CUT Strategy & Planning Others Image 6: Aarambh'26 - The Innovation Challenge / competitions Prizes worth ₹ 75,000 Image 7: Prize Icon ## Stages and Timelines 10 Feb 10 Feb 26, 08:20 PM CUT --> 11 Mar 26, 02:30 AM CUT ### Round 1: Executive Summary OR Video Submission On Image 8: Go to Unstop Home page [...] ## Frequently Asked Questions/Discussions This opportunity has been listed by Department of Management Studies (DMS), Indian Institute of Technology (IIT), Delhi. Unstop is not liable for any content mentioned in this opportunity or the process followed by the organizers for this opportunity. However, please raise a complaint if you want Unstop to look into the matter. Raise a Complaint Report An Issue Hackathon Aarambh'26 - The Innovation Challenge Image 21: Hi Welcome! Hi Welcome! Please register below."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/the-innovation-challenge-building-india-inc-2026-dms-iit-delhi-1637966",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/crp-kainos-kiit-school-of-innovation-entrepreneurial-leadership-1813100/amp",
+    "title": "KAINOS - 2027",
+    "snippets": [
+      "# All that you need to know about KAINOS ### Phase III – RISE: National Finale KAINOS 2026–27 – National Student Innovation & Entrepreneurship Challengeis a national-level initiative by the KIIT School of Innovation and Entrepreneurial Leadership (KSIEL), designed to bring together undergraduate students from across India, with at least one final-year undergraduate student in each team, to identify real-world challenges and develop innovative, impactful solutions."
+    ],
+    "published_at": "Tue, 17 Nov 2026 12:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/crp-kainos-kiit-school-of-innovation-entrepreneurial-leadership-1813100/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://unstop.com/workshops/22477/media-advertising-research-presentations/saizen-global-insights-consulting",
+    "title": "Online Webinars & Career Sessions for Students in India",
+    "snippets": [
+      "# Online Webinars for Students ## Learn practical, job-ready skills from industry experts through live sessions. Quality Thought Data Science Workshop 2026 – Python, AI, Machine Learning & Generative AI Training in Hyderabad Quality Thought Individual Participation 3rd Floor, Nilgiri Block, ADITYA ENCLAVE, 302, Ameerpet, Hyderabad, Telangana 500038, Hyderabad, Telangana, India Image 23: Quality Thought Data Science Workshop 2026 – Python, AI, Machine Learning & Generative AI Training in Hyderabad Law Fresher Medical Management +6 Posted Nov 18, 2026 2 days left### Master Data Analytics with AI – Free [...] Workshop & Career-Oriented Training by Quality Thought in Hyderabad Quality Thought Individual Participation 3rd Floor, Nilgiri Block, ADITYA ENCLAVE, 302, Ameerpet, Hyderabad, Telangana 500038, Hyderabad, Telangana, India Image 24: Master Data Analytics with AI – Free Workshop & Career-Oriented Training by Quality Thought in Hyderabad Law Fresher Medical Management +6 Posted Nov 18,"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/workshops student bootcamp free technology AI cloud certification learning programme India 2027 -site:api.unstop.com"
+    ],
+    "query_category": "learning",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/workshops/22477/media-advertising-research-presentations/saizen-global-insights-consulting",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london",
+    "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+    "snippets": [
+      "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances. M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver even higher performance gains for specific workloads. M8a instances are up to 60% faster for GroovyJVM benchmark, and up to 39% faster for Cassandra benchmark compared to Amazon EC2 M7a instances. M8a instances are SAP-certified and offer 12 sizes including 2 bare metal sizes. This range of instance sizes allows customers to precisely match their workload requirements. M8a instances are built using th"
+    ],
+    "published_at": "Thu, 24 Dec 2026 18:09:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "next_retry_at": "2026-12-24T20:39:33Z"
   }
 ]

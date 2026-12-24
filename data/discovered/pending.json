@@ -1,5 +1,288 @@
 [
   {
+    "id": "c167633a75c7c9d7",
+    "title": "Hardware & Software Engineering Roles (Inviting Applications for ARM Internships under the C2S Programme)",
+    "organization": "Ministry of Electronics and Information Technology (Government of India)",
+    "description": "C2S Ministry of Electronics and Information Technology (MeitY) Chips to Startup C2S Chips to Startup C2S Loading... Home → Internship Opportunities Internship Opportunities (Applicable only for C2S funded institutions) 1. Hardware & Software Engineering Roles (Inviting Applications for ARM Internships under the C2S Programme) BUILD WHAT'S NEXT. Ministry of Electronics and Information Technology (Government of India) - ARM | C2S INTERNSHIP PROGRAM 2027.",
+    "category": "scholarships",
+    "programme_type": "internship",
+    "eligibility": "Hardware Roles: Pursuing bachelors/masters in ECE or EEE. Software Roles: Pursuing bachelors/masters in ECE, CSE or EEE. 70% across 10th and 12th; greater than 7 CGPA across UG and PG. Applicants should not have any active backlogs",
+    "academic_year": "2027",
+    "location": "Bangalore",
+    "mode": "offline",
+    "stipend_or_benefit": "INR 50,000 / month",
+    "application_deadline": "13th Dec, 2026",
+    "opening_date": "July 2027",
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://c2s.gov.in/internship.jsp",
+    "source_domain": "c2s.gov.in",
+    "source_authority": "official",
+    "source_page_title": "C2S",
+    "published_at_from_search": null,
+    "lead_completeness_score": 88,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "A direct application URL was not found verbatim in the source page."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Hardware & Software Engineering Roles (Inviting Applications for ARM Internships under the C2S Programme)",
+        "source_url": "https://c2s.gov.in/internship.jsp"
+      },
+      {
+        "field": "organization",
+        "quote": "Ministry of Electronics and Information Technology (Government of India)",
+        "source_url": "https://c2s.gov.in/internship.jsp"
+      },
+      {
+        "field": "programme_type",
+        "quote": "internship",
+        "source_url": "https://c2s.gov.in/internship.jsp"
+      },
+      {
+        "field": "stipend",
+        "quote": "INR 50,000 / month",
+        "source_url": "https://c2s.gov.in/internship.jsp"
+      },
+      {
+        "field": "eligibility_backlogs",
+        "quote": "Applicants should not have any active backlogs",
+        "source_url": "https://c2s.gov.in/internship.jsp"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "AI-suggested application URL was not found verbatim in the page; removed.",
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: Chips to Startup Internship Opportunities"
+    ],
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_checked_at": "2026-12-24T20:39:33Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "c2s-internship",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "ccdf65a13f52aeb0360f1f8418a00fde251b0ce51d9cc8962995f55ad0470fed",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "a095795655719228",
+    "title": "IITB Internship",
+    "organization": "IIT Bombay",
+    "description": "IITB Research Internship Award is designed to be an educational and professional research experience. These awards are available for specific research projects. The details of these projects are made available to the candidates so that they can apply for projects of their interest and can prepare themselves well for a rigorous selection procedure. The number of interns will be restricted to the number of projects available. The selected interns are required to work full time for four to six months on the project and will be given a fixed stipend of Rs. 15,000/- per month.",
+    "category": "research",
+    "programme_type": "internship",
+    "eligibility": null,
+    "academic_year": "2026-27",
+    "location": null,
+    "mode": "full time",
+    "stipend_or_benefit": "Rs. 15,000/- per month",
+    "application_deadline": "5.30 PM, September 29th, 2026",
+    "opening_date": "5.30 PM, September 29th, 2026",
+    "closing_date": "5.30 PM, September 29th, 2026",
+    "application_url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship/HowApply.html",
+    "source_url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship",
+    "source_domain": "www.ircc.iitb.ac.in",
+    "source_authority": "official",
+    "source_page_title": "IITB Internship",
+    "published_at_from_search": null,
+    "lead_completeness_score": 85,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "not verified",
+    "evidence": [
+      {
+        "field": "academic_year",
+        "quote": "IITB RESEARCH INTERNSHIP AWARDS 2026-27",
+        "source_url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship"
+      },
+      {
+        "field": "application_deadline",
+        "quote": "Extended till 5.30 PM, September 29th, 2026",
+        "source_url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship"
+      },
+      {
+        "field": "category",
+        "quote": "IITB Research Internship Award is designed to be an educational and professional research experience.",
+        "source_url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship"
+      },
+      {
+        "field": "description",
+        "quote": "IITB Research Internship Award is designed to be an educational and professional research experience. These awards are available for specific research projects. The details of these projects are made available to the candidates so that they can apply for projects of their interest and can prepare themselves well for a rigorous selection procedure. The number of interns will be restricted to the number of projects available. The selected interns are required to work full time for four to six mont",
+        "source_url": "https://www.ircc.iitb.ac.in/IRCC-Webpage/IITBInternship"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: IIT Bombay Research Internship Awards"
+    ],
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_checked_at": "2026-12-24T20:39:33Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "iitb-ircc",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "150f2360ab69b3fae5820baf93921b635315ec7adc932a7d331f863b719af2df",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "ec4eb96dd6c7ce4e",
+    "title": "Summer Research Fellowship Program 2026 at IIT Delhi",
+    "organization": "INDIAN INSTITUTE OF TECHNOLOGY DELHI",
+    "description": "Summer Research Fellowship Program 2026 For Undergraduate and Postgraduate Students",
+    "category": "research",
+    "programme_type": "Summer Research Fellowship",
+    "eligibility": "Students from engineering institutes (except IIT Delhi) who are within top ten ranks in their respective programme/branch",
+    "academic_year": "2026",
+    "location": "IIT Delhi",
+    "mode": "full-time",
+    "stipend_or_benefit": "₹2000/- per week as stipend",
+    "application_deadline": "3rd April 2026 (17:00 hours)",
+    "opening_date": "16th March 2026",
+    "closing_date": "3rd April 2026 (17:00 hours)",
+    "application_url": "https://srfp.iitd.ac.in/srf/login.php",
+    "source_url": "https://srfp.iitd.ac.in/srf",
+    "source_domain": "srfp.iitd.ac.in",
+    "source_authority": "official",
+    "source_page_title": "Summer Research Fellowship Program 2026 at IIT Delhi",
+    "published_at_from_search": null,
+    "lead_completeness_score": 92,
+    "lead_completeness_tier": "complete_lead",
+    "lead_completeness_factors": [],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "Not answerable",
+    "evidence": [
+      {
+        "field": "academic_year",
+        "quote": "Summer Research Fellowship Program 2026",
+        "source_url": "https://srfp.iitd.ac.in/srf"
+      },
+      {
+        "field": "category",
+        "quote": "Summer Research Fellowship Programme",
+        "source_url": "https://srfp.iitd.ac.in/srf"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: IIT Delhi Summer Research Fellowship"
+    ],
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_checked_at": "2026-12-24T20:39:33Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "iitd-srfp",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "89dcd11046f7d73c3a638d7a422d7ba366147853af0a0dc4d53946c3720c275c",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "76ef8d78372ffd35",
+    "title": "HRDD-VSSC Internship and Academic Project Work",
+    "organization": "HRDD-VSSC",
+    "description": "VSSC HRDD internship slots and academic project work for BE/BTech/BSc/Diploma, ME/MTech/Integrated MTech/MSc/Integrated MSc/BS-MS, and PhD applicants, with application submission windows and downloadable forms.",
+    "category": "other",
+    "programme_type": "internship",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": "15th March 2027 11.59PM",
+    "opening_date": "15th February 2027 10AM",
+    "closing_date": "15th March 2027 11.59PM",
+    "application_url": "https://vsscinternship.vssc.gov.in/HRDD_LOGIN/instructionBeforLoginProj.jsp",
+    "source_url": "https://vsscinternship.vssc.gov.in/HRDD_LOGIN/beforeLoginPage.jsp",
+    "source_domain": "vsscinternship.vssc.gov.in",
+    "source_authority": "official",
+    "source_page_title": "HRDD-VSSC HRDD-VSSC",
+    "published_at_from_search": null,
+    "lead_completeness_score": 61,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "No exact supporting quote was validated.",
+      "Eligibility is not explicit in the extracted page evidence."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [],
+    "evidence_status": "missing",
+    "review_warnings": [
+      "No exact supporting quote survived evidence validation.",
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: VSSC Internship and Project Work"
+    ],
+    "first_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_checked_at": "2026-12-24T20:39:33Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "vssc-internship",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "450c41906f89c4ff24451776adb9960ef9fd721b65e0b43d8f8bf979d7b2e50b",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
     "id": "aa2121607234d2ed",
     "title": "Internship postings from National Internship Portal",
     "organization": "All India Council for Technical Education (AICTE)",
