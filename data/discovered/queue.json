@@ -1436,31 +1436,31 @@
     "url": "https://devfolio.co/hackathons",
     "title": "Hackathons | Devfolio",
     "snippets": [
-      "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons ETHChiangmai & Longevity Hackathon 2026 Hackathon Theme Blockchain AI HealthTech + 500 participating Offline Open Starts 26/12/26 Apply now Hacksprint 3.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 05/02/27 Apply now hack-mas Hackathon Theme No Restrictions + 100 participating Online Open Starts 30/12/26 Apply now Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 Apply now GOA BUILDATHON 27 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 16/01/27 Apply now HACK WITH GDG S4 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Apply now Techacks 5.0 Hackathon Theme AI HealthTech Hardware + 500 participating Offline Open Starts 15/01/27 Apply now Hack Nexus 2027 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 24/01/27 Apply now Startup Sengal 2027 Hackathon Theme No Restrictions Offline Open Starts 06/01/27 Apply now HACK 6.0 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 22/01/27 Apply now Makeathon 9.0 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 30/01/27 Apply now SKYVEX'27 Hackathon Theme AI HealthTech + 100 participating Online Open Live Apply now haxfinity Hackathon Theme FinTech AI HealthTech + 500 participating Offline Open Starts 04/02/27 Apply now PeakHacks 2027 Hackathon Theme No Restrictions Offline Open Starts 16/01/27 Apply now Convergence-1.0 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 05/02/27 Apply now doubleSlash 5.0 Hackathon Theme No Restrictions + 250 participating Offline Open Starts 27/02/27 Apply now Minefesto 2K27 Hackathon Theme Blockchain AI + 500 participating Offline Open Starts 13/02/27 Apply now Electrothon 9.0 Hackathon Theme No Restrictions Offline Open Starts 05/03/27 Apply now DevNexus Vidisha Hackathon Theme No R"
+      "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Hacksprint 3.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 05/02/27 Apply now hack-mas Hackathon Theme No Restrictions + 100 participating Online Open Starts 30/12/26 Apply now Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 Apply now HACK WITH GDG S4 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Apply now Hack Nexus 2027 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 24/01/27 Apply now Techacks 5.0 Hackathon Theme AI HealthTech Hardware + 500 participating Offline Open Starts 15/01/27 Apply now GOA BUILDATHON 27 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 16/01/27 Apply now HACK 6.0 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 22/01/27 Apply now Startup Sengal 2027 Hackathon Theme No Restrictions Offline Open Starts 06/01/27 Apply now Makeathon 9.0 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 30/01/27 Apply now SKYVEX'27 Hackathon Theme AI HealthTech + 100 participating Online Open Live Apply now haxfinity Hackathon Theme FinTech AI HealthTech + 500 participating Offline Open Starts 04/02/27 Apply now PeakHacks 2027 Hackathon Theme No Restrictions Offline Open Starts 16/01/27 Apply now Minefesto 2K27 Hackathon Theme Blockchain AI + 500 participating Offline Open Starts 13/02/27 Apply now Electrothon 9.0 Hackathon Theme No Restrictions Offline Open Starts 05/03/27 Apply now DevNexus Vidisha Hackathon Theme No Restrictions Offline Open Starts 24/01/27 Apply now Convergence-1.0 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 05/02/27 Apply now doubleSlash 5.0 Hackathon Theme No Restrictions + 250 participating Offline Open Starts 27/02/27 Apply now HackTU 8.0 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 06/02/"
     ],
     "published_at": null,
     "providers": [
-      "OfficialSourceMonitorBaseline"
+      "OfficialSourceMonitor"
     ],
     "queries": [
-      "Initial baseline scan: Devfolio Hackathons"
+      "Changed page: Devfolio Hackathons"
     ],
     "query_category": "events",
     "force_recheck": true,
     "initial_scan": true,
     "source_id": "devfolio",
     "source_authority": "discovery_platform",
-    "change_hash": "58f4592f99b376c68e34b55dd90c891571779404c5f728c5bb6af48eb502d97c",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "change_hash": "c1fd76ff121dba35c410ebd13a5cfee7082afa18da9dcb93779916006b300303",
+    "previous_change_hash": "58f4592f99b376c68e34b55dd90c891571779404c5f728c5bb6af48eb502d97c",
+    "change_detected_at": "2026-12-24T03:47:18Z",
+    "change_summary": "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Hacksprint 3.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 05/02/27 Apply now hack-mas Hackathon Theme No Restrictions + 100 participating Online Open Starts 30/12/26 Apply now Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 Apply now HACK WITH GDG S4 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Apply now Hack Nexus 2027 Hackathon Theme No Restrictions + 500 participating Offline Open Start",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
     "_queue_key": "monitor:devfolio",
     "status": "queued",
     "attempts": 0,
     "first_seen_at": "2026-12-23T09:12:31Z",
-    "last_seen_at": "2026-12-23T09:12:31Z",
-    "next_retry_at": "2026-12-23T09:12:31Z"
+    "last_seen_at": "2026-12-24T03:48:08Z",
+    "next_retry_at": "2026-12-24T03:48:08Z"
   },
   {
     "url": "https://unstop.com/",
@@ -1554,33 +1554,33 @@
   },
   {
     "url": "https://internshala.com/internships",
-    "title": "6216 Internships in India - Paid Summer Internships in December 2026",
+    "title": "6137 Internships in India - Paid Summer Internships in December 2026",
     "snippets": [
-      "6216 Internships in India - Paid Summer Internships in December 2026 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placement Assistance Courses Online Degrees Universal AI by MIT Open Learning Contact Us Register - As a Student Register - As an Employer Login One time offer Sign up now to unlock FREE AI Career Guide worth ₹599 Custom job alerts delivered to your inbox By signing up, you agree to our Terms and Conditions . Sign up with Google OR Sign up with Email Filters Profile Location Work from home Part-time Desired minimum monthly stipend (₹) ₹ 2000 ₹ 4000 ₹ 6000 ₹ 8000 ₹ 10000 View more filters Starting from (or after) d M' y Max. duration (months) 1 Months 2 Months 3 Months 4 Months 6 Months 12 Months 24 Months 36 Months Internships with job offer Fast response Early applicant Internships for women Clear All Apply Keyword Search Home Internships Filters As per my preferences Profile Location Work from home Part Time Stipend Salary Experience As per my preferences Profile Location Work from home Part Time Stipend Salary Experience All Filters Save this search as alert 6216 Total Internships Latest Summer Internships Save this search as alert Filters Profile Engineering Business/MBA Computer Science Humanities Media Creative Writing Graphic Design Finance Civil Engineering Chemical Engineering Location Mumbai Bangalore Delhi Hyderabad Pune Chennai Kolkata Ahmedabad Work from home Part-time Desired minimum monthly stipend (₹) 0 2K 4K 6K 8K 10K View more filters Starting from (or after) Choose"
+      "6137 Internships in India - Paid Summer Internships in December 2026 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placement Assistance Courses Online Degrees Universal AI by MIT Open Learning Contact Us Register - As a Student Register - As an Employer Login Sign up offer Sign up now to unlock FREE AI Career Guide worth ₹599 Custom job alerts delivered to your inbox By signing up, you agree to our Terms and Conditions and Privacy Policy . Sign up with Google OR Sign up with Email Filters Profile Location Work from home Part-time Desired minimum monthly stipend (₹) ₹ 2000 ₹ 4000 ₹ 6000 ₹ 8000 ₹ 10000 View more filters Starting from (or after) d M' y Max. duration (months) 1 Months 2 Months 3 Months 4 Months 6 Months 12 Months 24 Months 36 Months Internships with job offer Fast response Early applicant Internships for women Clear All Apply Keyword Search Home Internships Filters As per my preferences Profile Location Work from home Part Time Stipend Salary Experience As per my preferences Profile Location Work from home Part Time Stipend Salary Experience All Filters Save this search as alert 6137 Total Internships Latest Summer Internships Save this search as alert Filters Profile Engineering Business/MBA Computer Science Humanities Media Creative Writing Graphic Design Finance Civil Engineering Chemical Engineering Location Mumbai Bangalore Delhi Hyderabad Pune Chennai Kolkata Ahmedabad Work from home Part-time Desired minimum monthly stipend (₹) 0 2K 4K 6K 8K 10K View more filters Starting from"
     ],
     "published_at": null,
     "providers": [
-      "OfficialSourceMonitorBaseline"
+      "OfficialSourceMonitor"
     ],
     "queries": [
-      "Initial baseline scan: Internshala Internship Listings"
+      "Changed page: Internshala Internship Listings"
     ],
     "query_category": "research",
     "force_recheck": true,
     "initial_scan": true,
     "source_id": "internshala",
     "source_authority": "discovery_platform",
-    "change_hash": "66e1e0bd5744f5397fed21f2079fb60c7b92c93bd73a5565b15dcfec30b29d73",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
+    "change_hash": "fc56967672cd9b9abf5bfaccd05d518ee607a2cf702042d522d33ac203320fd7",
+    "previous_change_hash": "66e1e0bd5744f5397fed21f2079fb60c7b92c93bd73a5565b15dcfec30b29d73",
+    "change_detected_at": "2026-12-24T03:47:18Z",
+    "change_summary": "6137 Internships in India - Paid Summer Internships in December 2026 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placem",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
     "_queue_key": "monitor:internshala",
     "status": "queued",
     "attempts": 0,
     "first_seen_at": "2026-12-23T09:12:37Z",
-    "last_seen_at": "2026-12-23T09:12:37Z",
-    "next_retry_at": "2026-12-23T09:12:37Z"
+    "last_seen_at": "2026-12-24T03:48:15Z",
+    "next_retry_at": "2026-12-24T03:48:15Z"
   },
   {
     "url": "https://mlh.io/seasons/2027/events",
@@ -2418,5 +2418,34 @@
     "first_seen_at": "2026-12-23T20:42:02Z",
     "last_seen_at": "2026-12-23T20:42:02Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
+  },
+  {
+    "url": "https://www.mygov.in/home/do",
+    "title": "Task | MyGov",
+    "snippets": [
+      "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram MyGov Linkedin MyGov Whatsapp Search by Title All Categories Do/Tasks Discuss Poll/Survey Blog Talk Quiz Prime Campaigns Pledge Podcast Media Periodicals X Recent Searches Close Groups Do/Tasks Discuss Poll/Survey Blog Talk Quiz MG Prime Campaigns Pledge Podcast Media Periodicals ✦ Beyond Engagement Real Impact Andaman & Nicobar Islands Arunachal Pradesh Assam Chandigarh Chhattisgarh Dadra and Nagar Haveli and Daman and Diu Goa Gujarat Haryana Himachal Pradesh Jammu And Kashmir Jharkhand Karnataka Ladakh Madhya Pradesh Maharashtra Manipur Mizoram Nagaland Rajasthan Tamil Nadu Tripura Uttar Pradesh Uttarakhand Lakshadweep Odisha Puducherry Sikkim ✦ From State to Nation Together Blog Campus Innovate India Pledge Quiz Saathi Self4Society Transforming India PM Events ✦ Explore What Matters In One Place MyGov: An Overview Associate with MyGov Work at MyGov Circulars Pulse Newsletter Tenders Weekly Newsletter Meity Dashboard Sectors Skills Area of Interest Age Group National Events Archive Sites ✦ Knowledge for Every Citizen Contact Us FAQ Feedback Help Link To Us Public Grievance Site Map Terms & Conditions Usage of Aadhaar Web Information Manager ICC MyGov Social Points and Badges Website Policies ✦ Your Feedback Matters Together, Let's Engage In Good Governance Login/Register Group Autonomous Bodies Bhabha Atomic Research Centre Constitutional Bodies Honourable Judicial Bodies of "
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitor"
+    ],
+    "queries": [
+      "Changed page: MyGov Official Tasks and Competitions"
+    ],
+    "query_category": "events",
+    "force_recheck": true,
+    "source_id": "mygov-task",
+    "source_authority": "official",
+    "change_hash": "93937187fe6ce850a8e10b7c78a13a257e072da743b3c3593c5da89d3246b379",
+    "previous_change_hash": "6536c08fc1d28db38ab7cce21f9a1d2a18483657391617b091baaa511351aefa",
+    "change_detected_at": "2026-12-24T03:47:18Z",
+    "change_summary": "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram ",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
+    "_queue_key": "monitor:mygov-task",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-24T03:47:42Z",
+    "last_seen_at": "2026-12-24T03:47:42Z",
+    "next_retry_at": "2026-12-24T03:47:42Z"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T20:42:02Z",
+  "updated_at": "2026-12-24T03:47:18Z",
   "discovery": {
     "ran_at": "2026-12-23T20:42:02Z",
     "queries_requested": 6,
@@ -36,22 +36,22 @@
     "errors": []
   },
   "source_monitor": {
-    "ran_at": "2026-12-23T18:16:27Z",
+    "ran_at": "2026-12-24T03:47:18Z",
     "configured_sources": 55,
-    "checked": 3,
+    "checked": 32,
     "healthy": 44,
-    "unchanged": 3,
-    "changed": 0,
+    "unchanged": 24,
+    "changed": 3,
     "failed": 0,
     "manual_check_only": 11,
-    "new_queue_items": 0,
+    "new_queue_items": 1,
     "source_rows": [
       {
         "id": "aicte-internships",
         "name": "AICTE National Internship Portal — Listings",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T18:16:27Z",
+        "last_checked_at": "2026-12-24T03:47:18Z",
         "last_changed_at": null
       },
       {
@@ -59,7 +59,7 @@
         "name": "AICTE National Internship Portal",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T18:16:27Z",
+        "last_checked_at": "2026-12-24T03:47:18Z",
         "last_changed_at": null
       },
       {
@@ -67,16 +67,16 @@
         "name": "National Apprenticeship Training Scheme",
         "authority": "official",
         "status": "manual_check_only",
-        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_checked_at": "2026-12-24T03:47:18Z",
         "last_changed_at": null,
-        "last_error": "nats: RuntimeError: robots.txt disallows crawling or could not be checked"
+        "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
       },
       {
         "id": "nsp-home",
         "name": "National Scholarship Portal",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T18:16:27Z",
+        "last_checked_at": "2026-12-24T03:47:18Z",
         "last_changed_at": null
       },
       {
@@ -84,54 +84,49 @@
         "name": "National Scholarship Portal — Student Schemes",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "mygov-task",
         "name": "MyGov Official Tasks and Competitions",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:14:27Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": "2026-12-24T03:47:18Z"
       },
       {
         "id": "innovate-india",
         "name": "Innovate India Challenges",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "nptel-internship",
         "name": "NPTEL Summer / Winter Internship",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "moefcc-internship",
         "name": "MoEFCC Internship Scheme",
         "authority": "official",
         "status": "manual_check_only",
-        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_checked_at": "2026-12-24T03:47:18Z",
         "last_changed_at": null,
-        "last_error": "moefcc-internship: RuntimeError: robots.txt disallows crawling or could not be checked"
+        "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
       },
       {
         "id": "c2s-internship",
         "name": "Chips to Startup Internship Opportunities",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "mea-internship",
@@ -165,7 +160,7 @@
         "name": "IIT Gandhinagar SRIP",
         "authority": "official",
         "status": "manual_check_only",
-        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_checked_at": "2026-12-24T03:47:18Z",
         "last_changed_at": null,
         "last_error": "iitgn-srip: RuntimeError: No readable text"
       },
@@ -174,54 +169,49 @@
         "name": "IIT Bombay Research Internship Awards",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "iitd-srfp",
         "name": "IIT Delhi Summer Research Fellowship",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "iirs-internship",
         "name": "IIRS External Student Internship",
         "authority": "official",
         "status": "manual_check_only",
-        "last_checked_at": "2026-12-23T09:11:06Z",
+        "last_checked_at": "2026-12-24T03:47:18Z",
         "last_changed_at": null,
-        "last_error": "iirs-internship: RuntimeError: robots.txt disallows crawling or could not be checked"
+        "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
       },
       {
         "id": "vssc-internship",
         "name": "VSSC Internship and Project Work",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "ursc-students",
         "name": "URSC Student Endeavour",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "istrac-internship",
         "name": "ISTRAC Student Internship",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "isro-careers",
@@ -282,9 +272,8 @@
         "name": "Google Summer of Code",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "github-campus-experts",
@@ -336,45 +325,40 @@
         "name": "Devfolio Hackathons",
         "authority": "discovery_platform",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": "2026-12-24T03:47:18Z"
       },
       {
         "id": "unstop",
         "name": "Unstop Opportunities and Competitions",
         "authority": "discovery_platform",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "hackerearth",
         "name": "HackerEarth Challenges",
         "authority": "discovery_platform",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "hack2skill",
         "name": "Hack2skill Events",
         "authority": "discovery_platform",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "internshala",
         "name": "Internshala Internship Listings",
         "authority": "discovery_platform",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:11:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": "2026-12-24T03:47:18Z"
       },
       {
         "id": "mlh-events",
@@ -390,43 +374,39 @@
         "name": "IIT Gandhinagar SRIP Information Page",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:14:27Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "iitj-suraj",
         "name": "IIT Jodhpur SURAJ Summer Research Programme",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:23:13Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "iith-sure",
         "name": "IIT Hyderabad SURE Internships",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:23:13Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "iitm-sfp-ed",
         "name": "IIT Madras Summer Fellowship — Engineering Design",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:23:13Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "iitr-spark",
         "name": "IIT Roorkee SPARK Internship Programme",
         "authority": "official",
         "status": "manual_check_only",
-        "last_checked_at": "2026-12-23T09:23:13Z",
+        "last_checked_at": "2026-12-24T03:47:18Z",
         "last_changed_at": null,
         "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
       },
@@ -435,36 +415,32 @@
         "name": "IIT Kanpur SURGE Undergraduate Research Programme",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:23:13Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "iitk-rise",
         "name": "IIT Kanpur RISE Research Internship",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:23:13Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "iitkgp-grishma",
         "name": "IIT Kharagpur GRISHMA Undergraduate Research Programme",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:33:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "iisc-cni-research-intern",
         "name": "IISc Centre for Networked Intelligence Research Intern",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-23T09:33:06Z",
-        "last_changed_at": null,
-        "last_error": null
+        "last_checked_at": "2026-12-24T03:47:18Z",
+        "last_changed_at": null
       },
       {
         "id": "mospi-nios",
@@ -548,16 +524,16 @@
     "note": "Expired or stale records are hidden from public results until a human re-verifies them."
   },
   "queue": {
-    "total": 92,
-    "queued": 82,
+    "total": 93,
+    "queued": 83,
     "retry_wait": 10,
     "manual_review": 0
   },
   "source_summary": {
     "configured": 55,
-    "checked": 3,
+    "checked": 32,
     "healthy": 44,
-    "changed": 0,
+    "changed": 3,
     "failed": 0,
     "manual_check_only": 11
   },
