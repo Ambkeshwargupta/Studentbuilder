@@ -137,18 +137,20 @@
       "Tavily"
     ],
     "queries": [
-      "Madhya Pradesh student hackathons university innovation challenges engineering competitions registrations 2027 official"
+      "Madhya Pradesh student hackathons university innovation challenges engineering competitions registrations 2027 official",
+      "site:unstop.com/hackathons university student hackathons India open registration prize pool 2027 -site:api.unstop.com"
     ],
     "query_category": "events",
     "_queue_key": "search:https://unstop.com/hackathons/skill-hackathon-2027-symbiosis-skill-hackathon-20-ssh-2027-symbiosis-university-of-applied-sciences-suas-indo-1770707/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
-      "general"
+      "general",
+      "unstop"
     ]
   },
   {
@@ -243,10 +245,13 @@
     "_queue_key": "search:https://apjraise.org/blog/research-internships-for-undergraduates-india",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.masaischool.com/blog/iisc-iiser-summer-internship-2027",
@@ -265,10 +270,13 @@
     "_queue_key": "search:https://www.masaischool.com/blog/iisc-iiser-summer-internship-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://lowjeerankcolleges.com/iit-summer-internship-2027",
@@ -287,10 +295,13 @@
     "_queue_key": "search:https://lowjeerankcolleges.com/iit-summer-internship-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.csestack.org/summer-internship-iit-nit-iiit-apply",
@@ -309,10 +320,13 @@
     "_queue_key": "search:https://www.csestack.org/summer-internship-iit-nit-iiit-apply",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.instagram.com/popular/iit-summer-internship-application-process",
@@ -331,10 +345,13 @@
     "_queue_key": "search:https://www.instagram.com/popular/iit-summer-internship-application-process",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.nit.ac.in/blog/b-tech-vs-bca-which-is-better-in-2027",
@@ -353,10 +370,13 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/b-tech-vs-bca-which-is-better-in-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.nit.ac.in/blog/btech-lateral-entry-admission-2027",
@@ -375,10 +395,13 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/btech-lateral-entry-admission-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.nit.ac.in/blog/btech-cse-ai-ml-vs-btech-it-which-is-better-choice-in-2027",
@@ -397,10 +420,13 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/btech-cse-ai-ml-vs-btech-it-which-is-better-choice-in-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.nit.ac.in/blog/best-engineering-branch-for-future-2027",
@@ -419,10 +445,13 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/best-engineering-branch-for-future-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.nit.ac.in/blog/1st-year-engineering-subjects-2027",
@@ -441,10 +470,13 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/1st-year-engineering-subjects-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.indiascienceandtechnology.gov.in/listingpage/internships",
@@ -463,10 +495,13 @@
     "_queue_key": "search:https://www.indiascienceandtechnology.gov.in/listingpage/internships",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "http://drdo.gov.in/drdo/en",
@@ -485,10 +520,13 @@
     "_queue_key": "search:http://drdo.gov.in/drdo/en",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.barristery.in/2026/12/drdo-paid-student-internship-program.html",
@@ -507,10 +545,13 @@
     "_queue_key": "search:https://www.barristery.in/2026/12/drdo-paid-student-internship-program.html",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://www.barristery.in/2026/12/drdo-sag-paid-internship-2027.html",
@@ -573,9 +614,9 @@
     "_queue_key": "search:https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -598,9 +639,9 @@
     "_queue_key": "search:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -623,9 +664,9 @@
     "_queue_key": "search:https://developers.googleblog.com/using-decision-models-with-a2ui",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -648,9 +689,9 @@
     "_queue_key": "search:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -673,9 +714,9 @@
     "_queue_key": "search:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -698,9 +739,9 @@
     "_queue_key": "search:https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -723,9 +764,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -748,9 +789,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -773,9 +814,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -798,9 +839,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -823,9 +864,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -848,9 +889,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1011,9 +1052,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1036,9 +1077,9 @@
     "_queue_key": "search:https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1061,9 +1102,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1086,9 +1127,9 @@
     "_queue_key": "search:https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1111,9 +1152,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1136,45 +1177,13 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
     ]
-  },
-  {
-    "url": "https://www.ursc.gov.in/hrd/students.jsp",
-    "title": "Students Endeavour",
-    "snippets": [
-      "Students Endeavour Skip to Main Content हिन्दी में External Websites e-Procurement ISRO HQ Kannada Website TOLIC Employees Corner CHSS UPAGRAHA Sahayak Pensioners' Portal Home : HRD : Students Endeavour Last updated on: 02-Nov-2026 Students Endeavour As part of the holistic education concept of NEP-2020, students will be provided opportunity for internships at industry/organisation in order to help them get exposure to practical side of learning. URSC, one of the leading Centres of ISRO, provides opportunity for student's community to carry out Internship as well as project work as part of their academic curriculum. Internship Scheme: Internship Opportunity is provided UG/PG/PhD student. The period of Internship will be for a minimum period of 15 days and maximum period of 45 days. Following are the guidelines for pursuing Internship in URSC: The candidate should be Citizen of India The candidate should be pursuing UG/PG/PhD from a recognized University/Institution (India/Abroad) OR The candidate should have completed UG/PG from a recognized University/Institution, seeking internship opportunity within 6 months from the date of completion of Course. The candidate should be a student enrolled for regular on-campus programme in a recognized University/Institution OR The candidate should have completed UG/PG/PhD as a regular on campus student No Stipend, transport & canteen facility will be provided during the training Please note: The students should have possessed aggregate of minimum 60% or CGPA 6.32 on a scale of 10. Students will be allotted internship work at URSC based on the availability of projects, facilities and suitability of student's course to the work carried out at URSC. The allotment of internship will be on first come first serve basis only and the availability of number of slots per year is limited. Students studying in 5 th Semester or 3 rd Year onwards are eligible for applying. The interns will not be provided any kind of financial assistance like stipends and accommodation. Documents to be uploaded while applying for internship: Marksheets of all previous semesters Resume Request/Permisson letter from Principal / HOD for carrying out internsh"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: URSC Student Endeavour"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "ursc-students",
-    "source_authority": "official",
-    "change_hash": "2a4bd09b1dc39ddad689be13a4dd4a8c33645fb40bd0184227c80bcef68ac69e",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:ursc-students",
-    "status": "retry_wait",
-    "attempts": 1,
-    "first_seen_at": "2026-12-23T09:11:59Z",
-    "last_seen_at": "2026-12-23T09:11:59Z",
-    "next_retry_at": "2026-12-24T09:24:09Z",
-    "last_error": "Extraction: RuntimeError: OpenRouter failed: HTTP 429 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limit",
-    "last_attempt_at": "2026-12-23T09:24:09Z"
   },
   {
     "url": "https://devfolio.co/hackathons",
@@ -1382,66 +1391,6 @@
     ]
   },
   {
-    "url": "https://www.nccs.gov.in/",
-    "title": "NCCS - Home",
-    "snippets": [
-      "NCCS - Home भारत सरकार GOVERNMENT OF INDIA संचार मंत्रालय MINISTRY OF COMMUNICATIONS Skip To Main Content A- A A+ National Centre for Communication Security Department of Telecommunications Close Important Notice: NCCS Portal migration scheduled from 24 December 2026 to 28 December 2026. Click here for details. Hon'ble PM Shri Narendra Modi Hon'ble MoC Shri Jyotiraditya M Scindia Hon'ble MoS Dr.Pemmasani Chandra Sekhar What's New Seeking inputs/suggestions on the Draft for Comment (DFC) of Indian Telecom Security Assurance Requirements (ITSAR) for On-Board Unit of Intelligent Transport System. Seeking inputs/suggestions on the Draft for Comment (DFC) of Indian Telecom Security Assurance Requirements (ITSAR) for Satellite Modem Hiring of Research Associates in NCCS Bengaluru Exemption of Cloud implemented IP Routers and Wi-Fi CPEs from Security Certification – Reg. (till June 2027) Extension of Last date for receipt of Applications in response to NCCS Vacancy circular for the posts of Junior Engineer (T), Telecom Assistant (TA) and Lower Division Clerk (LDC) posts in the O/o Sr. DDG, NCCS, Bengaluru on deputation basis Statistics Telecom Security Test Labs 9 Security Certificate 287 Released ITSARs 62 SNo. Title File Date 1 Seeking inputs/suggestions on the Draft for Comment (DFC) of Indian Telecom Security Assurance Requirements (ITSAR) for On-Board Unit of Intelligent Transport System. Download (pdf) ( 1478.09 KB) 22 December 2026 2 Seeking inputs/suggestions on the Draft for Comment (DFC) of Indian Telecom Security Assurance Requirements (ITSAR) for Satellite Modem Download (pdf) ( 1155.83 KB) 22 December 2026 3 Hiring of Research Associates in NCCS Bengaluru Download (pdf) ( 898.56 KB) 16 December 2026 4 Exemption of Cloud implemented IP Routers and Wi-Fi CPEs from Security Certification – Reg. (till June 2027) Download (pdf) ( 147.72 KB) 15 December 2026 5 Extension of Last date for receipt of Applications in response to NCCS Vacancy circular for the posts of Junior Engineer (T), Telecom Assistant (TA) and Lower Division Clerk (LDC) posts in the O/o Sr. DDG, NCCS, Bengaluru on deputation basis Download (pdf) ( 828.43 KB) 15 December 2026 6 Calling of applica"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: NCCS Official Announcements and Internship Notices"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "nccs-updates",
-    "source_authority": "official",
-    "change_hash": "d2d7ec66bd5e42e6bd35fa8150ed93da4313e0a2f79a2a49b1a9a930e2ab1bd3",
-    "previous_change_hash": "b44ac430c0db94e80eb47626ac91aaf69824aa7f5726e5d5f9840d67f47fdf4d",
-    "change_detected_at": "2026-12-24T12:52:10Z",
-    "change_summary": "NCCS - Home भारत सरकार GOVERNMENT OF INDIA संचार मंत्रालय MINISTRY OF COMMUNICATIONS Skip To Main Content A- A A+ National Centre for Communication Security Department of Telecommunications Close Important Notice: NCCS Portal migration scheduled from 24 December 2026 to 28 December 2026. Click here for details. Hon'ble PM Shri Narendra Modi Hon'ble MoC Shri Jyotiraditya M Scindia Hon'ble MoS Dr.Pemmasani Chandra Sekhar What's New Seeking inputs/suggestions on the Draft for Comment (DFC) of Indian Telecom Security Assurance Requirements (ITSAR) for On-Board Unit of Intelligent Transport System. Seeking inputs/suggestions on the Draft for Comment (DFC) of Indian Telecom Security Assurance Requirements (ITSAR) for Satellite Modem Hiring of Research Associates in NCCS Bengaluru Exemption of Cl",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:nccs-updates",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-23T09:14:33Z",
-    "last_seen_at": "2026-12-24T12:52:40Z",
-    "next_retry_at": "2026-12-24T12:52:40Z"
-  },
-  {
-    "url": "https://cse.iitgn.ac.in/academics/srip",
-    "title": "SRIP",
-    "snippets": [
-      "SRIP Skip to content Computer Science & Engineering Menu Search the site ✕ Search pages and programs Vision Department overview Administration Department leadership and committee responsibilities Facilities Labs, classrooms, and computing infrastructure Visit Us Plan a visit to our campus on the banks of the Sabarmati Careers Open positions and how to join us Contact Reach out to the department Faculty Core, affiliated, visiting, and guest faculty Research Scholars Doctoral researchers in CSE and AI Postdoctoral researchers Postdoctoral researchers and fellows Staff Administrative and technical staff Alumni Public alumni trajectories and achievements Visitors Seminar visitors and invited speakers BTech Undergraduate programs in CSE, AI, and ICDT MTech Masters and dual-degree programs in CSE, AI, and ICDT EMasters Executive masters programs in data analytics PhD Graduate programs in CSE and AI SRIP Flagship summer internship program VSRP Visiting students semester program Student Openings Internship, JRF and SRF positions Courses Course catalogue and schedules Research areas Theory, systems, and AI & machine learning AI & Machine Learning Deep learning, NLP, computer vision Theory Algorithms, complexity, graph theory Systems Computer architecture and embedded systems Publications Recent papers and articles Projects Funded research projects and collaborations Patents Intellectual property and technology transfer Blog Articles and perspectives News Announcements and highlights Awards & fellowships Student, faculty and alumni recognitions Seminars Talks and lecture series Deadlines Upcoming important dates Outreach Making developments in computing accessible to all Events Schools, conferences and workshops No matching pages. Try “faculty”, “courses”, or “seminars”. Department of Computer Science & Engineering, IIT Gandhinagar Summer Research Internship Program IITGN's flagship summer research internship program for motivated undergraduate and masters students. More information SRIP information portal -> SRIP 2026 portal -> Academics Overview SRIP offers students from other institutions the opportunity to work on summer research projects with IIT Gandhinagar faculty "
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: IIT Gandhinagar SRIP Information Page"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "iitgn-srip-info",
-    "source_authority": "official",
-    "change_hash": "bb0696606e32fd344bef8641efebc07ecc4abc03e88d03b3b4c5f812d59b5421",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:14:27Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:iitgn-srip-info",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-23T09:14:33Z",
-    "last_seen_at": "2026-12-23T09:14:33Z",
-    "next_retry_at": "2026-12-23T09:14:33Z"
-  },
-  {
     "url": "https://iitj.ac.in/suraj",
     "title": "Summer Undergraduate Research at Jodhpur (SURAJ) | IIT Jodhpur",
     "snippets": [
@@ -1465,41 +1414,13 @@
     "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
     "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
     "_queue_key": "monitor:iitj-suraj",
-    "status": "queued",
-    "attempts": 0,
+    "status": "retry_wait",
+    "attempts": 1,
     "first_seen_at": "2026-12-23T09:23:34Z",
     "last_seen_at": "2026-12-23T09:23:34Z",
-    "next_retry_at": "2026-12-23T09:23:34Z"
-  },
-  {
-    "url": "https://www.iith.ac.in/news/2026/03/10/Summer-Undergraduate-Research-Exposure",
-    "title": "Last Date Extended to 14 March 2026 - Applications are invited for Summer Undergraduate Research Exposure (SURE) Internships 2026 | IIT Hyderabad",
-    "snippets": [
-      "Last Date Extended to 14 March 2026 - Applications are invited for Summer Undergraduate Research Exposure (SURE) Internships 2026 | IIT Hyderabad Home Academics + Admissions Programs Departments Calendars & Timetables Office of Career Services Centre for Continuing Education Office of Academic Affairs Research + Science Communication Research & Publications Working Papers Research Centres Incubation Center Institute Innovation Council Research Facilities Office of SRC Relations + Press Releases Newsletter JICA Friendship Program Public Relations Alumni & Corporate Relations International Relations About + About IITH IITH Brochure Board of Governors Senate Governance Rankings & Reports Sustainability IITH Policies People + Faculty Staff Students Directory Administration + Director Registrar Academic Office Construction and Maintenance Division Coordination Section Dean (Students) Office Dean of Faculty Affairs office Finance & Accounts Section HR Department (Staff) MS Section Office of Digital Transformation Office of SRC Office of the Registrar Stores & Purchase Careers Donate to IITH Visit IITH Search 10 March 2026 Last Date Extended to 14 March 2026 - Applications are invited for Summer Undergraduate Research Exposure (SURE) Internships 2026 Guidelines: 1. Number of intake: Total 250 interns (100 exclusive for girls only). 2. Amount of fellowship: Rs. 15,000 per intern altogether for 2 months. Rs. 7,500 per month per intern & Rs. 10,000 for one-and-a-half months per intern. Interns can choose one option: one month duration, one-and-a-half-month duration, or complete two months duration. No other amount/benefit shall be applicable. 3. Duration: 1-2 months between May and July (Tentative 15.05.2026 to 14.07.2026). Minimum of one month and maximum of two months only. 4. Accommodation and Food: Hostel accommodation provided in IITH student hostels. Mess charges to be borne by the interns. 5. Eligibility: ONLY NON-IIT HYDERABAD STUDENTS with below mentioned eligibility. Should be a first year MSc (Maths/Physics/Chemistry/Biology) OR MA first Year OR the 2nd/3rd Year B.Tech./B.Des. (All branches) OR the 3rd/4th Year Integrated B.Tech.-M.Tech. program. Applicants sho"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: IIT Hyderabad SURE Internships"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "iith-sure",
-    "source_authority": "official",
-    "change_hash": "7d5ff324e782c173f5f5dc7c8bfb665c6bf1718cec7b3dbeb5fea75f74e45aa1",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:23:13Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:iith-sure",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-23T09:23:40Z",
-    "last_seen_at": "2026-12-23T09:23:40Z",
-    "next_retry_at": "2026-12-23T09:23:40Z"
+    "next_retry_at": "2026-12-25T16:33:28Z",
+    "last_error": "Scrape: RuntimeError: Target page returned status 503",
+    "last_attempt_at": "2026-12-25T10:33:28Z"
   },
   {
     "url": "https://ed.iitm.ac.in/summerfellowship.html",
@@ -2101,9 +2022,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -2880,9 +2801,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2905,9 +2826,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2930,9 +2851,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -3454,7 +3375,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2027 -site:api.unstop.com"
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2027 -site:api.unstop.com",
+      "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January 2027 -site:api.unstop.com"
     ],
     "query_category": "events",
     "query_sources": [
@@ -3463,9 +3385,9 @@
     "_queue_key": "search:https://unstop.com/competitions/udgam-2027-national-prototype-showcase-innovation-challenge-udgam-2027-iit-jammu-1826228/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -3613,9 +3535,284 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
+  },
+  {
+    "url": "https://ajayzener.com/internships/drdo-internships",
+    "title": "DRDO Internships 2026 – Eligibility, Labs & Application Process",
+    "snippets": [
+      "The DRDO Internship 2026 is open to undergraduate, postgraduate, and research students who are currently enrolled in full-time degree programs at recognized Indian universities or institutes. Applicants must have a strong academic record, typically with minimum qualifying marks/CGPA requirements and institutional endorsement, depending on the laboratory offering the internship General Eligibility for DRDO Internships Includes: Education Level Academic Performance [...] and government R&D sectors. Students searching for how to apply for DRDO Internship 2026 should note that applications are processed laboratory-wise, not through a single centralized application portal. The Defence Research and Development Organisation (DRDO) consists of multiple laboratories and establishments across India, and each laboratory independently publishes its own internship notifications, eligibility criteria, application format, and timelines."
+    ],
+    "published_at": "Sat, 31 Oct 2026 00:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India government research laboratory student internship undergraduate applications 2026 2027 official organisation"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://ajayzener.com/internships/drdo-internships",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-25T10:33:28Z"
+  },
+  {
+    "url": "https://drdo.gov.in/drdo/sites/default/files/vacancy/advtSSPL_30072026.pdf",
+    "title": "SSPL, Delhi invites applications for the paid internship (6 Month)",
+    "snippets": [
+      "# 1. Advertisement for Paid Internship (6 Months) starting from Dec 2026/Jan 2027 The lab is equipped with state-of-the-art facilities for material preparation, characterization, device fabrication, and circuit design. Applications are invited from bright and young students for a 6-month Paid Internship to work in research areas of national importance."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India government research laboratory student internship undergraduate applications 2026 2027 official organisation"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://drdo.gov.in/drdo/sites/default/files/vacancy/advtSSPL_30072026.pdf",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-25T10:33:28Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/central-india-cadathon-20-suryodaya-college-of-engineering-technology-nagpur-1793114/amp",
+    "title": "Central India Cadathon 2.0 - 2026",
+    "snippets": [
+      "# Central India Cadathon 2.0 ## Details - Event: Central India CADATHON 2.0 - Date: 22 January 2027 - Registration Deadline: 30 November 2026 - Organized By: Suryodaya College of Engineering & Technology, Nagpur - In Association With: Suryodaya Technology Business Incubation Foundation (STBIF) - Venue: Suryodaya College of Engineering & Technology, Nagpur, Maharashtra - Mode: Offline - Duration: 6 Hours - Registration Fee: ₹500 per team - Team Size: Maximum 2 Participants - Overall Prize Pool: ₹25,000 [...] ## THINK. DESIGN. INNOVATE. Join CENTRAL INDIA CADATHON 2.0 on 22 January 2027 and be a part of an exciting engineering design challenge. Bring your ideas. Build your designs. Create an impact! ## Important dates & deadlines? - 15 Dec'26, 12:00 AM IST Registration Deadline ## Contact the organisers Send queries to organizers ## Rewards and Prizes? Exciting cash prizes, awards, internship opportunities, and certificates for the winning teams. ### Overall Prize Pool 25,000"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/central-india-cadathon-20-suryodaya-college-of-engineering-technology-nagpur-1793114/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-25T10:33:28Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/crp-idea-20-indias-most-premier-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1656405",
+    "title": "iDEA 2.0: India's Most Premier Hackathon! - 2026",
+    "snippets": [
+      "# iDEA 2.0: India's Most Premier Hackathon! ## K. J. Somaiya College of Engineering (KJSCE), Vidyavihar Image 5: iDEA 2.0: India's Most Premier Hackathon! / competitions Prizes worth ₹ 13,00,000 Image 6: Prize Icon ## Eligibility Undergraduate Postgraduate Engineering Students ## Stages and Timelines 22 Feb 22 Feb 26, 06:30 PM CUT --> 22 Mar 26, 06:29 PM CUT ### Registration Opens Team registration begins. Form your squad of 4 and secure your spot in the hackathon. false 22 Mar 22 Mar 26, 06:29 PM CUT --> 29 Mar 26, 06:29 PM CUT [...] ## All that you need to know about iDEA 2.0: India's Most Premier Hackathon! ### Theme Ai-CSPARC - AI Powered Innovation for Customer: Security, Privacy, Assurance, Reliance, Convenience _Digital Trust | Ease of doing Business._ ### Eligibility * Open to students from top engineering colleges across India * Teams must consist of 3-4 members * Special prizes available for All-Women teams and PwD (Persons with Disabilities) teams. ### Process & Phases Phase"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/crp-idea-20-indias-most-premier-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1656405",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-25T10:33:28Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/mendix-makers-app-development-contest-vnit-nagpur-1850700/amp",
+    "title": "MENDIX MAKERS APP DEVELOPMENT CONTEST - 2026",
+    "snippets": [
+      "22 days left # MENDIX MAKERS APP DEVELOPMENT CONTEST ## Visvesvaraya National Institute of Technology (VNIT), Nagpur Application Deadline Team Size Individual Participation Eligibility Undergraduate Postgraduate Management Arts, Commerce, Sciences & Others ## All that you need to know about MENDIX MAKERS APP DEVELOPMENT CONTEST Mendix Makers Challenge - Team Size: individual participation - Registration Deadline: 31st December 2026 - Submission Deadline: 15th January 2027"
+    ],
+    "published_at": "Wed, 09 Dec 2026 08:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/mendix-makers-app-development-contest-vnit-nagpur-1850700/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-25T10:33:28Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/productathon-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832311/amp",
+    "title": "Productathon || E-Summit 27' - 2026",
+    "snippets": [
+      "# Productathon / E-Summit'27 ## Productathon / E-Summit'27: Stages and Timelines ### Round 3 : Offline Round Round 3: Hackathon at IIT Roorkee campus The selected participants will be invited to IIT Roorkee Campus to participate in a robust hackathon held during E-Summit ‘26, IIT Roorkee's flagship Entrepreneurship fest, providing access to exclusive speaker sessions with Technology leaders. Winners will be awarded with cash prizes, swags and exclusive access to developer tools to compute like never before. [...] ## All that you need to know about Productathon / E-Summit'27 - Date: 29th December 2026 - 3rd January 2027 - Teams submit a concise 1–2 page PDF presenting their idea direction and product thought process. Submission Requirements: - Problem understanding - Proposed solution - Tech stack & architecture - Feasibility, innovation, and impact Process: - PDF upload on Unstop - Editable until deadline - Automatic formatting & plagiarism checks Outcome: - Shortlisted teams qualify f"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/productathon-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832311/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-25T10:33:28Z"
+  },
+  {
+    "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206/amp",
+    "title": "Road Safety Innovation Challenge and Hackathon 2027 - 2026",
+    "snippets": [
+      "# Road Safety Hackathon 2027 ## Project Submission Guidelines Please refer to the attached Submission Guidelines document for detailed instructions and requirements for all deliverables. ## All that you need to know about Road Safety Hackathon 2027 Build a solution that makes Indian roads safer. - The Road Safety Innovation Challenge and Hackathon 2027 is open to students, startups, companies, professionals and researchers. Winners will be felicitated at the PanIIT Odisha Summit 2027, Mayfair Sanctuary, Bhubaneswar. Total Prize Pool: ₹6,00,000 [...] - ₹2,00,000 prize pool for each theme. For each of the 3 themes: - 1st Prize: ₹1,00,000 - 2nd Prize: ₹60,000 - 3rd Prize: ₹40,000 Note: prizes will be awarded based on the quality of submissions. The number of winners in each theme may vary depending on the number and merit of entries received. Themes:"
+    ],
+    "published_at": "Tue, 08 Dec 2026 12:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/hackathons university student hackathons India open registration prize pool 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-25T10:33:28Z"
+  },
+  {
+    "url": "https://unstop.com/hackathons/ragnathon-hackathon-vision-beyond-tommorow-avantika-university-1833928/amp",
+    "title": "RAGNATHON – Hackathon | VBT'26 - 2026",
+    "snippets": [
+      "# Hackathon - RAGNATHON ## All that you need to know about Hackathon - RAGNATHON Event Details - Date: 8 January 2027 - Venue: Avantika University - Time: 11:00 AM Onwards - Duration: 8 Hours - Format: Hybrid - Team Size: 1-4 participants - Registration Fee: ₹1,000 per team (Assured exclusive swags, participant kits, and AI credits from ChatGPT, Anthropic, and Gyani AI for all participants) - Total Prize Pool: ₹1,35,000 [...] ## Important dates & deadlines? - 2 Jan'27, 11:59 PM IST Registration Deadline - 8 Jan'27, 11:00 AM IST Hackathon Date - 9 Jan'27, 05:00 PM IST Winner Announcement & Prize Distribution ## Contact the organisers Send queries to organizers ## Download attachments ## Rewards and Prizes? Win ₹1,35,000 worth of Cash Prizes and AI Cloud Credits! ### 1st Prize 50,000 ### 2nd Prize 25,000 ### 3rd Prize 10,000 ### Additional Rewards AI Cloud Credits for participants 50,000"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/hackathons university student hackathons India open registration prize pool 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/hackathons/ragnathon-hackathon-vision-beyond-tommorow-avantika-university-1833928/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-25T10:33:28Z"
+  },
+  {
+    "url": "https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626/amp",
+    "title": "Bitathon 2027 - 2026",
+    "snippets": [
+      "# Bitathon 2027 ## All that you need to know about Bitathon 2027 Bitathon is a data analytics and mining championship hosted by Cognition-The Data Science and Analytics Club, Goa Institute of Management in association with SAS. This hackathon is open to graduate and postgraduate students across India who are passionate about data crunching, data manipulation, and analysis. The event encourages young minds to take up challenging data problems and tackle them meticulously. Why Should You Participate: [...] Coveted SAS Data Science Training and Certifications and Cash Prizes worth up to INR 19 Lakhs! How to Participate: - Only those students who are currently enrolled in any full-time UG or PG program are allowed to participate in the hackathon. - Each team can have a minimum of 1 person and a maximum of 3 people. - Accommodation: Free accommodation will be available for Bitathon Rounds 2 & 3 (February 11-13, 2027) at GIM, Goa Campus. [...] - Bitathon Gala Dinner: The dinner and musical e"
+    ],
+    "published_at": "Mon, 07 Dec 2026 16:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/hackathons university student hackathons India open registration prize pool 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-25T10:33:28Z"
+  },
+  {
+    "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005/amp",
+    "title": "Interloop AI Hackathon - 2026",
+    "snippets": [
+      "# Interloop Hackathon 2027 – Imagine. Build. Impact. Interloop Consulting presents Interloop Hackathon 2027, a national-level student innovation challenge bringing together ambitious 2nd, 3rd and 4th-year college students from across India to turn ideas into working technology solutions. This is more than a coding competition. It's a three-round innovation journey where teams develop prototypes, present their solutions to an expert jury, and compete at a two-day offline Grand Finale at Le Meridien, Gurgaon. [...] ## Who Can Participate? - 2nd, 3rd and 4th-year college students from any college across India. - Teams of 2–4 students, with all members belonging to the same college. - Free registration. - Open choice of ideas and technology stack within the selected innovation track. [...] ## Important dates & deadlines? - 10 Jan'27, 12:00 AM IST Registration Deadline ## Contact the organisers Send queries to organizers ## Rewards and Prizes? Win from a ₹1 lakh prize pool, earn recognition"
+    ],
+    "published_at": "Thu, 03 Dec 2026 09:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/hackathons university student hackathons India open registration prize pool 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-25T10:33:28Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server",
+    "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+    "snippets": [
+      "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for Microsoft SQL Server 2017 CU31+GDR KB5132746 (RDS version 14.00.3570.2.v1), SQL Server 2019 CU32+GDR KB5132745 (RDS version 15.00.4510.2.v1), SQL Server 2022 CU28 KB5125472 (RDS version 16.00.4325.4.v1) and SQL Server 2025 CU11 KB5129223 (RDS version 17.00.5065.9.v1). For additional information on the improvements and fixes included in these updates, see Microsoft documentation for KB5132746, KB5132745, KB5125472 and KB5129223. We recommend that you upgrade your Amazon RDS for SQL Server instances to apply these updates using Amazon RDS Management Console, or by using the AWS SDK or CLI. You can learn more about upgrading your database instance in the Amazon RDS SQL Server"
+    ],
+    "published_at": "Thu, 24 Dec 2026 08:30:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "next_retry_at": "2026-12-25T10:33:28Z"
   }
 ]

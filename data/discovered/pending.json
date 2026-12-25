@@ -1,5 +1,233 @@
 [
   {
+    "id": "5d58177b4ebed055",
+    "title": "Students Endeavour",
+    "organization": "URSC",
+    "description": "Students Endeavour",
+    "category": "research",
+    "programme_type": "internship",
+    "eligibility": "Students studying in 5th Semester or 3rd Year onwards are eligible for applying.",
+    "academic_year": null,
+    "location": null,
+    "mode": "on-campus",
+    "stipend_or_benefit": "No Stipend, transport & canteen facility will be provided during the training",
+    "application_deadline": "01 Feb 2027 at 10:00Hrs",
+    "opening_date": "01 Feb 2027 at 10:00Hrs",
+    "closing_date": "31 March 2027",
+    "application_url": "https://www.ursc.gov.in/hrd/students.jsp#",
+    "source_url": "https://www.ursc.gov.in/hrd/students.jsp",
+    "source_domain": "www.ursc.gov.in",
+    "source_authority": "official",
+    "source_page_title": "Students Endeavour",
+    "published_at_from_search": null,
+    "lead_completeness_score": 100,
+    "lead_completeness_tier": "complete_lead",
+    "lead_completeness_factors": [],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "closed",
+    "evidence": [
+      {
+        "field": "academic_eligibility",
+        "quote": "Students studying in 5th Semester or 3rd Year onwards are eligible for applying.",
+        "source_url": "https://www.ursc.gov.in/hrd/students.jsp"
+      },
+      {
+        "field": "application_deadline",
+        "quote": "The window will next reopen on 01 Feb 2027 at 10:00Hrs for internships during April - June 2027.",
+        "source_url": "https://www.ursc.gov.in/hrd/students.jsp"
+      },
+      {
+        "field": "closing_date",
+        "quote": "The portal is now closed as we have exceeded the number of applications that can be processed for the window 01 January 2027 - 31 March 2027.",
+        "source_url": "https://www.ursc.gov.in/hrd/students.jsp"
+      },
+      {
+        "field": "application_url",
+        "quote": "Home](https://www.ursc.gov.in/index.jsp) : [HRD](https://www.ursc.gov.in/hrd/students.jsp#) : Students Endeavour",
+        "source_url": "https://www.ursc.gov.in/hrd/students.jsp"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: URSC Student Endeavour"
+    ],
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_checked_at": "2026-12-25T10:33:28Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "ursc-students",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "2a4bd09b1dc39ddad689be13a4dd4a8c33645fb40bd0184227c80bcef68ac69e",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "cbfba14d07806bde",
+    "title": "Summer Research Internship Program (SRIP)",
+    "organization": "Department of Computer Science & Engineering, IIT Gandhinagar",
+    "description": "IITGN's flagship summer research internship program for motivated undergraduate and masters students.",
+    "category": "research",
+    "programme_type": "internship",
+    "eligibility": "undergraduate and masters students interested in research experience at IITGN",
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://cse.iitgn.ac.in/academics/srip",
+    "source_domain": "cse.iitgn.ac.in",
+    "source_authority": "official",
+    "source_page_title": "SRIP",
+    "published_at_from_search": null,
+    "lead_completeness_score": 80,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "A direct application URL was not found verbatim in the source page.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Summer Research Internship Program",
+        "source_url": "https://cse.iitgn.ac.in/academics/srip"
+      },
+      {
+        "field": "description",
+        "quote": "IITGN's flagship summer research internship program for motivated undergraduate and masters students.",
+        "source_url": "https://cse.iitgn.ac.in/academics/srip"
+      },
+      {
+        "field": "eligibility",
+        "quote": "SRIP offers students from other institutions the opportunity to work on summer research projects with IIT Gandhinagar faculty and use the institute’s research facilities.",
+        "source_url": "https://cse.iitgn.ac.in/academics/srip"
+      },
+      {
+        "field": "eligibility",
+        "quote": "The program is intended for undergraduate and masters students interested in research experience at IITGN.",
+        "source_url": "https://cse.iitgn.ac.in/academics/srip"
+      },
+      {
+        "field": "programme_type",
+        "quote": "Interns work on faculty-led research projects and experience the research culture of the institute.",
+        "source_url": "https://cse.iitgn.ac.in/academics/srip"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: IIT Gandhinagar SRIP Information Page"
+    ],
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_checked_at": "2026-12-25T10:33:28Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "iitgn-srip-info",
+    "change_detected_at": "2026-12-23T09:14:27Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "bb0696606e32fd344bef8641efebc07ecc4abc03e88d03b3b4c5f812d59b5421",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "d85249ab7226b617",
+    "title": "Summer Undergraduate Research Exposure (SURE) Internships 2026",
+    "organization": "IIT Hyderabad",
+    "description": "Applications are invited for Summer Undergraduate Research Exposure (SURE) Internships 2026 for non-IIT Hyderabad students.",
+    "category": "research",
+    "programme_type": "internship",
+    "eligibility": "ONLY NON-IIT HYDERABAD STUDENTS. Should be a first year MSc (Maths/Physics/Chemistry/Biology) OR MA first Year OR the 2nd/3rd Year B.Tech./B.Des. (All branches) OR the 3rd/4th Year Integrated B.Tech.-M.Tech. program. Applicants should be among the top 20% based on CGPA/% score in all the previous years in his/her discipline in the College/Institution/University and to be certified by the Head of the Institute/Principal at the time of the application. The applicant should be a full-time/regular student at the time of application and till the completion of the internship. The applicant should be able to work full time (minimum one month) for the Internship. Part-time/online internship is not allowed.",
+    "academic_year": null,
+    "location": "IIT Hyderabad",
+    "mode": null,
+    "stipend_or_benefit": "Rs. 15,000 per intern altogether for 2 months. Rs. 7,500 per month per intern & Rs. 10,000 for one-and-a-half months per intern.",
+    "application_deadline": "14.03.2026 (Extended)",
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://iith.ac.in/research/SURE/",
+    "source_url": "https://www.iith.ac.in/news/2026/03/10/Summer-Undergraduate-Research-Exposure",
+    "source_domain": "www.iith.ac.in",
+    "source_authority": "official",
+    "source_page_title": "Last Date Extended to 14 March 2026 - Applications are invited for Summer Undergraduate Research Exposure (SURE) Internships 2026 | IIT Hyderabad",
+    "published_at_from_search": null,
+    "lead_completeness_score": 100,
+    "lead_completeness_tier": "complete_lead",
+    "lead_completeness_factors": [],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "Last Date Extended to 14 March 2026",
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Last Date Extended to 14 March 2026 - Applications are invited for Summer Undergraduate Research Exposure (SURE) Internships 2026",
+        "source_url": "https://www.iith.ac.in/news/2026/03/10/Summer-Undergraduate-Research-Exposure"
+      },
+      {
+        "field": "organization",
+        "quote": "IIT Hyderabad",
+        "source_url": "https://www.iith.ac.in/news/2026/03/10/Summer-Undergraduate-Research-Exposure"
+      },
+      {
+        "field": "application_url",
+        "quote": "[Apply for SURE Internship 2026](https://iith.ac.in/research/SURE/)",
+        "source_url": "https://www.iith.ac.in/news/2026/03/10/Summer-Undergraduate-Research-Exposure"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: IIT Hyderabad SURE Internships"
+    ],
+    "first_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_checked_at": "2026-12-25T10:33:28Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "iith-sure",
+    "change_detected_at": "2026-12-23T09:23:13Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "7d5ff324e782c173f5f5dc7c8bfb665c6bf1718cec7b3dbeb5fea75f74e45aa1",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
     "id": "c167633a75c7c9d7",
     "title": "Hardware & Software Engineering Roles (Inviting Applications for ARM Internships under the C2S Programme)",
     "organization": "Ministry of Electronics and Information Technology (Government of India)",

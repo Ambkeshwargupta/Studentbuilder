@@ -1,5 +1,38 @@
 [
   {
+    "url": "https://www.iith.ac.in/news/2026/03/10/Summer-Undergraduate-Research-Exposure",
+    "title": "Summer Undergraduate Research Exposure (SURE) Internships 2026",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-25T10:33:28Z",
+    "record_id": "d85249ab7226b617",
+    "is_update_review": false
+  },
+  {
+    "url": "https://cse.iitgn.ac.in/academics/srip",
+    "title": "Summer Research Internship Program (SRIP)",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-25T10:33:28Z",
+    "record_id": "cbfba14d07806bde",
+    "is_update_review": false
+  },
+  {
+    "url": "https://www.nccs.gov.in/",
+    "title": "NCCS - Home",
+    "outcome": "not_an_opportunity",
+    "processed_at": "2026-12-25T10:33:28Z",
+    "providers": [
+      "OfficialSourceMonitor"
+    ]
+  },
+  {
+    "url": "https://www.ursc.gov.in/hrd/students.jsp",
+    "title": "Students Endeavour",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-25T10:33:28Z",
+    "record_id": "5d58177b4ebed055",
+    "is_update_review": false
+  },
+  {
     "url": "https://vsscinternship.vssc.gov.in/HRDD_LOGIN/beforeLoginPage.jsp",
     "title": "HRDD-VSSC Internship and Academic Project Work",
     "outcome": "review_lead_created",
