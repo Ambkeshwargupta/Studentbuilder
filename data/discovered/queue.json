@@ -2777,17 +2777,17 @@
     "force_recheck": true,
     "source_id": "csir",
     "source_authority": "official",
-    "change_hash": "dccd0cc87be301978b84636159936d457acf409d157aec901c05f4896f68dc5c",
-    "previous_change_hash": "1d2f980150420f82bd1d109845535477376cc5f66486421002e5c37876d808af",
-    "change_detected_at": "2026-12-24T12:52:10Z",
+    "change_hash": "01ee15eec81dacac72885c4bfc07727ea7e1b45e5bab7397a42a3215c98b1c90",
+    "previous_change_hash": "dccd0cc87be301978b84636159936d457acf409d157aec901c05f4896f68dc5c",
+    "change_detected_at": "2026-12-25T22:14:06Z",
     "change_summary": "पेंशनर्स कॉर्नर कर्मचारी कॉर्नर खोज साइट मैप स्क्रीन रीडर एक्सेस मुख्य सामग्री पर जाएं A- A A+ A A English Hindi वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research विज्ञान एवं प्रौद्योगिकी मंत्रालय Ministry of Science & Technology सीएसआईआर में आपका स्वागत है Welcome to CSIR वेबसाइट में प्रवेश करने के लिए अपनी पसंदीदा भाषा का चयन करें Select your Preferred Language to Enter the Website हिन्दी English वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research वैज्ञानिक और औद्योगिक अनुसंधान विभाग Department of Scientific and Industrial Research (विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार) Ministry of Science & Technology, Govt. of India मुख्य पृष्ठ हमारे बारे में सीएसआईआर के बारे में विजन और मिशन प्रोफ़ाइल संगठनात्मक संरचना सीएसआईआर न",
     "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
     "_queue_key": "monitor:csir",
     "status": "queued",
     "attempts": 0,
     "first_seen_at": "2026-12-24T12:52:35Z",
-    "last_seen_at": "2026-12-24T12:52:35Z",
-    "next_retry_at": "2026-12-24T12:52:35Z"
+    "last_seen_at": "2026-12-25T22:14:27Z",
+    "next_retry_at": "2026-12-25T22:14:27Z"
   },
   {
     "url": "https://www.mpysc.in/guideline.php",
