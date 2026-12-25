@@ -1,12 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T12:42:56Z",
+  "updated_at": "2026-12-25T20:33:50Z",
   "discovery": {
-    "ran_at": "2026-12-25T10:33:28Z",
+    "ran_at": "2026-12-25T20:33:50Z",
     "queries_requested": 6,
-    "query_rotation_slot": 41624,
+    "query_rotation_slot": 41625,
     "query_categories": [
-      "events",
       "research"
     ],
     "query_sources": [
@@ -17,10 +16,10 @@
     "unstop_result_urls": 10,
     "search_provider_calls_succeeded": 6,
     "feed_items_found": 24,
-    "unique_candidates_found": 49,
-    "new_queue_items": 11,
+    "unique_candidates_found": 53,
+    "new_queue_items": 18,
     "queue_processed": 4,
-    "queue_remaining": 148,
+    "queue_remaining": 163,
     "new_page_scrape_attempts": 5,
     "new_pages_scraped": 4,
     "ai_extraction_attempts": 4,
@@ -28,11 +27,11 @@
     "llm_provider_counts": {
       "OpenRouter": 4
     },
-    "new_review_leads": 3,
+    "new_review_leads": 4,
     "update_review_leads": 0,
-    "non_opportunities": 1,
+    "non_opportunities": 0,
     "skipped": 1,
-    "pending_total": 19,
+    "pending_total": 23,
     "errors": [
       "Scrape iitj.ac.in: Target page returned status 503"
     ]
@@ -526,8 +525,8 @@
     "note": "Expired or stale records are hidden from public results until a human re-verifies them."
   },
   "queue": {
-    "total": 149,
-    "queued": 147,
+    "total": 163,
+    "queued": 161,
     "retry_wait": 2,
     "manual_review": 0
   },

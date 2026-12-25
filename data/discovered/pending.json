@@ -1,5 +1,322 @@
 [
   {
+    "id": "52fdfbd20865ceed",
+    "title": "Summer Fellowship Program",
+    "organization": "Department of Engineering Design, IIT Madras",
+    "description": "The Department of Engineering Design participates in the Summer Fellowship Program (SFP) offered by IIT Madras. The SFP provides B.Tech. students who have completed their 6th semester an opportunity to undertake a guided research internship at IIT Madras under the supervision of faculty members.",
+    "category": "research",
+    "programme_type": "internship",
+    "eligibility": "B.Tech. students who have completed their 6th semester from any recognized institution",
+    "academic_year": null,
+    "location": "IIT Madras",
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://ssp.iitm.ac.in/summer-fellowship-registration",
+    "source_url": "https://ed.iitm.ac.in/summerfellowship.html",
+    "source_domain": "ed.iitm.ac.in",
+    "source_authority": "official",
+    "source_page_title": "Summer Fellowship Program | Department of Engineering Design, IIT Madras",
+    "published_at_from_search": null,
+    "lead_completeness_score": 76,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "application_url",
+        "quote": "Apply via SFP Portal ↗](https://ssp.iitm.ac.in/summer-fellowship-registration)",
+        "source_url": "https://ed.iitm.ac.in/summerfellowship.html"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: IIT Madras Summer Fellowship — Engineering Design"
+    ],
+    "first_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_checked_at": "2026-12-25T20:33:50Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "iitm-sfp-ed",
+    "change_detected_at": "2026-12-23T09:23:13Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "49a140e8760c2c6337393f2eb4b1fd7602956f86391d5bbd6a0ac2e471ecc008",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "bd2564cffffaafd8",
+    "title": "SURGE",
+    "organization": "IIT Kanpur",
+    "description": "SURGE is an internship Program of IIT Kanpur, which runs under the aegis of the Office of Digital Learning and Outreach, IIT Kanpur.",
+    "category": "research",
+    "programme_type": "internship",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": "₹16,000",
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://surge.iitk.ac.in/user/register",
+    "source_url": "https://www.iitk.ac.in/surge",
+    "source_domain": "www.iitk.ac.in",
+    "source_authority": "official",
+    "source_page_title": "SURGE - Students-Undergraduate Research Graduate Excellence Program, IIT Kanpur",
+    "published_at_from_search": null,
+    "lead_completeness_score": 77,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "description",
+        "quote": "SURGE is an internship Program of IIT Kanpur, which runs under the aegis of the Office of Digital Learning and Outreach, IIT Kanpur.",
+        "source_url": "https://www.iitk.ac.in/surge"
+      },
+      {
+        "field": "stipend_or_benefit",
+        "quote": "Stipend ₹16,000 Awarded to selected candidates only, paid during the programme duration.",
+        "source_url": "https://www.iitk.ac.in/surge"
+      },
+      {
+        "field": "programme_type",
+        "quote": "SURGE is an internship Program of IIT Kanpur",
+        "source_url": "https://www.iitk.ac.in/surge"
+      },
+      {
+        "field": "category",
+        "quote": "research alongside IITK faculty",
+        "source_url": "https://www.iitk.ac.in/surge"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: IIT Kanpur SURGE Undergraduate Research Programme"
+    ],
+    "first_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_checked_at": "2026-12-25T20:33:50Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "iitk-surge",
+    "change_detected_at": "2026-12-23T09:23:13Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "da66be6f1798fda765edafc85f874b9353bc8b23cf76b86a0f05c6612dc7b69b",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "056f524dc46d45e6",
+    "title": "Research Internship in Science & Engineering (RISE) at IITK",
+    "organization": "Indian Institute of Technology Kanpur",
+    "description": "RISE (Research Internship for International Students) at IITK is an international research internship programme that provides students from around the world with an opportunity to gain hands-on research experience under the mentorship of IIT Kanpur faculty.",
+    "category": "research",
+    "programme_type": "internship",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://www.iitk.ac.in/oir/data/Application-Guide-for-Students-Project-List-16-09-26.pdf",
+    "source_url": "https://www.iitk.ac.in/oir/iitk-rise",
+    "source_domain": "www.iitk.ac.in",
+    "source_authority": "official",
+    "source_page_title": "Research Internship in Science & Engineering (RISE) at IITK",
+    "published_at_from_search": null,
+    "lead_completeness_score": 77,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "Applications invited for RISE @ IITK Winter Virtual Internship 2026",
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Research Internship in Science & Engineering (RISE) at IITK",
+        "source_url": "https://www.iitk.ac.in/oir/iitk-rise"
+      },
+      {
+        "field": "description",
+        "quote": "RISE (Research Internship for International Students) at IITK is an international research internship programme that provides students from around the world with an opportunity to gain hands-on research experience under the mentorship of IIT Kanpur faculty.",
+        "source_url": "https://www.iitk.ac.in/oir/iitk-rise"
+      },
+      {
+        "field": "programme_type",
+        "quote": "international research internship programme",
+        "source_url": "https://www.iitk.ac.in/oir/iitk-rise"
+      },
+      {
+        "field": "status_claim",
+        "quote": "Applications invited for RISE @ IITK Winter Virtual Internship 2026",
+        "source_url": "https://www.iitk.ac.in/oir/iitk-rise"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://www.iitk.ac.in/oir/data/Application-Guide-for-Students-Project-List-16-09-26.pdf",
+        "source_url": "https://www.iitk.ac.in/oir/iitk-rise"
+      },
+      {
+        "field": "location",
+        "quote": "experience life on an Indian campus",
+        "source_url": "https://www.iitk.ac.in/oir/iitk-rise"
+      },
+      {
+        "field": "mode",
+        "quote": "Winter Internship (Online): In December",
+        "source_url": "https://www.iitk.ac.in/oir/iitk-rise"
+      },
+      {
+        "field": "mode",
+        "quote": "Summer Internship (Offline): For 6-8 weeks between May to July",
+        "source_url": "https://www.iitk.ac.in/oir/iitk-rise"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: IIT Kanpur RISE Research Internship"
+    ],
+    "first_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_checked_at": "2026-12-25T20:33:50Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "iitk-rise",
+    "change_detected_at": "2026-12-23T09:23:13Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "74c62b3bf7b5a0272c2853e294cbff57ce95197a7c7d1b3ba68b54452b4566e1",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "18e33b9c7f3f7212",
+    "title": "Undergraduate Summer Research Program — KRITI Portal",
+    "organization": "IIT Kharagpur",
+    "description": "Undergraduate summer research program",
+    "category": "research",
+    "programme_type": "internship",
+    "eligibility": "UG students in science, engineering, medicine, and humanities disciplines",
+    "academic_year": null,
+    "location": null,
+    "mode": "full-time",
+    "stipend_or_benefit": "Fellowship of up to INR 22,000 per month",
+    "application_deadline": "18 Apr 2026",
+    "opening_date": "5 Apr 2026",
+    "closing_date": "18 Apr 2026",
+    "application_url": "https://kriti.iitkgp.ac.in/programs/grishma",
+    "source_url": "https://kriti.iitkgp.ac.in/programs/grishma",
+    "source_domain": "kriti.iitkgp.ac.in",
+    "source_authority": "official",
+    "source_page_title": "Undergraduate Summer Research Program — KRITI Portal",
+    "published_at_from_search": null,
+    "lead_completeness_score": 100,
+    "lead_completeness_tier": "complete_lead",
+    "lead_completeness_factors": [],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "Applications are closed",
+    "evidence": [
+      {
+        "field": "application_url",
+        "quote": "https://kriti.iitkgp.ac.in/programs/grishma",
+        "source_url": "https://kriti.iitkgp.ac.in/programs/grishma"
+      },
+      {
+        "field": "category",
+        "quote": "Undergraduate summer research program",
+        "source_url": "https://kriti.iitkgp.ac.in/programs/grishma"
+      },
+      {
+        "field": "description",
+        "quote": "Undergraduate summer research program",
+        "source_url": "https://kriti.iitkgp.ac.in/programs/grishma"
+      },
+      {
+        "field": "eligibility",
+        "quote": "UG students in science, engineering, medicine, and humanities disciplines",
+        "source_url": "https://kriti.iitkgp.ac.in/programs/grishma"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline",
+      "Tavily"
+    ],
+    "discovery_sources": [
+      "general"
+    ],
+    "search_queries": [
+      "Initial baseline scan: IIT Kharagpur GRISHMA Undergraduate Research Programme",
+      "site:kriti.iitkgp.ac.in/programs/grishma IIT Kharagpur GRISHMA undergraduate summer research programme next cycle applications eligibility"
+    ],
+    "first_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_checked_at": "2026-12-25T20:33:50Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "iitkgp-grishma",
+    "change_detected_at": "2026-12-23T09:33:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "5ad5c311cd25e5df72687b9f229669cdfc6d42916613490a0f4779d1fba3c9fc",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
     "id": "5d58177b4ebed055",
     "title": "Students Endeavour",
     "organization": "URSC",
