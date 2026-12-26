@@ -728,19 +728,13 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
         "application_deadline": extraction.get("application_deadline"),
     }, today_ist)
 
-    application_url = nullable_text(extraction.get("application_url"), 800)
-    if application_url:
-        if not application_url.startswith(("https://", "http://")) or application_url not in markdown:
-            warnings.append("AI-suggested application URL was not found verbatim in the page; removed.")
-            application_url = None
-
     category = extraction.get("category") if extraction.get("category") in CATEGORY_KEYS else "other"
     title = nullable_text(extraction.get("title"), 220) or candidate.get("title") or "Untitled opportunity"
     cycle_text = " ".join(str(extraction.get(key) or "") for key in (
         "title", "academic_year", "opening_date", "closing_date", "application_deadline"
     ))
     past_cycle_years = sorted({
-        int(year) for year in re.findall(r"\b(20\d{2})\b", cycle_text)
+        int(year) for year in re.findall(r"\\b(20\\d{2})\\b", cycle_text)
         if NOW.year - 5 <= int(year) < NOW.year
     })
     if past_cycle_years:
@@ -754,6 +748,13 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
     application_deadline = nullable_text(extraction.get("application_deadline"), 120)
     opening_date = nullable_text(extraction.get("opening_date"), 120)
     closing_date = nullable_text(extraction.get("closing_date"), 120)
+
+    application_url = nullable_text(extraction.get("application_url"), 800)
+    if application_url:
+        normalized_apply = normalize_url(application_url)
+        if not normalized_apply or normalized_apply not in markdown:
+            warnings.append("AI-suggested application URL was not found verbatim in the source page; removed.")
+            application_url = None
     authority = infer_source_authority(candidate)
     completeness_score, completeness_tier, completeness_factors = score_lead_completeness(
         authority, evidence, eligibility, application_url,
