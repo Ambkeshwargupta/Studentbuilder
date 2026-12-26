@@ -440,11 +440,11 @@ def build_extraction_messages(title: str, source_url: str, snippet: str, markdow
     user = (
         f"Search-result title: {title}\nSource URL: {source_url}\nSearch snippet: {snippet}\n\n"
         "Read the following page text. Decide whether it describes a concrete student opportunity, "
-        "programme, scholarship, internship, research call, hackathon, student leadership programme, "
-        "or student benefit. Ignore generic corporate news and generic course pages. "
+        "programme, scholarship, internship, research call, hackathon, student leadership programme, fellowship, conference, volunteering opportunity, employment opportunity, or student benefit. "
+        "Ignore generic corporate news and generic course pages. "
         "For each non-null fact, include a short exact verbatim quote in evidence. "
-        "The category must be one of: research, leadership, opensource, events, learning, scholarships, other. "
-        "For application_url, only return a link actually present in the page text. "
+        "The category must be one of the allowed categories in the schema. "
+        "Extract application status only when the source explicitly says open, accepting applications, closed, upcoming, or registration available. Do not infer that a form URL means applications are open. Extract application_url only when a link is actually present in the page text. "
         "Return an empty evidence array if no direct evidence is available.\n\n"
         "PAGE TEXT START (untrusted):\n" + markdown[:8500] + "\nPAGE TEXT END"
     )
