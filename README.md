@@ -6,7 +6,7 @@ StudentBuilder is an independent, official-source-first student opportunity inde
 
 ## What is live in this repository
 
-- A responsive editorial student marketplace with search-first discovery, persistent category navigation, practical opportunity filters, saved listings stored locally in the browser, a curated Major Opportunity Radar and a transparent source directory.
+- A responsive student opportunity marketplace with compact category navigation, organisation/location/type/source/deadline filters, client-side pagination, dynamic opportunity detail pages, and saved listings stored locally in the browser. The discovery desk combines the human-reviewed public index with the separate editorial radar while preserving a distinct provenance label on every card.
 - A rotating search worker using Tavily and Exa, Firecrawl page extraction, Groq structured extraction and OpenRouter fallback, now with an expanded India + international opportunity taxonomy.
 - A curated registry of 67 official and discovery sources in `sources/monitor.json`, including Indian public institutions, IIT/IISc research pages, global open-source programmes, international research and scholarship portals, and opportunity discovery platforms. Sources are checked on a six-hour schedule with low-cost conditional HTTP requests and page-content hashes.
 - RSS/Atom feed ingestion from `sources/feeds.json`.
@@ -15,18 +15,22 @@ StudentBuilder is an independent, official-source-first student opportunity inde
 - A public crawler status dashboard at `crawler.html`.
 - A separate Major Opportunity Radar at `major-opportunities.html`, with 13 curated picks, source-quality badges, deadline-aware status, searchable category/source filters and clear eligibility/benefit details. Unstop discoveries are labelled as platform listings and never masquerade as official approvals.
 - A daily freshness checker that temporarily hides stale verified listings and reconciles exact numeric deadlines in the Major Opportunity Radar against the Asia/Kolkata date. Expired editorial picks are labelled closed pending organiser re-check; extensions are not assumed.
-- A public opportunity page backed by a same-origin Vercel Function at `/api/opportunities`; the endpoint reads **only** `data/discovered/verified.json` and filters to human-verified open/upcoming records.
+- A same-origin Vercel Function at `/api/opportunities` that reads **only** `data/discovered/verified.json` and exposes human-reviewed open/upcoming records. The frontend separately reads `data/major-opportunities.json`; official editorial picks and platform listings keep their own labels and do not become verified API records.
 - A daily GitHub Actions workflow and a manual workflow trigger.
 
 The Major Opportunity Radar is a curated editorial shortlist with explicit source badges and India-time deadline expiry. It is separate from the verified-only public feed; Unstop listings remain platform-sourced and carry a clear organiser-recheck warning.
 
-When the verified feed is empty, the Opportunities page says so and points students to the editorial radar and source directory rather than fabricating current listings. Saved opportunities are stored locally in the visitor's browser; they are not synchronised to an account.
+The discovery desk can still show source-attributed editorial picks when the human-reviewed feed is empty. Pending crawler leads are never published to the page. Saved opportunities are stored locally in the visitor's browser; they are not synchronised to an account.
 
 The worker creates **review leads**, not verified listings. AI status claims and model confidence are not sufficient proof that applications are open. Only records checked against the exact current organiser cycle, eligibility, application state and an organiser/authorised application URL may be published to the verified feed. Ambiguous items stay in the review queue. See [docs/review-workflow.md](docs/review-workflow.md).
 
 ## Pages
 
-- `index.html` — search-first student opportunity marketplace homepage
+- `index.html` — compact search-first homepage with a live, source-linked opportunity shelf
+- `opportunities.html` — marketplace search desk with category, status, geography, mode, type, organisation, deadline, source and sort filters
+- `opportunity.html?id=...` — dynamic opportunity detail page for records in the existing public data sources
+- `assets/css/marketplace-v4.css` — Inter-based product design system and responsive marketplace layout
+- `assets/js/marketplace-data.js` — shared data normalisation, provenance labels, safe links and browser-local saved state
 - `assets/css/marketplace-v3.css` — editorial commerce design system shared across the public pages
 - `assets/css/premium.css` — supporting responsive components and reduced-motion safeguards
 - `assets/js/premium-ui.js` — accessible reveal motion and live monitored-source count
@@ -141,7 +145,8 @@ The `.env` file is ignored by Git. Never commit it. The worker uses Python's sta
 │   └── pages.yml
 ├── index.html
 ├── explore.html
-└── opportunities.html
+├── opportunities.html
+└── opportunity.html
 ```
 
 ## Deployment

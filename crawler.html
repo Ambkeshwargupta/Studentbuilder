@@ -13,32 +13,23 @@
 <script defer src="assets/js/app.js"></script>
 <script defer src="assets/js/premium-ui.js"></script><script defer src="assets/js/crawler.js"></script>
 <link rel="stylesheet" href="assets/css/marketplace.css">
-<link rel="stylesheet" href="assets/css/marketplace-v3.css">
+<link rel="stylesheet" href="assets/css/marketplace-v3.css"><link rel="stylesheet" href="assets/css/marketplace-v4.css">
 </head>
-<body data-page="crawler">
+<body class="sb-site" data-page="crawler">
 <div class="announcement"><span class="announcement-dot"></span><span>THE STUDENT OPPORTUNITY INDEX</span><span class="announcement-divider">/</span><span class="announcement-muted">PIPELINE TRANSPARENCY</span><a href="method.html">How we verify <b>↗</b></a></div>
-<header class="site-header market-header" data-scroll-header>
-  <a class="brand market-brand" href="index.html" aria-label="StudentBuilder home"><span class="market-brand-mark">SB<span>↗</span></span><span class="brand-word">student<span>builder</span></span></a>
-  <form class="market-header-search" data-search-form role="search"><span>⌕</span><input type="search" placeholder="Search internships, research, scholarships..." aria-label="Search student opportunities"><kbd>/</kbd><button type="submit">Search</button></form>
-  <nav class="market-header-actions"><a class="market-quick-link" href="explore.html">Discover</a><a class="market-quick-link" href="major-opportunities.html">Major radar</a><a class="market-saved-link" href="opportunities.html?saved=1">♡ Saved</a><a class="market-post-link" href="contribute.html">Suggest a source ↗</a></nav>
-  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" data-menu-toggle><span></span><span></span></button>
-  <nav class="main-nav market-main-nav" data-nav aria-label="Main navigation">
-    <a class="nav-link " href="index.html">Home</a>
-    <a class="nav-link " href="explore.html">Discover</a>
-    <a class="nav-link " href="opportunities.html">Opportunities</a>
-    <a class="nav-link " href="major-opportunities.html">Major picks</a>
-    <a class="nav-link " href="sources.html">Sources</a>
-    <a class="nav-link " href="method.html">Our standard</a>
-  </nav>
+<header class="sb-header">
+  <div class="sb-header-inner">
+    <a class="sb-brand" href="index.html" aria-label="StudentBuilder home"><span class="sb-brand-mark">SB</span><span>StudentBuilder</span></a>
+    <nav class="sb-nav" aria-label="Primary navigation">
+      <a class="is-active" href="opportunities.html">Discover</a><a href="opportunities.html?category=internships">Internships</a><a href="opportunities.html?category=research">Research</a><a href="opportunities.html?category=leadership">Leadership</a><a href="opportunities.html?category=competitions">Competitions</a><a href="opportunities.html?category=scholarships">Scholarships</a>
+    </nav>
+    <form class="sb-header-search" data-search-form role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"></circle><path d="m16 16 4.2 4.2"></path></svg><input type="search" placeholder="Search opportunities" aria-label="Search student opportunities"><kbd>/</kbd></form>
+    <div class="sb-header-actions"><a class="sb-saved-link" href="opportunities.html?saved=1" title="Saved opportunities"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.8h12v15l-6-3.8-6 3.8z"></path></svg><span>Saved</span><b data-saved-count>0</b></a><a class="sb-profile-link" href="opportunities.html?saved=1" title="My space — saved on this device"><span class="sb-avatar" aria-hidden="true">↗</span><span>My space</span></a></div>
+    <button class="sb-menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+    <nav class="sb-mobile-nav" data-nav aria-label="Mobile navigation"><a href="opportunities.html">Discover all opportunities</a><a href="opportunities.html?category=internships">Internships</a><a href="opportunities.html?category=research">Research</a><a href="opportunities.html?category=leadership">Leadership</a><a href="opportunities.html?category=competitions">Competitions</a><a href="opportunities.html?category=scholarships">Scholarships</a><a href="opportunities.html?saved=1">Saved opportunities</a><a href="major-opportunities.html">Curated opportunity radar</a></nav>
+  </div>
 </header>
-<nav class="market-category-nav" aria-label="Browse opportunity categories"><div class="shell market-category-nav-inner">
-<a class="is-all" href="opportunities.html">All opportunities <b>⌄</b></a>
-<a href="opportunities.html?category=internships">Internships</a><a href="opportunities.html?category=research">Research</a>
-<a href="opportunities.html?category=leadership">Campus roles</a><a href="opportunities.html?category=competitions">Competitions</a>
-<a href="opportunities.html?category=hackathons">Hackathons</a><a href="opportunities.html?category=scholarships">Scholarships</a>
-<a href="opportunities.html?category=opensource">Open source</a><a href="opportunities.html?category=fellowships">Global</a>
-<a class="nav-radar-link" href="major-opportunities.html">Major radar ↗</a>
-</div></nav>
+
 <main>
 <section class="pipeline-hero shell">
 <div><div class="eyebrow"><span class="eyebrow-line"></span>CRAWLER INTELLIGENCE / LIVE TELEMETRY</div><h1>A clearer view of<br><em>what we catch.</em></h1><p>Source checks, discovery runs and review-queue health. A page change is a signal for human review — never an automatic publication.</p></div>

@@ -62,6 +62,10 @@ jobs:
       - name: Validate frontend JavaScript syntax
         run: |
           node --check assets/js/app.js
+          node --check assets/js/marketplace-data.js
+          node --check assets/js/marketplace-listings.js
+          node --check assets/js/marketplace-home.js
+          node --check assets/js/opportunity-detail.js
           node --check assets/js/opportunities.js
           node --check assets/js/crawler.js
           node --check assets/js/premium-ui.js

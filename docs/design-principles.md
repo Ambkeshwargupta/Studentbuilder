@@ -1,53 +1,59 @@
 # StudentBuilder design principles
 
-## Direction: a student opportunity marketplace
+## Product direction
 
-StudentBuilder should behave like a useful destination, not a SaaS pitch page. The visual direction borrows interaction lessons from established marketplaces: prominent search, clear top-level category navigation, browsable opportunity shelves, practical filters, and listing cards that expose the decision-making information before a user clicks through.
+StudentBuilder is an opportunity discovery marketplace, not a marketing landing page. The first screen should help a student search, browse categories or compare current opportunities. A compact header, an information-dense result card and useful filters matter more than a large campaign hero.
 
-The interface should feel like an editorial campus publication crossed with a well-run marketplace: direct, energetic, information-dense, and human. The homepage is a gateway into the index; the Opportunities page is a functional search desk; the Major Opportunity Radar is a clearly labelled editorial shortlist; and the source directory shows where the information comes from.
+The product should feel dependable and deliberate: closer to a well-run marketplace than a promotional microsite. Search is the primary entry point. Category routes are always visible. Opportunity details must be readable without leaving the site, while every application action points back to the original source.
 
-## Reference lessons
+## Interaction references
 
-- Unstop: put opportunity types first; let students enter through internships, jobs, competitions, hackathons, scholarships, courses and mentorships. Use featured calls to help browsing, but keep source and organiser attribution visible.
-- Flipkart: persistent search and category navigation reduce hunting. Use a broad category strip and distinct discovery shelves instead of hiding the catalogue behind one large hero.
-- Wellfound: make the search intent explicit; surface location, role, recency, compensation or benefit information on the listing itself; give users useful filters and clear save/apply actions.
-- Linear's interface discipline: use strong typography, alignment, hierarchy and quiet surfaces. Do not decorate empty space with a glowing abstract network or an unnecessary dashboard mockup.
+- Amazon: quick search, dense but scannable results, discovery taxonomy and filtering that stays close to the results.
+- Unstop: student-facing opportunity categories and useful discovery paths.
+- Airbnb: filters that are understandable, removable and responsive across devices.
+- Linear: precise spacing, disciplined typography, restrained surfaces and consistent interaction states.
+- Stripe: careful hierarchy, crisp visual details and clear action emphasis.
+- Internshala: practical listing information such as role, organisation, mode, eligibility and deadline.
 
-These are product and interaction references, not templates to copy. StudentBuilder should have its own voice and a source-first information model.
+These references inform interaction patterns, not copied visual branding.
 
-## Visual language
+## Visual system
 
-- Warm paper, ink, cobalt and a restrained vermilion/orange accent; use color to distinguish categories and actions, not as a continuous gradient.
-- DM Sans for the interface and display type; DM Mono only for compact metadata, source labels and issue markers.
-- Editorial type scale, asymmetric layouts, strong section numbering, hairline rules, compact category shelves, and square or lightly rounded surfaces.
-- Use real programme data, publisher identity and deadline/eligibility detail as the visual content. Do not invent photos, logos, company marks, metrics or social proof.
-- The visual system should prioritise useful content density without turning every item into an identical floating card.
+- Primary blue: #315EED; background: #F7F8FC; surface: #FFFFFF; text: #111827; secondary text: #64748B; border: #E5E7EB; accent: #F5B942.
+- Inter is the primary typeface. Use a compact scale and avoid oversized display typography on functional pages.
+- Prefer thin borders, restrained shadows, modest corner radii and consistent grid alignment.
+- Use colour to encode source provenance, application state and interactive actions. Do not use decoration as a substitute for information.
+- Organisation monograms are acceptable when no logo asset exists. Never invent or approximate a third-party logo.
+- Listing cards should expose deadline, location/mode, benefit and eligibility before the detail click where those fields exist. Unknown fields must be identified as unstated, not guessed.
 
-## Motion and interaction
+## Information architecture
 
-- Keep movement restrained and purposeful: hover emphasis, a small tilt on the printed hero panel, and no floating UI that competes with content.
-- Respect `prefers-reduced-motion`; preserve keyboard navigation, visible focus states and touch-friendly targets.
-- Keep search, category navigation, filters, saved listings and external application links functional on keyboard and touch.
-- Saved opportunity bookmarks are stored locally in the user's browser and must never be presented as an account-based or synchronised feature.
+The primary navigation is Discover, Internships, Research, Leadership, Competitions and Scholarships. Saved opportunities and the user's local My space entry remain easy to reach. A profile/account entry must not imply authentication or cloud synchronisation where no account system exists.
+
+The marketplace filter model includes category, application status, geography, working mode, opportunity type, organisation, deadline and source. On smaller screens, the filter panel becomes a compact stacked control group. Result pagination must retain the active filters.
+
+## Source and trust model
+
+The visual interface keeps these source classes distinct:
+
+- Human-checked: a current record published through the human-reviewed /api/opportunities endpoint.
+- Official source: an editorial record linked to an official organiser, institution or programme page.
+- Platform listing: a third-party listing, such as Unstop. The platform is not necessarily the organiser.
+
+The frontend may present both the verified API and the editorial radar in one discovery experience, but it must preserve these provenance labels. The API must continue to expose only records explicitly marked status: verified and with an open/upcoming application state. Pending crawler leads are never a public data source.
+
+Do not invent roles, organisation details, eligibility, stipend, benefits, locations, deadlines, verification claims or application URLs. Detail sections such as responsibilities should render only when the source record provides those fields. A source check date is not a claim that the organiser updated the opportunity on that date.
+
+Saved opportunities remain in browser local storage. They are not an account feature and do not sync across devices.
+
+## Responsive and accessible behaviour
+
+- Maintain readable content at desktop, tablet and mobile widths.
+- Use semantic headings, form labels, visible focus states, descriptive link text and keyboard-accessible controls.
+- Provide loading, empty, partial-source and unavailable states.
+- Respect prefers-reduced-motion; animations must be subtle and never required to understand the interface.
+- Avoid layout shifts by reserving space for loading and listing content.
 
 ## Avoid
 
-- Generic AI landing-page patterns: purple/blue gradients, glassmorphism, glowing orbits, floating analytics panels, abstract node networks, decorative blobs, and slogans with no useful product content.
-- Repeated large rounded cards, giant whitespace with no hierarchy, fake browser mockups, and generic dashboard decoration.
-- Stock-looking people or generic images added only to fill a hero.
-- Fake metrics, fake social proof, fabricated testimonials, invented opportunity listings, or labels like "new today" without evidence.
-- Tiny low-contrast body text or overly dense metadata that cannot be scanned on a phone.
-
-## Product truth
-
-The source directory, verified opportunity board and Major Opportunity Radar have different jobs.
-
-- The verified opportunity board may show only human-reviewed current listings from `data/discovered/verified.json`.
-- The Major Opportunity Radar is a separate curated editorial shortlist. Official organiser pages and third-party platform listings must be labelled distinctly.
-- A discovery lead, source monitor event, search result or AI extraction is not proof that an application is open.
-- Never invent stipend, deadline, eligibility, location or application links. Keep unavailable fields unknown and make the original source easy to inspect.
-- When the verified feed is empty, explain that accurately and route users to the Major Radar or publisher directory. Do not silently promote editorial picks into the verified feed.
-
-## Responsive quality
-
-The homepage, source directory, opportunity listings, Major Radar, method, contribution and pipeline pages must remain readable and usable at desktop, tablet and mobile widths. Maintain logical heading order, semantic controls, focus visibility, reduced-motion support, clear link labels and useful mobile category navigation.
+Generic AI landing-page patterns, oversized decorative hero artwork, glowing gradients, glassmorphism, fake dashboards, floating icon clusters, random illustration, fabricated testimonials, misleading source badges, unnecessary rounded pills, and placeholder opportunity records.
