@@ -421,3 +421,27 @@ button,a{-webkit-tap-highlight-color:transparent}
  .source-list{grid-template-columns:1fr}
  .footer-bottom{font-size:7px}
 }
+
+/* Navigation hierarchy and category shelf alignment */
+.market-header .main-nav{display:none}
+.market-header .menu-toggle{display:none}
+.market-header-actions{display:flex;align-items:center;gap:15px;white-space:nowrap}
+.market-quick-link{color:#555a61;font-size:10px;font-weight:800}
+.market-quick-link:hover{color:var(--v3-blue)}
+.market-header-actions .market-saved-link{font-size:10px}
+.market-header-actions .market-post-link{font-size:10px}
+.market-category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1100px){
+  .market-category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .market-header-actions{gap:10px}
+}
+@media(max-width:860px){
+  .market-quick-link{display:none}
+}
+@media(max-width:680px){
+  .market-header-actions{display:none}
+  .market-header .menu-toggle{display:block}
+  .market-header .main-nav{display:none}
+  .market-header .main-nav.is-open{display:flex}
+  .market-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
