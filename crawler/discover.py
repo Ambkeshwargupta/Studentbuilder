@@ -719,6 +719,8 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
     student_levels = safe_string_list(extraction.get("student_levels"))
     branches = safe_string_list(extraction.get("branches"))
     status_claim = (nullable_text(extraction.get("application_status_claim"), 80) or "").strip().lower()
+    if status_claim and any(term in status_claim for term in ("open", "accepting applications", "registration open", "rolling")):
+        warnings.append("The source states an application status, but the claim is not independently verified; keep this as a review lead.")
     cycle_year = nullable_text(extraction.get("cycle_year"), 80)
     published_date = nullable_text(extraction.get("source_published_date"), 80)
 
