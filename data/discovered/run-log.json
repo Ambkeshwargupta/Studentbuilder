@@ -1,5 +1,42 @@
 [
   {
+    "ran_at": "2026-12-26T09:59:14Z",
+    "queries_requested": 6,
+    "query_rotation_slot": 41626,
+    "query_categories": [
+      "events",
+      "leadership",
+      "scholarships"
+    ],
+    "query_sources": [
+      "general",
+      "unstop"
+    ],
+    "unstop_search_queries_requested": 2,
+    "unstop_result_urls": 10,
+    "search_provider_calls_succeeded": 6,
+    "feed_items_found": 24,
+    "unique_candidates_found": 53,
+    "new_queue_items": 17,
+    "queue_processed": 4,
+    "queue_remaining": 176,
+    "new_page_scrape_attempts": 5,
+    "new_pages_scraped": 4,
+    "ai_extraction_attempts": 4,
+    "ai_extractions": 4,
+    "llm_provider_counts": {
+      "OpenRouter": 4
+    },
+    "new_review_leads": 4,
+    "update_review_leads": 0,
+    "non_opportunities": 0,
+    "skipped": 1,
+    "pending_total": 27,
+    "errors": [
+      "Scrape iitj.ac.in: Target page returned status 503"
+    ]
+  },
+  {
     "ran_at": "2026-12-25T20:33:50Z",
     "queries_requested": 6,
     "query_rotation_slot": 41625,

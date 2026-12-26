@@ -1,5 +1,460 @@
 [
   {
+    "id": "a8a9fea8d54dc4da",
+    "title": "Research Intern | CNI",
+    "organization": "Centre for Networked Intelligence",
+    "description": "Research Intern Opportunity",
+    "category": "research",
+    "programme_type": "internship",
+    "eligibility": "Undergraduate or graduate student in Computer Science, Electrical Communication, or related engineering disciplines. Proficiency in Linux/Unix operating system and CLI is a must. Proficiency in data structures and algorithms, C/C++ and Python programming, and development tools (debuggers, git, profilers). Solid foundation in probability and statistics.",
+    "academic_year": null,
+    "location": "Indian Institute of Science campus, Bengaluru",
+    "mode": "full-time in-person",
+    "stipend_or_benefit": "paid internship",
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://cni.iisc.ac.in/opportunities/research-intern",
+    "source_domain": "cni.iisc.ac.in",
+    "source_authority": "official",
+    "source_page_title": "Research Intern | CNI",
+    "published_at_from_search": null,
+    "lead_completeness_score": 80,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "A direct application URL was not found verbatim in the source page.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "not open",
+    "evidence": [
+      {
+        "field": "academic_qualification",
+        "quote": "Undergraduate or graduate student in Computer Science, Electrical Communication, or related engineering disciplines.",
+        "source_url": "https://cni.iisc.ac.in/opportunities/research-intern"
+      },
+      {
+        "field": "programming_skills",
+        "quote": "Proficiency in data structures and algorithms, C/C++ and Python programming, and development tools (debuggers, git, profilers).",
+        "source_url": "https://cni.iisc.ac.in/opportunities/research-intern"
+      },
+      {
+        "field": "operating_system_skills",
+        "quote": "Proficiency in Linux/Unix operating system and CLI is a must.",
+        "source_url": "https://cni.iisc.ac.in/opportunities/research-intern"
+      },
+      {
+        "field": "quantitative_skills",
+        "quote": "Solid foundation in probability and statistics.",
+        "source_url": "https://cni.iisc.ac.in/opportunities/research-intern"
+      },
+      {
+        "field": "research_goal",
+        "quote": "The research internship at CNI follows a goal-driven intensive schedule, with an aim of achieving research publications and working prototypes.",
+        "source_url": "https://cni.iisc.ac.in/opportunities/research-intern"
+      },
+      {
+        "field": "reward",
+        "quote": "The reward is the authorship on the publication(s) and software you contributed, which is a valuable endorsement to your CV for higher studies or industry job.",
+        "source_url": "https://cni.iisc.ac.in/opportunities/research-intern"
+      },
+      {
+        "field": "location",
+        "quote": "Location: Indian Institute of Science campus, Bengaluru.",
+        "source_url": "https://cni.iisc.ac.in/opportunities/research-intern"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline",
+      "Tavily"
+    ],
+    "discovery_sources": [
+      "general"
+    ],
+    "search_queries": [
+      "Initial baseline scan: IISc Centre for Networked Intelligence Research Intern",
+      "site:cni.iisc.ac.in/opportunities/research-intern IISc Centre for Networked Intelligence research intern undergraduate application Summer 2027"
+    ],
+    "first_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_checked_at": "2026-12-26T09:59:14Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "iisc-cni-research-intern",
+    "change_detected_at": "2026-12-23T09:33:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "2c9896db916cd4f9322fb13e512f2a26bbdeea9535e4f40654d4cec4c69b7b91",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "748e0060e9280ae3",
+    "title": "Digital India Internship Portal - Know Your Eligibility",
+    "organization": "Ministry of Electronics and Information Technology (MeitY)",
+    "description": "Internship scheme for Indian students from recognized universities in India pursuing specified degrees in areas such as Computer Science, IT, Electronics, Communications, Public policy on Internet, Policy on Online Gaming, and Digital Economy.",
+    "category": "other",
+    "programme_type": "internship",
+    "eligibility": "Indian students from recognized universities in India who have secured at least 60% marks in the last held degree or certificate examination and pursuing specified degrees; only students in the second last year are eligible, not those in the last semester or passing out in summer 2026.",
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://intern.meity.gov.in/know_your_eligibility",
+    "source_domain": "intern.meity.gov.in",
+    "source_authority": "official",
+    "source_page_title": "Know Your Eligibility | Digital India Internship Portal",
+    "published_at_from_search": null,
+    "lead_completeness_score": 72,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "A direct application URL was not found verbatim in the source page.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "description",
+        "quote": "Indian students from recognized universities in India who have secured at least 60% marks in the last held degree or certificate examination and pursuing:",
+        "source_url": "https://intern.meity.gov.in/know_your_eligibility"
+      },
+      {
+        "field": "eligibility",
+        "quote": "The students who are in the last semester or who will pass out in summer 2026 will not be eligible for the internship. Only students who are in the second last year will be eligible.",
+        "source_url": "https://intern.meity.gov.in/know_your_eligibility"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline",
+      "Tavily"
+    ],
+    "discovery_sources": [
+      "general"
+    ],
+    "search_queries": [
+      "Initial baseline scan: MeitY Digital India Internship — Eligibility",
+      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech"
+    ],
+    "first_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_checked_at": "2026-12-26T09:59:14Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "meity-diis-eligibility",
+    "change_detected_at": "2026-12-23T09:33:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "c4a9561bb15eb884140d187d96b6b0156bdbbd68fa002a9605f472a3c4d82395",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "fe064796ead16ade",
+    "title": "Digital India Internship Scheme 2026",
+    "organization": "Ministry of Electronics & Information Technology (MeitY)",
+    "description": "Digital India Internship Scheme 2026 internship programme with a published time schedule of activities.",
+    "category": "other",
+    "programme_type": "internship",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": "29th April 2026",
+    "opening_date": "10th April 2026",
+    "closing_date": null,
+    "application_url": "https://intern.meity.gov.in/schedules",
+    "source_url": "https://intern.meity.gov.in/schedules",
+    "source_domain": "intern.meity.gov.in",
+    "source_authority": "official",
+    "source_page_title": "Schedule for Digital India Internship Scheme 2026 | Digital India Internship Portal",
+    "published_at_from_search": null,
+    "lead_completeness_score": 77,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "DIGITAL INDIA INTERNSHIP SCHEME 2026",
+        "source_url": "https://intern.meity.gov.in/schedules"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://intern.meity.gov.in/schedules",
+        "source_url": "https://intern.meity.gov.in/schedules"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: MeitY Digital India Internship — Schedule"
+    ],
+    "first_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_checked_at": "2026-12-26T09:59:14Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "meity-diis-schedule",
+    "change_detected_at": "2026-12-23T09:33:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "92a5717bf52f77bcceb4997515f386cf7f68388165a3d12b398cd959b67c193b",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "85c66dce04698951",
+    "title": "MPCST | Vigyan Manthan Yatra",
+    "organization": "MP Council of Science & Technology (MPSCT)",
+    "description": "Mission excellence is most ambitious & challenging programme of Govt. of Madhya Pradesh under 11th five year plan, with the target to identify & nurturing more than 10 lakhs students & youths.",
+    "category": "other",
+    "programme_type": "Vigyan Manthan",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://mpmissionexcellence.org/",
+    "source_domain": "mpmissionexcellence.org",
+    "source_authority": "official",
+    "source_page_title": "MPCST | Vigyan Manthan Yatra",
+    "published_at_from_search": null,
+    "lead_completeness_score": 65,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence.",
+      "A direct application URL was not found verbatim in the source page.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "programme_type",
+        "quote": "Mission excellence is most ambitious & challenging programme of Govt. of Madhya Pradesh under 11th five year plan",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "description",
+        "quote": "The programme aim to identify scientific talent from the target group of school and college going students, and young scientists & nurture them in selected field of science & technology.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "category",
+        "quote": "The programme has two composition to achieve aims.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "description",
+        "quote": "Seeing is Believing, exposure of Innovative Ideas; Recent Happenings and hands on Experiments etc have become easy tools for Nurturing students.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "eligibility",
+        "quote": "Student studying in Class 8th to 12th and Class 11th and 12th with science stream from any schools of M.P. of M.P. Board, CBSE & ICSE Board with 75% minimum marks in previous year examination are eligible for filling online application through council website.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "programme_type",
+        "quote": "Journey To Experience Science The journey starts from MPCST after nurturing.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "description",
+        "quote": "Students are provided with complete kit for journey.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "description",
+        "quote": "During journey the Guardian Teachers nurture students throughout the yatra.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "description",
+        "quote": "Students also write diary during yatra provided by MPCST which is their fun & learn experience of vigyan manthan kept as record with MPCST.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "description",
+        "quote": "After yatra Students & Teachers are given a set of 8-10 science books of National Publications.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "description",
+        "quote": "Visiting Science & Education Hubs Experiment, Observation and Analysis are the basic components Of method of science.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "description",
+        "quote": "Journey places selected as such where there are laboratories of Space Science, Defence, Medical, Material Science etc.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "description",
+        "quote": "Students visited such places where they were fascinated by scientific toys at IUUCA and making of 'CHANDRAYAN' at ISRO.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "description",
+        "quote": "Anusandhan encourage & support young scientists of the State, from all disciplines of Science & Technology to provide them support at different levels for undertaking research at National Level Research Institutions/ Research Laboratories/ Universities or for presenting their research work/model at national or international level.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "scholarship_or_reward",
+        "quote": "The scholarship being meant to motivate the student and promote the study of the ,subject, endeavor to promote academic excellence in India.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "reward_details",
+        "quote": "Total of 100 students are then provided scholarship from the year up to five years.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "reward_details",
+        "quote": "Special encouragement in the form of award and scholarship for further studies is provided to excellent students, who are identified by a final exam (at Bhopal), and their diary assessment.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "impact",
+        "quote": "Total 1,23,465 students from all over M.P. applied for VMY till 2019",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "impact",
+        "quote": "Total 7551 students visited different places in VMY.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "impact",
+        "quote": "1300 students are selected for scholarship in 13 yrs.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "achievement",
+        "quote": "33 students from VMY 2007-08 were selected in JENESYS Programme which is a project advanced by the Japanese Govt.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "achievement",
+        "quote": "Ramsha Sajid represented India in \"Global Climate Change Summit\" held on December 2010 at Copendegan.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "achievement",
+        "quote": "3 students were selected for EDUSAT programme. Poonam Ghore of Betul a student of VMY got 1st position in merit in 10th M.P. Board examination.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "achievement",
+        "quote": "Students from 1st VMY selected for graduation in IIT, IISER, SPA IISC VIT & in other renowned Institutes of the country.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "achievement",
+        "quote": "Mansi Sharma VMY student won a prize in Essay Competition organized by CSIR New Delhi, so awarded cash prize by Mission Excellence Division.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "achievement",
+        "quote": "5 students Palash Patodi, Manas Vaidya, Anubhav Yadav, Nidhi Jain and Shaista Sayyad from Mahakal Institute of Technology, Ujjain were selected by NASA to participate in the great Moonbugay race held in Huntsville, Albama USA.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "achievement",
+        "quote": "Dishant Bisariya from Ujjain Engineering College was funded By MPCST for reading his research paper in APCCHE in Howard International House at Taipei Taiwan.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "achievement",
+        "quote": "Sonal surana & Dishant Bisriya from Ujjain engineering college participated in Kennedy Space Centre Florida for presenting their model in 2nd,lunabotic minig project.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "achievement",
+        "quote": "Students of Medicaps Institute of Technology & Management Dhamal Singh Kushwah, Bahubali Jain & Siddharth Jain visited USA to participate in Global Robot Design Competition of American Society of Mechanical Engineering at Orlando.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "achievement",
+        "quote": "Pooja Jain student of MANIT, Bhopal also participant of VMY went to Fraunhofer Research Institute, Germany for Internship.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "achievement",
+        "quote": "Varsha Jain for Internship Programme at Helmholtz Zentium Dresden Rossen droff University Germany.",
+        "source_url": "https://mpmissionexcellence.org/"
+      },
+      {
+        "field": "achievement",
+        "quote": "Dr. Alok Ku Rastogi from Institute for Excellence in Higher Education Bhopal was funded for research project - Establishment of Microwave & Fibre Optic communication Study & Research Lab.",
+        "source_url": "https://mpmissionexcellence.org/"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: Madhya Pradesh Mission Excellence — Anusandhan"
+    ],
+    "first_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_checked_at": "2026-12-26T09:59:14Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "mp-mission-excellence",
+    "change_detected_at": "2026-12-23T09:33:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "ea6ffcf147665067c264f6b338ef207fcb9f5703f3d033cfaa74a53a3ee18a9b",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
     "id": "52fdfbd20865ceed",
     "title": "Summer Fellowship Program",
     "organization": "Department of Engineering Design, IIT Madras",
