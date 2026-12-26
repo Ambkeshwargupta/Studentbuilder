@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Conservatively flag stale or date-expired verified records for human re-check.
 
-This worker never declares a listing closed; it hides stale entries until a
-human checks the organiser's current page and explicitly restores the status.
+For the verified feed, stale or expired listings are held for human review. For the editorial Major Radar, an exact past deadline is marked closed pending an organiser re-check.
 """
 from __future__ import annotations
 import json, re
@@ -12,6 +11,7 @@ from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parents[1]
 VERIFIED=ROOT/"data/discovered/verified.json"
+MAJOR=ROOT/"data/major-opportunities.json"
 ALERTS=ROOT/"data/discovered/status-alerts.json"
 STATUS=ROOT/"data/discovered/crawler-status.json"
 TODAY=datetime.now(ZoneInfo("Asia/Kolkata")).date()
@@ -32,6 +32,32 @@ def parse_exact_date(value):
         try: return datetime.strptime(text[:10],fmt).date()
         except ValueError: pass
     return None
+
+def refresh_major_radar(today: date, ran: str) -> dict:
+    """Flag entries whose explicit numeric deadline has passed."""
+    data=read(MAJOR,{})
+    if not isinstance(data,dict) or not isinstance(data.get("items"),list):
+        raise SystemExit("major-opportunities.json must contain an items array")
+    checked=expired=0
+    for item in data["items"]:
+        if not isinstance(item,dict):
+            continue
+        checked+=1
+        deadline=parse_exact_date(item.get("deadline_date"))
+        if deadline and deadline < today:
+            if item.get("status") != "closed":
+                item["previous_status"]=item.get("status")
+                item["status"]="closed"
+                item["status_reason"]="The published numeric deadline has passed. Confirm with the organiser whether the call closed or was extended before restoring it."
+                item["status_updated_at"]=ran
+            expired+=1
+        elif item.get("status")=="closed" and str(item.get("status_reason","")).startswith("The published numeric deadline has passed"):
+            item["needs_recheck"]=True
+    data["deadline_check_at"]=ran
+    data["deadline_check_timezone"]="Asia/Kolkata"
+    data["deadline_check_summary"]={"checked":checked,"deadline_passed":expired}
+    write(MAJOR,data)
+    return {"checked":checked,"deadline_passed":expired}
 
 def main():
     ran=datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00","Z")
@@ -86,9 +112,10 @@ def main():
                 "application_status":"review_required",
             })
     alerts=list(active_alerts.values())[-500:]
+    major_summary=refresh_major_radar(TODAY,ran)
     write(VERIFIED,records)
     write(ALERTS,alerts)
-    summary={"ran_at":ran,"checked_verified_records":checked,"newly_flagged_or_still_flagged":flagged,"active_alerts":len(alerts),"note":"Expired or stale records are hidden from public results until a human re-verifies them."}
+    summary={"ran_at":ran,"checked_verified_records":checked,"newly_flagged_or_still_flagged":flagged,"active_alerts":len(alerts),"major_radar":major_summary,"note":"Expired or stale records are hidden from public results until a human re-verifies them."}
     status=read(STATUS,{})
     status=status if isinstance(status,dict) else {}
     status.update({"schema_version":1,"updated_at":ran,"status_refresh":summary,"status_alerts":alerts})
@@ -97,8 +124,8 @@ def main():
     if summary_file:
         with open(summary_file,"a",encoding="utf-8") as f:
             f.write("## Verified listing freshness check\n\n")
-            f.write(f"- Verified records checked: **{checked}**\n- Flagged for human re-check: **{flagged}**\n- Active alerts: **{len(alerts)}**\n")
-            f.write("\nNo record is automatically marked closed or deleted. Flagged records are temporarily hidden until re-verified.\n")
+            f.write(f"- Verified records checked: **{checked}**\n- Flagged for human re-check: **{flagged}**\n- Major Radar checked: **{major_summary['checked']}** · numeric deadlines passed: **{major_summary['deadline_passed']}**\n- Active alerts: **{len(alerts)}**\n")
+            f.write("\nA passed Major Radar deadline is marked closed pending an organiser re-check; no extension is assumed.\n")
     print(json.dumps(summary))
     return 0
 

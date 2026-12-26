@@ -51,6 +51,56 @@ class CrawlerReliabilityTests(unittest.TestCase):
         self.assertIsNone(parse_exact_date("March 31, 2027"))
         self.assertIsNone(parse_exact_date("TBD"))
 
+    def test_application_window_uses_dates_but_never_claims_open(self):
+        from datetime import date
+        from discover import determine_application_window
+
+        status, reason = determine_application_window(
+            {"opening_date": "2027-01-01", "closing_date": "2027-01-31"},
+            date(2026, 12, 26),
+        )
+        self.assertEqual(status, "upcoming")
+        self.assertIn("organiser", reason)
+
+        status, reason = determine_application_window(
+            {"opening_date": "2026-12-01", "closing_date": "2027-01-31"},
+            date(2026, 12, 26),
+        )
+        self.assertEqual(status, "unknown")
+        self.assertIn("requires source confirmation", reason)
+
+        status, reason = determine_application_window(
+            {"opening_date": "2026-12-01", "closing_date": "2026-12-25"},
+            date(2026, 12, 26),
+        )
+        self.assertEqual(status, "closed")
+        self.assertIn("passed", reason)
+
+    def test_major_radar_deadline_refresh_marks_expired_items(self):
+        from refresh_status import refresh_major_radar
+        from datetime import date
+        from tempfile import TemporaryDirectory
+        import refresh_status
+        original = refresh_status.MAJOR
+        try:
+            with TemporaryDirectory() as tmp:
+                refresh_status.MAJOR = Path(tmp) / "major.json"
+                refresh_status.write(refresh_status.MAJOR, {
+                    "items": [
+                        {"id": "expired", "status": "open", "deadline_date": "2026-12-25"},
+                        {"id": "future", "status": "open", "deadline_date": "2027-01-05"},
+                        {"id": "unknown", "status": "open", "deadline_date": None}
+                    ]
+                })
+                summary = refresh_major_radar(date(2026, 12, 26), "2026-12-26T00:00:00Z")
+                data = refresh_status.read(refresh_status.MAJOR, {})
+                self.assertEqual(summary, {"checked": 3, "deadline_passed": 1})
+                self.assertEqual(data["items"][0]["status"], "closed")
+                self.assertEqual(data["items"][1]["status"], "open")
+                self.assertEqual(data["items"][2]["status"], "open")
+        finally:
+            refresh_status.MAJOR = original
+
     def test_llm_parser_accepts_markdown_fenced_json(self):
         response = {
             "choices": [{

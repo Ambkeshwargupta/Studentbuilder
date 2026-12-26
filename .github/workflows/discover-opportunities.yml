@@ -24,7 +24,7 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref_name }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -48,10 +48,11 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
-          MAX_SEARCH_QUERIES: "6"
-          MAX_UNSTOP_SEARCH_QUERIES: "2"
-          MAX_SCRAPES_PER_RUN: "12"
-          MAX_AI_EXTRACTIONS: "4"
+          MAX_SEARCH_QUERIES: "12"
+          MAX_UNSTOP_SEARCH_QUERIES: "3"
+          MAX_SCRAPES_PER_RUN: "24"
+          MAX_AI_EXTRACTIONS: "10"
+          MAX_QUEUE_PROCESS_PER_RUN: "60"
         run: python crawler/discover.py
 
       - name: Commit discovery queue and review leads
@@ -65,8 +66,8 @@ jobs:
             exit 0
           fi
           git commit -m "chore(discovery): persist discovery queue and review leads"
-          git pull --rebase origin main
-          git push
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
 
       - name: Create or update crawler health alert
         if: always() && failure()
