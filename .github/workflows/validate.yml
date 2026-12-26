@@ -42,7 +42,7 @@ jobs:
 
       - name: Validate crawler syntax, configuration and tests
         run: |
-          python -m py_compile crawler/discover.py crawler/monitor_sources.py crawler/refresh_status.py crawler/test_reliability.py crawler/test_site_ui.py crawler/test_unstop_discovery.py crawler/test_major_opportunities.py
+          python -m py_compile crawler/discover.py crawler/monitor_sources.py crawler/refresh_status.py crawler/test_reliability.py crawler/test_site_ui.py crawler/test_unstop_discovery.py crawler/test_major_opportunities.py crawler/test_source_registry.py
           python -m json.tool crawler/queries.json > /dev/null
           python -m json.tool sources/monitor.json > /dev/null
           python -m json.tool sources/feeds.json > /dev/null
