@@ -858,6 +858,10 @@ def main() -> int:
             if normalized:
                 known_urls.add(normalized)
     pending_by_url = {normalize_url(str(row.get("source_url", ""))): row for row in pending}
+    # A pending lead is not an eternal duplicate: re-check it when the publisher
+    # changes or when its next_review_at is due. Keep source identity separate
+    # from cycle identity so a later annual call can become a fresh lead.
+
 
     run_errors: list[str] = []
     raw_candidates: list[dict[str, Any]] = []
