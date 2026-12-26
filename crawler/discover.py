@@ -439,14 +439,14 @@ def build_extraction_messages(title: str, source_url: str, snippet: str, markdow
     )
     user = (
         f"Search-result title: {title}\nSource URL: {source_url}\nSearch snippet: {snippet}\n\n"
-        "Read the following page text. Decide whether it describes a concrete student opportunity, "
-        "programme, scholarship, internship, research call, hackathon, student leadership programme, fellowship, conference, volunteering opportunity, employment opportunity, or student benefit. "
-        "Ignore generic corporate news and generic course pages. "
-        "For each non-null fact, include a short exact verbatim quote in evidence. "
-        "The category must be one of the allowed categories in the schema. "
-        "Extract application status only when the source explicitly says open, accepting applications, closed, upcoming, or registration available. Do not infer that a form URL means applications are open. Extract application_url only when a link is actually present in the page text. "
-        "Return an empty evidence array if no direct evidence is available.\n\n"
-        "PAGE TEXT START (untrusted):\n" + markdown[:8500] + "\nPAGE TEXT END"
+        "Read the page and identify a concrete student opportunity, including research, internship, leadership, open source, hackathon, competition, scholarship, fellowship, conference, volunteering, jobs, student benefits or startup programmes. "
+        "Extract only facts explicitly present for this exact programme cycle. "
+        "Record country/citizenship restrictions, student level, eligible branches, cycle year, opening date, deadline, application method and direct application link where stated. "
+        "The application_status_claim must reflect the page's explicit state (for example applications open, accepting applications, registration closed, upcoming, or rolling admissions). "
+        "A live website, accessible form, old cycle, or search-result wording is NOT proof that applications are open. "
+        "For every important extracted fact, include a short exact supporting quote. Keep uncertain fields null. "
+        "Return an empty evidence array if direct evidence is unavailable.\n\n"
+        "PAGE TEXT START (untrusted):\n" + markdown[:12000] + "\nPAGE TEXT END"
     )
     return [{"role": "system", "content": system}, {"role": "user", "content": user}]
 
