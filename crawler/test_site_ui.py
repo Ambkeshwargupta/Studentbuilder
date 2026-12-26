@@ -44,7 +44,7 @@ class SiteUITests(unittest.TestCase):
     def test_homepage_preserves_search_and_category_navigation(self):
         content = (ROOT / "index.html").read_text(encoding="utf-8")
         for marker in (
-            'data-search-form', 'data-source-count', 'data-tilt', 'data-major-preview', 'major-opportunities.html',
+            'data-search-form', 'data-source-count', 'data-tilt', 'data-major-preview', 'major-opportunities.html', 'market-hero-art', 'market-searchbox', 'market-category-nav',
             'opportunities.html?category=research',
             'opportunities.html?category=leadership',
             'opportunities.html?category=opensource',
@@ -54,6 +54,21 @@ class SiteUITests(unittest.TestCase):
         ):
             with self.subTest(marker=marker):
                 self.assertIn(marker, content)
+
+    def test_opportunity_page_uses_marketplace_search_and_saved_controls(self):
+        content = (ROOT / "opportunities.html").read_text(encoding="utf-8")
+        for marker in ("data-opportunity-search", "data-opportunity-category", "data-opportunity-status", "data-opportunity-scope", "data-opportunity-list", "data-saved-count", "marketplace-v3.css"):
+            with self.subTest(marker=marker):
+                self.assertIn(marker, content)
+        script = (ROOT / "assets/js/opportunities.js").read_text(encoding="utf-8")
+        self.assertIn("studentbuilder:saved-opportunities:v1", script)
+        self.assertIn("data-save-opportunity", script)
+
+    def test_all_pages_use_the_v3_marketplace_layer(self):
+        for page in PAGES:
+            content = (ROOT / page).read_text(encoding="utf-8")
+            with self.subTest(page=page):
+                self.assertIn("assets/css/marketplace-v3.css", content)
 
     def test_major_opportunities_page_has_filters_and_listing_mount(self):
         content = (ROOT / "major-opportunities.html").read_text(encoding="utf-8")
