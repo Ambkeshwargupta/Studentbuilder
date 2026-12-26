@@ -53,7 +53,7 @@ jobs:
           fi
           git commit -m "chore(status): flag stale or deadline-passed listings"
           git pull --rebase origin "$GITHUB_REF_NAME"
-          git push origin "HEAD:$GITHUB_REF_NAME" origin "HEAD:$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
 
       - name: Create or update status-refresh health alert
         if: always() && failure()
