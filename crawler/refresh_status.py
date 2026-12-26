@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Conservatively flag stale or date-expired verified records for human re-check.
 
-This worker never declares a listing closed; it hides stale entries until a
-human checks the organiser's current page and explicitly restores the status.
+For the verified feed, stale or expired listings are held for human review. For the editorial Major Radar, an exact past deadline is marked closed pending an organiser re-check.
 """
 from __future__ import annotations
 import json, re
