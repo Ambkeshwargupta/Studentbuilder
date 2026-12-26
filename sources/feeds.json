@@ -26,5 +26,29 @@
     "format": "rss",
     "discovery_only": true,
     "notes": "Use as an additional announcement signal, not as a source of active student opportunities by itself."
+  },
+  {
+    "publisher": "CERN News",
+    "feed_url": "https://home.cern/api/news/rss",
+    "format": "rss",
+    "category": "research",
+    "discovery_only": true,
+    "notes": "News signals only; verify student programmes on official CERN Careers pages."
+  },
+  {
+    "publisher": "Outreachy",
+    "feed_url": "https://www.outreachy.org/blog/feed.xml",
+    "format": "rss",
+    "category": "opensource",
+    "discovery_only": true,
+    "notes": "Programme updates are discovery signals; verify current application cycle on Outreachy."
+  },
+  {
+    "publisher": "Google Open Source Blog",
+    "feed_url": "https://opensource.googleblog.com/feeds/posts/default?alt=rss",
+    "format": "rss",
+    "category": "opensource",
+    "discovery_only": true,
+    "notes": "Verify calls on the specific Google programme page."
   }
 ]
