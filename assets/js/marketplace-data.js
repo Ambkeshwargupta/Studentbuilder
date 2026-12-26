@@ -187,6 +187,7 @@
     document.querySelectorAll("[data-saved-count]").forEach(node => node.textContent = String(saved.size));
   }
   const isSaved = key => readSaved().has(key);
+  document.querySelectorAll("[data-saved-count]").forEach(node => { node.textContent = String(readSaved().size); });
   const toggleSaved = key => {
     const saved = readSaved();
     if (saved.has(key)) saved.delete(key); else saved.add(key);

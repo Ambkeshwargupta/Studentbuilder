@@ -92,8 +92,9 @@ class SiteUITests(unittest.TestCase):
         self.assertIn('fetchJson("data/major-opportunities.json")', script)
         self.assertIn('item.status === "verified"', script)
         self.assertNotIn("data/discovered/pending.json", script)
-        self.assertIn('sourceKind:"platform"', script)
-        self.assertIn('sourceKind:"official"', script)
+        self.assertIn('item.source_quality === "unstop_listing"', script)
+        self.assertIn('const sourceKind =', script)
+        self.assertIn('"platform" : "official"', script)
         self.assertIn('sourceKind:"verified"', script)
 
     def test_dynamic_opportunity_detail_page_has_real_data_sections(self):
