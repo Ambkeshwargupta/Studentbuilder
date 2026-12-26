@@ -20,33 +20,35 @@
 <script defer src="assets/js/premium-ui.js"></script>
 <script defer src="assets/js/major-opportunities.js"></script>
 <link rel="stylesheet" href="assets/css/marketplace.css">
-</head>
+<link rel="stylesheet" href="assets/css/marketplace-v3.css">\n</head>
 <body data-page="major-opportunities" class="major-page">
 <div class="announcement">
   <span class="announcement-dot"></span><span>STUDENTBUILDER</span><span class="announcement-divider">/</span>
   <span class="announcement-muted">THE MAJOR OPPORTUNITY RADAR</span>
   <a href="method.html">How we check sources <b>↗</b></a>
 </div>
-<header class="site-header" data-scroll-header>
-  <a class="brand" href="index.html" aria-label="StudentBuilder home">
-    <span class="brand-mark"><svg viewBox="0 0 38 38" fill="none" aria-hidden="true"><path d="M19 3.5 34.5 12.25v13.5L19 34.5 3.5 25.75v-13.5L19 3.5Z" stroke="currentColor" stroke-width="1.5"/><path d="M19 10v18M10 19h18" stroke="currentColor" stroke-width="1.5"/><circle cx="19" cy="19" r="3.3" fill="#8cf0dc"/></svg></span>
-    <span class="brand-word">student<span>builder</span><i>®</i></span>
-  </a>
+<header class="site-header market-header" data-scroll-header>
+  <a class="brand market-brand" href="index.html" aria-label="StudentBuilder home"><span class="market-brand-mark">SB<span>↗</span></span><span class="brand-word">student<span>builder</span></span></a>
+  <form class="market-header-search" data-search-form role="search"><span>⌕</span><input type="search" placeholder="Search internships, research, scholarships..." aria-label="Search student opportunities"><kbd>/</kbd><button type="submit">Search</button></form>
+  <nav class="market-header-actions"><a class="market-saved-link" href="opportunities.html?saved=1">♡ Saved</a><a class="market-post-link" href="contribute.html">Suggest a source ↗</a></nav>
   <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" data-menu-toggle><span></span><span></span></button>
-  <nav class="main-nav" data-nav aria-label="Main navigation">
-    <a class="nav-link" href="index.html">Overview</a>
-    <a class="nav-link" href="explore.html">Discover</a>
-    <a class="nav-link" href="opportunities.html">Opportunities</a>
+  <nav class="main-nav market-main-nav" data-nav aria-label="Main navigation">
+    <a class="nav-link " href="index.html">Home</a>
+    <a class="nav-link " href="explore.html">Discover</a>
+    <a class="nav-link " href="opportunities.html">Opportunities</a>
     <a class="nav-link is-active" href="major-opportunities.html">Major picks</a>
-    <a class="nav-link" href="sources.html">Source index</a>
-    <a class="nav-link" href="method.html">Our method</a>
-    <a class="nav-link" href="crawler.html">Pipeline</a>
+    <a class="nav-link " href="sources.html">Sources</a>
+    <a class="nav-link " href="method.html">Our standard</a>
   </nav>
-  <div class="header-actions">
-    <a class="nav-submit" href="contribute.html">Suggest a source <b>↗</b></a>
-    <a class="button button-small button-primary" href="#major-list">Browse major picks <span>↓</span></a>
-  </div>
 </header>
+<nav class="market-category-nav" aria-label="Browse opportunity categories"><div class="shell market-category-nav-inner">
+<a class="is-all" href="opportunities.html">All opportunities <b>⌄</b></a>
+<a href="opportunities.html?category=internships">Internships</a><a href="opportunities.html?category=research">Research</a>
+<a href="opportunities.html?category=leadership">Campus roles</a><a href="opportunities.html?category=competitions">Competitions</a>
+<a href="opportunities.html?category=hackathons">Hackathons</a><a href="opportunities.html?category=scholarships">Scholarships</a>
+<a href="opportunities.html?category=opensource">Open source</a><a href="opportunities.html?category=fellowships">Global</a>
+<a class="nav-radar-link" href="major-opportunities.html">Major radar ↗</a>
+</div></nav>
 
 <main>
   <section class="major-hero">
