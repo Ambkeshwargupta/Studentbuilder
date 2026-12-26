@@ -12,6 +12,7 @@ from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parents[1]
 VERIFIED=ROOT/"data/discovered/verified.json"
+MAJOR=ROOT/"data/major-opportunities.json"
 ALERTS=ROOT/"data/discovered/status-alerts.json"
 STATUS=ROOT/"data/discovered/crawler-status.json"
 TODAY=datetime.now(ZoneInfo("Asia/Kolkata")).date()
@@ -32,6 +33,32 @@ def parse_exact_date(value):
         try: return datetime.strptime(text[:10],fmt).date()
         except ValueError: pass
     return None
+
+def refresh_major_radar(today: date, ran: str) -> dict:
+    """Flag entries whose explicit numeric deadline has passed."""
+    data=read(MAJOR,{})
+    if not isinstance(data,dict) or not isinstance(data.get("items"),list):
+        raise SystemExit("major-opportunities.json must contain an items array")
+    checked=expired=0
+    for item in data["items"]:
+        if not isinstance(item,dict):
+            continue
+        checked+=1
+        deadline=parse_exact_date(item.get("deadline_date"))
+        if deadline and deadline < today:
+            if item.get("status") != "closed":
+                item["previous_status"]=item.get("status")
+                item["status"]="closed"
+                item["status_reason"]="The published numeric deadline has passed. Confirm with the organiser whether the call closed or was extended before restoring it."
+                item["status_updated_at"]=ran
+            expired+=1
+        elif item.get("status")=="closed" and str(item.get("status_reason","")).startswith("The published numeric deadline has passed"):
+            item["needs_recheck"]=True
+    data["deadline_check_at"]=ran
+    data["deadline_check_timezone"]="Asia/Kolkata"
+    data["deadline_check_summary"]={"checked":checked,"deadline_passed":expired}
+    write(MAJOR,data)
+    return {"checked":checked,"deadline_passed":expired}
 
 def main():
     ran=datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00","Z")
@@ -86,9 +113,10 @@ def main():
                 "application_status":"review_required",
             })
     alerts=list(active_alerts.values())[-500:]
+    major_summary=refresh_major_radar(TODAY,ran)
     write(VERIFIED,records)
     write(ALERTS,alerts)
-    summary={"ran_at":ran,"checked_verified_records":checked,"newly_flagged_or_still_flagged":flagged,"active_alerts":len(alerts),"note":"Expired or stale records are hidden from public results until a human re-verifies them."}
+    summary={"ran_at":ran,"checked_verified_records":checked,"newly_flagged_or_still_flagged":flagged,"active_alerts":len(alerts),"major_radar":major_summary,"note":"Expired or stale records are hidden from public results until a human re-verifies them."}
     status=read(STATUS,{})
     status=status if isinstance(status,dict) else {}
     status.update({"schema_version":1,"updated_at":ran,"status_refresh":summary,"status_alerts":alerts})
