@@ -6,7 +6,7 @@ StudentBuilder is an independent, official-source-first student opportunity inde
 
 ## What is live in this repository
 
-- A premium, responsive static website with a custom animated discovery homepage, source map and opportunity listings page.
+- A responsive editorial student marketplace with search-first discovery, persistent category navigation, practical opportunity filters, saved listings stored locally in the browser, a curated Major Opportunity Radar and a transparent source directory.
 - A rotating search worker using Tavily and Exa, Firecrawl page extraction, Groq structured extraction and OpenRouter fallback, now with an expanded India + international opportunity taxonomy.
 - A curated registry of 67 official and discovery sources in `sources/monitor.json`, including Indian public institutions, IIT/IISc research pages, global open-source programmes, international research and scholarship portals, and opportunity discovery platforms. Sources are checked on a six-hour schedule with low-cost conditional HTTP requests and page-content hashes.
 - RSS/Atom feed ingestion from `sources/feeds.json`.
@@ -24,8 +24,8 @@ The worker creates **review leads**, not verified listings. AI status claims and
 
 ## Pages
 
-- `index.html` — premium animated homepage and quick search
-- `assets/css/premium.css` / `assets/css/home-premium.css` — responsive visual system and homepage motion
+- `index.html` — search-first student opportunity marketplace homepage
+- `assets/css/marketplace-v3.css` — editorial commerce design system shared across the public pages\n- `assets/css/premium.css` — supporting responsive components and reduced-motion safeguards
 - `assets/js/premium-ui.js` — accessible reveal motion and live monitored-source count
 - `explore.html` — source map and publisher directory
 - `opportunities.html` — human-reviewed, current opportunity listings
@@ -38,7 +38,7 @@ The worker creates **review leads**, not verified listings. AI status claims and
 
 ## Discovery pipeline
 
-1. Rotate through category-specific search queries so a bounded search budget covers research, government/private internships, scholarships, hackathons, student leadership, open source and benefits over successive runs. Two of the six searches per run are reserved for Unstop-specific public listing discovery; the total search budget is unchanged.
+1. Rotate through category-specific search queries so a bounded search budget covers research, government/private internships, scholarships, hackathons, student leadership, open source and benefits over successive runs. Three of the twelve searches per run are reserved for Unstop-specific public listing discovery.
 2. Read RSS/Atom feeds and monitor the curated publisher registry. Official pages are checked every six hours; already verified opportunity pages are added to the watchlist automatically.
 3. Use ETag / Last-Modified where available and compare normalized page-content hashes when servers do not support conditional requests.
 4. Add first-time source baselines and meaningful page changes to a durable queue. Existing source URLs are not treated as proof that a page has not changed.
@@ -174,3 +174,4 @@ Use the Suggest a source page or open a GitHub issue. Include the official URL a
 ## License
 
 Project code is released under the MIT License. Third-party names and marks remain the property of their respective owners.
+\n
