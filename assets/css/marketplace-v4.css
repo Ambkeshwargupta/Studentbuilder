@@ -158,6 +158,7 @@ body.sb-site{margin:0;background:var(--sb-bg);color:var(--sb-ink);font-family:In
 .sb-listing-card:hover{border-color:#c4d0eb;box-shadow:0 7px 19px rgba(23,43,85,.06);transform:translateY(-1px)}
 .sb-listing-top{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:12px;align-items:start}
 .sb-org-mark{width:42px;height:42px;display:grid;place-items:center;border-radius:9px;background:#eff3ff;color:#315eed;font-size:11px;font-weight:800;letter-spacing:-.03em}
+.sb-org-mark img{display:block;width:100%;height:100%;padding:6px;object-fit:contain;border-radius:8px}
 .sb-listing-heading{min-width:0}
 .sb-badge-row{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:4px}
 .sb-source-badge,.sb-status-badge{display:inline-flex;align-items:center;min-height:18px;padding:3px 7px;border-radius:4px;font-size:8px;line-height:1;font-weight:750;letter-spacing:.02em}

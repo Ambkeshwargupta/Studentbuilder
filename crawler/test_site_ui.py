@@ -72,7 +72,7 @@ class SiteUITests(unittest.TestCase):
         content = (ROOT / "opportunities.html").read_text(encoding="utf-8")
         for marker in (
             "data-opportunity-search", "data-filter-category", "data-filter-status",
-            "data-filter-geography", "data-filter-mode", "data-filter-type",
+            "data-filter-geography", "data-filter-location", "data-filter-mode", "data-filter-type",
             "data-filter-organisation", "data-filter-deadline", "data-filter-source",
             "data-filter-sort", "data-opportunity-list", "data-pagination",
             "data-leadership-tools", "data-role-query", "data-saved-count",
@@ -100,7 +100,7 @@ class SiteUITests(unittest.TestCase):
     def test_dynamic_opportunity_detail_page_has_real_data_sections(self):
         content = (ROOT / "opportunity.html").read_text(encoding="utf-8")
         for marker in (
-            "data-detail-title", "data-detail-eligibility", "data-detail-benefits",
+            "data-detail-title", "data-detail-organisation-about", "data-detail-eligibility", "data-detail-benefits",
             "data-detail-timeline", "data-detail-application", "data-detail-source",
             "data-related-list", "data-detail-save",
         ):

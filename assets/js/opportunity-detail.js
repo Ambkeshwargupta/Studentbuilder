@@ -23,10 +23,12 @@
     setText("[data-detail-breadcrumb]",record.title || "Opportunity");
     setText("[data-detail-source-badge]",sourceLabel(record));
     setText("[data-detail-status]",SB.statusLabel(status));
-    setText("[data-detail-monogram]",SB.monogram(record.organization || record.title));
+    const logoNode=$("[data-detail-monogram]");
+    if(logoNode) logoNode.innerHTML=record.logoUrl?'<img src="'+SB.escapeHtml(record.logoUrl)+'" alt="" width="54" height="54" loading="lazy" decoding="async">':SB.escapeHtml(SB.monogram(record.organization || record.title));
     setText("[data-detail-organisation]",record.organization || "Organisation not stated");
     setText("[data-detail-title]",record.title || "Opportunity details");
     setText("[data-detail-description]",record.descriptionText || "The current source record does not include a description. Open the source page for full programme details.");
+    setText("[data-detail-organisation-about]",record.organization_about || record.organization_description || record.organiser_about || record.organiser_description || "An organisation profile was not included in this source record. Visit the linked organiser page for its official background and programme information.");
     const category = SB.labelFor(record.category);
     const meta = [category,record.locationText,record.geography==="international"?"International eligibility":record.geography==="india"?"India eligible":""].filter(Boolean);
     const metaNode=$("[data-detail-meta]");

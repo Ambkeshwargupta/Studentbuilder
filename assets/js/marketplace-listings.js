@@ -10,6 +10,7 @@
     category:$("[data-filter-category]"),
     status:$("[data-filter-status]"),
     geography:$("[data-filter-geography]"),
+    location:$("[data-filter-location]"),
     mode:$("[data-filter-mode]"),
     type:$("[data-filter-type]"),
     organisation:$("[data-filter-organisation]"),
@@ -127,6 +128,7 @@
     const category = filters.category?.value || "all";
     const status = filters.status?.value || "current";
     const geography = filters.geography?.value || "all";
+    const location = (filters.location?.value || "").trim().toLowerCase();
     const mode = filters.mode?.value || "all";
     const type = filters.type?.value || "all";
     const organisation = (filters.organisation?.value || "").trim().toLowerCase();
@@ -137,6 +139,7 @@
       categoryMatches(record, category) &&
       matchesStatus(record, status) &&
       (geography === "all" || record.geography === geography) &&
+      (!location || (record.locationText + " " + (record.eligibility_countries || []).join(" ")).toLowerCase().includes(location)) &&
       (mode === "all" || record.mode === mode) &&
       typeMatches(record, type) &&
       (!organisation || (record.organization || "").toLowerCase().includes(organisation)) &&
@@ -149,7 +152,7 @@
     if (total) total.textContent = String(currentCount).padStart(2,"0");
     if (count) count.textContent = visible.length + (visible.length === 1 ? " opportunity" : " opportunities");
     if (context) context.textContent = savedOnly ? "Saved in this browser" : "Source-linked records · current status shown";
-    const hasFilters = Boolean(query || category !== "all" || status !== "current" || geography !== "all" || mode !== "all" || type !== "all" || organisation || deadline !== "all" || source !== "all");
+    const hasFilters = Boolean(query || category !== "all" || status !== "current" || geography !== "all" || location || mode !== "all" || type !== "all" || organisation || deadline !== "all" || source !== "all");
     if (!visible.length) {
       list.innerHTML = emptyState(hasFilters, savedOnly);
       updatePagination(0);
@@ -163,7 +166,7 @@
     if (search) search.value = "";
     Object.entries(filters).forEach(([key, control]) => {
       if (!control) return;
-      control.value = key === "status" ? "current" : key === "sort" ? "deadline" : "all";
+      control.value = key === "status" ? "current" : key === "sort" ? "deadline" : (key === "organisation" || key === "location") ? "" : "all";
     });
     currentPage = 1;
     syncUrl();
@@ -171,7 +174,7 @@
   };
   Object.values(filters).forEach(control => {
     control?.addEventListener("change", () => { currentPage = 1; syncUrl(); render(); });
-    control?.addEventListener("input", () => { if (control === search || control === filters.organisation) { currentPage = 1; syncUrl(); render(); } });
+    control?.addEventListener("input", () => { if (control === search || control === filters.organisation || control === filters.location) { currentPage = 1; syncUrl(); render(); } });
   });
   search?.addEventListener("input", () => { currentPage = 1; syncUrl(); render(); });
   $("[data-board-search-form]")?.addEventListener("submit", event => { event.preventDefault(); currentPage = 1; render(); });

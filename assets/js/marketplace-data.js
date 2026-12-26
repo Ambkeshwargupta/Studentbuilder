@@ -74,6 +74,7 @@
     return {
       ...item,
       id,
+      logoUrl:safeUrl(item.logo_url || item.organization_logo_url || item.logo),
       key:"verified:" + id,
       origin:"verified",
       sourceKind:"verified",
@@ -108,6 +109,7 @@
     const record = {
       ...item,
       id,
+      logoUrl:safeUrl(item.logo_url || item.organization_logo_url || item.logo),
       key:"major:" + id,
       origin:"editorial",
       sourceKind,
@@ -210,6 +212,9 @@
     const location = record.locationText || "Location not stated";
     const benefit = record.benefitText || "Not stated";
     const eligibility = record.eligibilityText || "Check source";
+    const orgMark = record.logoUrl
+      ? '<img src="' + escapeHtml(record.logoUrl) + '" alt="" width="42" height="42" loading="lazy" decoding="async">'
+      : escapeHtml(monogram(record.organization || record.title));
     const tags = [
       record.category ? labelFor(record.category) : "",
       record.geography === "international" ? "International" : record.geography === "india" ? "India eligible" : "",
@@ -218,7 +223,7 @@
     return `
       <article class="sb-listing-card ${compact ? "is-compact" : ""}">
         <div class="sb-listing-top">
-          <div class="sb-org-mark" aria-hidden="true">${escapeHtml(monogram(record.organization || record.title))}</div>
+          <div class="sb-org-mark" aria-hidden="true">${orgMark}</div>
           <div class="sb-listing-heading">
             <div class="sb-badge-row"><span class="sb-source-badge ${sourceClass(record.sourceKind)}">${escapeHtml(sourceBadge)}</span><span class="sb-status-badge ${escapeHtml(status)}">${escapeHtml(statusLabel(status))}</span></div>
             <h3><a href="${escapeHtml(detailHref)}">${escapeHtml(record.title || "Untitled opportunity")}</a></h3>
