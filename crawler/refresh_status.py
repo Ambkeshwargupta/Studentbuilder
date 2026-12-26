@@ -125,8 +125,8 @@ def main():
     if summary_file:
         with open(summary_file,"a",encoding="utf-8") as f:
             f.write("## Verified listing freshness check\n\n")
-            f.write(f"- Verified records checked: **{checked}**\n- Flagged for human re-check: **{flagged}**\n- Active alerts: **{len(alerts)}**\n")
-            f.write("\nNo record is automatically marked closed or deleted. Flagged records are temporarily hidden until re-verified.\n")
+            f.write(f"- Verified records checked: **{checked}**\n- Flagged for human re-check: **{flagged}**\n- Major Radar checked: **{major_summary['checked']}** · numeric deadlines passed: **{major_summary['deadline_passed']}**\n- Active alerts: **{len(alerts)}**\n")
+            f.write("\nA passed Major Radar deadline is marked closed pending an organiser re-check; no extension is assumed.\n")
     print(json.dumps(summary))
     return 0
 
