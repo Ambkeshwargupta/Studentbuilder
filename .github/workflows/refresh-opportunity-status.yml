@@ -5,6 +5,7 @@ on:
     branches: ["main"]
     paths:
       - "data/discovered/verified.json"
+      - "data/major-opportunities.json"
       - "crawler/refresh_status.py"
   schedule:
     # 06:00 IST every day.
@@ -26,7 +27,7 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref_name }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -51,8 +52,8 @@ jobs:
             exit 0
           fi
           git commit -m "chore(status): flag stale or deadline-passed listings"
-          git pull --rebase origin main
-          git push
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
 
       - name: Create or update status-refresh health alert
         if: always() && failure()
