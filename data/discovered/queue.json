@@ -616,9 +616,9 @@
     "_queue_key": "search:https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -641,9 +641,9 @@
     "_queue_key": "search:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -666,9 +666,9 @@
     "_queue_key": "search:https://developers.googleblog.com/using-decision-models-with-a2ui",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -691,9 +691,9 @@
     "_queue_key": "search:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -716,9 +716,9 @@
     "_queue_key": "search:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -741,9 +741,9 @@
     "_queue_key": "search:https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -766,9 +766,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -791,9 +791,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -816,9 +816,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -841,9 +841,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -866,9 +866,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -891,9 +891,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1054,9 +1054,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1079,9 +1079,9 @@
     "_queue_key": "search:https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1104,9 +1104,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1129,9 +1129,9 @@
     "_queue_key": "search:https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1154,9 +1154,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1179,9 +1179,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 16,
+    "seen_count": 17,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1423,78 +1423,6 @@
     "next_retry_at": "2026-12-27T09:59:14Z",
     "last_error": "Scrape: RuntimeError: Target page returned status 503",
     "last_attempt_at": "2026-12-26T09:59:14Z"
-  },
-  {
-    "url": "https://www.mpysc.in/aboutysp.php",
-    "title": "42nd M.P. Young Scientist Congress Awards - M.P. Council of Science and Technology",
-    "snippets": [
-      "42nd M.P. Young Scientist Congress Awards - M.P. Council of Science and Technology M.P. Council of Science and Technology An Autonomous Organisation of Govt. of Madhya Pradesh About Young Scientist Program M. P. Council of Science and Technology is promoting the young talents of the State by organizing Young Scientist Congress every year. The Congress aims at identifying budding scientists and providing encouragement to their research plans and programs. This Program has attracted considerable attention and achieved appreciable success since its inception in the year 1986. The Council has organized fourty one M.P. Young Scientist Congress so far, in different parts of the state. All the Participants of MPYSC are encouraged by Awarding fellowship for training in any National Institute under of Council's Scheme \"Fellowship for Training of Young Scientist\" to be availed within one year of participation in MPYSC. YEAR HOST ORGANIZATION 2026 M.P. Council of Science and Technology,Bhopal 2025 Vikram University, Ujjain 2024 Madhav Institute of Technology, Gwalior 2023 Samrat Ashok Technological Institute, Vidisha 2022 Mahatma Gandhi Chitrakoot Gramodaya Vishwavidyalaya, Chitrakoot 2021 Vikram University, Ujjain 2020 Shri G.S. Institute of Technology and Science, Indore 2019 Rajiv Gandhi Technological University, Bhopal 2018 Rani Durgavati University, Jabalpur 2017 M.P. Council of Science and Technology,Bhopal 2016 M.P. Council of Science and Technology,Bhopal 2014 M.P. Council of Science and Technology,Bhopal 2013 M.P. Council of Science and Technology,Bhopal 2012 M.P. Council of Science and Technology,Bhopal 2011 Jawaharlal Nehru Agricultural University, Jabalpur 2010 M.P. Council of Science and Technology, Bhopal 2009 M.P. Council of Science and Technology, Bhopal 2008 M.P. Council of Science and Technology, Bhopal 2007 Samrat Ashok Technological Institute, Vidisha 2006 Awadhesh Pratap Singh University, Rewa 2005 Vikram University, Ujjain 2004 Dr. Hari Singh Gour University, Sagar 2003 M.P. Bhoj (Open) University, Bhopal 2002 Mahatma Gandhi Chitrakoot Gramodaya Vishwavidyalaya, Chitrakoot 2001 Devi Ahilya University, Indore 2000 Rajiv Gandhi Technological University,"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline",
-      "Tavily"
-    ],
-    "queries": [
-      "Initial baseline scan: Madhya Pradesh Young Scientist Congress",
-      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student"
-    ],
-    "query_category": "events",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "mp-young-scientist-congress",
-    "source_authority": "official",
-    "change_hash": "c059556434567a830a34bcc53fc1ca4fad4f0b4c13a3c8347554c63e60081c72",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:33:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:mp-young-scientist-congress",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-23T09:33:41Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
-    "next_retry_at": "2026-12-23T09:33:41Z",
-    "seen_count": 2,
-    "query_sources": [
-      "general"
-    ]
-  },
-  {
-    "url": "https://career.rgpv.ac.in/",
-    "title": "RGPV Career Portal",
-    "snippets": [
-      "RGPV Career Portal Skip to Main Content Portal Login CPO Login TPO Login Student Login RGPV Career Portal Rajiv Gandhi Proudyogiki Vishwavidyalaya State Technological University of Madhya Pradesh, India Toggle navigation About Us Career Portal VC Message Our Institutions Career Opportunities Campus Drive Trainings Entrepreneurship Employer Services New Employer Registration Already Registered Employer Registration Status Knowledge Center E-Cell Alumni Media News Photo Gallery Video Gallery Contact Us Let's Build Success Together Empowering Talent, Connecting Careers Centralized placement and career guidance platform for students of RGPV affiliated technical institutes across Madhya Pradesh. Empowering Students Careers Across All Over India RGPV Career Portal is a centralized placement and career guidance platform designed to connect students from affiliated technical institutes across Madhya Pradesh with employment opportunities. The portal ensures equal access to placement drives, streamlines recruiter interactions, and enables efficient student verification and institute-level data management. By digitizing placement activities, RGPV has created a unified ecosystem that benefits students, institutions, and recruiters alike. 00 + Passout Students RGPV University 00 + Registered Agencies Online Record Verification 00 + Affiliated Technical Institutes Connected with RGPV Prof. Alok Sharma Vice Chancellor Rajiv Gandhi Proudyogiki Vishwavidyalaya Dear Students, Faculty Members, Staff, Alumni, Industry Partners, and all Stakeholders of Rajiv Gandhi Proudyogiki Vishwavidyalaya It is a matter of great honour and deep responsibility for me to assume the office of Vice Chancellor of Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), the State Technological University of Madhya Pradesh. I join this esteemed University with humility, gratitude, and a strong commitment to serve. RGPV is not merely an institution; it is a large academic family, a symbol of hope for lakhs of students, and a powerful force shaping the technological future of Madhya Pradesh and beyond. Read More.. News & Events News & Events. Latest Campus Drive In On-Campus placement drives, companies visit col"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline",
-      "Tavily"
-    ],
-    "queries": [
-      "Initial baseline scan: RGPV Career and Campus Placement Portal",
-      "site:career.rgpv.ac.in Madhya Pradesh technical university campus placement recruitment career opportunity students"
-    ],
-    "query_category": "other",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "rgpv-career",
-    "source_authority": "official",
-    "change_hash": "a1b6cec324a6bf11d55d5c9651a6d190a1cb9821596559993789d3dbee598782",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:33:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:rgpv-career",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-23T09:33:43Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
-    "next_retry_at": "2026-12-23T09:33:43Z",
-    "seen_count": 2,
-    "query_sources": [
-      "general"
-    ]
   },
   {
     "url": "https://unstop.com/internships/rd-engineering-internship-valeo-1825178/amp",
@@ -1766,9 +1694,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 6,
+    "seen_count": 7,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -1845,35 +1773,6 @@
     "first_seen_at": "2026-12-23T20:42:02Z",
     "last_seen_at": "2026-12-23T20:42:02Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
-  },
-  {
-    "url": "https://www.mygov.in/home/do",
-    "title": "Task | MyGov",
-    "snippets": [
-      "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram MyGov Linkedin MyGov Whatsapp Search by Title All Categories Do/Tasks Discuss Poll/Survey Blog Talk Quiz Prime Campaigns Pledge Podcast Media Periodicals X Recent Searches Close Groups Do/Tasks Discuss Poll/Survey Blog Talk Quiz MG Prime Campaigns Pledge Podcast Media Periodicals ✦ Beyond Engagement Real Impact Andaman & Nicobar Islands Arunachal Pradesh Assam Chandigarh Chhattisgarh Dadra and Nagar Haveli and Daman and Diu Goa Gujarat Haryana Himachal Pradesh Jammu And Kashmir Jharkhand Karnataka Ladakh Madhya Pradesh Maharashtra Manipur Mizoram Nagaland Rajasthan Tamil Nadu Tripura Uttar Pradesh Uttarakhand Lakshadweep Odisha Puducherry Sikkim ✦ From State to Nation Together Blog Campus Innovate India Pledge Quiz Saathi Self4Society Transforming India PM Events ✦ Explore What Matters In One Place MyGov: An Overview Associate with MyGov Work at MyGov Circulars Pulse Newsletter Tenders Weekly Newsletter Meity Dashboard Sectors Skills Area of Interest Age Group National Events Archive Sites ✦ Knowledge for Every Citizen Contact Us FAQ Feedback Help Link To Us Public Grievance Site Map Terms & Conditions Usage of Aadhaar Web Information Manager ICC MyGov Social Points and Badges Website Policies ✦ Your Feedback Matters Together, Let's Engage In Good Governance Login/Register Group Autonomous Bodies Bhabha Atomic Research Centre Constitutional Bodies Honourable Judicial Bodies of "
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: MyGov Official Tasks and Competitions"
-    ],
-    "query_category": "events",
-    "force_recheck": true,
-    "source_id": "mygov-task",
-    "source_authority": "official",
-    "change_hash": "e87cfe0801096afa9fcd6abe0dd3efb6664c3de310f21a3141ec3f75849de6e1",
-    "previous_change_hash": "05b1f641e4dc9195e272cdce4e682e99228adae87484690978f7ede850776d6b",
-    "change_detected_at": "2026-12-26T17:18:06Z",
-    "change_summary": "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram ",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:mygov-task",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-24T03:47:42Z",
-    "last_seen_at": "2026-12-26T17:18:24Z",
-    "next_retry_at": "2026-12-26T17:18:24Z"
   },
   {
     "url": "https://internship.mospi.gov.in/uploads/3308f180-25f8-4043-b920-a7554f7ae61c.pdf",
@@ -2545,9 +2444,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 5,
+    "seen_count": 6,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2570,9 +2469,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 5,
+    "seen_count": 6,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2595,39 +2494,10 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 5,
+    "seen_count": 6,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
-  },
-  {
-    "url": "https://internship.aicte-india.org/",
-    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
-    "snippets": [
-      "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students. भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of Maharashtra Internship Find your thing All Internships Every live opening across Bharat Remote & Hybrid Work from your hostel room Highest Stipend Best-paid postings first Closing This Week Apply before the gate shuts Browse by State Pick your state, then your district AI / ML & Data The most-applied domain of 2026 Flagship national missions & state portals Indian Army Internship Cyber defence & engineering cell TULIP Smart Cities Internship Ministry of Housing & Urban Affairs CPWD Internship Central Public Works Department — MoHUA National Highways Authority of India Internship NHAI — MoRTH Highways & Infrastructure Panchayati Raj & Rural Internship 2.5 Lakh Gram Panchayats & Jal Jeevan AMRUT 2.0 Water Mission Internship MoHUA Urban Water & Sanitation Mission C-DAC Dashboard Internships via C-DAC, NIELIT & ERNET MoRTH Road Transport Internship Road safety, VAHAN & green mobility Land Ports Authority Internship Integrated Check Posts & border trade Government of Maharashtra Internship Higher & Technical Education Dept (HTED) Internship Report 2025-26 National placement & state metrics Selected Interns Meet who made it this season Impact Reports Placement data, state by state Amrit Sarovar Geotagged Submissions Interactive GIS Water Conservation M"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: AICTE National Internship Portal"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "source_id": "aicte-home",
-    "source_authority": "official",
-    "change_hash": "639a0736e471db49b3587bfe5d46f517f7c52676064c1bed7da9e8c48943ac1a",
-    "previous_change_hash": "245f6f4c1b0df115cf2c6cb2566de7bf4ce5eb413e17acd6f9256381bbbe362b",
-    "change_detected_at": "2026-12-24T22:14:48Z",
-    "change_summary": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students. भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Intern",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:aicte-home",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-24T12:52:16Z",
-    "last_seen_at": "2026-12-24T22:14:54Z",
-    "next_retry_at": "2026-12-24T22:14:54Z"
   },
   {
     "url": "https://www.csir.res.in/",
@@ -3131,9 +3001,9 @@
     "_queue_key": "search:https://unstop.com/competitions/udgam-2027-national-prototype-showcase-innovation-challenge-udgam-2027-iit-jammu-1826228/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -3156,9 +3026,9 @@
     "_queue_key": "search:https://unstop.com/competitions/crp-building-india-case-study-competition-2027-nationbuilding-foundation-of-india-1759161",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -3181,9 +3051,9 @@
     "_queue_key": "search:https://unstop.com/competitions/crp-building-india-case-study-competition-2027-nationbuilding-foundation-of-india-1759161/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -3206,9 +3076,9 @@
     "_queue_key": "search:https://unstop.com/competitions/the-innovation-challenge-building-india-inc-2026-dms-iit-delhi-1637966",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -3256,9 +3126,9 @@
     "_queue_key": "search:https://unstop.com/workshops/22477/media-advertising-research-presentations/saizen-global-insights-consulting",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -3281,9 +3151,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 4,
+    "seen_count": 5,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -3556,9 +3426,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-25T10:33:28Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
     "next_retry_at": "2026-12-25T10:33:28Z"
   },
   {
@@ -4468,5 +4338,532 @@
     "first_seen_at": "2026-12-26T09:59:14Z",
     "last_seen_at": "2026-12-26T09:59:14Z",
     "next_retry_at": "2026-12-26T09:59:14Z"
+  },
+  {
+    "url": "https://cigmapedia.com/scholarships/top-scholarships-for-engineering-students",
+    "title": "Top Scholarships for Engineering Students - 31 December 2026 : Announced Across India - CIGMA Pedia",
+    "snippets": [
+      "# L and T Build India Scholarship 2027 | | | |---|---| | Who can Apply ? | Final-year BE/B.Tech students in Civil or Electrical Engineering graduating in 2027 with minimum 70% marks or 7.0 CGPA from a recognized Indian university are eligible to apply. | | Location | All Over India | | Scholarship Amount | Monthly Stipend of Rs.13,400/- For 2 Years | | Last Date to Apply | 20 January 2027 | [...] # Covestro Kind Circle Scholarship 2026-27 | | | |---|---| | Who can Apply ? | Students residing in Gujarat who are studying Science or Mathematics in Classes 11–12 or pursuing STEM, Engineering, Pharmacy, Medicine, Nursing, Agriculture, Architecture or related undergraduate courses, with at least 50% marks and annual family income not exceeding INR 7 lakh | | Location of Students eligible | Gujarat | | Scholarship Benefits | Up to Rs.75,000/- Per Student | | Last Date to Apply | 10 January 2027 | [...] # ONGC Scholarship 2026-27 | | | |---|---| | Who can Apply ? | First-year Engineering, MBBS"
+    ],
+    "published_at": "Tue, 30 Jan 2024 05:26:10 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India merit need based college scholarship undergraduate engineering students 2027 official"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://cigmapedia.com/scholarships/top-scholarships-for-engineering-students",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://thestudentscholarships.com/ratan-tata-scholarship-for-engineering-students",
+    "title": "Ratan Tata Scholarship for Engineering Students 2026-2027",
+    "snippets": [
+      "# Ratan Tata Scholarship for Engineering Students: Cornell Eligibility, Benefits and Application Guide The phrase Ratan Tata Scholarship for Engineering Students usually refers to Cornell University’s Tata Scholarship for Students from India. The official program supports eligible Indian undergraduates who receive admission to Cornell University and qualify for need-based financial aid. Engineering applicants receive selection preference, but the scholarship is not restricted to engineering students. [...] # What Is the Ratan Tata Scholarship for Engineering Students? ## Is the scholarship only for engineering students? Engineering is therefore a preferred field, not an exclusive eligibility condition. ### Is it available for BTech students studying in India? No. The scholarship is tied to undergraduate enrollment at Cornell University. A student already pursuing BTech at an Indian university cannot use this scholarship to pay fees at that institution. Such students should research Ind"
+    ],
+    "published_at": "Sat, 04 Jul 2026 16:02:34 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India merit need based college scholarship undergraduate engineering students 2027 official"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://thestudentscholarships.com/ratan-tata-scholarship-for-engineering-students",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://thehindustangazette.com/education/scholarship/6-scholarship-opportunities-for-indian-students-in-2026-27-get-up-to-%E2%82%B975000-and-100-coaching-support-49633",
+    "title": "6 Scholarship Opportunities for Indian Students in 2026–27: Get Up to ₹75,000 and 100% Coaching Support | The Hindustan Gazette",
+    "snippets": [
+      "# 1. Rolls-Royce Wings4Her Scholarship for Women Engineering Students 2026–27 The Rolls-Royce Wings4Her Scholarship 2026–27, offered by Rolls-Royce India, aims to support female students pursuing undergraduate engineering degrees. The programme provides financial assistance to deserving students who demonstrate academic merit and financial need. It also encourages women to build careers in engineering and technology through financial support and mentorship opportunities. Who Can Apply? [...] - Female students pursuing the first or second year of an undergraduate engineering degree. - Applicants must be enrolled in an AICTE-recognised institution in India. - Students must have secured at least 60% marks or an equivalent CGPA in Class 10, Class 12 and their latest available semester. - Annual family income must not exceed ₹4 lakh. - Children of employees of Rolls-Royce India and Buddy4Study are not eligible."
+    ],
+    "published_at": "Tue, 17 Nov 2026 06:51:56 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India merit need based college scholarship undergraduate engineering students 2027 official"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://thehindustangazette.com/education/scholarship/6-scholarship-opportunities-for-indian-students-in-2026-27-get-up-to-%E2%82%B975000-and-100-coaching-support-49633",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://academyfind.com/blog/top-scholarships-engineering-students-india-2026-27",
+    "title": "Top 10 Engineering Scholarships in India 2026-27 | AcademyFind",
+    "snippets": [
+      "# Why Scholarships Matter Build a stronger academic profile for higher studies Many scholarships also recognize academic excellence, leadership, innovation, and community service, making them valuable additions to your resume. # Types of Scholarships Available Engineering students in India can generally apply under the following categories: Merit-based scholarships Need-based scholarships Scholarships for girls Scholarships for students with disabilities Scholarships for SC, ST, OBC, and EWS students [...] # 5. Prime Minister's Special Scholarship Scheme (PMSSS) ## Benefits Maintenance allowance ### Best For Students from Jammu & Kashmir and Ladakh seeking undergraduate professional education, including engineering. # 6. Foundation For Excellence (FFE) Scholarship The Foundation For Excellence (FFE) is one of India's leading non-profit organizations supporting meritorious students from economically disadvantaged backgrounds. Thousands of engineering students have benefited from this pr"
+    ],
+    "published_at": "Fri, 07 Aug 2026 15:35:10 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India merit need based college scholarship undergraduate engineering students 2027 official"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://academyfind.com/blog/top-scholarships-engineering-students-india-2026-27",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://internshala.com/competitions/aisee-college-scholarship-test",
+    "title": "AISEE-2027 College Scholarship Test",
+    "snippets": [
+      "Brand Logo # AISEE-2027 College Scholarship Test (CST) AISEE Brand Logo Participate now ## 📌 About the Event The All India Scholarship Entrance Examination (AISEE) invites applications for its 2027 College Scholarship Test (CST), a merit-based scholarship examination for students currently pursuing undergraduate and other eligible degree programmes in India. The examination aims to provide financial assistance to deserving students based on their performance in an online aptitude test. [...] ## 🎯 Eligibility & Rules - Applicants must be Indian nationals. - Students currently enrolled in eligible 2–5 year degree programmes can apply. - Candidates must study at AICTE, MCI or UGC-approved colleges. - Admission must be through a merit seat."
+    ],
+    "published_at": "Wed, 25 Nov 2026 06:46:45 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India merit need based college scholarship undergraduate engineering students 2027 official"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://internshala.com/competitions/aisee-college-scholarship-test",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://builder.aws.com/content/3N8JyGVyJKAaxGyK4MFovxGKmeZ/student-ambassador-programs-checked-one-by-one-whats-actually-open-in-december",
+    "title": "64 Student Ambassador Programs, Checked One by One: What's Actually Open in December 2026 | AWS Builder Center",
+    "snippets": [
+      "# 64 Student Ambassador Programs, Checked One by One: What's Actually Open in December 2026 ## What is actually open right now - AWS Student Builder Group Leader (participating campuses). New-group leader applications close 24 January 2027, 11:59 p.m. PT. The existing-group intake is separate and its deadline has already passed. - IBM Z Student Ambassador (listed countries including India, 18+). Rolling intakes through March 2027. An IBM Z Xplore badge is required after provisional acceptance. [...] - Replit Campus Leader (global). Rolling intake. Run campus build events and help peers start building. Rewards are credits, not wages. - Reskilll Campus Ambassadors (India-first). Rolling intake. Run campus hackathons and workshops. - Akash Student Ambassador (university students). Spring 2027 rolling application, with technical and non-technical paths in decentralized cloud and AI. Use the current form, not the old evergreen call to action. [...] ## What is closed, so do not waste an appl"
+    ],
+    "published_at": "Mon, 07 Dec 2026 06:00:11 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India campus ambassador student partner campus leader programme applications 2027 official technology"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://builder.aws.com/content/3N8JyGVyJKAaxGyK4MFovxGKmeZ/student-ambassador-programs-checked-one-by-one-whats-actually-open-in-december",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://www.linkedin.com/pulse/64-student-ambassador-programs-checked-one-whats-actually-amaan-ahmad-dm1kf",
+    "title": "64 Student Ambassador Programs, Checked One by One: What's Actually Open in December 2026",
+    "snippets": [
+      "# 64 Student Ambassador Programs, Checked One by One: What's Actually Open in December 2026 ## What is actually open right now AWS Student Builder Group Leader (participating campuses). New-group leader applications close 24 January 2027, 11:59 p.m. PT. The existing-group intake is separate and its deadline has already passed. IBM Z Student Ambassador (listed countries including India, 18+). Rolling intakes through March 2027. An IBM Z Xplore badge is required after provisional acceptance. [...] Replit Campus Leader (global). Rolling intake. Run campus build events and help peers start building. Rewards are credits, not wages. Reskilll Campus Ambassadors (India-first). Rolling intake. Run campus hackathons and workshops. Akash Student Ambassador (university students). Spring 2027 rolling application, with technical and non-technical paths in decentralized cloud and AI. Use the current form, not the old evergreen call to action. [...] ## If you are in India A few entries are worth check"
+    ],
+    "published_at": "Mon, 07 Dec 2026 06:10:43 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India campus ambassador student partner campus leader programme applications 2027 official technology"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.linkedin.com/pulse/64-student-ambassador-programs-checked-one-whats-actually-amaan-ahmad-dm1kf",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://campusunite.in/ambassador",
+    "title": "Campus Ambassador Program 2026 | Free Goodies, Certificates & Leadership - Campus Unite",
+    "snippets": [
+      "CampusUnite Ambassador Applications Are On HoldWe are not accepting new applications for the CampusUnite Ambassador Program right now as our team reviews current submissions. You can explore the full program criteria, perks, and responsibilities below. # Become a Campus Unite Campus Ambassador Represent Campus Unite at your college, build a thriving student tech community, gain real-world leadership experience, and help fellow students discover opportunities across India. [...] Form submissions are paused. Please check back when applications reopen. #### CAMPUS AMBASSADOR PASS ### Verified Campus Lead Student Leadership Circle • Top University ## Why Become a Campus Ambassador? Elevate your student profile, gain industry-ready leadership experience, and build a lasting network across top universities in India. [...] ### Verified Ambassador Badge Receive an official verified ambassador badge on your Campus Unite profile and digital portfolio link to showcase your leadership credentials."
+    ],
+    "published_at": "Fri, 28 Aug 2026 00:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India campus ambassador student partner campus leader programme applications 2027 official technology"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://campusunite.in/ambassador",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://cap.esummit.in/",
+    "title": "Campus Ambassador Program 2027 | E-Summit IIT Roorkee",
+    "snippets": [
+      "# CampusAmbassadorAmbassadorProgram ## Why become a Campus Ambassador? ### Be a Campus Leader Lead entrepreneurship outreach at your institution, engage student communities, and develop practical skills in leadership, communication, stakeholder management, and event execution. * E-Summit ’27 merchandise: a t-shirt, hoodie, cap, tote bag, bottle, notebook, pen and lanyard ### Earn Exclusive Rewards Earn verified points and performance based rewards through your contributions, including E-Summit merchandise, limited edition rewards, and milestone based perks. [...] * A globe centred on India, linked to investors, startups, mentorship, networking and career opportunities [...] ## Your Journey Starts Here. From the moment you apply to the moment you represent E-Summit, every step moves you closer to building your campus network. * 01 / 07 ### Apply Complete the official application with your college details, interests, and relevant experience. * 02 / 07 ### Get Selected Applications will b",
+      "# CampusAmbassadorAmbassadorProgram ## Your Journey Starts Here. From the moment you apply to the moment you represent E-Summit, every step moves you closer to building your campus network. * 01 / 07 ### Apply Complete the official application with your college details, interests, and relevant experience. * 02 / 07 ### Get Selected Applications will be reviewed against the published eligibility and selection criteria. Selected applicants will receive confirmation through official channels. * 03 / 07 [...] ### Earn Recognition Complete the program requirements and qualify for the applicable certificate, rewards, and opportunities. * 07 / 07 ### Experience E-Summit Participate in the summit and associated activities, subject to the event-access and reward conditions. 1 / 7 1. 01 ### Apply Complete the official application with your college details, interests, and relevant experience. 2. 02 [...] ### Get Selected Applications will be reviewed against the published eligibility and selectio"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India campus ambassador student partner campus leader programme applications 2027 official technology",
+      "student developer ambassador campus expert student community programme applications 2027 official"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://cap.esummit.in/",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://www.coursejoiner.com/program/google-student-ambassador-program-2",
+    "title": "Google Student Ambassador Program 2026 Opens for Indian College Students; Free Certificate and Swags Offered",
+    "snippets": [
+      "Google has launched the Google Student Ambassador Program 2026, inviting applications from college students across India to join its global network of campus leaders. This initiative, run through Google Developer Groups (GDG), empowers undergraduates to organize tech events, workshops, and outreach on topics like AI, cloud computing, and Android development."
+    ],
+    "published_at": "Thu, 05 Mar 2026 13:20:46 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India campus ambassador student partner campus leader programme applications 2027 official technology"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.coursejoiner.com/program/google-student-ambassador-program-2",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://hashtagcollabz.com/guides/college-brand-ambassador-programs",
+    "title": "Best College Brand Ambassador Programs (2027 Guide)",
+    "snippets": [
+      "# What are the best college and student brand ambassador programs? ## What are the best college brand ambassador programs right now? ### GitHub Campus Experts This is a technical community programme rather than a marketing job. GitHub trains student leaders to build developer communities at their university, run hackathons and workshops, and represent GitHub Education. Applications go through GitHub Docs and have opened in August. Expect to show community work you have already started, not just interest. [...] ### Postman Student Leaders and MathWorks Student Ambassadors These are two developer-tool programmes for STEM students. Postman Student Leaders and MathWorks' MATLAB Student Ambassadors run workshops and study sessions that teach the tool to classmates. The usual rewards are training, swag and a CV line that engineering recruiters recognise. Apply for both through each company's student programme page."
+    ],
+    "published_at": "Mon, 07 Sep 2026 00:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "student developer ambassador campus expert student community programme applications 2027 official"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://hashtagcollabz.com/guides/college-brand-ambassador-programs",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://www.threads.com/@digitalmy.official/post/DgmST_DgJW-/maybank-mbassador-programme-is-now-open-for-applications-the-programme-offers",
+    "title": "Maybank #MbassadorProgramme2027 is now open for applications! The programme offers university students the opportunity to join a vibrant community of student ambassadors, gain industry exposure, develop leadership skills",
+    "snippets": [
+      "Home New thread Search Messages Activity Profile Insights Log in More Thread 1.7K views digitalmy.official 12/05/26 Maybank #MbassadorProgramme2027 is now open for applications! The programme offers university students the opportunity to join a vibrant community of student ambassadors, gain industry exposure, develop leadership skills, and create meaningful impact on campus."
+    ],
+    "published_at": "Sun, 06 Dec 2026 07:10:28 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "student developer ambassador campus expert student community programme applications 2027 official"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.threads.com/@digitalmy.official/post/DgmST_DgJW-/maybank-mbassador-programme-is-now-open-for-applications-the-programme-offers",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://careers.astrazeneca.com/job/gothenburg/campus-ambassador-programme-2027/7684/102934082768",
+    "title": "Campus Ambassador Programme - 2027 at AstraZeneca",
+    "snippets": [
+      "Unvalidated Search jobs # Campus Ambassador Programme - 2027 Location Gothenburg, Västra Götaland County, Sweden Job ID R-263686 Date posted 05/11/2026 Apply Are you a curious, social, and creative student looking to grow your network and experience? Then this is the role for you! We are looking for our next Campus Ambassadors for 2027! Your role as a Campus Ambassador: [...] * Promote AstraZeneca and our initiatives through events, student societies, and digital channels. * Coordinate sign-ups and participants for AstraZeneca hosted digital events. * Bring your own ideas to life and host your own sessions as a Campus Ambassador for AstraZeneca on campus. * Create engaging content and posts for social media, university groups, or other platforms. * Gather student insights to help us understand the target audience and shape future programmes and experiences. [...] What we’re looking for: * You’re active in student communities and confident presenting in person and online. * You are a se"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "student developer ambassador campus expert student community programme applications 2027 official"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://careers.astrazeneca.com/job/gothenburg/campus-ambassador-programme-2027/7684/102934082768",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/talent-to-watch_what-could-you-build-in-2027-that-youd-be-activity-7530301007860535296-HIyb",
+    "title": "Microsoft Student Ambassadors Program 2027 Registration Open | Talent to Watch posted on the topic | LinkedIn",
+    "snippets": [
+      "What could you build in 2027 that you’d be proud to put on your CV? If you’re a student curious about tech, registration is open now for the Microsoft Student Ambassadors Program (2027 Cohort). It’s a chance to build practical skills, meet student leaders around the world, and try leading something on campus. 👥 Who Can Apply? • Currently enrolled in an undergraduate or postgraduate program at an accredited college or university. • 18 years of age or older."
+    ],
+    "published_at": "Sun, 22 Nov 2026 16:07:46 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "student developer ambassador campus expert student community programme applications 2027 official"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.linkedin.com/posts/talent-to-watch_what-could-you-build-in-2027-that-youd-be-activity-7530301007860535296-HIyb",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://developers.google.com/open-source/gsoc/timeline",
+    "title": "Google Summer of Code Timeline | Google for Developers",
+    "snippets": [
+      "# 2027 Timeline ## March 15 - 18:00 UTC - GSoC contributor application period begins ### March 30 - 18:00 UTC - GSoC contributor application deadline ### April 20 - 18:00 UTC - GSoC contributor proposal rankings due from Org Admins ### April 29 - 18:00 UTC - Accepted GSoC contributor projects announced [...] ## April 29 - May 23 - Community Bonding Period | GSoC contributors get to know mentors, read documentation, get up to speed to begin working on their projects. This is a required period of community involvement before coding can begin. ### May 24 - Coding officially begins! ### July 5 - 18:00 UTC - Mentors and GSoC contributors can begin submitting midterm evaluations (for standard 12 week coding projects) ### July 9 - 18:00 UTC - Midterm evaluation deadline (standard coding period) [...] ## November 1 - 18:00 UTC - Final date for all GSoC contributors to submit their final work product and final evaluation ### November 8 - 18:00 UTC - Final date for mentors to submit evaluations"
+    ],
+    "published_at": "Tue, 13 Oct 2015 00:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "Google Summer of Code 2027 application timeline official open source students"
+    ],
+    "query_category": "opensource",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://developers.google.com/open-source/gsoc/timeline",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://logicwiz.ai/guides/free-internships-and-research-programs-for-engineering-students-december-2026",
+    "title": "IT Internships and Open Source Programs, Dec 2026: Dates",
+    "snippets": [
+      "# IT internships and open source programs for students, open in December 2026 ## At a glance | Program | What it is | Last date or timing on the official page | |---|---|---| | MLH Fellowship, Spring 2027 | Twelve-week remote program on real software projects | Batch runs 25 Jan to 16 Apr 2027 | | Google Summer of Code 2027 | Open source coding program | Students apply 15 to 30 March 2027 | [...] ## Google Summer of Code 2027, dates now published - Open source groups apply from 18 January to 2 February 2027, and the list of accepted groups comes out on 18 February. - From 18 February to 14 March, you talk to groups about project ideas. - Students apply from 15 March to 30 March 2027 (18:00 UTC). - Accepted projects are announced on 29 April, and coding begins on 24 May 2027. [...] ## Frequently asked questions ### When does Google Summer of Code 2027 open for students? The official timeline lists 15 March to 30 March 2027 for student applications. Groups apply first, from 18 January to"
+    ],
+    "published_at": "Thu, 10 Dec 2026 00:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "Google Summer of Code 2027 application timeline official open source students"
+    ],
+    "query_category": "opensource",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://logicwiz.ai/guides/free-internships-and-research-programs-for-engineering-students-december-2026",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://summerofcode.withgoogle.com/programs/2027",
+    "title": "Google Summer of Code",
+    "snippets": [
+      "# 2027 program timeline The standard timeline accounts for 12 week coding projects. Mentors and GSoC Contributors can agree to extend the coding period up to 22 weeks. All times in America/New_York timezone. Active phase December 09, 2026 1:00 PM Program Announce Date Future phase January 18, 2027 1:00 PM Org Applications Open Future phase February 02, 2027 1:00 PM Org Application Deadline Future phase February 17, 2027 1:00 PM Org Notification Date [...] Future phase February 18, 2027 1:00 PM Accepted Orgs Announced Future phase March 15, 2027 2:00 PM Contributor Proposals Open Future phase March 30, 2027 2:00 PM Proposal Deadline Future phase April 20, 2027 2:00 PM Proposal Ranking Deadline Future phase April 27, 2027 2:00 PM Slot Allocation Deadline Future phase April 28, 2027 2:00 PM Projects Announced to Orgs Future phase April 29, 2027 2:00 PM Accepted Projects Announced [...] Future phase November 10, 2027 1:00 PM Program End Date Image 4: Google Summer of Code logo Google Summe"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "Google Summer of Code 2027 application timeline official open source students"
+    ],
+    "query_category": "opensource",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://summerofcode.withgoogle.com/programs/2027",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://iitianvibes.com/blog/deadline-desk/google-ospo-google-summer-of-code-2027",
+    "title": "Google Summer of Code 2027: Opens 15 Mar 2027",
+    "snippets": [
+      "# Google Summer of Code 2027 ## Who can apply Aspiring contributors; GSoC 2027 timeline is published but organisations are only announced 18 Feb 2027 and the contributor window opens 15 Mar 2027 (check the programme rules for the student/new-to-open-source eligibility edge on the page before applying) The organiser's rules Beginner open-source contributors 18+ ## What it pays > “stipend by country/project size” ## Important dates Opens 15 March 2027 Last date 30 March 2027, 23:30 IST Checked [...] ## Desk notes 2027 timeline now published on developers.google.com/open-source/gsoc/timeline: mentoring orgs apply Jan 18 - Feb 2; accepted orgs published Feb 18; discuss ideas with orgs Feb 18 - Mar 14; contributor applications Mar 15 - Mar 30 (18:00 UTC); accepted projects Apr 29. Start talking to orgs from 18 Feb. [...] ## FAQ ### What is the last date to apply for Google Summer of Code 2027? The last date is 30 March 2027, 23:30 IST. Google OSPO's own page says: \"March 15 - 18:00 UTC GSoC"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "Google Summer of Code 2027 application timeline official open source students"
+    ],
+    "query_category": "opensource",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://iitianvibes.com/blog/deadline-desk/google-ospo-google-summer-of-code-2027",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://www.instagram.com/popular/google-summer-of-code-2027",
+    "title": "google summer of code 2027",
+    "snippets": [
+      "# google summer of code 2027 Google Summer of Code 2027 is the 23rd edition, a paid online open source program for students and beginners aged 18 or older. Contributor applications open 15 March 2027 and close 30 March 2027 at 18:00 UTC. Coding officially starts 24 May after community bonding, and accepted projects are announced 29 April ¹ ².\\n\\nStipends range from $750 to $6,600 depending on project size and country, paid in two parts via Payoneer."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "Google Summer of Code 2027 application timeline official open source students"
+    ],
+    "query_category": "opensource",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.instagram.com/popular/google-summer-of-code-2027",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/ideathon-flagship-innovation-challenge-chennai-institute-of-technology-1716460",
+    "title": "IDEATHON - Flagship Innovation Challenge - 2026",
+    "snippets": [
+      "Login Image 4: colored_locationOffline # IDEATHON - Flagship Innovation Challenge ## Chennai Institute of Technology Location Chennai Institute of Technology, Chennai, Tamil Nadu, India Team Size 1 - 2 Members Registration Deadline 14 Jul 26, 02:53 PM CUT Quizzes & Treasure Hunt Image 5: IDEATHON - Flagship Innovation Challenge / competitions ## Eligibility Undergraduate Engineering Students [...] ## All that you need to know about IDEATHON - Flagship Innovation Challenge * Open to undergraduate and postgraduate students from recognized colleges and universities. * Participants from all departments and specializations are eligible. * Inter-college teams are allowed. * Inter-specialization (cross-departmental) teams are allowed. * Team size: 1–2 members. Team Formation: * Min... [...] Read More ## Related Opportunities Image 6: Mondelēz Maestros 2026 - Commercial Track Mondelēz Maestros 2026 - Commercial Track Mondelēz InternationalImage 7: Student AI Bootcamp – Sponsored by AWS Student"
+    ],
+    "published_at": "Wed, 18 Nov 2026 09:19:34 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2027 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/ideathon-flagship-innovation-challenge-chennai-institute-of-technology-1716460",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
+  },
+  {
+    "url": "https://unstop.com/workshops",
+    "title": "Unstop - Competitions, Quizzes, Hackathons, Scholarships and Internships for Students and Corporates",
+    "snippets": [
+      "Cookies are disabled in your browser settings. To fully access our website and its features, please enable cookies and Refresh the page."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/workshops student bootcamp free technology AI cloud certification learning programme India 2027 -site:api.unstop.com"
+    ],
+    "query_category": "learning",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/workshops",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "next_retry_at": "2026-12-26T19:25:32Z"
   }
 ]

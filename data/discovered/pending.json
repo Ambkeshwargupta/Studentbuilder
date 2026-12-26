@@ -1,5 +1,199 @@
 [
   {
+    "id": "1023ddada7e44c75",
+    "title": "M.P. Young Scientist Congress Awards",
+    "organization": "M.P. Council of Science and Technology",
+    "description": "The Council organizes a Young Scientist Congress every year to identify budding scientists and encourage their research plans and programs; participants are encouraged by awarding a fellowship for training in any National Institute under the Council's scheme \"Fellowship for Training of Young Scientist\".",
+    "category": "research",
+    "programme_type": "research",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": "fellowship for training in any National Institute under of Council's Scheme \"Fellowship for Training of Young Scientist\" to be availed within one year of participation in MPYSC",
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://www.mpysc.in/registration.php",
+    "source_url": "https://www.mpysc.in/aboutysp.php",
+    "source_domain": "www.mpysc.in",
+    "source_authority": "official",
+    "source_page_title": "42nd M.P. Young Scientist Congress Awards - M.P. Council of Science and Technology",
+    "published_at_from_search": null,
+    "lead_completeness_score": 53,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "No exact supporting quote was validated.",
+      "Eligibility is not explicit in the extracted page evidence.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [],
+    "evidence_status": "missing",
+    "review_warnings": [
+      "No exact supporting quote survived evidence validation.",
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline",
+      "Tavily"
+    ],
+    "discovery_sources": [
+      "general"
+    ],
+    "search_queries": [
+      "Initial baseline scan: Madhya Pradesh Young Scientist Congress",
+      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student"
+    ],
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_checked_at": "2026-12-26T19:25:32Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "mp-young-scientist-congress",
+    "change_detected_at": "2026-12-23T09:33:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "c059556434567a830a34bcc53fc1ca4fad4f0b4c13a3c8347554c63e60081c72",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "fd4df0803a745d03",
+    "title": "STPI Logo Design Contest 2026",
+    "organization": "Software Technology Parks of India (STPI)",
+    "description": "A logo design contest inviting creative professionals, students, designers and the public to design a new bilingual (Hindi & English) logo for STPI.",
+    "category": "other",
+    "programme_type": "contest",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": "Cash Prize",
+    "application_deadline": "14/01/2027 - 11:45 pm",
+    "opening_date": "15/12/2026 - 2:00 pm",
+    "closing_date": "14/01/2027 - 11:45 pm",
+    "application_url": "https://www.mygov.in/task/stpi-logo-design-contest-2026",
+    "source_url": "https://www.mygov.in/home/do",
+    "source_domain": "www.mygov.in",
+    "source_authority": "official",
+    "source_page_title": "Task | MyGov",
+    "published_at_from_search": null,
+    "lead_completeness_score": 61,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "No exact supporting quote was validated.",
+      "Eligibility is not explicit in the extracted page evidence."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [],
+    "evidence_status": "missing",
+    "review_warnings": [
+      "No exact supporting quote survived evidence validation.",
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: MyGov Official Tasks and Competitions"
+    ],
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_checked_at": "2026-12-26T19:25:32Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "mygov-task",
+    "change_detected_at": "2026-12-26T17:18:06Z",
+    "change_summary": "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram ",
+    "previous_change_hash": "05b1f641e4dc9195e272cdce4e682e99228adae87484690978f7ede850776d6b",
+    "current_change_hash": "e87cfe0801096afa9fcd6abe0dd3efb6664c3de310f21a3141ec3f75849de6e1",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
+    "id": "a10eeb81c6bab349",
+    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India",
+    "organization": "All India Council for Technical Education (AICTE), Ministry of Education, Government of India",
+    "description": "National Internship Portal connecting Indian students with verified internship opportunities across Government Internships (TULIP, Army, CDAC), Fortune 500 MNCs & Corporates, and MSMEs for AICTE, UGC, IGNOU and other students.",
+    "category": "other",
+    "programme_type": "internship portal",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://internship.aicte-india.org/",
+    "source_url": "https://internship.aicte-india.org/",
+    "source_domain": "internship.aicte-india.org",
+    "source_authority": "official",
+    "source_page_title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+    "published_at_from_search": null,
+    "lead_completeness_score": 77,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "National Internship Portal by AICTE,Ministry of Education, Government of India.Internships for AICTE, UGC, IGNOUand other students.",
+        "source_url": "https://internship.aicte-india.org/"
+      },
+      {
+        "field": "description",
+        "quote": "Connecting Indian students with verified opportunities across Government Internships (TULIP, Army, CDAC), Fortune 500 MNCs & Corporates, and MSMEs.",
+        "source_url": "https://internship.aicte-india.org/"
+      },
+      {
+        "field": "application_url",
+        "quote": "[View recently added internships](https://internship.aicte-india.org/internships?sort=newest)",
+        "source_url": "https://internship.aicte-india.org/"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: AICTE National Internship Portal"
+    ],
+    "first_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_checked_at": "2026-12-26T19:25:32Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "aicte-home",
+    "change_detected_at": "2026-12-24T22:14:48Z",
+    "change_summary": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students. भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Intern",
+    "previous_change_hash": "245f6f4c1b0df115cf2c6cb2566de7bf4ce5eb413e17acd6f9256381bbbe362b",
+    "current_change_hash": "639a0736e471db49b3587bfe5d46f517f7c52676064c1bed7da9e8c48943ac1a",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
     "id": "a8a9fea8d54dc4da",
     "title": "Research Intern | CNI",
     "organization": "Centre for Networked Intelligence",
