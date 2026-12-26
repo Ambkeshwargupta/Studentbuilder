@@ -721,6 +721,12 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
     status_claim = (nullable_text(extraction.get("application_status_claim"), 80) or "").strip().lower()
     cycle_year = nullable_text(extraction.get("cycle_year"), 80)
     published_date = nullable_text(extraction.get("source_published_date"), 80)
+    today_ist = NOW.astimezone(__import__("zoneinfo").ZoneInfo("Asia/Kolkata")).date()
+    date_status, date_status_reason = determine_application_window({
+        "opening_date": extraction.get("opening_date"),
+        "closing_date": extraction.get("closing_date"),
+        "application_deadline": extraction.get("application_deadline"),
+    }, today_ist)
 
     application_url = nullable_text(extraction.get("application_url"), 800)
     if application_url:
@@ -757,7 +763,7 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
 
     return {
         "id": identity, "title": title,
-        "country_scope": "international" if countries and any(x.lower() not in ("india", "indian", "worldwide", "global", "all countries") for x in countries) else "india_or_global",
+        "country_scope": "international" if countries and any(x.lower() not in ("india", "indian", "worldwide", "global", "all countries") for x in countries) else "india_or_global" if countries else "unknown",
         "eligibility_countries": countries,
         "student_levels": student_levels,
         "branches": branches,
@@ -785,7 +791,7 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
         "lead_completeness_score": completeness_score,
         "lead_completeness_tier": completeness_tier,
         "lead_completeness_factors": completeness_factors,
-        "status": "needs_review", "application_status": "unknown", "verification_status": "pending", "auto_publish_eligible": False,
+        "status": "needs_review", "application_status": date_status, "application_status_reason": date_status_reason, "verification_status": "pending", "auto_publish_eligible": False,
         "llm_provider": extraction.get("_llm_provider", "unknown"),
         "llm_model": extraction.get("_llm_model", "unknown"),
         "status_claim_from_page": nullable_text(extraction.get("status_claim"), 120),
@@ -797,6 +803,35 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
         "last_checked_at": NOW_ISO, "seen_count": 1
     }
 
+
+
+def determine_application_window(record: dict[str, Any], today: date) -> tuple[str, str | None]:
+    """Derive a cautious status from explicit machine-readable dates only.
+
+    This does not prove organiser authority or that the call remains available;
+    it is a draft signal for review, never a publication decision.
+    """
+    opened = parse_iso_date(record.get("opening_date"))
+    closes = parse_iso_date(record.get("closing_date") or record.get("application_deadline"))
+    if opened and opened > today:
+        return "upcoming", "Opening date is in the future; confirm the current cycle with the organiser."
+    if closes and closes < today:
+        return "closed", "Explicit numeric application deadline has passed; check for an organiser extension."
+    if opened and opened <= today and (closes is None or closes >= today):
+        return "unknown", "Date window appears active, but current application availability requires source confirmation."
+    return "unknown", "No complete, unambiguous application window was extracted."
+
+
+def parse_iso_date(value: Any) -> date | None:
+    if not value:
+        return None
+    raw = str(value).strip()
+    for fmt in ("%Y-%m-%d", "%d-%m-%Y", "%d/%m/%Y"):
+        try:
+            return datetime.strptime(raw[:10], fmt).date()
+        except ValueError:
+            continue
+    return None
 
 def retry_delay_hours(error: Exception, attempts: int) -> int:
     """Use short retries for quota/transient failures and longer backoff for others."""
