@@ -18,7 +18,9 @@ StudentBuilder is an independent, official-source-first student opportunity inde
 - A public opportunity page backed by a same-origin Vercel Function at `/api/opportunities`; the endpoint reads **only** `data/discovered/verified.json` and filters to human-verified open/upcoming records.
 - A daily GitHub Actions workflow and a manual workflow trigger.
 
-The Major Opportunity Radar is a curated editorial shortlist with explicit source badges and India-time deadline expiry. It is separate from the verified-only public feed; Unstop listings remain platform-sourced and carry a clear organiser-recheck warning.\n\nWhen the verified feed is empty, the Opportunities page says so and points students to the editorial radar and source directory rather than fabricating current listings. Saved opportunities are stored locally in the visitor's browser; they are not synchronised to an account.
+The Major Opportunity Radar is a curated editorial shortlist with explicit source badges and India-time deadline expiry. It is separate from the verified-only public feed; Unstop listings remain platform-sourced and carry a clear organiser-recheck warning.
+
+When the verified feed is empty, the Opportunities page says so and points students to the editorial radar and source directory rather than fabricating current listings. Saved opportunities are stored locally in the visitor's browser; they are not synchronised to an account.
 
 The worker creates **review leads**, not verified listings. AI status claims and model confidence are not sufficient proof that applications are open. Only records checked against the exact current organiser cycle, eligibility, application state and an organiser/authorised application URL may be published to the verified feed. Ambiguous items stay in the review queue. See [docs/review-workflow.md](docs/review-workflow.md).
 
