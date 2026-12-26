@@ -362,3 +362,9 @@ button,a{-webkit-tap-highlight-color:transparent}
   .major-hero-foot>div{flex:1;min-width:42%;align-items:flex-start;flex-direction:column;gap:3px}
   .opportunity-select{min-width:100%}.checked-at{width:100%;margin-left:0}.footer-bottom{align-items:flex-start;flex-direction:column;padding:13px 0}
 }
+
+/* Major radar listing grid is a distinct mount from the homepage preview. */
+.major-opportunity-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.category-learning .category-icon{background:#e9f2ff;color:#2359bd}
+@media(max-width:1120px){.major-opportunity-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.major-opportunity-grid{grid-template-columns:1fr}}
