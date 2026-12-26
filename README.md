@@ -18,14 +18,15 @@ StudentBuilder is an independent, official-source-first student opportunity inde
 - A public opportunity page backed by a same-origin Vercel Function at `/api/opportunities`; the endpoint reads **only** `data/discovered/verified.json` and filters to human-verified open/upcoming records.
 - A daily GitHub Actions workflow and a manual workflow trigger.
 
-The Major Opportunity Radar is a curated editorial shortlist with explicit source badges and India-time deadline expiry. It is separate from the verified-only public feed; Unstop listings remain platform-sourced and carry a clear organiser-recheck warning.
+The Major Opportunity Radar is a curated editorial shortlist with explicit source badges and India-time deadline expiry. It is separate from the verified-only public feed; Unstop listings remain platform-sourced and carry a clear organiser-recheck warning.\n\nWhen the verified feed is empty, the Opportunities page says so and points students to the editorial radar and source directory rather than fabricating current listings. Saved opportunities are stored locally in the visitor's browser; they are not synchronised to an account.
 
 The worker creates **review leads**, not verified listings. AI status claims and model confidence are not sufficient proof that applications are open. Only records checked against the exact current organiser cycle, eligibility, application state and an organiser/authorised application URL may be published to the verified feed. Ambiguous items stay in the review queue. See [docs/review-workflow.md](docs/review-workflow.md).
 
 ## Pages
 
 - `index.html` — search-first student opportunity marketplace homepage
-- `assets/css/marketplace-v3.css` — editorial commerce design system shared across the public pages\n- `assets/css/premium.css` — supporting responsive components and reduced-motion safeguards
+- `assets/css/marketplace-v3.css` — editorial commerce design system shared across the public pages
+- `assets/css/premium.css` — supporting responsive components and reduced-motion safeguards
 - `assets/js/premium-ui.js` — accessible reveal motion and live monitored-source count
 - `explore.html` — source map and publisher directory
 - `opportunities.html` — human-reviewed, current opportunity listings
@@ -174,4 +175,4 @@ Use the Suggest a source page or open a GitHub issue. Include the official URL a
 ## License
 
 Project code is released under the MIT License. Third-party names and marks remain the property of their respective owners.
-\n
+
