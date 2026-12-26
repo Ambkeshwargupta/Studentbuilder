@@ -3,6 +3,8 @@
   if (!list) return;
   const search = document.querySelector("[data-opportunity-search]");
   const category = document.querySelector("[data-opportunity-category]");
+  const applicationStatus = document.querySelector("[data-opportunity-status]");
+  const scope = document.querySelector("[data-opportunity-scope]");
   const count = document.querySelector("[data-opportunity-count]");
   const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, c => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -15,7 +17,7 @@
   const params = new URLSearchParams(window.location.search);
   if (search) search.value = params.get("q") || "";
   const requestedCategory = params.get("category");
-  const supportedCategories = ["research", "leadership", "opensource", "events", "learning", "scholarships"];
+  const supportedCategories = ["research", "internships", "leadership", "opensource", "events", "hackathons", "competitions", "learning", "scholarships", "fellowships", "conferences", "benefits", "startup", "volunteering", "jobs"];
   if (category && supportedCategories.includes(requestedCategory)) {
     category.value = requestedCategory;
   }
@@ -24,12 +26,19 @@
   const render = () => {
     const query = clean(search?.value).toLowerCase();
     const selectedCategory = category?.value || "all";
+    const selectedStatus = applicationStatus?.value || "all";
+    const selectedScope = scope?.value || "all";
     const visible = records.filter(item => {
       const text = [
         item.title, item.organization, item.description, item.eligibility, item.location,
-        item.mode, item.stipend_or_benefit, item.category, item.programme_type
+        item.mode, item.stipend_or_benefit, item.category, item.programme_type,
+        item.country_scope, ...(item.eligibility_countries || []), ...(item.student_levels || []), ...(item.branches || [])
       ].map(clean).join(" ").toLowerCase();
+      const status = String(item.application_status || "unknown").toLowerCase();
+      const isInternational = item.country_scope === "international" || (item.eligibility_countries || []).some(country => !["india", "indian", "global", "worldwide", "all countries"].includes(String(country).toLowerCase()));
       return (selectedCategory === "all" || item.category === selectedCategory) &&
+        (selectedStatus === "all" || status === selectedStatus) &&
+        (selectedScope === "all" || (selectedScope === "international" ? isInternational : !isInternational)) &&
         (!query || text.includes(query));
     });
     if (count) count.textContent = String(visible.length).padStart(2, "0") + " VERIFIED";
@@ -45,11 +54,14 @@
       const statusLabel = status === "open" ? "APPLICATIONS OPEN" :
         status === "upcoming" ? "UPCOMING" : "STATUS NOT CONFIRMED";
       const deadline = clean(item.application_deadline);
-      const tagValues = [item.academic_year ? "CYCLE " + item.academic_year : "", item.location, item.mode].filter(Boolean);
+      const tagValues = [item.academic_year ? "CYCLE " + item.academic_year : "", item.location, item.mode, item.country_scope === "international" ? "INTERNATIONAL ELIGIBILITY" : "", ...(item.student_levels || []).slice(0,2)].filter(Boolean);
       const tags = tagValues.map(value => "<span>" + escapeHtml(value) + "</span>").join("");
       const details = [
         item.eligibility ? '<div class="opportunity-detail"><b>ELIGIBILITY</b><span>' + escapeHtml(item.eligibility) + '</span></div>' : "",
         item.stipend_or_benefit ? '<div class="opportunity-detail"><b>BENEFIT</b><span>' + escapeHtml(item.stipend_or_benefit) + '</span></div>' : "",
+        item.eligibility_countries?.length ? '<div class="opportunity-detail"><b>COUNTRY</b><span>' + escapeHtml(item.eligibility_countries.join(", ")) + '</span></div>' : "",
+        item.branches?.length ? '<div class="opportunity-detail"><b>BRANCHES</b><span>' + escapeHtml(item.branches.join(", ")) + '</span></div>' : "",
+        item.application_method ? '<div class="opportunity-detail"><b>HOW TO APPLY</b><span>' + escapeHtml(item.application_method) + '</span></div>' : "",
         deadline ? '<div class="opportunity-detail"><b>DEADLINE</b><span>' + escapeHtml(deadline) + '</span></div>' : ""
       ].filter(Boolean).join("");
       const apply = safeUrl(item.application_url);
@@ -92,6 +104,8 @@
 
   search?.addEventListener("input", render);
   category?.addEventListener("change", render);
+  applicationStatus?.addEventListener("change", render);
+  scope?.addEventListener("change", render);
   document.addEventListener("keydown", event => {
     const tag = document.activeElement?.tagName?.toLowerCase();
     if (event.key === "/" && !["input", "textarea", "select"].includes(tag) && !event.metaKey && !event.ctrlKey) {
