@@ -7,20 +7,20 @@ StudentBuilder is an independent, official-source-first student opportunity inde
 ## What is live in this repository
 
 - A premium, responsive static website with a custom animated discovery homepage, source map and opportunity listings page.
-- A rotating search worker using Tavily and Exa, Firecrawl page extraction, Groq structured extraction and OpenRouter fallback.
-- A curated registry of official and discovery sources in `sources/monitor.json`, checked on a six-hour schedule with low-cost conditional HTTP requests and page-content hashes.
+- A rotating search worker using Tavily and Exa, Firecrawl page extraction, Groq structured extraction and OpenRouter fallback, now with an expanded India + international opportunity taxonomy.
+- A curated registry of 67 official and discovery sources in `sources/monitor.json`, including Indian public institutions, IIT/IISc research pages, global open-source programmes, international research and scholarship portals, and opportunity discovery platforms. Sources are checked on a six-hour schedule with low-cost conditional HTTP requests and page-content hashes.
 - RSS/Atom feed ingestion from `sources/feeds.json`.
 - A durable candidate queue in `data/discovered/queue.json`, with retries and bounded processing so unused discoveries are not discarded when daily API limits are reached.
 - A human-review queue in `data/discovered/pending.json`, with source-authority classification and an explicitly heuristic lead-completeness score to help reviewers prioritise evidence gaps.
 - A public crawler status dashboard at `crawler.html`.
 - A separate Major Opportunity Radar at `major-opportunities.html`, with 13 curated picks, source-quality badges, deadline-aware status, searchable category/source filters and clear eligibility/benefit details. Unstop discoveries are labelled as platform listings and never masquerade as official approvals.
-- A daily freshness checker that temporarily hides verified listings when an explicit numeric deadline has passed or a human re-check is overdue.
+- A daily freshness checker that temporarily hides stale verified listings and reconciles exact numeric deadlines in the Major Opportunity Radar against the Asia/Kolkata date. Expired editorial picks are labelled closed pending organiser re-check; extensions are not assumed.
 - A public opportunity page backed by a same-origin Vercel Function at `/api/opportunities`; the endpoint reads **only** `data/discovered/verified.json` and filters to human-verified open/upcoming records.
 - A daily GitHub Actions workflow and a manual workflow trigger.
 
 The Major Opportunity Radar is a curated editorial shortlist with explicit source badges and India-time deadline expiry. It is separate from the verified-only public feed; Unstop listings remain platform-sourced and carry a clear organiser-recheck warning.
 
-The worker creates **review leads**, not verified listings. It does not decide that an application is open, and it never publishes AI-extracted records to the public verified list. A person must inspect the original organiser page and move a record into the verified file under the rules in [docs/review-workflow.md](docs/review-workflow.md).
+The worker creates **review leads**, not verified listings. AI status claims and model confidence are not sufficient proof that applications are open. Only records checked against the exact current organiser cycle, eligibility, application state and an organiser/authorised application URL may be published to the verified feed. Ambiguous items stay in the review queue. See [docs/review-workflow.md](docs/review-workflow.md).
 
 ## Pages
 
@@ -48,7 +48,7 @@ The worker creates **review leads**, not verified listings. It does not decide t
 8. Validate evidence quotes against page text. All extracted records remain in pending.json until a person checks the original organiser page.
 9. Re-check verified records daily. A passed explicit numeric deadline, stale human verification or a changed monitored source page puts the listing into review_required; it disappears from public results until a human restores it.
 
-Search runs twice daily at 08:47 and 20:47 India Standard Time. The independent, low-cost source monitor runs every six hours, and the verified-listing freshness check runs daily at 06:00 IST. The default search budget is six queries per run, twelve page-scrape attempts and four LLM extraction attempts. Unprocessed items stay in the persistent queue; they are not thrown away when a run reaches its quota. Source monitoring requires no additional paid API key.
+Search runs twice daily at 08:47 and 20:47 India Standard Time. The independent, low-cost source monitor runs every six hours, and the verified-listing + Major Radar freshness check runs daily at 06:00 IST. The default discovery budget is twelve queries per run, up to 24 page-scrape attempts and 10 LLM extraction attempts; a per-run queue cap is also applied. Unprocessed items stay in the persistent queue and are never discarded merely because a quota is reached. Source monitoring requires no additional paid API key.
 
 ## Run discovery manually
 
