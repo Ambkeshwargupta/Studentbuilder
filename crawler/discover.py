@@ -18,7 +18,7 @@ import urllib.parse
 import urllib.request
 import urllib.robotparser
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -86,7 +86,7 @@ def select_search_queries(
     return selected
 
 
-CATEGORY_KEYS = {"research", "leadership", "opensource", "events", "learning", "scholarships", "other"}
+CATEGORY_KEYS = {"research", "internships", "leadership", "opensource", "events", "hackathons", "competitions", "learning", "scholarships", "fellowships", "conferences", "benefits", "startup", "volunteering", "jobs", "other"}
 ROBOTS_CACHE: dict[str, urllib.robotparser.RobotFileParser | None] = {}
 
 
@@ -235,7 +235,7 @@ def robots_allowed(url: str) -> bool:
 def load_feeds() -> list[dict[str, Any]]:
     feed_file = read_json(ROOT / "sources" / "feeds.json", [])
     candidates: list[dict[str, Any]] = []
-    for feed in feed_file[:8]:
+    for feed in feed_file[:40]:
         feed_url = str(feed.get("feed_url", ""))
         if not feed_url or not robots_allowed(feed_url):
             continue
@@ -265,7 +265,7 @@ def load_feeds() -> list[dict[str, Any]]:
                     candidates.append({
                         "url": normalized, "title": title, "snippet": summary,
                         "published_at": published or None, "provider": "RSS",
-                        "query_category": "other", "query": f"Feed: {feed.get('publisher', 'RSS')}"
+                        "query_category": str(feed.get("category") or "other"), "query_source": "official_feed", "query": f"Feed: {feed.get('publisher', 'RSS')}"
                     })
         except Exception as exc:
             log(f"RSS feed skipped ({feed.get('publisher', 'unknown')}): {exc}")
@@ -390,6 +390,13 @@ EXTRACTION_SCHEMA = {
         "description": {"type": ["string", "null"]},
         "category": {"type": "string", "enum": sorted(CATEGORY_KEYS)},
         "programme_type": {"type": ["string", "null"]},
+        "application_status_claim": {"type": ["string", "null"]},
+        "cycle_year": {"type": ["string", "null"]},
+        "eligibility_countries": {"type": ["array", "null"], "items": {"type": "string"}},
+        "student_levels": {"type": ["array", "null"], "items": {"type": "string"}},
+        "branches": {"type": ["array", "null"], "items": {"type": "string"}},
+        "application_method": {"type": ["string", "null"]},
+        "source_published_date": {"type": ["string", "null"]},
         "eligibility": {"type": ["string", "null"]},
         "academic_year": {"type": ["string", "null"]},
         "location": {"type": ["string", "null"]},
@@ -412,7 +419,7 @@ EXTRACTION_SCHEMA = {
     },
     "required": [
         "is_opportunity", "title", "organization", "description", "category",
-        "programme_type", "eligibility", "academic_year", "location", "mode",
+        "programme_type", "application_status_claim", "cycle_year", "eligibility_countries", "student_levels", "branches", "application_method", "source_published_date", "eligibility", "academic_year", "location", "mode",
         "stipend_or_benefit", "application_deadline", "opening_date", "closing_date",
         "application_url", "status_claim", "evidence"
     ],
@@ -703,6 +710,18 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
     if not evidence:
         warnings.append("No exact supporting quote survived evidence validation.")
 
+    def safe_string_list(value: Any, limit: int = 20) -> list[str]:
+        if not isinstance(value, list):
+            return []
+        return list(dict.fromkeys(clean_text(x, 120) for x in value if clean_text(x, 120)))[:limit]
+
+    countries = safe_string_list(extraction.get("eligibility_countries"))
+    student_levels = safe_string_list(extraction.get("student_levels"))
+    branches = safe_string_list(extraction.get("branches"))
+    status_claim = (nullable_text(extraction.get("application_status_claim"), 80) or "").strip().lower()
+    cycle_year = nullable_text(extraction.get("cycle_year"), 80)
+    published_date = nullable_text(extraction.get("source_published_date"), 80)
+
     application_url = nullable_text(extraction.get("application_url"), 800)
     if application_url:
         if not application_url.startswith(("https://", "http://")) or application_url not in markdown:
@@ -738,6 +757,14 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
 
     return {
         "id": identity, "title": title,
+        "country_scope": "international" if countries and any(x.lower() not in ("india", "indian", "worldwide", "global", "all countries") for x in countries) else "india_or_global",
+        "eligibility_countries": countries,
+        "student_levels": student_levels,
+        "branches": branches,
+        "cycle_year": cycle_year,
+        "application_method": nullable_text(extraction.get("application_method"), 180),
+        "source_published_date": published_date,
+        "application_status_claim": status_claim or None,
         "organization": organization,
         "description": description,
         "category": category,
@@ -758,7 +785,7 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
         "lead_completeness_score": completeness_score,
         "lead_completeness_tier": completeness_tier,
         "lead_completeness_factors": completeness_factors,
-        "status": "needs_review", "application_status": "unknown",
+        "status": "needs_review", "application_status": "unknown", "verification_status": "pending", "auto_publish_eligible": False,
         "llm_provider": extraction.get("_llm_provider", "unknown"),
         "llm_model": extraction.get("_llm_model", "unknown"),
         "status_claim_from_page": nullable_text(extraction.get("status_claim"), 120),
@@ -797,8 +824,9 @@ def main() -> int:
 
     search_queries = load_search_queries()
     max_queries = max(1, min(int(os.environ.get("MAX_SEARCH_QUERIES", "6")), len(search_queries)))
-    max_scrapes = max(1, min(int(os.environ.get("MAX_SCRAPES_PER_RUN", "12")), 30))
-    max_ai = max(1, min(int(os.environ.get("MAX_AI_EXTRACTIONS", "4")), 10))
+    max_scrapes = max(1, min(int(os.environ.get("MAX_SCRAPES_PER_RUN", "24")), 60))
+    max_ai = max(1, min(int(os.environ.get("MAX_AI_EXTRACTIONS", "10")), 30))
+    max_queue_process = max(1, min(int(os.environ.get("MAX_QUEUE_PROCESS_PER_RUN", "60")), 240))
     # Keep provider calls bounded while guaranteeing two Unstop-focused queries per run.
     run_slot = int(NOW.timestamp() // (12 * 60 * 60))
     unstop_budget = max(0, min(int(os.environ.get("MAX_UNSTOP_SEARCH_QUERIES", "2")), max_queries - 1))
@@ -930,7 +958,7 @@ def main() -> int:
     llm_provider_counts: dict[str, int] = {}
     processed_keys: set[str] = set()
 
-    for candidate in due_items:
+    for candidate in due_items[:max_queue_process]:
         if scrape_attempts >= max_scrapes or ai_attempts >= max_ai:
             break
         url = normalize_url(str(candidate.get("url") or ""))
@@ -1068,6 +1096,8 @@ def main() -> int:
 
     run_record = {
         "ran_at": NOW_ISO,
+        "queue_due_before_run": len(due_items),
+        "queue_process_limit": max_queue_process,
         "queries_requested": max_queries,
         "query_rotation_slot": run_slot,
         "query_categories": sorted(set(item["category"] for item in selected_queries)),
