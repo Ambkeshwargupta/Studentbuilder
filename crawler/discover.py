@@ -721,12 +721,7 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
     status_claim = (nullable_text(extraction.get("application_status_claim"), 80) or "").strip().lower()
     cycle_year = nullable_text(extraction.get("cycle_year"), 80)
     published_date = nullable_text(extraction.get("source_published_date"), 80)
-    today_ist = NOW.astimezone(__import__("zoneinfo").ZoneInfo("Asia/Kolkata")).date()
-    date_status, date_status_reason = determine_application_window({
-        "opening_date": extraction.get("opening_date"),
-        "closing_date": extraction.get("closing_date"),
-        "application_deadline": extraction.get("application_deadline"),
-    }, today_ist)
+
 
     category = extraction.get("category") if extraction.get("category") in CATEGORY_KEYS else "other"
     title = nullable_text(extraction.get("title"), 220) or candidate.get("title") or "Untitled opportunity"
@@ -755,6 +750,12 @@ def make_record(candidate: dict[str, Any], extraction: dict[str, Any], markdown:
         if not normalized_apply or normalized_apply not in markdown:
             warnings.append("AI-suggested application URL was not found verbatim in the source page; removed.")
             application_url = None
+    today_ist = NOW.astimezone(__import__("zoneinfo").ZoneInfo("Asia/Kolkata")).date()
+    date_status, date_status_reason = determine_application_window({
+        "opening_date": extraction.get("opening_date"),
+        "closing_date": extraction.get("closing_date"),
+        "application_deadline": extraction.get("application_deadline"),
+    }, today_ist)
     authority = infer_source_authority(candidate)
     completeness_score, completeness_tier, completeness_factors = score_lead_completeness(
         authority, evidence, eligibility, application_url,
