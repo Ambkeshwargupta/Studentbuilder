@@ -603,5 +603,137 @@
     "check_interval_hours": 24,
     "enabled": true,
     "seed_initial_scan": true
+  },
+  {
+    "id": "cern-students",
+    "name": "CERN Students and Graduates",
+    "organization": "CERN",
+    "category": "research",
+    "authority": "official",
+    "url": "https://careers.cern/students",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "outreachy",
+    "name": "Outreachy Internships",
+    "organization": "Outreachy",
+    "category": "opensource",
+    "authority": "official",
+    "url": "https://www.outreachy.org/",
+    "check_interval_hours": 12,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "linux-foundation-mentorship",
+    "name": "Linux Foundation Mentorship",
+    "organization": "The Linux Foundation",
+    "category": "opensource",
+    "authority": "official",
+    "url": "https://mentorship.lfx.linuxfoundation.org/",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "lfx-mentorship",
+    "name": "LFX Mentorship Programmes",
+    "organization": "The Linux Foundation",
+    "category": "opensource",
+    "authority": "official",
+    "url": "https://lfx.linuxfoundation.org/tools/mentorship/",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "mlh-fellowship",
+    "name": "MLH Fellowship",
+    "organization": "Major League Hacking",
+    "category": "opensource",
+    "authority": "official",
+    "url": "https://fellowship.mlh.io/",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "mitacs-globalink",
+    "name": "Mitacs Globalink Research Internship",
+    "organization": "Mitacs",
+    "category": "research",
+    "authority": "official",
+    "url": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "erasmus-mundus",
+    "name": "Erasmus Mundus Joint Masters Scholarships",
+    "organization": "European Commission",
+    "category": "scholarships",
+    "authority": "official",
+    "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "fulbright-nehru",
+    "name": "Fulbright-Nehru Student Awards",
+    "organization": "United States-India Educational Foundation",
+    "category": "scholarships",
+    "authority": "official",
+    "url": "https://www.usief.org.in/",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "devpost-hackathons",
+    "name": "Devpost Hackathons",
+    "organization": "Devpost",
+    "category": "events",
+    "authority": "discovery_platform",
+    "url": "https://devpost.com/hackathons",
+    "check_interval_hours": 12,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "wellfound-student-jobs",
+    "name": "Wellfound Startup Jobs",
+    "organization": "Wellfound",
+    "category": "jobs",
+    "authority": "discovery_platform",
+    "url": "https://wellfound.com/jobs",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "ycombinator-jobs",
+    "name": "Y Combinator Startup Jobs",
+    "organization": "Y Combinator",
+    "category": "jobs",
+    "authority": "discovery_platform",
+    "url": "https://www.ycombinator.com/jobs",
+    "check_interval_hours": 24,
+    "enabled": true,
+    "seed_initial_scan": true
+  },
+  {
+    "id": "unstop-scholarships",
+    "name": "Unstop Scholarships",
+    "organization": "Unstop",
+    "category": "scholarships",
+    "authority": "discovery_platform",
+    "url": "https://unstop.com/scholarships",
+    "check_interval_hours": 12,
+    "enabled": true,
+    "seed_initial_scan": true
   }
 ]
