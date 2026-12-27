@@ -6,14 +6,14 @@
     "category": "research",
     "authority": "official",
     "url": "https://internship.aicte-india.org/internships",
-    "content_hash": "8c18d7d83d927e1837c851d200423d1579ff3a7e0759493d2e1d781889d3110a",
+    "content_hash": "237af2f5de08632709d6c9c576b642bc59b445a1cc82be126850959431217151",
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2026-12-27T12:11:45Z",
+    "last_checked_at": "2026-12-27T21:37:03Z",
     "status": "healthy",
     "last_error": null,
-    "last_changed_at": null
+    "last_changed_at": "2026-12-27T21:37:03Z"
   },
   "aicte-home": {
     "source_id": "aicte-home",
@@ -22,14 +22,14 @@
     "category": "research",
     "authority": "official",
     "url": "https://internship.aicte-india.org/",
-    "content_hash": "639a0736e471db49b3587bfe5d46f517f7c52676064c1bed7da9e8c48943ac1a",
+    "content_hash": "4a4c1679c691ce71edc94c20e95ea3ebcc46cc2c6dcebde4ac291cfb2767692d",
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2026-12-27T12:11:45Z",
+    "last_checked_at": "2026-12-27T21:37:03Z",
     "status": "healthy",
     "last_error": null,
-    "last_changed_at": "2026-12-24T22:14:48Z"
+    "last_changed_at": "2026-12-27T21:37:03Z"
   },
   "nats": {
     "last_checked_at": "2026-12-27T12:11:45Z",
@@ -47,7 +47,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html;charset=utf-8",
-    "last_checked_at": "2026-12-27T12:11:45Z",
+    "last_checked_at": "2026-12-27T21:37:03Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
