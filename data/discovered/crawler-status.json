@@ -1,15 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:11:45Z",
+  "updated_at": "2026-12-27T19:47:23Z",
   "discovery": {
-    "ran_at": "2026-12-27T10:17:43Z",
+    "ran_at": "2026-12-27T19:47:23Z",
     "queries_requested": 6,
-    "query_rotation_slot": 41628,
+    "query_rotation_slot": 41629,
     "query_categories": [
       "events",
-      "learning",
-      "opensource",
-      "other"
+      "research"
     ],
     "query_sources": [
       "general",
@@ -19,25 +17,23 @@
     "unstop_result_urls": 10,
     "search_provider_calls_succeeded": 6,
     "feed_items_found": 24,
-    "unique_candidates_found": 53,
-    "new_queue_items": 20,
+    "unique_candidates_found": 46,
+    "new_queue_items": 4,
     "queue_processed": 4,
-    "queue_remaining": 209,
-    "new_page_scrape_attempts": 5,
+    "queue_remaining": 211,
+    "new_page_scrape_attempts": 4,
     "new_pages_scraped": 4,
     "ai_extraction_attempts": 4,
     "ai_extractions": 4,
     "llm_provider_counts": {
       "OpenRouter": 4
     },
-    "new_review_leads": 2,
+    "new_review_leads": 3,
     "update_review_leads": 0,
-    "non_opportunities": 2,
-    "skipped": 1,
-    "pending_total": 32,
-    "errors": [
-      "Scrape iitj.ac.in: Target page returned status 503"
-    ]
+    "non_opportunities": 1,
+    "skipped": 0,
+    "pending_total": 35,
+    "errors": []
   },
   "source_monitor": {
     "ran_at": "2026-12-27T12:11:45Z",
