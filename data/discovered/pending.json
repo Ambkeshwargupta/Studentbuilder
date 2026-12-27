@@ -1,5 +1,270 @@
 [
   {
+    "id": "d3fa0e3edbc6b03e",
+    "title": "Hackathon",
+    "organization": "Devfolio",
+    "description": "Hackathon",
+    "category": "events",
+    "programme_type": "Hackathon",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://devfolio.co/hackathons",
+    "source_domain": "devfolio.co",
+    "source_authority": "discovery_platform",
+    "source_page_title": "Hackathons | Devfolio",
+    "published_at_from_search": null,
+    "lead_completeness_score": 43,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Third-party discovery platform: locate and confirm the original organiser announcement.",
+      "Eligibility is not explicit in the extracted page evidence.",
+      "A direct application URL was not found verbatim in the source page.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Hackathon",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "category",
+        "quote": "Theme No Restrictions",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "participating_count",
+        "quote": "+1000participating",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "mode",
+        "quote": "Online",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "starts",
+        "quote": "Starts 05/02/27",
+        "source_url": "https://devfolio.co/hackathons"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: Devfolio Hackathons"
+    ],
+    "first_seen_at": "2026-12-27T10:17:43Z",
+    "last_seen_at": "2026-12-27T10:17:43Z",
+    "last_checked_at": "2026-12-27T10:17:43Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "devfolio",
+    "change_detected_at": "2026-12-26T17:18:06Z",
+    "change_summary": "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Texus 2027 Hackathon Theme No Restrictions + 250 participating Offline Open Starts 27/12/26 Apply now Hacksprint 3.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 05/02/27 Apply now hack-mas Hackathon Theme No Restrictions + 250 participating Online Open Starts 30/12/26 Apply now Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 Apply now Techacks 5.0 Hackathon Theme AI HealthTech Hardware + 1000 participating Offline Open Starts ",
+    "previous_change_hash": "ccbb87147517e36aa0b7cc1eb9c6206313ce8052a773a0081109a9227ae58432",
+    "current_change_hash": "2bfa35c7bbb02cc1e1d92fa1107e2354307dc9941d9331dbd86878d23f112e8d",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
+    "id": "bca0dc438b63f4db",
+    "title": "Unstop - Competitions, Quizzes, Hackathons, Scholarships and Internships for Students and Corporates",
+    "organization": "Unstop",
+    "description": "Platform offering competitions, quizzes, hackathons, scholarships, internships, mock tests, mock interviews, mentorships, and courses for students.",
+    "category": "events",
+    "programme_type": "competitions_and_scholarships_platform",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://unstop.com/",
+    "source_domain": "unstop.com",
+    "source_authority": "discovery_platform",
+    "source_page_title": "Internships | Jobs | Competitions | Hackathons | Courses - Unstop",
+    "published_at_from_search": null,
+    "lead_completeness_score": 43,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Third-party discovery platform: locate and confirm the original organiser announcement.",
+      "Eligibility is not explicit in the extracted page evidence.",
+      "A direct application URL was not found verbatim in the source page.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "description",
+        "quote": "Access to **32M+** profiles",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "category",
+        "quote": "Competitions",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "category",
+        "quote": "Jobs",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "category",
+        "quote": "Mock Tests",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "category",
+        "quote": "Mock Interviews",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "category",
+        "quote": "Hackathons",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "category",
+        "quote": "Mentorships",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "category",
+        "quote": "Courses",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "SOZO",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "IdeationX 3.0",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "Tata Crucible Business Quiz 2026",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "Women For Worth",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "India AI Fest 2027 | AI Hackathon",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "Student AI Bootcamp – Sponsored by AWS",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "Unstop Secret Santa!",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "Hero Campus Challenge Season 11 | E-Track",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "AIforce League by Salesforce",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "Manipal Entrepreneurship Summit 2027",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "Dream to be an IITian?",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "Your College Is Now Adobe-Enabled!",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "L’Oréal Brandstorm 2027",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "Tata Crucible Campus Quiz 2026",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "EY Techathon 7.0",
+        "source_url": "https://unstop.com/"
+      },
+      {
+        "field": "featured_item",
+        "quote": "Unstop Talent Awards 2027",
+        "source_url": "https://unstop.com/"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: Unstop Opportunities and Competitions"
+    ],
+    "first_seen_at": "2026-12-27T10:17:43Z",
+    "last_seen_at": "2026-12-27T10:17:43Z",
+    "last_checked_at": "2026-12-27T10:17:43Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "unstop",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "bfc763519a5bfc4817e0ff99813f801cbe3f2bd5c9ff3d512c2496a7c0560d06",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
     "id": "1023ddada7e44c75",
     "title": "M.P. Young Scientist Congress Awards",
     "organization": "M.P. Council of Science and Technology",
