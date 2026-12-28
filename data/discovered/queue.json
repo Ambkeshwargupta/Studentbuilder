@@ -5393,5 +5393,34 @@
     "first_seen_at": "2026-12-28T11:30:08Z",
     "last_seen_at": "2026-12-28T11:30:08Z",
     "next_retry_at": "2026-12-28T11:30:08Z"
+  },
+  {
+    "url": "https://scholarships.gov.in/",
+    "title": "NSP : National Scholarship Portal",
+    "snippets": [
+      "NSP : National Scholarship Portal Government of India Ministry of Electronics & Information Technology Academic Year 2026-27 Student Institute Officer Students Students Apply For One Time Registration (OTR) Apply For Scholarship Schemes on NSP Scholarship Eligibility Track Your Payment Aadhaar Seva Kendra Check Aadhaar Seeding Status NSP OTR APP Check UDID details How to seed Aadhaar with the Bank Account Institute Institutes How to fill Registration Form Registration Form Login Know your AISHE Code Get AISHE code UDISE+ website details Officers Officers Login Nodal Officers (Scheme-wise) Grievance Redressal Officers (GROs) Public Public Dashboard Find Institutes on NSP Nodal Officers (Scheme-wise) Nodal Officers (District-wise ) NSP Helpdesk PFMS Helpdesk Grievance Registration CSC Login About NSP Contact us Site map FAQs Student Institute Officer Announcements Student Institute Officer Helpdesk NSP Helpdesk. PFMS Helpdesk VANI - Virtual Assistance By NIC I am still learning.Please forgive me if you find any answer to be inappropriate. Please Select Language × English Hindi Gujarati Tamil OK Close Accessibility Controls Reset Filter Resize Text Dark Contrast Light Contrast Invert Saturation Text Size Increase Text Size Decrease Highlight Links Unhighlight Links Hide Images Show Images Default Cursor Increased Cursor Size Previous Next Students Institutions Officers Public Fellowship Announcements The PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) scheme is now open for fresh applications. Last date to submit applications by student is 31-12-2026. The PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students is now open for receiving Fresh applications. Students who do not belong to Rajasthan, Keralam and Karnataka can submit their applications. Students from these three states (Rajasthan, Keralam and Karnataka) need to wait for some time more. All disabled students must first login in the UDID portal and provide consent to share their UDID details and then submit application in NSP. Otherwise, they will not be able to submit their application. Renewal applications for the \"PM-USP –"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitor"
+    ],
+    "queries": [
+      "Changed page: National Scholarship Portal"
+    ],
+    "query_category": "scholarships",
+    "force_recheck": true,
+    "source_id": "nsp-home",
+    "source_authority": "official",
+    "change_hash": "5b34e30e04a7946e4654dadb0d5aff5455d1d739892ef0b206ac7f5236d3a468",
+    "previous_change_hash": "9355b67fcd09ffb4a05772d483ba83e628679f94eef78b3b6739a51117f82fb2",
+    "change_detected_at": "2026-12-28T14:54:23Z",
+    "change_summary": "NSP : National Scholarship Portal Government of India Ministry of Electronics & Information Technology Academic Year 2026-27 Student Institute Officer Students Students Apply For One Time Registration (OTR) Apply For Scholarship Schemes on NSP Scholarship Eligibility Track Your Payment Aadhaar Seva Kendra Check Aadhaar Seeding Status NSP OTR APP Check UDID details How to seed Aadhaar with the Bank Account Institute Institutes How to fill Registration Form Registration Form Login Know your AISHE Code Get AISHE code UDISE+ website details Officers Officers Login Nodal Officers (Scheme-wise) Grievance Redressal Officers (GROs) Public Public Dashboard Find Institutes on NSP Nodal Officers (Scheme-wise) Nodal Officers (District-wise ) NSP Helpdesk PFMS Helpdesk Grievance Registration CSC Login ",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
+    "_queue_key": "monitor:nsp-home",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-28T14:54:32Z",
+    "last_seen_at": "2026-12-28T14:54:32Z",
+    "next_retry_at": "2026-12-28T14:54:32Z"
   }
 ]
