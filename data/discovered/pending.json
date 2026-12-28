@@ -1,5 +1,259 @@
 [
   {
+    "id": "4d33dded3a38fb79",
+    "title": "National Internship Portal - AICTE Verified Internship Listings",
+    "organization": "All India Council for Technical Education (AICTE)",
+    "description": "National Internship Portal listing AICTE-verified internship postings across skills, cities, central ministries, and companies.",
+    "category": "other",
+    "programme_type": "internship",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://internship.aicte-india.org/internships",
+    "source_url": "https://internship.aicte-india.org/internships",
+    "source_domain": "internship.aicte-india.org",
+    "source_authority": "official",
+    "source_page_title": "Browse Internships | National Internship Portal",
+    "published_at_from_search": null,
+    "lead_completeness_score": 77,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "description",
+        "quote": "Search by skill, city, central ministry or company across every AICTE-verified posting on the National Internship Portal.",
+        "source_url": "https://internship.aicte-india.org/internships"
+      },
+      {
+        "field": "category",
+        "quote": "internship",
+        "source_url": "https://internship.aicte-india.org/internships"
+      },
+      {
+        "field": "programme_type",
+        "quote": "internship",
+        "source_url": "https://internship.aicte-india.org/internships"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://internship.aicte-india.org/internships",
+        "source_url": "https://internship.aicte-india.org/internships"
+      },
+      {
+        "field": "evidence",
+        "quote": "Showing 1–12 of 1,182 postings",
+        "source_url": "https://internship.aicte-india.org/internships"
+      },
+      {
+        "field": "evidence",
+        "quote": "Every listing is verified by AICTE · Zero fees, always.",
+        "source_url": "https://internship.aicte-india.org/internships"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: AICTE National Internship Portal — Listings"
+    ],
+    "first_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_checked_at": "2026-12-28T11:30:08Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "aicte-internships",
+    "change_detected_at": "2026-12-27T21:37:03Z",
+    "change_summary": "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of M",
+    "previous_change_hash": "8c18d7d83d927e1837c851d200423d1579ff3a7e0759493d2e1d781889d3110a",
+    "current_change_hash": "237af2f5de08632709d6c9c576b642bc59b445a1cc82be126850959431217151",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
+    "id": "67b9c7e97b66548d",
+    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India",
+    "organization": "All India Council for Technical Education",
+    "description": "National Internship Portal by AICTE,Ministry of Education, Government of India.Internships for AICTE, UGC, IGNOU and other students.",
+    "category": "other",
+    "programme_type": "internship_portal",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://internship.aicte-india.org/",
+    "source_domain": "internship.aicte-india.org",
+    "source_authority": "official",
+    "source_page_title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+    "published_at_from_search": null,
+    "lead_completeness_score": 49,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence.",
+      "A direct application URL was not found verbatim in the source page.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "description",
+        "quote": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+        "source_url": "https://internship.aicte-india.org/"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: AICTE National Internship Portal"
+    ],
+    "first_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_checked_at": "2026-12-28T11:30:08Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "aicte-home",
+    "change_detected_at": "2026-12-27T21:37:03Z",
+    "change_summary": "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of M",
+    "previous_change_hash": "639a0736e471db49b3587bfe5d46f517f7c52676064c1bed7da9e8c48943ac1a",
+    "current_change_hash": "4a4c1679c691ce71edc94c20e95ea3ebcc46cc2c6dcebde4ac291cfb2767692d",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
+    "id": "660d371f4c7329b2",
+    "title": "STPI Logo Design Contest 2026",
+    "organization": "Software Technology Parks of India (STPI), Ministry of Electronics & Information Technology",
+    "description": "Software Technology Parks of India (STPI), a premier S&T organization under the Ministry of Electronics & Information Technology, invites creative professionals, students, designers and the public at large in collaboration with MyGov to participate in a Logo design Contest to design a new bilingual (Hindi & English) logo that reflects STPI’s role, functions, mandate and excellence.",
+    "category": "events",
+    "programme_type": "contest",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": "Cash Prize",
+    "application_deadline": "14/01/2027 - 11:45 pm",
+    "opening_date": "15/12/2026 - 2:00 pm",
+    "closing_date": "14/01/2027 - 11:45 pm",
+    "application_url": "https://www.mygov.in/task/stpi-logo-design-contest-2026",
+    "source_url": "https://www.mygov.in/home/do",
+    "source_domain": "www.mygov.in",
+    "source_authority": "official",
+    "source_page_title": "Task | MyGov",
+    "published_at_from_search": null,
+    "lead_completeness_score": 85,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "Open",
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "STPI Logo Design Contest 2026",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "organization",
+        "quote": "Software Technology Parks of India (STPI), a premier S&T organization under the Ministry of Electronics & Information Technology",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "description",
+        "quote": "invites creative professionals, students, designers and the public at large in collaboration with MyGov to participate in a Logo design Contest to design a new bilingual (Hindi & English) logo that reflects STPI’s role, functions, mandate and excellence.",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "category",
+        "quote": "Logo design Contest",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "stipend_or_benefit",
+        "quote": "Cash Prize",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "application_deadline",
+        "quote": "End Date 14/01/2027 - 11:45 pm",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "openinng_date",
+        "quote": "Start Date 15/12/2026 - 2:00 pm",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://www.mygov.in/task/stpi-logo-design-contest-2026",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "status_claim",
+        "quote": "Open",
+        "source_url": "https://www.mygov.in/home/do"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: MyGov Official Tasks and Competitions"
+    ],
+    "first_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_checked_at": "2026-12-28T11:30:08Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "mygov-task",
+    "change_detected_at": "2026-12-28T03:30:15Z",
+    "change_summary": "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram ",
+    "previous_change_hash": "3b46321a810049eeb0855fc59b1832f80d90663c196bc6ba0bbeb4abc685e318",
+    "current_change_hash": "7d15f7b9b58542926a388eda735e16960f563b6d2c2fad34c98b2503f86ff7f8",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
     "id": "c073245b9509c3b0",
     "title": "ContextCon: Remember Everything",
     "organization": "YugabyteDB",
@@ -826,9 +1080,9 @@
       "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech"
     ],
     "first_seen_at": "2026-12-26T09:59:14Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-28T11:30:08Z",
     "last_checked_at": "2026-12-26T09:59:14Z",
-    "seen_count": 1,
+    "seen_count": 2,
     "is_update_review": false,
     "is_initial_source_scan": true,
     "source_id": "meity-diis-eligibility",
