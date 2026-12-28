@@ -6,26 +6,33 @@ StudentBuilder is an independent, official-source-first student opportunity inde
 
 ## What is live in this repository
 
-- A premium, responsive static website with a custom animated discovery homepage, source map and opportunity listings page.
-- A rotating search worker using Tavily and Exa, Firecrawl page extraction, Groq structured extraction and OpenRouter fallback.
-- A curated registry of official and discovery sources in `sources/monitor.json`, checked on a six-hour schedule with low-cost conditional HTTP requests and page-content hashes.
+- A responsive student opportunity marketplace with compact category navigation, organisation/location/type/source/deadline filters, client-side pagination, dynamic opportunity detail pages, and saved listings stored locally in the browser. The discovery desk combines the human-reviewed public index with the separate editorial radar while preserving a distinct provenance label on every card.
+- A rotating search worker using Tavily and Exa, Firecrawl page extraction, Groq structured extraction and OpenRouter fallback, now with an expanded India + international opportunity taxonomy.
+- A curated registry of 67 official and discovery sources in `sources/monitor.json`, including Indian public institutions, IIT/IISc research pages, global open-source programmes, international research and scholarship portals, and opportunity discovery platforms. Sources are checked on a six-hour schedule with low-cost conditional HTTP requests and page-content hashes.
 - RSS/Atom feed ingestion from `sources/feeds.json`.
 - A durable candidate queue in `data/discovered/queue.json`, with retries and bounded processing so unused discoveries are not discarded when daily API limits are reached.
 - A human-review queue in `data/discovered/pending.json`, with source-authority classification and an explicitly heuristic lead-completeness score to help reviewers prioritise evidence gaps.
 - A public crawler status dashboard at `crawler.html`.
 - A separate Major Opportunity Radar at `major-opportunities.html`, with 13 curated picks, source-quality badges, deadline-aware status, searchable category/source filters and clear eligibility/benefit details. Unstop discoveries are labelled as platform listings and never masquerade as official approvals.
-- A daily freshness checker that temporarily hides verified listings when an explicit numeric deadline has passed or a human re-check is overdue.
-- A public opportunity page backed by a same-origin Vercel Function at `/api/opportunities`; the endpoint reads **only** `data/discovered/verified.json` and filters to human-verified open/upcoming records.
+- A daily freshness checker that temporarily hides stale verified listings and reconciles exact numeric deadlines in the Major Opportunity Radar against the Asia/Kolkata date. Expired editorial picks are labelled closed pending organiser re-check; extensions are not assumed.
+- A same-origin Vercel Function at `/api/opportunities` that reads **only** `data/discovered/verified.json` and exposes human-reviewed open/upcoming records. The frontend separately reads `data/major-opportunities.json`; official editorial picks and platform listings keep their own labels and do not become verified API records.
 - A daily GitHub Actions workflow and a manual workflow trigger.
 
 The Major Opportunity Radar is a curated editorial shortlist with explicit source badges and India-time deadline expiry. It is separate from the verified-only public feed; Unstop listings remain platform-sourced and carry a clear organiser-recheck warning.
 
-The worker creates **review leads**, not verified listings. It does not decide that an application is open, and it never publishes AI-extracted records to the public verified list. A person must inspect the original organiser page and move a record into the verified file under the rules in [docs/review-workflow.md](docs/review-workflow.md).
+The discovery desk can still show source-attributed editorial picks when the human-reviewed feed is empty. Pending crawler leads are never published to the page. Saved opportunities are stored locally in the visitor's browser; they are not synchronised to an account.
+
+The worker creates **review leads**, not verified listings. AI status claims and model confidence are not sufficient proof that applications are open. Only records checked against the exact current organiser cycle, eligibility, application state and an organiser/authorised application URL may be published to the verified feed. Ambiguous items stay in the review queue. See [docs/review-workflow.md](docs/review-workflow.md).
 
 ## Pages
 
-- `index.html` — premium animated homepage and quick search
-- `assets/css/premium.css` / `assets/css/home-premium.css` — responsive visual system and homepage motion
+- `index.html` — compact search-first homepage with a live, source-linked opportunity shelf
+- `opportunities.html` — marketplace search desk with category, status, geography, mode, type, organisation, deadline, source and sort filters
+- `opportunity.html?id=...` — dynamic opportunity detail page for records in the existing public data sources
+- `assets/css/marketplace-v4.css` — Inter-based product design system and responsive marketplace layout
+- `assets/js/marketplace-data.js` — shared data normalisation, provenance labels, safe links and browser-local saved state
+- `assets/css/marketplace-v3.css` — editorial commerce design system shared across the public pages
+- `assets/css/premium.css` — supporting responsive components and reduced-motion safeguards
 - `assets/js/premium-ui.js` — accessible reveal motion and live monitored-source count
 - `explore.html` — source map and publisher directory
 - `opportunities.html` — human-reviewed, current opportunity listings
@@ -38,7 +45,7 @@ The worker creates **review leads**, not verified listings. It does not decide t
 
 ## Discovery pipeline
 
-1. Rotate through category-specific search queries so a bounded search budget covers research, government/private internships, scholarships, hackathons, student leadership, open source and benefits over successive runs. Two of the six searches per run are reserved for Unstop-specific public listing discovery; the total search budget is unchanged.
+1. Rotate through category-specific search queries so a bounded search budget covers research, government/private internships, scholarships, hackathons, student leadership, open source and benefits over successive runs. Three of the twelve searches per run are reserved for Unstop-specific public listing discovery.
 2. Read RSS/Atom feeds and monitor the curated publisher registry. Official pages are checked every six hours; already verified opportunity pages are added to the watchlist automatically.
 3. Use ETag / Last-Modified where available and compare normalized page-content hashes when servers do not support conditional requests.
 4. Add first-time source baselines and meaningful page changes to a durable queue. Existing source URLs are not treated as proof that a page has not changed.
@@ -48,7 +55,7 @@ The worker creates **review leads**, not verified listings. It does not decide t
 8. Validate evidence quotes against page text. All extracted records remain in pending.json until a person checks the original organiser page.
 9. Re-check verified records daily. A passed explicit numeric deadline, stale human verification or a changed monitored source page puts the listing into review_required; it disappears from public results until a human restores it.
 
-Search runs twice daily at 08:47 and 20:47 India Standard Time. The independent, low-cost source monitor runs every six hours, and the verified-listing freshness check runs daily at 06:00 IST. The default search budget is six queries per run, twelve page-scrape attempts and four LLM extraction attempts. Unprocessed items stay in the persistent queue; they are not thrown away when a run reaches its quota. Source monitoring requires no additional paid API key.
+Search runs twice daily at 08:47 and 20:47 India Standard Time. The independent, low-cost source monitor runs every six hours, and the verified-listing + Major Radar freshness check runs daily at 06:00 IST. The default discovery budget is twelve queries per run, up to 24 page-scrape attempts and 10 LLM extraction attempts; a per-run queue cap is also applied. Unprocessed items stay in the persistent queue and are never discarded merely because a quota is reached. Source monitoring requires no additional paid API key.
 
 ## Run discovery manually
 
@@ -138,7 +145,8 @@ The `.env` file is ignored by Git. Never commit it. The worker uses Python's sta
 │   └── pages.yml
 ├── index.html
 ├── explore.html
-└── opportunities.html
+├── opportunities.html
+└── opportunity.html
 ```
 
 ## Deployment
@@ -174,3 +182,4 @@ Use the Suggest a source page or open a GitHub issue. Include the official URL a
 ## License
 
 Project code is released under the MIT License. Third-party names and marks remain the property of their respective owners.
+

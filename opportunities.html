@@ -1,51 +1,117 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f3f2ec">
-<meta name="description" content="Student opportunities reviewed against original organiser sources by StudentBuilder.">
-<title>Opportunities — StudentBuilder</title>
-<meta property="og:title" content="StudentBuilder — Opportunities with receipts.">
-<meta property="og:description" content="Student internships, research programmes, scholarships, hackathons and student leadership, linked to original sources.">
-<meta property="og:type" content="website">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f8fc">
+<meta name="description" content="Search and filter source-linked student internships, research programmes, leadership roles, competitions and scholarships.">
+<title>Discover student opportunities — StudentBuilder</title>
 <link rel="icon" type="image/svg+xml" href="assets/brand/mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css">
-<link rel="stylesheet" href="assets/css/opportunities.css">
-<link rel="stylesheet" href="assets/css/premium.css">
-<script defer src="assets/js/opportunities.js"></script>
-<script defer src="assets/js/premium-ui.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css"><link rel="stylesheet" href="assets/css/premium.css"><link rel="stylesheet" href="assets/css/marketplace.css"><link rel="stylesheet" href="assets/css/marketplace-v3.css"><link rel="stylesheet" href="assets/css/marketplace-v4.css">
+<script defer src="assets/js/marketplace-data.js"></script><script defer src="assets/js/marketplace-listings.js"></script><script defer src="assets/js/app.js"></script><script defer src="assets/js/premium-ui.js"></script>
 </head>
-<body data-page="opportunities">
-<div class="announcement"><span class="announcement-dot"></span><span>THE STUDENT OPPORTUNITY INDEX</span><span class="announcement-divider">/</span><span class="announcement-muted">ORIGINAL-SOURCE REVIEW</span><a href="method.html">How we verify <b>↗</b></a></div>
-<header class="site-header">
-<a class="brand" href="index.html" aria-label="StudentBuilder home"><span class="brand-mark"><svg viewBox="0 0 38 38" fill="none"><path d="M19 3.5 34.5 12.25v13.5L19 34.5 3.5 25.75v-13.5L19 3.5Z" stroke="currentColor" stroke-width="1.5"/><path d="M19 10v18M10 19h18M12.6 12.6l12.8 12.8m0-12.8L12.6 25.4" stroke="currentColor" stroke-width="1.4"/><circle cx="19" cy="19" r="3.25" fill="#C8EF69" stroke="currentColor" stroke-width="1.2"/></svg></span><span class="brand-word">student<span>builder</span><i>®</i></span></a>
-<button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" data-menu-toggle><span></span><span></span></button>
-<nav class="main-nav" data-nav><a class="nav-link" href="index.html">Overview</a><a class="nav-link" href="explore.html">Source map</a><a class="nav-link is-active" href="opportunities.html">Opportunities</a><a class="nav-link" href="major-opportunities.html">Major picks</a><a class="nav-link" href="sources.html">Source index</a><a class="nav-link" href="method.html">Our method</a><a class="nav-link" href="crawler.html">Pipeline</a></nav>
-<div class="header-actions"><a class="nav-submit" href="contribute.html">Suggest a source <b>↗</b></a><a class="button button-small button-ink" href="method.html">Our standard <span>↗</span></a></div>
+<body class="sb-site sb-marketplace-page" data-page="opportunities">
+<div class="sb-utility-bar"><div class="sb-container"><span>STUDENTBUILDER <i>/</i> THE OPPORTUNITY INDEX</span><span>INDIA FIRST · WORLDWIDE OPEN</span><a href="method.html">How we check listings <b>↗</b></a></div></div>
+<header class="sb-header">
+  <div class="sb-header-inner">
+    <a class="sb-brand" href="index.html" aria-label="StudentBuilder home"><span class="sb-brand-mark">SB</span><span>StudentBuilder</span></a>
+    <nav class="sb-nav" aria-label="Primary navigation">
+      <a class="is-active" href="opportunities.html">Discover</a>
+      <a href="opportunities.html?category=internships">Internships</a>
+      <a href="opportunities.html?category=research">Research</a>
+      <a href="opportunities.html?category=leadership">Leadership</a>
+      <a href="opportunities.html?category=competitions">Competitions</a>
+      <a href="opportunities.html?category=scholarships">Scholarships</a>
+    </nav>
+    <form class="sb-header-search" data-search-form role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"></circle><path d="m16 16 4.2 4.2"></path></svg>
+      <input type="search" placeholder="Search opportunities" aria-label="Search student opportunities">
+      <kbd>/</kbd>
+    </form>
+    <div class="sb-header-actions">
+      <a class="sb-saved-link" href="opportunities.html?saved=1" title="Saved opportunities">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.8h12v15l-6-3.8-6 3.8z"></path></svg><span>Saved</span><b data-saved-count>0</b>
+      </a>
+      <a class="sb-profile-link" href="opportunities.html?saved=1" title="My space — saved on this device">
+        <span class="sb-avatar" aria-hidden="true">↗</span><span>My space</span>
+      </a>
+    </div>
+    <button class="sb-menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+    <nav class="sb-mobile-nav" data-nav aria-label="Mobile navigation">
+      <a href="opportunities.html">Discover all opportunities</a>
+      <a href="opportunities.html?category=internships">Internships</a>
+      <a href="opportunities.html?category=research">Research</a>
+      <a href="opportunities.html?category=leadership">Leadership</a>
+      <a href="opportunities.html?category=competitions">Competitions</a>
+      <a href="opportunities.html?category=scholarships">Scholarships</a>
+      <a href="opportunities.html?saved=1">Saved opportunities</a>
+      <a href="major-opportunities.html">Curated opportunity radar</a>
+    </nav>
+  </div>
 </header>
-<main>
-<section class="page-hero shell opportunity-hero">
-<div class="eyebrow"><span class="eyebrow-line"></span>OPPORTUNITIES / REVIEWED LISTINGS</div>
-<h1>Open doors.<br><em>With receipts.</em></h1>
-<p>Research programmes, internships, scholarships, hackathons and student leadership calls. Every listing shown here must be checked by a human against its original organiser source.</p>
-<div class="opportunity-trust"><span class="trust-check">✓</span><span>AI-discovered leads are not published here until a person verifies the original page, dates and eligibility.</span></div>
-</section>
-<section class="shell opportunity-section">
-<div class="opportunity-tools">
-<label class="search-box"><span class="search-icon">⌕</span><input type="search" data-opportunity-search placeholder="Search IIT, first-year, campus ambassador, scholarship..." aria-label="Search verified opportunities"><span class="search-hint">/</span></label>
-<select class="opportunity-select" data-opportunity-category aria-label="Filter by category">
-<option value="all">All categories</option><option value="research">Research & internships</option><option value="leadership">Student leadership</option><option value="opensource">Open source</option><option value="events">Events & hackathons</option><option value="learning">Learning & benefits</option><option value="scholarships">Scholarships</option>
-</select>
-<span class="result-count" data-opportunity-count>0 VERIFIED</span>
-</div>
-<div class="opportunity-list" data-opportunity-list aria-live="polite">
-<div class="opportunity-empty"><div class="empty-mark">⌕</div><h2>Loading verified listings</h2><p>Checking the reviewed opportunity index.</p></div>
-</div>
-<p class="opportunity-footnote">A verified label means a reviewer checked the cited organiser source at the recorded time. It is not a guarantee of selection or eligibility. Confirm the current terms before applying.</p>
-</section>
-<section class="closing-band"><div class="shell closing-inner"><div><div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span>HELP US FIND WHAT'S MISSING</div><h2>Know an opening<br>we've <em>missed?</em></h2></div><div class="closing-action"><p>Point us to the original organiser page. We will check it before adding it to the public index.</p><a class="button button-lime" href="contribute.html">Suggest a source <span>↗</span></a></div><div class="closing-asterisk">✳</div></div></section>
+<main class="sb-container sb-board">
+  <div class="sb-breadcrumbs"><a href="index.html">Home</a><span>/</span><span>Discover</span></div>
+  <section class="sb-board-intro">
+    <div>
+      <span class="sb-eyebrow"><span class="sb-live-dot"></span> THE STUDENT OPPORTUNITY MARKETPLACE</span>
+      <h1 data-board-title>Discover opportunities</h1>
+      <p data-board-intro>Explore student programmes, internships and research calls. Filter by what matters and follow every listing back to its source.</p>
+    </div>
+    <div class="sb-board-summary"><b data-board-total>—</b><span>OPEN & UPCOMING<br>OPPORTUNITIES</span></div>
+  </section>
+
+  <form class="sb-board-search" role="search" data-board-search-form>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"></circle><path d="m16 16 4.2 4.2"></path></svg>
+    <input type="search" data-opportunity-search placeholder="Search role, organisation, skill or programme..." aria-label="Search opportunities">
+    <kbd>/</kbd><button type="submit">Search</button>
+  </form>
+
+  <section class="sb-role-pathways" data-leadership-tools hidden aria-label="Leadership role types">
+    <div><span class="sb-section-kicker">LEADERSHIP PATHWAYS</span><p>Explore the role types we track. These are search shortcuts, not claims that an opening is currently live.</p></div>
+    <div class="sb-role-chips">
+      <button type="button" data-role-query="campus ambassador">Campus Ambassador</button>
+      <button type="button" data-role-query="student chapter lead">Student Chapter Lead</button>
+      <button type="button" data-role-query="community manager">Community Manager</button>
+      <button type="button" data-role-query="student developer ambassador">Student Developer Ambassador</button>
+      <button type="button" data-role-query="university representative">University Representative</button>
+      <button type="button" data-role-query="campus mantri">Campus Mantri</button>
+      <button type="button" data-role-query="student brand ambassador">Student Brand Ambassador</button>
+      <button type="button" data-role-query="technology community leader">Technology Community Leader</button>
+    </div>
+  </section>
+
+  <div class="sb-market-layout">
+    <aside class="sb-filter-panel" aria-label="Filter opportunities">
+      <div class="sb-filter-heading"><h2>Filters</h2><button type="button" data-reset-filters>Reset all</button></div>
+      <label class="sb-filter-field"><span>Opportunity category</span><select data-filter-category>
+        <option value="all">All categories</option><option value="internships">Internships</option><option value="research">Research</option><option value="leadership">Leadership</option><option value="competitions">Competitions</option><option value="hackathons">Hackathons</option><option value="scholarships">Scholarships</option><option value="opensource">Open source</option><option value="fellowships">Fellowships</option><option value="events">Events</option><option value="conferences">Conferences</option><option value="startup">Entrepreneurship</option><option value="jobs">Student jobs</option><option value="learning">Student benefits</option><option value="volunteering">Volunteering</option>
+      </select></label>
+      <label class="sb-filter-field"><span>Application status</span><select data-filter-status><option value="current">Open & upcoming</option><option value="open">Open now</option><option value="upcoming">Upcoming</option><option value="closed">Closed</option><option value="all">Any status</option></select></label>
+      <label class="sb-filter-field"><span>Location eligibility</span><select data-filter-geography><option value="all">Any location</option><option value="india">India eligible</option><option value="international">International / global</option></select></label>
+      <label class="sb-filter-field"><span>City / country / location</span><input type="search" data-filter-location placeholder="Search location"></label>
+      <label class="sb-filter-field"><span>Working mode</span><select data-filter-mode><option value="all">Any mode</option><option value="remote">Remote / online</option><option value="hybrid">Hybrid</option><option value="onsite">On-site / on-campus</option></select></label>
+      <label class="sb-filter-field"><span>Opportunity type</span><select data-filter-type><option value="all">Any type</option><option value="internship">Internship</option><option value="research">Research programme</option><option value="ambassador">Ambassador / leadership</option><option value="fellowship">Fellowship</option><option value="competition">Competition / challenge</option><option value="scholarship">Scholarship</option><option value="job">Student job</option><option value="developer">Developer programme</option></select></label>
+      <label class="sb-filter-field"><span>Organisation</span><input type="search" data-filter-organisation placeholder="Filter by organisation"></label>
+      <label class="sb-filter-field"><span>Deadline</span><select data-filter-deadline><option value="all">Any deadline</option><option value="7">Closing in 7 days</option><option value="30">Closing in 30 days</option><option value="unknown">Date not announced</option></select></label>
+      <label class="sb-filter-field"><span>Listing source</span><select data-filter-source><option value="all">All source types</option><option value="verified">Human-checked</option><option value="official">Official programme source</option><option value="platform">Third-party platform listing</option></select></label>
+      <div class="sb-filter-note"><span>ⓘ</span><p>“Human-checked”, “official source” and “platform listing” describe different evidence levels. They are not interchangeable.</p><a href="method.html">Read the listing standard ↗</a></div>
+    </aside>
+
+    <section class="sb-results-panel" aria-label="Opportunity results">
+      <div class="sb-results-toolbar">
+        <div><b data-result-count>Loading opportunities…</b><span data-result-context>Combining current public records and curated source-linked picks.</span></div>
+        <label>Sort by <select data-filter-sort><option value="deadline">Closing soon</option><option value="recommended">Recommended</option><option value="recent">Recently checked</option><option value="alphabetical">Organisation A–Z</option></select></label>
+      </div>
+      <div class="sb-source-alert" data-source-alert hidden role="status"></div>
+      <div class="sb-listing-stack" data-opportunity-list aria-live="polite">
+        <div class="sb-card-skeleton"></div><div class="sb-card-skeleton"></div><div class="sb-card-skeleton"></div>
+      </div>
+      <nav class="sb-pagination" data-pagination aria-label="Opportunity result pages" hidden>
+        <button type="button" data-page-prev disabled>Previous</button><span data-page-label>Page 1</span><button type="button" data-page-next>Next</button>
+      </nav>
+      <p class="sb-results-footnote">Always confirm the latest eligibility, dates and application instructions on the linked source. StudentBuilder does not guarantee selection or endorsement by an organiser.</p>
+    </section>
+  </div>
 </main>
-<footer class="site-footer"><div class="shell footer-main"><a class="brand brand-footer" href="index.html"><span class="brand-mark"><svg viewBox="0 0 38 38" fill="none"><path d="M19 3.5 34.5 12.25v13.5L19 34.5 3.5 25.75v-13.5L19 3.5Z" stroke="currentColor" stroke-width="1.5"/><path d="M19 10v18M10 19h18" stroke="currentColor" stroke-width="1.4"/><circle cx="19" cy="19" r="3.25" fill="#C8EF69" stroke="currentColor" stroke-width="1.2"/></svg></span><span class="brand-word">student<span>builder</span><i>®</i></span></a><p class="footer-note">An independent index for students building what comes next.</p><div class="footer-links"><a href="explore.html">Source map</a><a href="opportunities.html">Opportunities</a><a href="major-opportunities.html">Major picks</a><a href="sources.html">Source index</a><a href="method.html">Our method</a><a href="https://github.com/Ambkeshwargupta/Studentbuilder" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><div class="shell footer-bottom"><span>© 2026 STUDENTBUILDER · BUILT IN PUBLIC</span><span>NO PROMISES. JUST SOURCES.</span><a href="#" data-back-top>BACK TO TOP ↑</a></div></footer>
+<footer class="sb-footer"><div class="sb-container sb-footer-main"><a class="sb-brand" href="index.html"><span class="sb-brand-mark">SB</span><span>StudentBuilder</span></a><p>Student opportunities, with the source still attached.</p><nav aria-label="Footer links"><a href="explore.html">Source directory</a><a href="major-opportunities.html">Major radar</a><a href="sources.html">Monitored sources</a><a href="method.html">Our standard</a><a href="contribute.html">Suggest a source</a></nav></div><div class="sb-container sb-footer-bottom"><span>© 2026 STUDENTBUILDER</span><span>SOURCE-FIRST OPPORTUNITY DISCOVERY</span><a href="#" data-back-top>BACK TO TOP ↑</a></div></footer>
 </body></html>

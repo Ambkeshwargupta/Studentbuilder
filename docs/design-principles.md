@@ -1,36 +1,59 @@
 # StudentBuilder design principles
 
-## Direction: premium opportunity intelligence
+## Product direction
 
-StudentBuilder should feel like a polished student discovery product: clear like a modern SaaS workspace, visually expressive like a high-quality product launch, and trustworthy like a research index. The interface pairs a midnight-blue discovery canvas with crisp white and soft-blue surfaces, confident cobalt navigation, restrained mint accents and highly legible typography.
+StudentBuilder is an opportunity discovery marketplace, not a marketing landing page. The first screen should help a student search, browse categories or compare current opportunities. A compact header, an information-dense result card and useful filters matter more than a large campaign hero.
 
-## Visual language
+The product should feel dependable and deliberate: closer to a well-run marketplace than a promotional microsite. Search is the primary entry point. Category routes are always visible. Opportunity details must be readable without leaving the site, while every application action points back to the original source.
 
-- Manrope for display headings, DM Sans for interface and reading text, and DM Mono for compact metadata.
-- Midnight navy, cobalt blue, cool white and soft mint; reserve gradients for focal surfaces rather than every card.
-- Custom vector, CSS and SVG graphics that explain discovery categories and the source network.
-- Clear grids, strong spacing, readable body copy, calm contrast and a consistent card system.
-- Category-specific visual motifs so the interface communicates through graphics as well as labels.
+## Interaction references
 
-## Motion and interaction
+- Amazon: quick search, dense but scannable results, discovery taxonomy and filtering that stays close to the results.
+- Unstop: student-facing opportunity categories and useful discovery paths.
+- Airbnb: filters that are understandable, removable and responsive across devices.
+- Linear: precise spacing, disciplined typography, restrained surfaces and consistent interaction states.
+- Stripe: careful hierarchy, crisp visual details and clear action emphasis.
+- Internshala: practical listing information such as role, organisation, mode, eligibility and deadline.
 
-- Use restrained orbital motion, connected-node animations, floating category cards, hover responses and scroll reveals to make the product feel alive.
-- Motion must support meaning. Do not animate every element or sacrifice reading comfort.
-- Respect `prefers-reduced-motion`; preserve keyboard navigation, visible focus states and touch-friendly targets.
-- Keep animations lightweight and avoid unnecessary runtime libraries or heavy media.
+These references inform interaction patterns, not copied visual branding.
+
+## Visual system
+
+- Primary blue: #315EED; background: #F7F8FC; surface: #FFFFFF; text: #111827; secondary text: #64748B; border: #E5E7EB; accent: #F5B942.
+- Inter is the primary typeface. Use a compact scale and avoid oversized display typography on functional pages.
+- Prefer thin borders, restrained shadows, modest corner radii and consistent grid alignment.
+- Use colour to encode source provenance, application state and interactive actions. Do not use decoration as a substitute for information.
+- Organisation monograms are acceptable when no logo asset exists. Never invent or approximate a third-party logo.
+- Listing cards should expose deadline, location/mode, benefit and eligibility before the detail click where those fields exist. Unknown fields must be identified as unstated, not guessed.
+
+## Information architecture
+
+The primary navigation is Discover, Internships, Research, Leadership, Competitions and Scholarships. Saved opportunities and the user's local My space entry remain easy to reach. A profile/account entry must not imply authentication or cloud synchronisation where no account system exists.
+
+The marketplace filter model includes category, application status, geography, working mode, opportunity type, organisation, deadline and source. On smaller screens, the filter panel becomes a compact stacked control group. Result pagination must retain the active filters.
+
+## Source and trust model
+
+The visual interface keeps these source classes distinct:
+
+- Human-checked: a current record published through the human-reviewed /api/opportunities endpoint.
+- Official source: an editorial record linked to an official organiser, institution or programme page.
+- Platform listing: a third-party listing, such as Unstop. The platform is not necessarily the organiser.
+
+The frontend may present both the verified API and the editorial radar in one discovery experience, but it must preserve these provenance labels. The API must continue to expose only records explicitly marked status: verified and with an open/upcoming application state. Pending crawler leads are never a public data source.
+
+Do not invent roles, organisation details, eligibility, stipend, benefits, locations, deadlines, verification claims or application URLs. Detail sections such as responsibilities should render only when the source record provides those fields. A source check date is not a claim that the organiser updated the opportunity on that date.
+
+Saved opportunities remain in browser local storage. They are not an account feature and do not sync across devices.
+
+## Responsive and accessible behaviour
+
+- Maintain readable content at desktop, tablet and mobile widths.
+- Use semantic headings, form labels, visible focus states, descriptive link text and keyboard-accessible controls.
+- Provide loading, empty, partial-source and unavailable states.
+- Respect prefers-reduced-motion; animations must be subtle and never required to understand the interface.
+- Avoid layout shifts by reserving space for loading and listing content.
 
 ## Avoid
 
-- Generic AI-generated-looking filler art or stock-photo decoration.
-- Repeated cards without information hierarchy.
-- Low-contrast grey text, tiny body copy or text placed over noisy visuals.
-- Fake metrics, fake social proof, fabricated testimonials or unlabelled sample listings.
-- Motion that blocks reading, causes layout shifts or harms mobile performance.
-
-## Product truth
-
-The source directory and opportunity listings have different jobs. Source cards link to publishers; public opportunities must pass human review against an original organiser page. A discovery lead, source monitor status or AI extraction is not proof that an application is open. Never invent stipend, deadline, eligibility, location or application links. Keep unavailable values unknown, distinguish monitored sources from verified opportunities, and make the original source easy to inspect.
-
-## Responsive quality
-
-The home page, directory, opportunity listings, method, contribution and pipeline pages must remain readable and usable at desktop, tablet and mobile widths. Maintain logical heading order, semantic controls, focus visibility, reduced-motion support and clear link labels.
+Generic AI landing-page patterns, oversized decorative hero artwork, glowing gradients, glassmorphism, fake dashboards, floating icon clusters, random illustration, fabricated testimonials, misleading source badges, unnecessary rounded pills, and placeholder opportunity records.

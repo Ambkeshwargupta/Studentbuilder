@@ -122,7 +122,7 @@
       if (unstopNode) unstopNode.textContent = String(items.filter(isUnstop).length).padStart(2,"0");
 
       if (preview) {
-        const featured = items.filter(item => item.featured && ["open","upcoming"].includes(stateFor(item))).slice(0,3);
+        const featured = items.filter(item => ["open","upcoming"].includes(stateFor(item))).sort((a,b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)) || Number(a.rank || 999) - Number(b.rank || 999)).slice(0,3);
         preview.innerHTML = featured.length
           ? featured.map(item => renderCard(item, true)).join("")
           : '<div class="major-empty"><b>No current featured picks</b><p>Check the full radar for upcoming calls and source updates.</p></div>';

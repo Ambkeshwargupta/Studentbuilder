@@ -166,5 +166,105 @@
     "category": "learning",
     "source": "unstop",
     "query": "site:unstop.com/workshops student bootcamp free technology AI cloud certification learning programme India {next_year} -site:api.unstop.com"
+  },
+  {
+    "category": "research",
+    "query": "India BTech undergraduate research assistant paid internship positions applications open current cycle official lab university"
+  },
+  {
+    "category": "research",
+    "query": "India undergraduates summer research programme 2027 call for applications official institute applications open"
+  },
+  {
+    "category": "research",
+    "query": "international summer undergraduate research internship 2027 Indian nationals eligible official university"
+  },
+  {
+    "category": "research",
+    "query": "remote research internship undergraduate students worldwide open applications current year official"
+  },
+  {
+    "category": "internships",
+    "query": "India undergraduate software engineering AI ML data science cybersecurity internships hiring students apply now official company"
+  },
+  {
+    "category": "internships",
+    "query": "international remote internship open worldwide Indian undergraduate university students apply now official"
+  },
+  {
+    "category": "leadership",
+    "query": "Google student ambassador programme student partner applications open 2027 official"
+  },
+  {
+    "category": "leadership",
+    "query": "Microsoft student ambassador student leader student partner applications open official 2027"
+  },
+  {
+    "category": "leadership",
+    "query": "AWS student community builder campus ambassador student programmes application open official"
+  },
+  {
+    "category": "leadership",
+    "query": "GitHub Campus Experts applications open student leaders official"
+  },
+  {
+    "category": "leadership",
+    "query": "global university student ambassador campus representative programmes accepting applications official"
+  },
+  {
+    "category": "opensource",
+    "query": "Outreachy internship contributor applications 2027 open official eligibility India"
+  },
+  {
+    "category": "opensource",
+    "query": "Google Summer of Code 2027 contributor application dates official India students"
+  },
+  {
+    "category": "opensource",
+    "query": "Linux Foundation mentorship programme student applications open 2027 official"
+  },
+  {
+    "category": "opensource",
+    "query": "LFX mentorship 2027 mentee applications open official"
+  },
+  {
+    "category": "events",
+    "query": "India student hackathon registration open 2027 national official organiser"
+  },
+  {
+    "category": "events",
+    "query": "international online hackathon students worldwide registration open 2027 official"
+  },
+  {
+    "category": "competitions",
+    "query": "India university student innovation challenge business case competition applications open 2027 official"
+  },
+  {
+    "category": "scholarships",
+    "query": "India undergraduate engineering scholarship applications open 2026-27 official fresh applications"
+  },
+  {
+    "category": "scholarships",
+    "query": "international undergraduate scholarship Indian students 2027 applications open official university"
+  },
+  {
+    "category": "fellowships",
+    "query": "undergraduate innovation entrepreneurship fellowship India applications open 2027 official"
+  },
+  {
+    "category": "conferences",
+    "query": "student research conference call for papers poster submissions India 2027 undergraduate official"
+  },
+  {
+    "category": "benefits",
+    "query": "student developer programme free cloud credits AI developer tools India students applications open official"
+  },
+  {
+    "category": "startup",
+    "query": "student startup accelerator university incubator applications open 2027 India official"
+  },
+  {
+    "category": "volunteering",
+    "query": "student volunteer technology conference open applications 2027 India international official"
   }
 ]
