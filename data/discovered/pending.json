@@ -1,5 +1,171 @@
 [
   {
+    "id": "67b9c7e97b66548d",
+    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India",
+    "organization": "AICTE, Ministry of Education, Government of India",
+    "description": "A national portal listing internships for AICTE, UGC, IGNOU and other students, including government, corporate and MSME postings.",
+    "category": "other",
+    "programme_type": "internship",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://internship.aicte-india.org/internships?sort=newest",
+    "source_url": "https://internship.aicte-india.org/",
+    "source_domain": "internship.aicte-india.org",
+    "source_authority": "official",
+    "source_page_title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+    "published_at_from_search": null,
+    "lead_completeness_score": 53,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "No exact supporting quote was validated.",
+      "Eligibility is not explicit in the extracted page evidence.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [],
+    "evidence_status": "missing",
+    "review_warnings": [
+      "No exact supporting quote survived evidence validation.",
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: AICTE National Internship Portal"
+    ],
+    "first_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_checked_at": "2026-12-29T21:50:30Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "aicte-home",
+    "change_detected_at": "2026-12-29T14:03:03Z",
+    "change_summary": "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of M",
+    "previous_change_hash": "99fb93201bb9a7a94905bac357860235b380f159047bed94bdf4365b5644d561",
+    "current_change_hash": "4a4c1679c691ce71edc94c20e95ea3ebcc46cc2c6dcebde4ac291cfb2767692d",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
+    "id": "0397da0720d2cf6a",
+    "title": "Logo Design Competition - Commemorating 55 Years of India–UAE Diplomatic Relations",
+    "organization": "Embassy of India, Abu Dhabi in collaboration with MyGov",
+    "description": "To commemorate 55 years of diplomatic relations between India and the UAE, Embassy of India, Abu Dhabi in collaboration with MyGov announces the logo competition. The initiative invites creative submissions that capture the enduring friendship, shared values, cultural bonds and growing strategic partnership between the two nations.",
+    "category": "events",
+    "programme_type": "competition",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": "Cash Prize",
+    "application_deadline": "4/01/2027 - 11:45 pm",
+    "opening_date": "28/12/2026 - 11:00 am",
+    "closing_date": "4/01/2027 - 11:45 pm",
+    "application_url": "https://www.mygov.in/task/logo-design-competition-commemorating-55-years-india%E2%80%93uae-diplomatic-relations",
+    "source_url": "https://www.mygov.in/home/do",
+    "source_domain": "www.mygov.in",
+    "source_authority": "official",
+    "source_page_title": "Task | MyGov",
+    "published_at_from_search": null,
+    "lead_completeness_score": 85,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "Open",
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Logo Design Competition - Commemorating 55 Years of India–UAE Diplomatic Relations",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "organization",
+        "quote": "Embassy of India, Abu Dhabi in collaboration with MyGov announces the logo competition.",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "description",
+        "quote": "To commemorate 55 years of diplomatic relations between India and the UAE, Embassy of India, Abu Dhabi in collaboration with MyGov announces the logo competition. The initiative invites creative submissions that capture the enduring friendship, shared values, cultural bonds and growing strategic partnership between the two nations.",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "category",
+        "quote": "Logo Design Competition",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "stipend_or_benefit",
+        "quote": "Cash Prize",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "application_deadline",
+        "quote": "End Date 4/01/2027 - 11:45 pm",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "openinng_date",
+        "quote": "Start Date 28/12/2026 - 11:00 am",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "closing_date",
+        "quote": "End Date 4/01/2027 - 11:45 pm",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://www.mygov.in/task/logo-design-competition-commemorating-55-years-india%E2%80%93uae-diplomatic-relations",
+        "source_url": "https://www.mygov.in/home/do"
+      },
+      {
+        "field": "status_claim",
+        "quote": "Open",
+        "source_url": "https://www.mygov.in/home/do"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: MyGov Official Tasks and Competitions"
+    ],
+    "first_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_checked_at": "2026-12-29T21:50:30Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "mygov-task",
+    "change_detected_at": "2026-12-29T14:03:03Z",
+    "change_summary": "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram ",
+    "previous_change_hash": "43981a380d94a3e1036569ab678f5fdc8f2ce7a979b7bc7003f58382aeeaec46",
+    "current_change_hash": "9bea7997d2717124d726a9feef5cca0d5747e7597e565bc730c2688792a774c7",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
     "id": "fd43e59c4177dc6a",
     "title": "National Internship Portal by AICTE, Ministry of Education, Government of India",
     "organization": "All India Council for Technical Education (AICTE), Ministry of Education, Government of India",

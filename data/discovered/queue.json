@@ -249,9 +249,9 @@
     "_queue_key": "search:https://apjraise.org/blog/research-internships-for-undergraduates-india",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 15,
+    "seen_count": 16,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -621,9 +621,9 @@
     "_queue_key": "search:https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -646,9 +646,9 @@
     "_queue_key": "search:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -671,9 +671,9 @@
     "_queue_key": "search:https://developers.googleblog.com/using-decision-models-with-a2ui",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -696,9 +696,9 @@
     "_queue_key": "search:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -721,9 +721,9 @@
     "_queue_key": "search:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -746,9 +746,9 @@
     "_queue_key": "search:https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -771,9 +771,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -796,9 +796,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -821,9 +821,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -846,9 +846,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -871,9 +871,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -896,9 +896,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1059,9 +1059,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1084,9 +1084,9 @@
     "_queue_key": "search:https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1109,9 +1109,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1134,9 +1134,9 @@
     "_queue_key": "search:https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 22,
+    "seen_count": 23,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1269,9 +1269,9 @@
     "_queue_key": "search:https://unstop.com/internships/rd-engineering-internship-valeo-1825178/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -1294,9 +1294,9 @@
     "_queue_key": "search:https://unstop.com/internships/engineering-intern-1-lam-research-lm-1769514/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -1319,9 +1319,9 @@
     "_queue_key": "search:https://unstop.com/internships/sde-internship-alcovia-1862735/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -1344,9 +1344,9 @@
     "_queue_key": "search:https://unstop.com/internships/internship-staples-india-business-innovation-hub-private-limited-1743682/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -1369,9 +1369,9 @@
     "_queue_key": "search:https://unstop.com/internships/ai-engineering-internship-neuramachai-1504023",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -1394,9 +1394,9 @@
     "_queue_key": "search:https://unstop.com/jobs/software-engineer-aiml-google-1697127/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -1419,9 +1419,9 @@
     "_queue_key": "search:https://unstop.com/jobs/campus-advanced-beginner-hcl-technologies-limited-hcl-1756173/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -1469,9 +1469,9 @@
     "_queue_key": "search:https://unstop.com/jobs/aiml-engineer-artpark-iisc-bangalore-1719493/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -1494,9 +1494,9 @@
     "_queue_key": "search:https://unstop.com/jobs/data-engineer-ai-baxter-international-857646/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-23T20:42:02Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-23T20:42:02Z"
   },
   {
@@ -2947,9 +2947,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -3222,9 +3222,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 9,
+    "seen_count": 10,
     "first_seen_at": "2026-12-25T10:33:28Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T10:33:28Z"
   },
   {
@@ -3249,9 +3249,9 @@
     "_queue_key": "search:https://devsunite.com/guides/summer-internship-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3274,9 +3274,9 @@
     "_queue_key": "search:https://careerpnt.com/nccs-internship-recruitment-2027-apply-for-5-government-internship-seats-get-%E2%82%B97500-monthly-stipend",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3299,9 +3299,9 @@
     "_queue_key": "search:https://drdo.gov.in/drdo/sites/default/files/vacancy/advtTBRL10112026.pdf",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3349,9 +3349,9 @@
     "_queue_key": "search:https://vishvo.com/raman-research-institute-internship-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3374,9 +3374,9 @@
     "_queue_key": "search:https://www.karmasandhan.com/csir-nml-winter-internship-2026-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3399,9 +3399,9 @@
     "_queue_key": "search:https://eduadvice.in/educational-news-details/c-dot-paid-internship-2027-winter-batch-50000-stipend-apply-online/13598",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3424,9 +3424,9 @@
     "_queue_key": "search:https://gist.github.com/LittleCodr/4e4b268a43ea5bb46bf8287779632db6",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3449,9 +3449,9 @@
     "_queue_key": "search:https://www.taskveda.in/blog/winter-internship-2027.html",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3474,9 +3474,9 @@
     "_queue_key": "search:https://www.masaischool.com/resources/iit-roorkee-spark-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3499,9 +3499,9 @@
     "_queue_key": "search:https://www.barristery.in/2026/11/latest-internship-openings-in-india-26.html",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3524,9 +3524,9 @@
     "_queue_key": "search:https://www.karmasandhan.com/iim-prime-internship-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3549,9 +3549,9 @@
     "_queue_key": "search:https://news.jobaaj.com/news-updates/education/iit-indore-internship-2026-offers-research-roles-deadline-april-20",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3599,9 +3599,9 @@
     "_queue_key": "search:https://www.isro.gov.in/InternshipAndProjects.html",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3624,9 +3624,9 @@
     "_queue_key": "search:https://www.iirs.gov.in/content/external-student-internship",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3649,9 +3649,9 @@
     "_queue_key": "search:https://www.instagram.com/popular/isro-drdo-internship",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -3674,9 +3674,9 @@
     "_queue_key": "search:https://www.masaischool.com/blog/government-summer-internships-2027-india",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-25T20:33:50Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -5230,9 +5230,9 @@
     "_queue_key": "search:https://unstop.com/jobs/data-science-engineering-associate-pwc-india-1805064/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-27T19:47:23Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-27T19:47:23Z"
   },
   {
@@ -5355,9 +5355,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-29T00:12:16Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-29T00:12:16Z"
   },
   {
@@ -5380,9 +5380,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-29T00:12:16Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-29T00:12:16Z"
   },
   {
@@ -5405,9 +5405,9 @@
     "_queue_key": "search:https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-29T00:12:16Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
     "next_retry_at": "2026-12-29T00:12:16Z"
   },
   {
@@ -5469,64 +5469,6 @@
     "next_retry_at": "2026-12-29T14:04:36Z"
   },
   {
-    "url": "https://internship.aicte-india.org/",
-    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
-    "snippets": [
-      "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of Maharashtra Internship Find your thing All Internships Every live opening across Bharat Remote & Hybrid Work from your hostel room Highest Stipend Best-paid postings first Closing This Week Apply before the gate shuts Browse by State Pick your state, then your district AI / ML & Data The most-applied domain of 2026 Flagship national missions & state portals Indian Army Internship Cyber defence & engineering cell TULIP Smart Cities Internship Ministry of Housing & Urban Affairs CPWD Internship Central Public Works Department — MoHUA National Highways Authority of India Internship NHAI — MoRTH Highways & Infrastructure Panchayati Raj & Rural Internship 2.5 Lakh Gram Panchayats & Jal Jeevan AMRUT 2.0 Water Mission Internship MoHUA Urban Water & Sanitation Mission C-DAC Dashboard Internships via C-DAC, NIELIT & ERNET MoRTH Road Transport Internship Road safety, VAHAN & green mobility Land Ports Authority Internship Integrated Check Posts & border trade Government of Maharashtra Internship Higher & Technical Education Dept (HTED) Internship Report 2025-26 National placement & state metrics Selected Interns Meet who made it this season Impact Reports Placement data, state by state Amrit Sarovar Geotagged Submissions Interactive GIS Water Conservation Map AMRUTAM 2.0 Pin Well Login Well Management Web Admin Portal AICTE Super Admin National Governance & Employer KYC Desk State Admin De"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: AICTE National Internship Portal"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "source_id": "aicte-home",
-    "source_authority": "official",
-    "change_hash": "4a4c1679c691ce71edc94c20e95ea3ebcc46cc2c6dcebde4ac291cfb2767692d",
-    "previous_change_hash": "99fb93201bb9a7a94905bac357860235b380f159047bed94bdf4365b5644d561",
-    "change_detected_at": "2026-12-29T14:03:03Z",
-    "change_summary": "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of M",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:aicte-home",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-29T14:03:09Z",
-    "last_seen_at": "2026-12-29T14:03:09Z",
-    "next_retry_at": "2026-12-29T14:03:09Z"
-  },
-  {
-    "url": "https://www.mygov.in/home/do",
-    "title": "Task | MyGov",
-    "snippets": [
-      "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram MyGov Linkedin MyGov Whatsapp Search by Title All Categories Do/Tasks Discuss Poll/Survey Blog Talk Quiz Prime Campaigns Pledge Podcast Media Periodicals X Recent Searches Close Groups Do/Tasks Discuss Poll/Survey Blog Talk Quiz MG Prime Campaigns Pledge Podcast Media Periodicals ✦ Beyond Engagement Real Impact Andaman & Nicobar Islands Arunachal Pradesh Assam Chandigarh Chhattisgarh Dadra and Nagar Haveli and Daman and Diu Goa Gujarat Haryana Himachal Pradesh Jammu And Kashmir Jharkhand Karnataka Ladakh Madhya Pradesh Maharashtra Manipur Mizoram Nagaland Rajasthan Tamil Nadu Tripura Uttar Pradesh Uttarakhand Lakshadweep Odisha Puducherry Sikkim ✦ From State to Nation Together Blog Campus Innovate India Pledge Quiz Saathi Self4Society Transforming India PM Events ✦ Explore What Matters In One Place MyGov: An Overview Associate with MyGov Work at MyGov Circulars Pulse Newsletter Tenders Weekly Newsletter Meity Dashboard Sectors Skills Area of Interest Age Group National Events Archive Sites ✦ Knowledge for Every Citizen Contact Us FAQ Feedback Help Link To Us Public Grievance Site Map Terms & Conditions Usage of Aadhaar Web Information Manager ICC MyGov Social Points and Badges Website Policies ✦ Your Feedback Matters Together, Let's Engage In Good Governance Login/Register Group Autonomous Bodies Bhabha Atomic Research Centre Constitutional Bodies Honourable Judicial Bodies of "
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: MyGov Official Tasks and Competitions"
-    ],
-    "query_category": "events",
-    "force_recheck": true,
-    "source_id": "mygov-task",
-    "source_authority": "official",
-    "change_hash": "9bea7997d2717124d726a9feef5cca0d5747e7597e565bc730c2688792a774c7",
-    "previous_change_hash": "43981a380d94a3e1036569ab678f5fdc8f2ce7a979b7bc7003f58382aeeaec46",
-    "change_detected_at": "2026-12-29T14:03:03Z",
-    "change_summary": "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram ",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:mygov-task",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-29T14:03:28Z",
-    "last_seen_at": "2026-12-29T14:03:28Z",
-    "next_retry_at": "2026-12-29T14:03:28Z"
-  },
-  {
     "url": "https://innovateindia.mygov.in/",
     "title": "Innovate India",
     "snippets": [
@@ -5549,40 +5491,13 @@
     "change_summary": "Innovate India GOVERNMENT OF INDIA Skip to main content English हिन्दी - Hindi অসমীয়া - Assamese বাংলা - Bengali ગુજરાતી - Gujarati ಕನ್ನಡ - Kannada മലയാളം - Malayalam मराठी - Marathi ଓଡ଼ିଆ - Odia ਪੰਜਾਬੀ - Punjabi தமிழ் - Tamil తెలుగు - Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Text Spacing Others Big Cursor Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram MyGov Linkedin MyGov Whatsapp Latest INITIATIVES Select Ministry -- Select Ministry -- Department of Atomic Energy Ministry of Agriculture and Farmers Welfare ",
     "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
     "_queue_key": "monitor:innovate-india",
-    "status": "queued",
-    "attempts": 0,
+    "status": "retry_wait",
+    "attempts": 1,
     "first_seen_at": "2026-12-29T14:03:33Z",
     "last_seen_at": "2026-12-29T14:03:33Z",
-    "next_retry_at": "2026-12-29T14:03:33Z"
-  },
-  {
-    "url": "https://www.isro.gov.in/Careers.html",
-    "title": "Careers | ISRO, Department of Space",
-    "snippets": [
-      "Careers | ISRO, Department of Space Careers Home / Careers About Current Opportunities Read more Current opportunities Read more Career Progression The career progression in DoS is captured Click here to view career progression in DOS/ISRO. Live Registration for Ph.D Scholars Read more FAQs on Careers Read more Old question papers Please see this page for consolidated links to old question papers Read more Fellowships DoS offers fellowships like JRF, SRF, Research Associateship etc., the details of which can be obtained here Notice Recruitment Notice Advt No.ISTRAC:02:2026 dated 27.06.2026 - Selection results Read More Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More Advt No. URSC:04:2026 dated 24.10.2026 - Download Admit card for Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A Read More Selection Panel for the post of Scientist/ Engineer- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026 Read More Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines Read More Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A against the advertisement No. URSC:04:2026 dated 24.10.2026 is scheduled on 31 st December 2026 (Thursday). Read More Advt No. NESAC/RMT-TEMP/WI-03/2026 Dated: 15.12.2026: Recruitment to the temporary positions of Project Scientist-C, Research Scientist, Junior Research Fellow, Project Assocaite-II and Project Associate-I. Read More Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received Read More Extension of time for receipt of applications to the "
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: ISRO Careers and Opportunities"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "source_id": "isro-careers",
-    "source_authority": "official",
-    "change_hash": "da8d45e5a99447a7e49ebc0fdb3d8d3f65102298b43d2a1f00cd00d90ae177e1",
-    "previous_change_hash": "1b50b8990029765ef0e11f77853146321dfa422c7d7897ce47626f1657460ded",
-    "change_detected_at": "2026-12-29T14:03:03Z",
-    "change_summary": "Careers | ISRO, Department of Space Careers Home / Careers About Current Opportunities Read more Current opportunities Read more Career Progression The career progression in DoS is captured Click here to view career progression in DOS/ISRO. Live Registration for Ph.D Scholars Read more FAQs on Careers Read more Old question papers Please see this page for consolidated links to old question papers Read more Fellowships DoS offers fellowships like JRF, SRF, Research Associateship etc., the details of which can be obtained here Notice Recruitment Notice Advt No.ISTRAC:02:2026 dated 27.06.2026 - Selection results Read More Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More Advt ",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:isro-careers",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-29T14:04:02Z",
-    "last_seen_at": "2026-12-29T14:04:02Z",
-    "next_retry_at": "2026-12-29T14:04:02Z"
+    "next_retry_at": "2026-12-30T21:50:30Z",
+    "last_error": "Extraction: RuntimeError: OpenRouter failed: OpenRouter extraction failed: google/gemma-4-26b-a4b-it:free: RuntimeError: HTTP 429 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":429",
+    "last_attempt_at": "2026-12-29T21:50:30Z"
   },
   {
     "url": "https://www.csir.res.in/",
@@ -5612,5 +5527,155 @@
     "first_seen_at": "2026-12-29T14:04:12Z",
     "last_seen_at": "2026-12-29T14:04:12Z",
     "next_retry_at": "2026-12-29T14:04:12Z"
+  },
+  {
+    "url": "https://www.devitlearn.com/blog/internship-for-2nd-year-students",
+    "title": "Internships for 2nd year students in India | DevIt",
+    "snippets": [
+      "# Internships for 2nd year students in India ## Which internships accept 2nd-year students | Programme | Who can apply | Pay | 2027 dates | |---|---|---|---| | Science Academies Summer Research Fellowship | BE or BTech students in second or third year, 65% in core subjects, with a teacher's recommendation | Train fare plus a monthly fellowship | Applied by 30 Nov 2026; results from late April 2027 | | Google Summer of Code | Anyone 18+ who is a student or an open source beginner | Stipend if you pass evaluations | Applications 15 to 30 March 2027 | [...] | Virtual cohorts on the AICTE internship portal | Students registered on the portal; some cohorts are open to any AICTE-registered student | Varies; check the listing | Rolling | | Startup internships | Set by each company; a working project matters most | Varies; many are unpaid | Rolling | | NeGD technical internship | Graduates and final-years only, 75% marks | ₹20,000 a month | Not open to second-years |"
+    ],
+    "published_at": "Fri, 04 Dec 2026 17:53:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India engineering undergraduate internship first year second year stipend official organisation apply 2027"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.devitlearn.com/blog/internship-for-2nd-year-students",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
+    "next_retry_at": "2026-12-29T21:50:30Z"
+  },
+  {
+    "url": "https://www.iiti.ac.in/uploads/acr_internships/2_Details%20Slide_Winter%20Internship%202026.pdf",
+    "title": "Winter Internship 2026 for Undergraduate Students",
+    "snippets": [
+      "# Winter Internship 2026 for Undergraduate Students |Faculty Mentor|The prospective candidates may select a faculty mentor depending on the match of their interests and of the faculty mentor. Please click here to select the Faculty mentor and Area of Winter Internship 2026 for UG Student| |---|---| |Eligibility|UG Interns – Should be a bona fide UG student of a recognised college/ Institute/University with a relevant UG program. Should have secured 60% marks in 10+2 or first division. The current CGPA of the student till the last semester should [...] |Internship Dates|The internship start date should not be before December 7, 2026, and the end date should not be after January 2, 2027.| |Fees|Rs 3000/- per month for UG Student. The students selected for the internship will get the payment link.| [...] |Last date of applying|November 20, 2026. The application form link will be deactivated by 5:00 pm.| |Contact Information for applications|acroffice@iiti.ac.in|"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "faculty project undergraduate research assistant internship university India official call for applications"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.iiti.ac.in/uploads/acr_internships/2_Details%20Slide_Winter%20Internship%202026.pdf",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
+    "next_retry_at": "2026-12-29T21:50:30Z"
+  },
+  {
+    "url": "https://www.isro.gov.in/Internship.html",
+    "title": "Internship",
+    "snippets": [
+      "# InternshipHome/Schemes/Internship The programmes include Internships \\[summer Internship, Winter Internship, Long Term Internship], curriculum based projects \\[Projects for B.E., B.Tech, M.E., M.Tech, etc], conduct of multi-theme and multi-level training programme / awareness workshops, etc. Some Centres provide an opportunity for the student community to carry out their project work as part of their academic curriculum. [...] In order to make use of good talents from the academic institutes, professional students of engineering category have been given permission to perform project work in the area of design and development which are useful to the organisation. Opportunity is provided for both undergraduate (B.E/B.Tech) and Post-graduate (M.E./M.Tech/M.Sc/MCA) students to carry out their project work. Other Centres provides opportunity to students and college teachers for internships in various domains. [...] | | | | | |---|---|---|---| | Electronics | Mechanical | Civil | Electrica"
+    ],
+    "published_at": "Wed, 30 Sep 2026 00:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "ISRO DRDO CSIR ICMR student internship project trainee undergraduate applications 2027 official"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.isro.gov.in/Internship.html",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
+    "next_retry_at": "2026-12-29T21:50:30Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw",
+    "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+    "snippets": [
+      "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner operations. Previously, ACW applied to every contact, with no way to skip it or let agents enter it only when needed. Administrators can now also let agents manually request ACW with a configurable timeout when follow-up work is needed. For example, an agent handling routine, high-volume calls can move straight to the next contact, while an agent handling complex contacts can request ACW to finish their notes first. Administrators apply these settings per channel to tailor after contact work configuration based on agent's role. The ability to disable after contact work or let agents request it on demand is available in all AWS commercial and AWS GovCloud (US-West) &nbsp;"
+    ],
+    "published_at": "Tue, 29 Dec 2026 18:00:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
+    "next_retry_at": "2026-12-29T21:50:30Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes",
+    "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+    "snippets": [
+      "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, or to change an encrypted database from one KMS key to another. Previously, changing the encryption configuration of a production database meant taking a snapshot and restoring it with a different KMS key, which required extended downtime and manual coordination. Now you can create a Blue/Green deployment with your target KMS key, let the green environment stay in sync with the blue environment through replication, and switch over with minimal downtime. This feature is available for Amazon Aurora MySQL-Compatible Edition, Amazon Aurora PostgreSQL-Compatible Edition, Amazon RDS for MySQL, Amazo"
+    ],
+    "published_at": "Tue, 29 Dec 2026 17:00:13 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
+    "next_retry_at": "2026-12-29T21:50:30Z"
+  },
+  {
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "snippets": [
+      "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages. There, from November 1998, was his own commit adding TCP selective and forward acknowledgements. A key vulnerability that they found with this great new Mythos model was something that I was responsible for. That is just crazy. — Niels Provos He hadn’t thought about that code in decades, and it’s easy to assume that old code is safe. The bug sat undiscovered for 27 years, but that didn't make it harmless. “If anybody knows about it, they can bring any of these machines down with just a packet,” he told me. Niels has spent his career in the arms race between the people breaking in and th"
+    ],
+    "published_at": "Tue, 29 Dec 2026 16:00:00 +0000",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: GitHub Blog"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-29T21:50:30Z",
+    "next_retry_at": "2026-12-29T21:50:30Z"
   }
 ]
