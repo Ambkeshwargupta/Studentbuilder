@@ -1,5 +1,39 @@
 [
   {
+    "url": "https://internshala.com/internships",
+    "title": "5557 Internships in India - Paid Summer Internships in December 2026",
+    "outcome": "not_an_opportunity",
+    "processed_at": "2026-12-29T00:12:16Z",
+    "providers": [
+      "OfficialSourceMonitor"
+    ]
+  },
+  {
+    "url": "https://devfolio.co/hackathons",
+    "title": "Hacksprint 3.0",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-29T00:12:16Z",
+    "record_id": "c4cdfaa4804111bf",
+    "is_update_review": true
+  },
+  {
+    "url": "https://mlh.io/seasons/2027/events",
+    "title": "2027 Season Schedule | Major League Hacking",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-29T00:12:16Z",
+    "record_id": "a1fe97a68798b5f5",
+    "is_update_review": false
+  },
+  {
+    "url": "https://scholarships.gov.in/",
+    "title": "NSP : National Scholarship Portal",
+    "outcome": "not_an_opportunity",
+    "processed_at": "2026-12-29T00:12:16Z",
+    "providers": [
+      "OfficialSourceMonitor"
+    ]
+  },
+  {
     "url": "https://www.csir.res.in/",
     "title": "CSIR Announcements",
     "outcome": "not_an_opportunity",

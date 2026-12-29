@@ -145,9 +145,9 @@
     "_queue_key": "search:https://unstop.com/hackathons/skill-hackathon-2027-symbiosis-skill-hackathon-20-ssh-2027-symbiosis-university-of-applied-sciences-suas-indo-1770707/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 15,
+    "seen_count": 16,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general",
@@ -242,15 +242,16 @@
     "queries": [
       "India undergraduate summer research internship 2027 IIT NIT IISc IISER IIIT official application first year second year",
       "India winter internship undergraduate engineering research institute 2027 official",
-      "international undergraduate student research internship fellowship open to India 2027 official"
+      "international undergraduate student research internship fellowship open to India 2027 official",
+      "India government research laboratory student internship undergraduate applications 2026 2027 official organisation"
     ],
     "query_category": "research",
     "_queue_key": "search:https://apjraise.org/blog/research-internships-for-undergraduates-india",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-27T10:17:43Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -273,9 +274,9 @@
     "_queue_key": "search:https://www.masaischool.com/blog/iisc-iiser-summer-internship-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -298,9 +299,9 @@
     "_queue_key": "search:https://lowjeerankcolleges.com/iit-summer-internship-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -323,9 +324,9 @@
     "_queue_key": "search:https://www.csestack.org/summer-internship-iit-nit-iiit-apply",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -348,9 +349,9 @@
     "_queue_key": "search:https://www.instagram.com/popular/iit-summer-internship-application-process",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -373,9 +374,9 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/b-tech-vs-bca-which-is-better-in-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -398,9 +399,9 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/btech-lateral-entry-admission-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -423,9 +424,9 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/btech-cse-ai-ml-vs-btech-it-which-is-better-choice-in-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -448,9 +449,9 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/best-engineering-branch-for-future-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -473,9 +474,9 @@
     "_queue_key": "search:https://www.nit.ac.in/blog/1st-year-engineering-subjects-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -523,9 +524,9 @@
     "_queue_key": "search:http://drdo.gov.in/drdo/en",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -548,9 +549,9 @@
     "_queue_key": "search:https://www.barristery.in/2026/12/drdo-paid-student-internship-program.html",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -595,10 +596,13 @@
     "_queue_key": "search:https://www.instagram.com/popular/drdo-internship-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 10,
+    "seen_count": 11,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T09:28:11Z",
-    "next_retry_at": "2026-12-23T09:09:47Z"
+    "last_seen_at": "2026-12-29T00:12:16Z",
+    "next_retry_at": "2026-12-23T09:09:47Z",
+    "query_sources": [
+      "general"
+    ]
   },
   {
     "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
@@ -617,9 +621,9 @@
     "_queue_key": "search:https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -642,9 +646,9 @@
     "_queue_key": "search:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -667,9 +671,9 @@
     "_queue_key": "search:https://developers.googleblog.com/using-decision-models-with-a2ui",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -692,9 +696,9 @@
     "_queue_key": "search:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -717,9 +721,9 @@
     "_queue_key": "search:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -742,9 +746,9 @@
     "_queue_key": "search:https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -767,9 +771,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -792,9 +796,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -817,9 +821,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -842,9 +846,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -867,9 +871,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -892,9 +896,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1055,9 +1059,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1080,9 +1084,9 @@
     "_queue_key": "search:https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1105,9 +1109,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1130,9 +1134,9 @@
     "_queue_key": "search:https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1155,9 +1159,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 20,
+    "seen_count": 21,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1187,36 +1191,6 @@
     "query_sources": [
       "general"
     ]
-  },
-  {
-    "url": "https://mlh.io/seasons/2027/events",
-    "title": "2027 Season Schedule | Major League Hacking MLH Logo",
-    "snippets": [
-      "2027 Season Schedule | Major League Hacking Skip to main content Participate Organizers Community About DEV Attend For Businesses Sign In 2027 Find, compete, and earn points at the largest, most diverse hacker events in the world. Filter events This Month Next Month Diversity Focused Region Sort: Date Sponsored Upcoming Events 2027 Montreal , Quebec BrébeufHx 10.0 JAN 08 - 09 Montreal, Quebec, CA In-Person Beginner Toronto , Ontario Hack Canada 2027 JAN 08 - 10 Toronto, Ontario, CA In-Person Hardware London , Ontario SheHacks+ 11 JAN 08 - 10 London, Ontario, CA In-Person Diversity Hamilton , Ontario DeltaHacks JAN 09 - 10 Hamilton, Ontario, CA In-Person Chennai , Tamil Nadu DeFy'27 JAN 09 - 10 Chennai, Tamil Nadu, IN In-Person Isla Vista , CA SB Hacks XIII JAN 09 - 10 Isla Vista, CA, US In-Person Hardware Rajpura , Punjab Techacks 5.0 JAN 15 - 16 Rajpura, Punjab, IN In-Person Beginner AI Toronto , Ontario UofTHacks JAN 15 - 17 Toronto, Ontario, CA In-Person Ottawa , Ontario uOttaHack 9 JAN 15 - 17 Ottawa, Ontario , CA In-Person Santa Cruz , California Cruzhacks JAN 15 - 17 Santa Cruz, California, US In-Person Beginner AI Philadelphia , Pennsylvania DragonHacks JAN 16 - 17 Philadelphia, Pennsylvania, US In-Person Hardware Beginner AI +2 : Healthcare, Cybersecurity La Jolla , California DataHacks JAN 16 - 17 La Jolla, California, US In-Person Montreal , Quebec McHacks 14 JAN 16 - 17 Montreal, Quebec, CA In-Person Vancouver , British Columbia nwHacks JAN 16 - 17 Vancouver, British Columbia, CA In-Person Los Angeles , CA QWER Hacks JAN 16 - 17 Los Angeles, CA, US In-Person Diversity Alexandria , Virginia HackBI X JAN 16 - 17 Alexandria, Virginia, US In-Person High School Jaipur , Rajasthan LNMHacks 9.0 JAN 22 - 24 Jaipur, Rajasthan, IN In-Person Washington , DC Hoya Hacks JAN 22 - 24 Washington, DC, US In-Person West Lafayette , Indiana Boilermake XIV JAN 22 - 24 West Lafayette, Indiana, US In-Person Waterloo , Ontario TechNova JAN 22 - 24 Waterloo, Ontario, CA In-Person Hardware Diversity Beginner +1 : AI Pune , maharashtra Innerve 11.0 JAN 29 - 30 Pune, maharashtra, IN In-Person Hardware AI Healthcare North York , Ontario ElleHacks JAN 29 - 31 North York, Ontario,"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitorBaseline"
-    ],
-    "queries": [
-      "Initial baseline scan: Major League Hacking Events"
-    ],
-    "query_category": "events",
-    "force_recheck": true,
-    "initial_scan": true,
-    "source_id": "mlh-events",
-    "source_authority": "discovery_platform",
-    "change_hash": "d2c96dc52f2dfd1d1a5c3356e726c8faa84c45d6a851338d3fd98ec8a9c697f4",
-    "previous_change_hash": null,
-    "change_detected_at": "2026-12-23T09:11:06Z",
-    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
-    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page.",
-    "_queue_key": "monitor:mlh-events",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-23T09:12:37Z",
-    "last_seen_at": "2026-12-23T09:12:37Z",
-    "next_retry_at": "2026-12-23T09:12:37Z"
   },
   {
     "url": "https://www.eduska.com/engineering-college-available-in-madhya-pradesh",
@@ -2295,9 +2269,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 9,
+    "seen_count": 10,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2320,9 +2294,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 9,
+    "seen_count": 10,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2823,9 +2797,9 @@
     "_queue_key": "search:https://unstop.com/competitions/udgam-2027-national-prototype-showcase-innovation-challenge-udgam-2027-iit-jammu-1826228/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 5,
+    "seen_count": 6,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-27T10:17:43Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2973,9 +2947,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 8,
+    "seen_count": 9,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -3048,9 +3022,9 @@
     "_queue_key": "search:https://unstop.com/competitions/central-india-cadathon-20-suryodaya-college-of-engineering-technology-nagpur-1793114/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-25T10:33:28Z",
-    "last_seen_at": "2026-12-27T10:17:43Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-25T10:33:28Z"
   },
   {
@@ -3073,9 +3047,9 @@
     "_queue_key": "search:https://unstop.com/competitions/crp-idea-20-indias-most-premier-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1656405",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-25T10:33:28Z",
-    "last_seen_at": "2026-12-27T10:17:43Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-25T10:33:28Z"
   },
   {
@@ -3098,9 +3072,9 @@
     "_queue_key": "search:https://unstop.com/competitions/mendix-makers-app-development-contest-vnit-nagpur-1850700/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-25T10:33:28Z",
-    "last_seen_at": "2026-12-27T10:17:43Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-25T10:33:28Z"
   },
   {
@@ -3123,9 +3097,9 @@
     "_queue_key": "search:https://unstop.com/competitions/productathon-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832311/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T10:33:28Z",
-    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-25T10:33:28Z"
   },
   {
@@ -3173,9 +3147,9 @@
     "_queue_key": "search:https://unstop.com/hackathons/ragnathon-hackathon-vision-beyond-tommorow-avantika-university-1833928/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-25T10:33:28Z",
-    "last_seen_at": "2026-12-27T10:17:43Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-25T10:33:28Z"
   },
   {
@@ -3198,9 +3172,9 @@
     "_queue_key": "search:https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-25T10:33:28Z",
-    "last_seen_at": "2026-12-27T10:17:43Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-25T10:33:28Z"
   },
   {
@@ -3223,9 +3197,9 @@
     "_queue_key": "search:https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-25T10:33:28Z",
-    "last_seen_at": "2026-12-25T10:33:28Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-25T10:33:28Z"
   },
   {
@@ -3248,9 +3222,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 7,
+    "seen_count": 8,
     "first_seen_at": "2026-12-25T10:33:28Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-25T10:33:28Z"
   },
   {
@@ -5156,39 +5130,10 @@
     "_queue_key": "search:https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-27T10:17:43Z",
-    "last_seen_at": "2026-12-27T10:17:43Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
     "next_retry_at": "2026-12-27T10:17:43Z"
-  },
-  {
-    "url": "https://devfolio.co/hackathons",
-    "title": "Hackathons | Devfolio",
-    "snippets": [
-      "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Hacksprint 3.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 05/02/27 Apply now hack-mas Hackathon Theme No Restrictions + 250 participating Online Open Starts 30/12/26 Apply now HorizonFest 2027 Hackathon Theme No Restrictions Offline Open Starts 01/01/27 Apply now Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 Apply now GOA BUILDATHON 27 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 16/01/27 Apply now Techacks 5.0 Hackathon Theme AI HealthTech Hardware + 1000 participating Offline Open Starts 15/01/27 Apply now HACK WITH GDG S4 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Apply now Hack Nexus 2027 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 24/01/27 Apply now HACK 6.0 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 22/01/27 Apply now UEC BuildFest Hackathon 2027 Hackathon Theme No Restrictions Online Open Live Apply now Startup Sengal 2027 Hackathon Theme No Restrictions Offline Open Starts 06/01/27 Apply now Incursion of Coders -Hackathon (8 Hour) Hackathon Theme No Restrictions Offline Open Starts 04/01/27 Apply now Makeathon 9.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 30/01/27 Apply now Flat Hack Hackathon Theme No Restrictions Offline Open Starts 09/01/27 Apply now SKYVEX'27 Hackathon Theme AI HealthTech + 100 participating Online Open Live Apply now PeakHacks 2027 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 16/01/27 Apply now haxfinity Hackathon Theme FinTech AI HealthTech + 500 participating Offline Open Starts 04/02/27 Apply now DevNexus Vidisha Hackathon Theme No Restrictions Offline Open Starts 24/01/27 Apply now Electrothon 9.0 Hackathon Theme No Restrictions Offline Open Starts 05/03/27 Apply now Upcoming All upco"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: Devfolio Hackathons"
-    ],
-    "query_category": "events",
-    "force_recheck": true,
-    "source_id": "devfolio",
-    "source_authority": "discovery_platform",
-    "change_hash": "eecf8f0654970231931ee373022d91e5e5068bd077e7bbecdb8256310ceff3b1",
-    "previous_change_hash": "0211c25ff45a47be9c3b9106afdf77c7001b0d1f682da5e3844756d47512bec3",
-    "change_detected_at": "2026-12-28T03:30:15Z",
-    "change_summary": "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Hacksprint 3.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 05/02/27 Apply now hack-mas Hackathon Theme No Restrictions + 250 participating Online Open Starts 30/12/26 Apply now HorizonFest 2027 Hackathon Theme No Restrictions Offline Open Starts 01/01/27 Apply now Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 Apply now GOA BUILDATHON 27 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 16/01/27 Apply n",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:devfolio",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-27T12:12:37Z",
-    "last_seen_at": "2026-12-28T03:31:37Z",
-    "next_retry_at": "2026-12-28T03:31:37Z"
   },
   {
     "url": "https://wemakescholars.com/research-fellow-scientist-scholarships-in-industrial-or-industrial-design-engineering-to-study-abroad",
@@ -5291,35 +5236,6 @@
     "next_retry_at": "2026-12-27T19:47:23Z"
   },
   {
-    "url": "https://internshala.com/internships",
-    "title": "5557 Internships in India - Paid Summer Internships in December 2026",
-    "snippets": [
-      "5557 Internships in India - Paid Summer Internships in December 2026 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placement Assistance Courses Online Degrees Universal AI by MIT Open Learning Contact Us Register - As a Student Register - As an Employer Login Sign up offer Sign up now to unlock FREE AI Career Guide worth ₹599 Custom job alerts delivered to your inbox By signing up, you agree to our Terms and Conditions and Privacy Policy . Sign up with Google OR Sign up with Email Filters Profile Location Work from home Part-time Desired minimum monthly stipend (₹) ₹ 2000 ₹ 4000 ₹ 6000 ₹ 8000 ₹ 10000 View more filters Starting from (or after) d M' y Max. duration (months) 1 Months 2 Months 3 Months 4 Months 6 Months 12 Months 24 Months 36 Months Internships with job offer Fast response Early applicant Internships for women Clear All Apply Keyword Search Home Internships Filters As per my preferences Profile Location Work from home Part Time Stipend Salary Experience As per my preferences Profile Location Work from home Part Time Stipend Salary Experience All Filters Save this search as alert 5557 Total Internships Latest Summer Internships Save this search as alert Filters Profile Engineering Business/MBA Computer Science Humanities Media Creative Writing Graphic Design Finance Civil Engineering Chemical Engineering Location Mumbai Bangalore Delhi Hyderabad Pune Chennai Kolkata Ahmedabad Work from home Part-time Desired minimum monthly stipend (₹) 0 2K 4K 6K 8K 10K View more filters Starting from"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: Internshala Internship Listings"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "source_id": "internshala",
-    "source_authority": "discovery_platform",
-    "change_hash": "261c036d66780cb557e51741f73b5bd900812ee4648a5fd561d1bea9e7c166b6",
-    "previous_change_hash": "78634b814de3f56e162df1c8f593821cd0c4b6c905ade3d8a30e35910287070a",
-    "change_detected_at": "2026-12-28T03:30:15Z",
-    "change_summary": "5557 Internships in India - Paid Summer Internships in December 2026 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placem",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:internshala",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-28T03:31:43Z",
-    "last_seen_at": "2026-12-28T03:31:43Z",
-    "next_retry_at": "2026-12-28T03:31:43Z"
-  },
-  {
     "url": "https://www.merayuva.mp.gov.in/blog-events",
     "title": "MERAYUVA | Events",
     "snippets": [
@@ -5395,32 +5311,103 @@
     "next_retry_at": "2026-12-28T11:30:08Z"
   },
   {
-    "url": "https://scholarships.gov.in/",
-    "title": "NSP : National Scholarship Portal",
+    "url": "https://www.indgovtjobs.in/2026/12/hemrl-drdo-paid-internship.html",
+    "title": "HEMRL DRDO Paid Internship 2027 - Apply Online for 40 Posts | Last Date 27-12-2026",
     "snippets": [
-      "NSP : National Scholarship Portal Government of India Ministry of Electronics & Information Technology Academic Year 2026-27 Student Institute Officer Students Students Apply For One Time Registration (OTR) Apply For Scholarship Schemes on NSP Scholarship Eligibility Track Your Payment Aadhaar Seva Kendra Check Aadhaar Seeding Status NSP OTR APP Check UDID details How to seed Aadhaar with the Bank Account Institute Institutes How to fill Registration Form Registration Form Login Know your AISHE Code Get AISHE code UDISE+ website details Officers Officers Login Nodal Officers (Scheme-wise) Grievance Redressal Officers (GROs) Public Public Dashboard Find Institutes on NSP Nodal Officers (Scheme-wise) Nodal Officers (District-wise ) NSP Helpdesk PFMS Helpdesk Grievance Registration CSC Login About NSP Contact us Site map FAQs Student Institute Officer Announcements Student Institute Officer Helpdesk NSP Helpdesk. PFMS Helpdesk VANI - Virtual Assistance By NIC I am still learning.Please forgive me if you find any answer to be inappropriate. Please Select Language × English Hindi Gujarati Tamil OK Close Accessibility Controls Reset Filter Resize Text Dark Contrast Light Contrast Invert Saturation Text Size Increase Text Size Decrease Highlight Links Unhighlight Links Hide Images Show Images Default Cursor Increased Cursor Size Previous Next Students Institutions Officers Public Fellowship Announcements The PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) scheme is now open for fresh applications. Last date to submit applications by student is 31-12-2026. The PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students is now open for receiving Fresh applications. Students who do not belong to Rajasthan, Keralam and Karnataka can submit their applications. Students from these three states (Rajasthan, Keralam and Karnataka) need to wait for some time more. All disabled students must first login in the UDID portal and provide consent to share their UDID details and then submit application in NSP. Otherwise, they will not be able to submit their application. Renewal applications for the \"PM-USP –"
+      "High Energy Materials Research Laboratory (HEMRL), Ministry of Defence, Government of India, Pune, invites applications from eligible Indian citizens for Paid Internship 2027. A total of 40 internship vacancies are available for final-year undergraduate engineering, postgraduate engineering and postgraduate science students in various disciplines. [...] # HEMRL Pune Paid Internship 2027 ## ✅ HEMRL Internship 2027 Eligibility Criteria: - Educational Qualification: Pursuing undergraduate or postgraduate Engineering courses and postgraduate Science courses in Physics / Chemistry from a recognized Indian University / Institute. - Only final-year students are eligible. Undergraduate Engineering students must be in the 7th / 8th semester, or final year of the respective programme. [...] - Four-year B.Sc. Chemistry students are also included in the advertised eligible category. - Academic Requirement: Minimum 70% marks or 7.5 CGPA on a 10-point scale. - Age Limit: Below 28 years. - Citizenshi"
     ],
     "published_at": null,
     "providers": [
-      "OfficialSourceMonitor"
+      "Tavily"
     ],
     "queries": [
-      "Changed page: National Scholarship Portal"
+      "India government research laboratory student internship undergraduate applications 2026 2027 official organisation"
     ],
-    "query_category": "scholarships",
-    "force_recheck": true,
-    "source_id": "nsp-home",
-    "source_authority": "official",
-    "change_hash": "5b34e30e04a7946e4654dadb0d5aff5455d1d739892ef0b206ac7f5236d3a468",
-    "previous_change_hash": "9355b67fcd09ffb4a05772d483ba83e628679f94eef78b3b6739a51117f82fb2",
-    "change_detected_at": "2026-12-28T14:54:23Z",
-    "change_summary": "NSP : National Scholarship Portal Government of India Ministry of Electronics & Information Technology Academic Year 2026-27 Student Institute Officer Students Students Apply For One Time Registration (OTR) Apply For Scholarship Schemes on NSP Scholarship Eligibility Track Your Payment Aadhaar Seva Kendra Check Aadhaar Seeding Status NSP OTR APP Check UDID details How to seed Aadhaar with the Bank Account Institute Institutes How to fill Registration Form Registration Form Login Know your AISHE Code Get AISHE code UDISE+ website details Officers Officers Login Nodal Officers (Scheme-wise) Grievance Redressal Officers (GROs) Public Public Dashboard Find Institutes on NSP Nodal Officers (Scheme-wise) Nodal Officers (District-wise ) NSP Helpdesk PFMS Helpdesk Grievance Registration CSC Login ",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:nsp-home",
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.indgovtjobs.in/2026/12/hemrl-drdo-paid-internship.html",
     "status": "queued",
     "attempts": 0,
-    "first_seen_at": "2026-12-28T14:54:32Z",
-    "last_seen_at": "2026-12-28T14:54:32Z",
-    "next_retry_at": "2026-12-28T14:54:32Z"
+    "seen_count": 1,
+    "first_seen_at": "2026-12-29T00:12:16Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
+    "next_retry_at": "2026-12-29T00:12:16Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain",
+    "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+    "snippets": [
+      "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains . With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384 certificates improve the security posture of your custom domains, helping you better protect device connections and meet security and compliance requirements that call for P-384. When your devices or other clients connect to an AWS IoT Core endpoint over TLS, AWS IoT Core presents a certificate chain that the devices use to verify that they're communicating with AWS IoT Core and not a server impersonating it. Until now, custom domains have accepted server certificates with RSA 2048 and ECDSA P-256 keys, which provide 112-bit and 128-bit security strength respectively. The newly added P-384 certificates offer 192-bit"
+    ],
+    "published_at": "Mon, 28 Dec 2026 18:31:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-29T00:12:16Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
+    "next_retry_at": "2026-12-29T00:12:16Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west",
+    "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+    "snippets": [
+      "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&amp;A that Quick customers in AWS GovCloud (US-West) already use. With Flows, you describe a process in chat and Quick builds an automation you can run on demand or on a schedule. Research turns a single question into an in-depth report with citations drawn from many sources. Chat agents can now work together on complex tasks, apply skills that teach Quick how your team handles a specific task, and keep working after you close your browser. Chat modes let you balance speed and depth for each request, using models available through Amazon Bedrock, and BI teams can now generate analyses and edit dashboards by asking in plain language. With Microsoft 365 GCC High connectivity (Microsoft's environment for US government data)"
+    ],
+    "published_at": "Mon, 28 Dec 2026 15:00:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-29T00:12:16Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
+    "next_retry_at": "2026-12-29T00:12:16Z"
+  },
+  {
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "snippets": [
+      "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could produce similar symptoms, making troubleshooting difficult and recovery more complicated than it needed to be. GitHub's infrastructure has evolved significantly over the years. What began in a small number of bare-metal data centers has expanded into Azure as the platform has grown and its infrastructure needs have become more complex. As our footprint expanded, maintaining a reliable and scalable DNS infrastructure became increasingly important. Our existing DNS architecture, built around multiple independently operated components, introduced operational complexity and dependencies that made failures harder to diagnose and changes more difficult to manage. To address these challenges, the Edge"
+    ],
+    "published_at": "Mon, 28 Dec 2026 16:00:00 +0000",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: GitHub Blog"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-29T00:12:16Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
+    "next_retry_at": "2026-12-29T00:12:16Z"
   }
 ]

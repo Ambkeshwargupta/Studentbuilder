@@ -1,5 +1,168 @@
 [
   {
+    "id": "a1fe97a68798b5f5",
+    "title": "2027 Season Schedule | Major League Hacking",
+    "organization": "Major League Hacking",
+    "description": "Find, compete, and earn points at the largest, most diverse hacker events in the world.",
+    "category": "events",
+    "programme_type": "hackathon series",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://mlh.io/seasons/2027/events",
+    "source_domain": "mlh.io",
+    "source_authority": "discovery_platform",
+    "source_page_title": "2027 Season Schedule | Major League Hacking",
+    "published_at_from_search": null,
+    "lead_completeness_score": 43,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Third-party discovery platform: locate and confirm the original organiser announcement.",
+      "Eligibility is not explicit in the extracted page evidence.",
+      "A direct application URL was not found verbatim in the source page.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "description",
+        "quote": "Find, compete, and earn points at the largest, most diverse hacker events in the world.",
+        "source_url": "https://mlh.io/seasons/2027/events"
+      },
+      {
+        "field": "category",
+        "quote": "Upcoming Events",
+        "source_url": "https://mlh.io/seasons/2027/events"
+      },
+      {
+        "field": "programme_type",
+        "quote": "hacker events",
+        "source_url": "https://mlh.io/seasons/2027/events"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "Initial monitored-source scan: confirm that a specific current opportunity is described here."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitorBaseline"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Initial baseline scan: Major League Hacking Events"
+    ],
+    "first_seen_at": "2026-12-29T00:12:16Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
+    "last_checked_at": "2026-12-29T00:12:16Z",
+    "seen_count": 1,
+    "is_update_review": false,
+    "is_initial_source_scan": true,
+    "source_id": "mlh-events",
+    "change_detected_at": "2026-12-23T09:11:06Z",
+    "change_summary": "Initial baseline scan: extract only a specific active student opportunity explicitly described on this page.",
+    "previous_change_hash": null,
+    "current_change_hash": "d2c96dc52f2dfd1d1a5c3356e726c8faa84c45d6a851338d3fd98ec8a9c697f4",
+    "authority_note": "Initial scan of a monitored source. This is a lead only; verify the exact programme cycle and organiser page."
+  },
+  {
+    "id": "c4cdfaa4804111bf",
+    "title": "Hacksprint 3.0",
+    "organization": "Devfolio",
+    "description": "Hackathon Theme No Restrictions + 1000 participating Online Open Starts 05/02/27",
+    "category": "events",
+    "programme_type": "hackathon",
+    "eligibility": null,
+    "academic_year": null,
+    "location": "Online",
+    "mode": "Open",
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": "05/02/27",
+    "closing_date": null,
+    "application_url": "https://hacksprint-3.devfolio.co/",
+    "source_url": "https://devfolio.co/hackathons",
+    "source_domain": "devfolio.co",
+    "source_authority": "discovery_platform",
+    "source_page_title": "Hackathons | Devfolio",
+    "published_at_from_search": null,
+    "lead_completeness_score": 63,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Third-party discovery platform: locate and confirm the original organiser announcement.",
+      "Eligibility is not explicit in the extracted page evidence."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Hacksprint 3.0",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "category",
+        "quote": "Hackathon",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "participants",
+        "quote": "+1000participating",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "mode",
+        "quote": "Online",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "starts",
+        "quote": "Starts 05/02/27",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://hacksprint-3.devfolio.co/",
+        "source_url": "https://devfolio.co/hackathons"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: Devfolio Hackathons"
+    ],
+    "first_seen_at": "2026-12-29T00:12:16Z",
+    "last_seen_at": "2026-12-29T00:12:16Z",
+    "last_checked_at": "2026-12-29T00:12:16Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "devfolio",
+    "change_detected_at": "2026-12-28T03:30:15Z",
+    "change_summary": "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Hacksprint 3.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 05/02/27 Apply now hack-mas Hackathon Theme No Restrictions + 250 participating Online Open Starts 30/12/26 Apply now HorizonFest 2027 Hackathon Theme No Restrictions Offline Open Starts 01/01/27 Apply now Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 Apply now GOA BUILDATHON 27 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 16/01/27 Apply n",
+    "previous_change_hash": "0211c25ff45a47be9c3b9106afdf77c7001b0d1f682da5e3844756d47512bec3",
+    "current_change_hash": "eecf8f0654970231931ee373022d91e5e5068bd077e7bbecdb8256310ceff3b1",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
     "id": "4d33dded3a38fb79",
     "title": "National Internship Portal - AICTE Verified Internship Listings",
     "organization": "All India Council for Technical Education (AICTE)",

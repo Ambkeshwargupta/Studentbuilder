@@ -1,5 +1,39 @@
 [
   {
+    "ran_at": "2026-12-29T00:12:16Z",
+    "queries_requested": 6,
+    "query_rotation_slot": 41632,
+    "query_categories": [
+      "events",
+      "research"
+    ],
+    "query_sources": [
+      "general",
+      "unstop"
+    ],
+    "unstop_search_queries_requested": 2,
+    "unstop_result_urls": 10,
+    "search_provider_calls_succeeded": 6,
+    "feed_items_found": 24,
+    "unique_candidates_found": 48,
+    "new_queue_items": 4,
+    "queue_processed": 4,
+    "queue_remaining": 216,
+    "new_page_scrape_attempts": 4,
+    "new_pages_scraped": 4,
+    "ai_extraction_attempts": 4,
+    "ai_extractions": 4,
+    "llm_provider_counts": {
+      "OpenRouter": 4
+    },
+    "new_review_leads": 2,
+    "update_review_leads": 1,
+    "non_opportunities": 2,
+    "skipped": 0,
+    "pending_total": 40,
+    "errors": []
+  },
+  {
     "ran_at": "2026-12-28T11:30:08Z",
     "queries_requested": 6,
     "query_rotation_slot": 41630,
