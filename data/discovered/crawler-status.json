@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T07:32:20Z",
+  "updated_at": "2026-12-29T10:58:24Z",
   "discovery": {
-    "ran_at": "2026-12-29T00:12:16Z",
+    "ran_at": "2026-12-29T10:58:24Z",
     "queries_requested": 6,
     "query_rotation_slot": 41632,
     "query_categories": [
@@ -18,22 +18,24 @@
     "search_provider_calls_succeeded": 6,
     "feed_items_found": 24,
     "unique_candidates_found": 48,
-    "new_queue_items": 4,
+    "new_queue_items": 0,
     "queue_processed": 4,
-    "queue_remaining": 216,
-    "new_page_scrape_attempts": 4,
+    "queue_remaining": 218,
+    "new_page_scrape_attempts": 5,
     "new_pages_scraped": 4,
     "ai_extraction_attempts": 4,
     "ai_extractions": 4,
     "llm_provider_counts": {
       "OpenRouter": 4
     },
-    "new_review_leads": 2,
-    "update_review_leads": 1,
-    "non_opportunities": 2,
-    "skipped": 0,
-    "pending_total": 40,
-    "errors": []
+    "new_review_leads": 4,
+    "update_review_leads": 4,
+    "non_opportunities": 0,
+    "skipped": 1,
+    "pending_total": 44,
+    "errors": [
+      "Scrape iitj.ac.in: Target page returned status 503"
+    ]
   },
   "source_monitor": {
     "ran_at": "2026-12-29T01:18:35Z",
@@ -524,8 +526,8 @@
     "note": "Expired or stale records are hidden from public results until a human re-verifies them."
   },
   "queue": {
-    "total": 222,
-    "queued": 220,
+    "total": 218,
+    "queued": 216,
     "retry_wait": 2,
     "manual_review": 0
   },

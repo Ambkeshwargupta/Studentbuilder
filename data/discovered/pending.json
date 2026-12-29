@@ -1,5 +1,276 @@
 [
   {
+    "id": "fd43e59c4177dc6a",
+    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India",
+    "organization": "All India Council for Technical Education (AICTE), Ministry of Education, Government of India",
+    "description": "National Internship Portal connecting Indian students with verified internship opportunities across Government Internships (TULIP, Army, CDAC), Fortune 500 MNCs & Corporates, and MSMEs.",
+    "category": "other",
+    "programme_type": "internship portal",
+    "eligibility": "AICTE, UGC, IGNOU and other students",
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://internship.aicte-india.org/",
+    "source_url": "https://internship.aicte-india.org/",
+    "source_domain": "internship.aicte-india.org",
+    "source_authority": "official",
+    "source_page_title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+    "published_at_from_search": null,
+    "lead_completeness_score": 92,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "Open",
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "National Internship Portal by AICTE,Ministry of Education, Government of India.Internships for AICTE, UGC, IGNOUand other students.",
+        "source_url": "https://internship.aicte-india.org/"
+      },
+      {
+        "field": "organization",
+        "quote": "National Internship Portal by AICTE, Ministry of Education, Government of India.",
+        "source_url": "https://internship.aicte-india.org/"
+      },
+      {
+        "field": "description",
+        "quote": "Connecting Indian students with verified opportunities across Government Internships (TULIP, Army, CDAC), Fortune 500 MNCs & Corporates, and MSMEs.",
+        "source_url": "https://internship.aicte-india.org/"
+      },
+      {
+        "field": "eligibility",
+        "quote": "Internships for AICTE, UGC, IGNOU and other students.",
+        "source_url": "https://internship.aicte-india.org/"
+      },
+      {
+        "field": "status_claim",
+        "quote": "Open",
+        "source_url": "https://internship.aicte-india.org/"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: AICTE National Internship Portal"
+    ],
+    "first_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_checked_at": "2026-12-29T10:58:24Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "aicte-home",
+    "change_detected_at": "2026-12-29T01:18:35Z",
+    "change_summary": "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of M",
+    "previous_change_hash": "4a4c1679c691ce71edc94c20e95ea3ebcc46cc2c6dcebde4ac291cfb2767692d",
+    "current_change_hash": "99fb93201bb9a7a94905bac357860235b380f159047bed94bdf4365b5644d561",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
+    "id": "8232a8d372ba87ec",
+    "title": "PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)",
+    "organization": "Government of India Ministry of Electronics & Information Technology",
+    "description": "Renewal applications for the \"PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)\" and \"PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh (Merit Based Scheme)\" is currently open in NSP.",
+    "category": "scholarships",
+    "programme_type": "scholarship",
+    "eligibility": null,
+    "academic_year": "2026-27",
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": "1'st June 2026",
+    "closing_date": "31-10-2026",
+    "application_url": "https://scholarships.gov.in/otrapplication/#/login-page",
+    "source_url": "https://scholarships.gov.in/Students",
+    "source_domain": "scholarships.gov.in",
+    "source_authority": "official",
+    "source_page_title": "NSP : National Scholarship Portal",
+    "published_at_from_search": null,
+    "lead_completeness_score": 85,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "closing_date",
+        "quote": "Closing dates for student application is 31-10-2026",
+        "source_url": "https://scholarships.gov.in/Students"
+      },
+      {
+        "field": "opening_date",
+        "quote": "The Portal is open for Academic year 2026-27 from 1'st June 2026 onwards.",
+        "source_url": "https://scholarships.gov.in/Students"
+      },
+      {
+        "field": "application_url",
+        "quote": "One Time Registration (OTR) is mandatory to avail scholarships. It is a unique number allotted to the candidate for the entire academic career and can be generated through [National Scholarship Portal OTR Registration](https://scholarships.gov.in/otrapplication/#/login-page).",
+        "source_url": "https://scholarships.gov.in/Students"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: National Scholarship Portal — Student Schemes"
+    ],
+    "first_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_checked_at": "2026-12-29T10:58:24Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "nsp-students",
+    "change_detected_at": "2026-12-29T01:18:35Z",
+    "change_summary": "NSP : National Scholarship Portal NSP : National Scholarship Portal Government of India Ministry of Electronics & Information Technology Academic Year 2026-27 Student Institute Officer Students Students Apply For One Time Registration (OTR) Apply For Scholarship Schemes on NSP Scholarship Eligibility Track Your Payment Aadhaar Seva Kendra Check Aadhaar Seeding Status NSP OTR APP Check UDID details How to seed Aadhaar with the Bank Account Institute Institutes How to fill Registration Form Registration Form Login Know your AISHE Code Get AISHE code UDISE+ website details Officers Officers Login Nodal Officers (Scheme-wise) Grievance Redressal Officers (GROs) Public Public Dashboard Find Institutes on NSP Nodal Officers (Scheme-wise) Nodal Officers (District-wise ) NSP Helpdesk PFMS Helpdesk",
+    "previous_change_hash": "a207edd473dfa0a5975c965f64da6c40e075f9b92a4d165b4eb63c7f1da85b30",
+    "current_change_hash": "ae2668aaf69f472098d62ff1aa1516758c5ef627c8aeb53395161310b7c8f472",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
+    "id": "5ca79fe20dda79c6",
+    "title": "Logo Design Competition - Commemorating 55 Years of India–UAE Diplomatic Relations",
+    "organization": "Embassy of India, Abu Dhabi in collaboration with MyGov",
+    "description": "A logo design competition inviting creative submissions commemorating 55 years of India–UAE diplomatic relations.",
+    "category": "other",
+    "programme_type": "competition",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": "Cash Prize",
+    "application_deadline": "4/01/2027 - 11:45 pm",
+    "opening_date": "28/12/2026 - 11:00 am",
+    "closing_date": "4/01/2027 - 11:45 pm",
+    "application_url": "https://www.mygov.in/task/logo-design-competition-commemorating-55-years-india%E2%80%93uae-diplomatic-relations",
+    "source_url": "https://www.mygov.in/home/do",
+    "source_domain": "www.mygov.in",
+    "source_authority": "official",
+    "source_page_title": "Task | MyGov",
+    "published_at_from_search": null,
+    "lead_completeness_score": 61,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "No exact supporting quote was validated.",
+      "Eligibility is not explicit in the extracted page evidence."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [],
+    "evidence_status": "missing",
+    "review_warnings": [
+      "No exact supporting quote survived evidence validation.",
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: MyGov Official Tasks and Competitions"
+    ],
+    "first_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_checked_at": "2026-12-29T10:58:24Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "mygov-task",
+    "change_detected_at": "2026-12-29T01:18:35Z",
+    "change_summary": "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram ",
+    "previous_change_hash": "7d15f7b9b58542926a388eda735e16960f563b6d2c2fad34c98b2503f86ff7f8",
+    "current_change_hash": "43981a380d94a3e1036569ab678f5fdc8f2ce7a979b7bc7003f58382aeeaec46",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
+    "id": "6e9ad3cad3fe13df",
+    "title": "NPTEL Summer/ Winter Internship",
+    "organization": "NPTEL",
+    "description": "NPTEL provides an opportunity to its learners to have research experiences with the faculty from IITs/IISc/IISER/IIIT/other course offering institutes.",
+    "category": "research",
+    "programme_type": "internship",
+    "eligibility": "NPTEL course toppers and candidates passing the certification exam in the Elite-Gold category are only eligible to apply.",
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": "The stipend for the in-person NPTEL internship has been revised effective from Summer Internship 2025 as per the following details. No stipends are payable for the virtual internship.",
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://nptel.ac.in/internship",
+    "source_domain": "nptel.ac.in",
+    "source_authority": "official",
+    "source_page_title": "NPTEL Summer/ Winter Internship · NPTEL",
+    "published_at_from_search": null,
+    "lead_completeness_score": 56,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "No exact supporting quote was validated.",
+      "A direct application URL was not found verbatim in the source page.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [],
+    "evidence_status": "missing",
+    "review_warnings": [
+      "No exact supporting quote survived evidence validation.",
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: NPTEL Summer / Winter Internship"
+    ],
+    "first_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_checked_at": "2026-12-29T10:58:24Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "nptel-internship",
+    "change_detected_at": "2026-12-29T01:18:35Z",
+    "change_summary": "NPTEL Summer/ Winter Internship · NPTEL Skip to content Enrolments for Jan 2027 are live! Click here to browse courses Explore courses Certification For institutions About About NPTEL About Us NPTEL Coordinators NPTEL Chair Professors Careers NPTEL Documents FAQ Statistics NPTEL Blog Courses Medical Courses SWAYAM & NPTEL NPTEL Domain Certification Browse our Domain & Courses NPTEL+ Information on NPTEL semesters Examination Code of Conduct and Instructions Certification courses offered by Industry International NPTEL Learners Courses on YT Books based on NPTEL courses Initiatives Learn about NPTEL Local Chapters Industry Associate Translation GATE Preparation AICTE FDP NPTEL Summer/ Winter Internship PreDoc Fellowship NPTEL Workshop CSR Special Lecture Series Conferences from IITs, IISc a",
+    "previous_change_hash": "3be38a6cb68b2e585ef1bd22624878a44c61397c054b1ec89513474d1abfb265",
+    "current_change_hash": "050e224e60f055462a751b214fe571a3fe127ac2a8162b9a9ec620de045a7059",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
     "id": "a1fe97a68798b5f5",
     "title": "2027 Season Schedule | Major League Hacking",
     "organization": "Major League Hacking",
