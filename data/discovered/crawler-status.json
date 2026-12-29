@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T21:50:30Z",
+  "updated_at": "2026-12-29T22:53:48Z",
   "discovery": {
     "ran_at": "2026-12-29T21:50:30Z",
     "queries_requested": 6,
@@ -37,22 +37,22 @@
     ]
   },
   "source_monitor": {
-    "ran_at": "2026-12-29T14:03:03Z",
+    "ran_at": "2026-12-29T22:53:48Z",
     "configured_sources": 55,
-    "checked": 55,
+    "checked": 3,
     "healthy": 44,
-    "unchanged": 37,
-    "changed": 7,
+    "unchanged": 2,
+    "changed": 1,
     "failed": 0,
     "manual_check_only": 11,
-    "new_queue_items": 5,
+    "new_queue_items": 1,
     "source_rows": [
       {
         "id": "aicte-internships",
         "name": "AICTE National Internship Portal — Listings",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-29T14:03:03Z",
+        "last_checked_at": "2026-12-29T22:53:48Z",
         "last_changed_at": "2026-12-27T21:37:03Z"
       },
       {
@@ -60,8 +60,8 @@
         "name": "AICTE National Internship Portal",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": "2026-12-29T14:03:03Z"
+        "last_checked_at": "2026-12-29T22:53:48Z",
+        "last_changed_at": "2026-12-29T22:53:48Z"
       },
       {
         "id": "nats",
@@ -77,7 +77,7 @@
         "name": "National Scholarship Portal",
         "authority": "official",
         "status": "healthy",
-        "last_checked_at": "2026-12-29T14:03:03Z",
+        "last_checked_at": "2026-12-29T22:53:48Z",
         "last_changed_at": "2026-12-28T14:54:23Z"
       },
       {
@@ -86,7 +86,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": "2026-12-29T01:18:35Z"
+        "last_changed_at": "2026-12-29T01:18:35Z",
+        "last_error": null
       },
       {
         "id": "mygov-task",
@@ -94,7 +95,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": "2026-12-29T14:03:03Z"
+        "last_changed_at": "2026-12-29T14:03:03Z",
+        "last_error": null
       },
       {
         "id": "innovate-india",
@@ -102,7 +104,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": "2026-12-29T14:03:03Z"
+        "last_changed_at": "2026-12-29T14:03:03Z",
+        "last_error": null
       },
       {
         "id": "nptel-internship",
@@ -110,7 +113,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": "2026-12-29T01:18:35Z"
+        "last_changed_at": "2026-12-29T01:18:35Z",
+        "last_error": null
       },
       {
         "id": "moefcc-internship",
@@ -127,7 +131,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "mea-internship",
@@ -135,7 +140,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "cfp",
@@ -170,7 +176,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iitd-srfp",
@@ -178,7 +185,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iirs-internship",
@@ -195,7 +203,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "ursc-students",
@@ -203,7 +212,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "istrac-internship",
@@ -211,7 +221,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "isro-careers",
@@ -219,7 +230,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": "2026-12-29T14:03:03Z"
+        "last_changed_at": "2026-12-29T14:03:03Z",
+        "last_error": null
       },
       {
         "id": "anrf",
@@ -227,7 +239,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "drdo",
@@ -244,7 +257,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": "2026-12-29T14:03:03Z"
+        "last_changed_at": "2026-12-29T14:03:03Z",
+        "last_error": null
       },
       {
         "id": "csir-hrdg",
@@ -252,7 +266,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "nccs-updates",
@@ -260,7 +275,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": "2026-12-24T12:52:10Z"
+        "last_changed_at": "2026-12-24T12:52:10Z",
+        "last_error": null
       },
       {
         "id": "google-summer-code",
@@ -268,7 +284,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "github-campus-experts",
@@ -276,7 +293,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "microsoft-student-ambassadors",
@@ -284,7 +302,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "aws-student-builder-groups",
@@ -292,7 +311,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "google-developer-program",
@@ -300,7 +320,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "gdg-community",
@@ -308,7 +329,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "devfolio",
@@ -316,7 +338,8 @@
         "authority": "discovery_platform",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": "2026-12-29T14:03:03Z"
+        "last_changed_at": "2026-12-29T14:03:03Z",
+        "last_error": null
       },
       {
         "id": "unstop",
@@ -324,7 +347,8 @@
         "authority": "discovery_platform",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "hackerearth",
@@ -332,7 +356,8 @@
         "authority": "discovery_platform",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "hack2skill",
@@ -340,7 +365,8 @@
         "authority": "discovery_platform",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "internshala",
@@ -348,7 +374,8 @@
         "authority": "discovery_platform",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": "2026-12-29T14:03:03Z"
+        "last_changed_at": "2026-12-29T14:03:03Z",
+        "last_error": null
       },
       {
         "id": "mlh-events",
@@ -356,7 +383,8 @@
         "authority": "discovery_platform",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iitgn-srip-info",
@@ -364,7 +392,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iitj-suraj",
@@ -372,7 +401,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iith-sure",
@@ -380,7 +410,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iitm-sfp-ed",
@@ -388,7 +419,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iitr-spark",
@@ -405,7 +437,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iitk-rise",
@@ -413,7 +446,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iitkgp-grishma",
@@ -421,7 +455,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "iisc-cni-research-intern",
@@ -429,7 +464,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "mospi-nios",
@@ -446,7 +482,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "meity-diis-schedule",
@@ -454,7 +491,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "mp-merayuva",
@@ -480,7 +518,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "mp-young-scientist-congress",
@@ -488,7 +527,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       },
       {
         "id": "rgpv-career",
@@ -496,7 +536,8 @@
         "authority": "official",
         "status": "healthy",
         "last_checked_at": "2026-12-29T14:03:03Z",
-        "last_changed_at": null
+        "last_changed_at": null,
+        "last_error": null
       }
     ]
   },
@@ -508,16 +549,16 @@
     "note": "Expired or stale records are hidden from public results until a human re-verifies them."
   },
   "queue": {
-    "total": 226,
-    "queued": 223,
+    "total": 227,
+    "queued": 224,
     "retry_wait": 3,
     "manual_review": 0
   },
   "source_summary": {
     "configured": 55,
-    "checked": 55,
+    "checked": 3,
     "healthy": 44,
-    "changed": 7,
+    "changed": 1,
     "failed": 0,
     "manual_check_only": 11
   },

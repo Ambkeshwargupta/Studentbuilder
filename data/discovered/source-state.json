@@ -10,7 +10,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2026-12-29T14:03:03Z",
+    "last_checked_at": "2026-12-29T22:53:48Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": "2026-12-27T21:37:03Z"
@@ -22,14 +22,14 @@
     "category": "research",
     "authority": "official",
     "url": "https://internship.aicte-india.org/",
-    "content_hash": "4a4c1679c691ce71edc94c20e95ea3ebcc46cc2c6dcebde4ac291cfb2767692d",
+    "content_hash": "99fb93201bb9a7a94905bac357860235b380f159047bed94bdf4365b5644d561",
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2026-12-29T14:03:03Z",
+    "last_checked_at": "2026-12-29T22:53:48Z",
     "status": "healthy",
     "last_error": null,
-    "last_changed_at": "2026-12-29T14:03:03Z"
+    "last_changed_at": "2026-12-29T22:53:48Z"
   },
   "nats": {
     "last_checked_at": "2026-12-29T14:03:03Z",
@@ -47,7 +47,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html;charset=utf-8",
-    "last_checked_at": "2026-12-29T14:03:03Z",
+    "last_checked_at": "2026-12-29T22:53:48Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": "2026-12-28T14:54:23Z"
