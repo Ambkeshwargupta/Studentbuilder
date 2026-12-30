@@ -1,12 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T06:58:45Z",
+  "updated_at": "2026-12-30T10:45:53Z",
   "discovery": {
-    "ran_at": "2026-12-29T21:50:30Z",
+    "ran_at": "2026-12-30T10:45:53Z",
     "queries_requested": 6,
-    "query_rotation_slot": 41633,
+    "query_rotation_slot": 41634,
     "query_categories": [
-      "research"
+      "events",
+      "leadership",
+      "scholarships"
     ],
     "query_sources": [
       "general",
@@ -16,25 +18,23 @@
     "unstop_result_urls": 10,
     "search_provider_calls_succeeded": 6,
     "feed_items_found": 24,
-    "unique_candidates_found": 54,
-    "new_queue_items": 6,
-    "queue_processed": 3,
-    "queue_remaining": 226,
+    "unique_candidates_found": 53,
+    "new_queue_items": 11,
+    "queue_processed": 4,
+    "queue_remaining": 235,
     "new_page_scrape_attempts": 4,
     "new_pages_scraped": 4,
     "ai_extraction_attempts": 4,
-    "ai_extractions": 3,
+    "ai_extractions": 4,
     "llm_provider_counts": {
-      "OpenRouter": 3
+      "OpenRouter": 4
     },
     "new_review_leads": 2,
     "update_review_leads": 2,
-    "non_opportunities": 1,
-    "skipped": 1,
-    "pending_total": 46,
-    "errors": [
-      "Extract innovateindia.mygov.in: OpenRouter failed: OpenRouter extraction failed: google/gemma-4-26b-a4b-it:free: RuntimeError: HTTP 429 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own | openrouter/free: IncompleteRead: IncompleteRead(55 bytes read)"
-    ]
+    "non_opportunities": 2,
+    "skipped": 0,
+    "pending_total": 48,
+    "errors": []
   },
   "source_monitor": {
     "ran_at": "2026-12-30T03:50:12Z",
@@ -528,8 +528,8 @@
     "note": "Expired or stale records are hidden from public results until a human re-verifies them."
   },
   "queue": {
-    "total": 228,
-    "queued": 225,
+    "total": 235,
+    "queued": 232,
     "retry_wait": 3,
     "manual_review": 0
   },

@@ -621,9 +621,9 @@
     "_queue_key": "search:https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -646,9 +646,9 @@
     "_queue_key": "search:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -671,9 +671,9 @@
     "_queue_key": "search:https://developers.googleblog.com/using-decision-models-with-a2ui",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -696,9 +696,9 @@
     "_queue_key": "search:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -721,9 +721,9 @@
     "_queue_key": "search:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -746,9 +746,9 @@
     "_queue_key": "search:https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -771,9 +771,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -796,9 +796,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -821,9 +821,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -846,9 +846,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -871,9 +871,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -896,9 +896,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1059,9 +1059,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1084,9 +1084,9 @@
     "_queue_key": "search:https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1109,9 +1109,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1134,9 +1134,9 @@
     "_queue_key": "search:https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 23,
+    "seen_count": 24,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -2019,9 +2019,9 @@
     "_queue_key": "search:https://unstop.com/scholarships/post-matric-scholarship-for-obc-students-delhi-2025-26-ministry-of-social-justice-and-empowerment-governmen-1608847",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2044,9 +2044,9 @@
     "_queue_key": "search:https://unstop.com/scholarships/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2069,9 +2069,9 @@
     "_queue_key": "search:https://unstop.com/scholarships/merit-scholarship-for-scstobc-students-collegeprofessional-institutions-delhi-2025-26-government-of-nct-of--1608878",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2094,9 +2094,9 @@
     "_queue_key": "search:https://unstop.com/scholarships/education-future-international-scholarship-usa-non-usa-2026-education-future-international-scholarship-1665754/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2119,9 +2119,9 @@
     "_queue_key": "search:https://unstop.com/scholarships/education-future-international-scholarship-2026-education-future-1608864",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2144,9 +2144,9 @@
     "_queue_key": "search:https://unstop.com/internships/campus-ambassador-program-samanvay-2026-department-of-management-studies-doms-indian-institute-of-technology-1748006/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2169,9 +2169,9 @@
     "_queue_key": "search:https://unstop.com/internships/vbt26-campus-ambassador-opportunity-vision-beyond-tomorrow-avantika-university-1835477/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2194,9 +2194,9 @@
     "_queue_key": "search:https://unstop.com/internships/campus-ambassador-iit-bombay-1484773",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2219,9 +2219,9 @@
     "_queue_key": "search:https://unstop.com/internships/campus-ambassador-spotlight-media-1837227/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2797,9 +2797,9 @@
     "_queue_key": "search:https://unstop.com/competitions/udgam-2027-national-prototype-showcase-innovation-challenge-udgam-2027-iit-jammu-1826228/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 7,
+    "seen_count": 8,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2947,9 +2947,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 11,
+    "seen_count": 12,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -3751,9 +3751,9 @@
     "_queue_key": "search:https://hack123.henryht.sh/en/h/hackground-india-2-0-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T09:59:14Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-26T09:59:14Z"
   },
   {
@@ -3801,9 +3801,9 @@
     "_queue_key": "search:https://pilot-event.zivox.co.in/",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T09:59:14Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-26T09:59:14Z"
   },
   {
@@ -3901,9 +3901,9 @@
     "_queue_key": "search:https://www.certifica.in/hackathon/hack-online-hackathon-2027-apply-online",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T09:59:14Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-26T09:59:14Z"
   },
   {
@@ -3926,9 +3926,9 @@
     "_queue_key": "search:https://internshala.com/competitions/quantumard-national-hackathon-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T09:59:14Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-26T09:59:14Z"
   },
   {
@@ -4026,9 +4026,9 @@
     "_queue_key": "search:https://scholarshiplist.org/iet-india-scholarship",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T09:59:14Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-26T09:59:14Z"
   },
   {
@@ -4051,9 +4051,9 @@
     "_queue_key": "search:https://www.campusyatra.org.in/blogs/scholarships-for-women-in-engineering",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T09:59:14Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-26T09:59:14Z"
   },
   {
@@ -4076,9 +4076,9 @@
     "_queue_key": "search:https://www.worldolympiads.org/post/scholarships-for-engineering-students-in-india-2026-new-opportunities-deadlines-how-to-apply",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T09:59:14Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-26T09:59:14Z"
   },
   {
@@ -4101,9 +4101,9 @@
     "_queue_key": "search:https://news.aglasem.com/sdef-india-scholarship-2026-27",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T09:59:14Z",
-    "last_seen_at": "2026-12-26T09:59:14Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-26T09:59:14Z"
   },
   {
@@ -5305,9 +5305,9 @@
     "_queue_key": "search:https://unstop.com/internships/campus-ambassador-internship-tryst-iit-delhi-1621892",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-28T11:30:08Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-28T11:30:08Z"
   },
   {
@@ -5355,9 +5355,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-29T00:12:16Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-29T00:12:16Z"
   },
   {
@@ -5380,9 +5380,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-29T00:12:16Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-29T00:12:16Z"
   },
   {
@@ -5405,39 +5405,10 @@
     "_queue_key": "search:https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-29T00:12:16Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-29T00:12:16Z"
-  },
-  {
-    "url": "https://devfolio.co/hackathons",
-    "title": "Hackathons | Devfolio",
-    "snippets": [
-      "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 Apply now HorizonFest 2027 Hackathon Theme No Restrictions Offline Open Starts 01/01/27 Apply now Hack Nexus 2027 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 24/01/27 Apply now GOA BUILDATHON 27 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 16/01/27 Apply now Techacks 5.0 Hackathon Theme AI HealthTech Hardware + 1000 participating Offline Open Starts 15/01/27 Apply now Incursion of Coders -Hackathon (8 Hour) Hackathon Theme No Restrictions Offline Open Starts 04/01/27 Apply now HACK 6.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Apply now Startup Sengal 2027 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 06/01/27 Apply now UEC BuildFest Hackathon 2027 Hackathon Theme No Restrictions Online Open Live Apply now Makeathon 9.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 30/01/27 Apply now Flat Hack Hackathon Theme No Restrictions Offline Open Starts 09/01/27 Apply now SKYVEX'27 Hackathon Theme AI HealthTech + 100 participating Online Open Live Apply now PeakHacks 2027 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 16/01/27 Apply now Electrothon 9.0 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 05/03/27 Apply now doubleSlash 5.0 Hackathon Theme No Restrictions + 250 participating Offline Open Starts 27/02/27 Apply now Convergence-1.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 05/02/27 Apply now Minefesto 2K27 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 20/02/27 Apply now DevNexus Vidisha Hackathon Theme No Restrictions Offline Open Starts 24/01/27 Apply now HackTU 8.0 Hackathon Theme No Restrictions + 250 participating Offline Open "
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: Devfolio Hackathons"
-    ],
-    "query_category": "events",
-    "force_recheck": true,
-    "source_id": "devfolio",
-    "source_authority": "discovery_platform",
-    "change_hash": "72a69f72cc0c15f43c702f8afaa0420a589a6297b329cc008a9a3a9333138981",
-    "previous_change_hash": "1e953745f9cfd854d4b104eafdb81846e3126399aa39a68e66ce02d2ddf99664",
-    "change_detected_at": "2026-12-30T03:50:12Z",
-    "change_summary": "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 Apply now HorizonFest 2027 Hackathon Theme No Restrictions Offline Open Starts 01/01/27 Apply now Hack Nexus 2027 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 24/01/27 Apply now GOA BUILDATHON 27 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 16/01/27 Apply now Techacks 5.0 Hackathon Theme AI HealthTech Hardware + 1000 participating Offline Open Starts 15",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:devfolio",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-29T01:19:29Z",
-    "last_seen_at": "2026-12-30T03:51:00Z",
-    "next_retry_at": "2026-12-30T03:51:00Z"
   },
   {
     "url": "https://internshala.com/internships",
@@ -5498,35 +5469,6 @@
     "next_retry_at": "2026-12-30T21:50:30Z",
     "last_error": "Extraction: RuntimeError: OpenRouter failed: OpenRouter extraction failed: google/gemma-4-26b-a4b-it:free: RuntimeError: HTTP 429 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":429",
     "last_attempt_at": "2026-12-29T21:50:30Z"
-  },
-  {
-    "url": "https://www.csir.res.in/",
-    "title": "CSIR Announcements",
-    "snippets": [
-      "पेंशनर्स कॉर्नर कर्मचारी कॉर्नर खोज साइट मैप स्क्रीन रीडर एक्सेस मुख्य सामग्री पर जाएं A- A A+ A A English Hindi वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research विज्ञान एवं प्रौद्योगिकी मंत्रालय Ministry of Science & Technology सीएसआईआर में आपका स्वागत है Welcome to CSIR वेबसाइट में प्रवेश करने के लिए अपनी पसंदीदा भाषा का चयन करें Select your Preferred Language to Enter the Website हिन्दी English वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research वैज्ञानिक और औद्योगिक अनुसंधान विभाग Department of Scientific and Industrial Research (विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार) Ministry of Science & Technology, Govt. of India मुख्य पृष्ठ हमारे बारे में सीएसआईआर के बारे में विजन और मिशन प्रोफ़ाइल संगठनात्मक संरचना सीएसआईआर नेटवर्क मानचित्र सीएसआईआर लीडर्स सीएसआईआर डायरेक्टरी विज्ञान, प्रौद्योगिकी एवं नवोन्‍मेष प्रबन्‍धन संरचना केन्‍द्रीय येाजना निदेशालय सीपीडी का मैंडेट एवं गतिविधियाँ अधिकारियों और कर्मचारियों का विवरण नवोन्‍मेष प्रबन्‍धन निदेशालय आईएमडी का मैनडेट निदेशालय के कर्मचारियों का विवरण आईएमडी की गतिविधियां एचसीपी और एमएलपी परियोजनाएं मिशन मोड प्रोजेक्ट फास्ट ट्रैक अनुवाद और फास्ट ट्रैक व्यावसायीकरण परियोजनाएं नवाचार संरक्षण इकाई (आईपीयू) प्रौद्योगिकी प्रबंधन निदेशालय सूचना उत्पाद अनुसंधान एवं विकास यूनिट (यूआरडीआईपी) सीएसआईआर-अंतर्राष्‍ट्रीय विज्ञान एवं प्रौद्योगिकी कार्य निदेशालय इस्‍टैड के बारे में सीएसआईआर-इस्‍टैड फॉर्म अक्सर पूछे जाने वाले प्रश्न/कार्यालय ज्ञापन/प्रक्रियात्मक जानकारी सामान्य प्रश्न इस्‍टैड की प्रक्रियात्मक जानकारी अंतर्राष्ट्रीय सहयोग से संबंधित ओएम अंतर्राष्ट्रीय अनुसंधान एवं विकास अद्यतन प्रस्तावों के लिए कॉल/घोषणाएँ टीम इस्‍टैड और निर्देशिका साइंस डिप्लोमेसी जर्नल सीएसआईआर आउटरीच विज्ञान संचार और प्रसार निदेशालय (एससीडीडी) एससीडीडी का अधिदेश अधिकारियों और कर्मचारियों का विवरण महानिदेशक के कार्यकारी निदेशालय सीएसआईआर-इनोवेशन कॉम्प्लेक्स मुंबई (सी-आईसीएम) CSIR – Business Development Group About CSIR-BDG Activities of CSIR-BDG Advantage of CSIR-BDG सीएसआईआर वार्षिक लेखा वार्षिक विवरण सीएसआईआर वार्षिक अनुदान/बजट पूर्व निदेशक जेनरल सामान्य प्रश्न शोक सन्देश नियम और विनियम तथा उपविधियाँ सीएसआईआर - एमबीएसए बुकिंग आर एंड डी गतिविधियॉ और आउटपुट सीएसआईआर थीम डायेरेक्टोरेट्"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: CSIR Announcements"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "source_id": "csir",
-    "source_authority": "official",
-    "change_hash": "bcaf08ebed396f131153cc6e081fba84c98b929213fa8ed67bd7020ee8c3629f",
-    "previous_change_hash": "45353c75a0498627bf4d0902f83bac2a26dc624d3d2a5de90f81eb736b32763f",
-    "change_detected_at": "2026-12-29T14:03:03Z",
-    "change_summary": "पेंशनर्स कॉर्नर कर्मचारी कॉर्नर खोज साइट मैप स्क्रीन रीडर एक्सेस मुख्य सामग्री पर जाएं A- A A+ A A English Hindi वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research विज्ञान एवं प्रौद्योगिकी मंत्रालय Ministry of Science & Technology सीएसआईआर में आपका स्वागत है Welcome to CSIR वेबसाइट में प्रवेश करने के लिए अपनी पसंदीदा भाषा का चयन करें Select your Preferred Language to Enter the Website हिन्दी English वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research वैज्ञानिक और औद्योगिक अनुसंधान विभाग Department of Scientific and Industrial Research (विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार) Ministry of Science & Technology, Govt. of India मुख्य पृष्ठ हमारे बारे में सीएसआईआर के बारे में विजन और मिशन प्रोफ़ाइल संगठनात्मक संरचना सीएसआईआर न",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:csir",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-29T14:04:12Z",
-    "last_seen_at": "2026-12-29T14:04:12Z",
-    "next_retry_at": "2026-12-29T14:04:12Z"
   },
   {
     "url": "https://www.devitlearn.com/blog/internship-for-2nd-year-students",
@@ -5623,9 +5565,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5648,9 +5590,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5673,67 +5615,284 @@
     "_queue_key": "search:https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
-    "url": "https://internship.aicte-india.org/",
-    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+    "url": "https://www.velona.in/blog/upcoming-ai-hackathons-india-2026",
+    "title": "Upcoming Hackathons in India 2026: AI, Online, Offline",
     "snippets": [
-      "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of Maharashtra Internship Find your thing All Internships Every live opening across Bharat Remote & Hybrid Work from your hostel room Highest Stipend Best-paid postings first Closing This Week Apply before the gate shuts Browse by State Pick your state, then your district AI / ML & Data The most-applied domain of 2026 Flagship national missions & state portals Indian Army Internship Cyber defence & engineering cell TULIP Smart Cities Internship Ministry of Housing & Urban Affairs CPWD Internship Central Public Works Department — MoHUA National Highways Authority of India Internship NHAI — MoRTH Highways & Infrastructure Panchayati Raj & Rural Internship 2.5 Lakh Gram Panchayats & Jal Jeevan AMRUT 2.0 Water Mission Internship MoHUA Urban Water & Sanitation Mission C-DAC Dashboard Internships via C-DAC, NIELIT & ERNET MoRTH Road Transport Internship Road safety, VAHAN & green mobility Land Ports Authority Internship Integrated Check Posts & border trade Government of Maharashtra Internship Higher & Technical Education Dept (HTED) Internship Report 2025-26 National placement & state metrics Selected Interns Meet who made it this season Impact Reports Placement data, state by state Amrit Sarovar Geotagged Submissions Interactive GIS Water Conservation Map AMRUTAM 2.0 Pin Well Login Well Management Web Admin Portal AICTE Super Admin National Governance & Employer KYC Desk State Admin De"
+      "# Upcoming AI Hackathons in India 2026: A Monthly Updated List ## Upcoming AI hackathons in India, sorted by deadline ### Open and upcoming hackathons for Indian students and developers Deadlines in IST unless stated. Always confirm on the official page before you build, since organisers change dates. | Deadline | Hackathon | Mode | Prize | Who can join | AI fit | |---|---|---|---|---|---| | 10 Feb 2027, registration | HackIndia Chennai Overdrive 2027HackIndia, 11 to 12 Feb | Offline, Muthayammal Engineering College, Tamil Nadu | To be announced | See event page | Tracks to be announced |"
     ],
-    "published_at": null,
+    "published_at": "Sat, 31 Oct 2026 13:44:46 GMT",
     "providers": [
-      "OfficialSourceMonitor"
+      "Tavily"
     ],
     "queries": [
-      "Changed page: AICTE National Internship Portal"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "source_id": "aicte-home",
-    "source_authority": "official",
-    "change_hash": "99fb93201bb9a7a94905bac357860235b380f159047bed94bdf4365b5644d561",
-    "previous_change_hash": "4a4c1679c691ce71edc94c20e95ea3ebcc46cc2c6dcebde4ac291cfb2767692d",
-    "change_detected_at": "2026-12-29T22:53:48Z",
-    "change_summary": "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of M",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:aicte-home",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-29T22:53:53Z",
-    "last_seen_at": "2026-12-29T22:53:53Z",
-    "next_retry_at": "2026-12-29T22:53:53Z"
-  },
-  {
-    "url": "https://www.mygov.in/home/do",
-    "title": "Task | MyGov",
-    "snippets": [
-      "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram MyGov Linkedin MyGov Whatsapp Search by Title All Categories Do/Tasks Discuss Poll/Survey Blog Talk Quiz Prime Campaigns Pledge Podcast Media Periodicals X Recent Searches Close Groups Do/Tasks Discuss Poll/Survey Blog Talk Quiz MG Prime Campaigns Pledge Podcast Media Periodicals ✦ Beyond Engagement Real Impact Andaman & Nicobar Islands Arunachal Pradesh Assam Chandigarh Chhattisgarh Dadra and Nagar Haveli and Daman and Diu Goa Gujarat Haryana Himachal Pradesh Jammu And Kashmir Jharkhand Karnataka Ladakh Madhya Pradesh Maharashtra Manipur Mizoram Nagaland Rajasthan Tamil Nadu Tripura Uttar Pradesh Uttarakhand Lakshadweep Odisha Puducherry Sikkim ✦ From State to Nation Together Blog Campus Innovate India Pledge Quiz Saathi Self4Society Transforming India PM Events ✦ Explore What Matters In One Place MyGov: An Overview Associate with MyGov Work at MyGov Circulars Pulse Newsletter Tenders Weekly Newsletter Meity Dashboard Sectors Skills Area of Interest Age Group National Events Archive Sites ✦ Knowledge for Every Citizen Contact Us FAQ Feedback Help Link To Us Public Grievance Site Map Terms & Conditions Usage of Aadhaar Web Information Manager ICC MyGov Social Points and Badges Website Policies ✦ Your Feedback Matters Together, Let's Engage In Good Governance Login/Register Group Autonomous Bodies Bhabha Atomic Research Centre Constitutional Bodies Honourable Judicial Bodies of "
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: MyGov Official Tasks and Competitions"
+      "India student hackathon registration open upcoming 2027 official organiser engineering"
     ],
     "query_category": "events",
-    "force_recheck": true,
-    "source_id": "mygov-task",
-    "source_authority": "official",
-    "change_hash": "905a2b4cece76c4f8269e331501f589033024f7cc05d23bc70d3a9ccdf2baaac",
-    "previous_change_hash": "9bea7997d2717124d726a9feef5cca0d5747e7597e565bc730c2688792a774c7",
-    "change_detected_at": "2026-12-30T03:50:12Z",
-    "change_summary": "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram ",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:mygov-task",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.velona.in/blog/upcoming-ai-hackathons-india-2026",
     "status": "queued",
     "attempts": 0,
-    "first_seen_at": "2026-12-30T03:50:28Z",
-    "last_seen_at": "2026-12-30T03:50:28Z",
-    "next_retry_at": "2026-12-30T03:50:28Z"
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
+    "next_retry_at": "2026-12-30T10:45:53Z"
+  },
+  {
+    "url": "https://www.startupgrantsindia.com/competitions/national-level-hackathon-2027",
+    "title": "National Level Hackathon 2027: Apply by 15 Jan",
+    "snippets": [
+      "# National Level Hackathon 2027 Who Should Apply This competition is open to all eligible undergraduate and postgraduate students across India. Teams must consist of 2 to 4 members. Solo participation is permitted only with prior approval from the organizers. Participants are required to carry college identification and a No Objection Certificate (NOC) from their respective institutions. [...] Prizes & Inclusions All participants receive an ID card and a participation certificate. Lunch is provided for both days of the event. Please note that travel and accommodation are not covered by the organizers. Eligibility Open to Indian students (undergraduate/postgraduate) aged 18+. Teams of 2–4 members. Strict anonymity regarding institute names is required during the competition to ensure fair judging. [...] About the Organiser TIMSCDR is a leading management and research institute in Mumbai, dedicated to fostering technical skills and professional development among students through industry"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India student hackathon registration open upcoming 2027 official organiser engineering"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.startupgrantsindia.com/competitions/national-level-hackathon-2027",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
+    "next_retry_at": "2026-12-30T10:45:53Z"
+  },
+  {
+    "url": "https://collegedostana.com/blog/blinkpals-ai-hackathon-2027",
+    "title": "BlinkPals AI Hackathon 2027: Free Student Registration and What to Submit | College Dostana",
+    "snippets": [
+      "# BlinkPals AI Hackathon 2027: Free Student Registration and What to Submit The BlinkPals AI Hackathon is free for undergraduate and postgraduate students in India, including engineering students. Enter solo or in a team of up to six. Unstop lists registration through 12:00 AM IST on 15 January 2027. That is midnight at the start of 15 January, so complete registration on 14 January."
+    ],
+    "published_at": "Thu, 24 Dec 2026 13:41:20 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India student hackathon registration open upcoming 2027 official organiser engineering"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://collegedostana.com/blog/blinkpals-ai-hackathon-2027",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
+    "next_retry_at": "2026-12-30T10:45:53Z"
+  },
+  {
+    "url": "https://www.kairos2027.in/press",
+    "title": "Press Kit & Official Event Fact Sheet | KAIROS 2027",
+    "snippets": [
+      "# Press Kit & Official Event Fact SheetPressKit&OfficialEventFactSheet ## Approved Event Descriptions KAIROS 2027 — Grand Edition is an independent national student technical hackathon hosted by the AWS Student Builder Group (Department of Computer Science and Engineering, School of Computing) at Sathyabama Institute of Science and Technology, Chennai, Tamil Nadu. Teams of 3–5 undergraduate and postgraduate engineering and technology students across India enter Phase 1 (Online Round, Open Innovation, ₹400/team, cutoff January 4, 2027 at 6:00 PM IST)."
+    ],
+    "published_at": "Sat, 19 Dec 2026 16:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India student hackathon registration open upcoming 2027 official organiser engineering"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.kairos2027.in/press",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
+    "next_retry_at": "2026-12-30T10:45:53Z"
+  },
+  {
+    "url": "https://www.noranow.in/blog/udgam-2027-iit-jammu-prototype-showcase-deadline-january-2027",
+    "title": "UDGAM 2027 IIT Jammu Prototype Showcase Closes 7 January 2027 — Fund Deadlines for Indian Startups — Chotu Singh",
+    "snippets": [
+      "Student founders weighing government schemes for startups against campus competitions should note 7 January 2027 at 11:59 PM IST, the registration and Round 1 submission deadline for UDGAM 2027, the National Prototype Showcase and Innovation Challenge at the Indian Institute of Technology Jammu. Registration is free and opened on 5 December 2026. [...] # How to apply To learn how to apply for UDGAM 2027, register on Unstop and submit both items by 7 January 2027: a PowerPoint pitch deck of up to 10 slides and 50 MB, and a link to a two to three minute unlisted YouTube video showing the prototype working. Up to 10 teams per sub-theme advance, with the shortlist announced on 10 January 2027."
+    ],
+    "published_at": "Sat, 26 Dec 2026 10:16:27 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India university innovation challenge student competition registration deadline 2027 official"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.noranow.in/blog/udgam-2027-iit-jammu-prototype-showcase-deadline-january-2027",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
+    "next_retry_at": "2026-12-30T10:45:53Z"
+  },
+  {
+    "url": "https://sld.kiit.ac.in/kainos",
+    "title": "ΚΑΙΝΟΣ (KAINOS) 2026–27 | National Student Innovation & Entrepreneurship Challenge",
+    "snippets": [
+      "Miten Narendra Mehta Registrations open: 16th November 2026 # National Student Innovation & Entrepreneurship Challenge 2026–27 A national competition open to all undergraduate students across India. Each team must have at least one final-year undergraduate student. Students building together November 2026 – March 2027 SPARK · BUILD · RISEOne registration covers all three phases. Awards & recognition [...] ## Register once. Go all the way. ### Watch your inbox Shortlisted teams get an email confirmation for BUILD, then RISE. No fresh registration is needed. How to register ## Key dates 1. 01Registrations open: 16th November 2026 2. 02Closing of Registrations / Submission of Ideas: 31st December 2026 3. 03Result Declaration (Phase I - Spark): 15th January 2027 4. 04 Commencement of Masterclasses: 16th January 2027 Schedule of Masterclasses: 16th – 17th January 2027 23rd – 24th January 2027 [...] At a glance ## Everything you need to know in 30 seconds. Programme window: November 2026 to"
+    ],
+    "published_at": "Mon, 16 Nov 2026 00:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India university innovation challenge student competition registration deadline 2027 official"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://sld.kiit.ac.in/kainos",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
+    "next_retry_at": "2026-12-30T10:45:53Z"
+  },
+  {
+    "url": "https://community.nasscom.in/communities/product-startups/india-innovation-growth-programme-iigp-2-0.html",
+    "title": "India Innovation Growth Programme ( IIGP 2.0 ) | nasscom | The Official Community of Indian IT Industry",
+    "snippets": [
+      "This year India Innovation Growth Programme ( IIGP 2.0 ) is in two tracks. The Open Innovations Challenge and the University Challenge. The deadline for the Open Innovations Challenge is 17th May but the deadline for University Challenge is 31st May. The University Challenge also has an ideation phase which is ideal for students. Also innovations can be both in social sector and industrial sector. Please see details at India Innovates . Would be happy to provide guidance to students."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India university innovation challenge student competition registration deadline 2027 official"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://community.nasscom.in/communities/product-startups/india-innovation-growth-programme-iigp-2-0.html",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
+    "next_retry_at": "2026-12-30T10:45:53Z"
+  },
+  {
+    "url": "https://youthworkshub.org/51824",
+    "title": "🌍 24-Hour Hackathon (Online) 💻 Hack On-Line for Students and Developers: Build Software for Farming, Health, Space or Clean Energy 🛰️ (Free Entry and Certificate) — Youth Works Hub",
+    "snippets": [
+      "Hack On-Line is a free 24-hour online hackathon for students, professionals and independent developers from all countries. It runs from 27 February 2027 at 9:00 am to 28 February at 9:00 am India time (IST). You can join alone or in a team of up to five, and every registered participant gets a certificate. Registration closes on 30 January 2027 at 11:59 pm IST. ## Who Can Take Part 🎓 Students, including teams from different colleges. ⌨️ Professional engineers and independent developers."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "global online student hackathon coding competition open to Indian university students 2027"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://youthworkshub.org/51824",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
+    "next_retry_at": "2026-12-30T10:45:53Z"
+  },
+  {
+    "url": "https://www.kairos2027.in/",
+    "title": "KAIROS 2027 | National 48-Hour Student Hackathon in Chennai",
+    "snippets": [
+      "# KAIROS 2027 — National 48-Hour Student Hackathon in IndiaKAIROS2027—National48-HourStudentHackathoninIndia Hosted at Sathyabama Indoor Stadium, Chennai (Jan 22–24, 2027; check-in Jan 22 at 9:30 AM IST, 48-hour competition clock 12:15 PM–12:15 PM IST, valedictory follows) for undergraduate & postgraduate engineering and technology students across India. Two-stage format: Online Round Open Innovation (₹400 per team, cutoff Jan 5, 2027 at 11:59 PM IST) → Offline Grand Finale with multiple tracks revealed in person (₹400 per person). [...] OFFICIAL SPONSOR·ElevenLabs · AI Voice & Audio Platform ECOSYSTEM PARTNER·PROXC · Internships, Jobs & Startup Connections PLATFORM PARTNER·GeeksforGeeks · Coding Contest Alongside Event MEDIA PARTNER·Eventopia.in · Official Media Partner ONLINE ROUND·Open Innovation · ₹400 / team OFFLINE FINALE·Multiple Tracks Revealed In Person · ₹400 / person BUILD CLOCK·48 Hours · Jan 22 (12:15 PM) – Jan 24 (12:15 PM IST) FINALISTS·75 Teams · 225–375 Expected Builde"
+    ],
+    "published_at": "Mon, 30 Nov 2026 11:37:28 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "global online student hackathon coding competition open to Indian university students 2027"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.kairos2027.in/",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
+    "next_retry_at": "2026-12-30T10:45:53Z"
+  },
+  {
+    "url": "https://www.campusyatra.org.in/blogs/engineering-scholarships-india",
+    "title": "Engineering Scholarships in India 2026–27: Eligibility & Ben",
+    "snippets": [
+      "# Engineering Scholarships in India: Complete Guide for B.Tech Aspirants (2026–27) ## Can You Get a Scholarship for Engineering in India? Important: A scholarship is not automatic after qualifying JEE Main, EAPCET or another entrance examination. Entrance admission and scholarship selection are separate processes unless a particular scheme explicitly connects them. For 2026–27, the National Scholarship Portal lists several schemes with fresh application deadlines of 30 November 2026. Students should check the live scheme notice immediately rather than assuming that every scholarship has the same closing date. [...] ## Major Engineering Scholarships in India for 2026–27 ### 1. AICTE Pragati Scholarship for Girl Students The amount is a lump-sum academic support grant. It is not necessarily a complete reimbursement of tuition fees or hostel charges. 2026–27 application information: The NSP scheme listing shows 30 November 2026 as the student application deadline. Verify the current degre"
+    ],
+    "published_at": "Mon, 23 Nov 2026 10:51:04 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India undergraduate engineering scholarship fresh application 2026-27 official deadline"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.campusyatra.org.in/blogs/engineering-scholarships-india",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
+    "next_retry_at": "2026-12-30T10:45:53Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org",
+    "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+    "snippets": [
+      "Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OUs). This makes it easy to enforce AMI governance at scale through a single configuration instead of managing a list of individual account lists. Customers can turn on organization path stamping, and EC2 will add the owning account's organization path on every new AMI created in that Region. This path persists on the AMI whether it is shared privately, across an organization, or made public, making it easy for AMI consumers to identify the source organization and filter accordingly. Customers can also add organization and OUs in Allowed AMIs, enabling them to allow AMIs from their entire organization or OU. This feature is available in all AWS Regions at no additional cost. For more informati"
+    ],
+    "published_at": "Tue, 29 Dec 2026 19:50:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T10:45:53Z",
+    "next_retry_at": "2026-12-30T10:45:53Z"
   }
 ]
