@@ -1,5 +1,38 @@
 [
   {
+    "url": "https://www.freejobalert.com/articles/iit-indore-junior-research-fellow-jrf-recruitment-2026-3091179",
+    "title": "IIT Indore Junior Research Fellow Recruitment 2026",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-30T21:24:35Z",
+    "record_id": "77f50cb420285414",
+    "is_update_review": false
+  },
+  {
+    "url": "https://psigenei.com/resources/research-internships-india",
+    "title": "Research Internships in India: Fellowships & Lab Placements",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-30T21:24:35Z",
+    "record_id": "5c9cfce582143ceb",
+    "is_update_review": false
+  },
+  {
+    "url": "https://internshala.com/internships",
+    "title": "TATA CRUCIBLE 2026",
+    "outcome": "review_lead_created",
+    "processed_at": "2026-12-30T21:24:35Z",
+    "record_id": "322b0f69f174061a",
+    "is_update_review": true
+  },
+  {
+    "url": "https://internship.aicte-india.org/",
+    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+    "outcome": "not_an_opportunity",
+    "processed_at": "2026-12-30T21:24:35Z",
+    "providers": [
+      "OfficialSourceMonitor"
+    ]
+  },
+  {
     "url": "https://devfolio.co/hackathons",
     "title": "Innerve 11.0",
     "outcome": "review_lead_created",

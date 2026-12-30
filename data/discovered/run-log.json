@@ -1,5 +1,42 @@
 [
   {
+    "ran_at": "2026-12-30T21:24:35Z",
+    "queries_requested": 6,
+    "query_rotation_slot": 41635,
+    "query_categories": [
+      "events",
+      "leadership",
+      "learning",
+      "opensource",
+      "scholarships"
+    ],
+    "query_sources": [
+      "general",
+      "unstop"
+    ],
+    "unstop_search_queries_requested": 2,
+    "unstop_result_urls": 7,
+    "search_provider_calls_succeeded": 6,
+    "feed_items_found": 24,
+    "unique_candidates_found": 50,
+    "new_queue_items": 10,
+    "queue_processed": 4,
+    "queue_remaining": 242,
+    "new_page_scrape_attempts": 4,
+    "new_pages_scraped": 4,
+    "ai_extraction_attempts": 4,
+    "ai_extractions": 4,
+    "llm_provider_counts": {
+      "OpenRouter": 4
+    },
+    "new_review_leads": 3,
+    "update_review_leads": 1,
+    "non_opportunities": 1,
+    "skipped": 0,
+    "pending_total": 51,
+    "errors": []
+  },
+  {
     "ran_at": "2026-12-30T10:45:53Z",
     "queries_requested": 6,
     "query_rotation_slot": 41634,

@@ -1,57 +1,5 @@
 [
   {
-    "url": "https://psigenei.com/resources/research-internships-india",
-    "title": "Research Internships in India for Life Sciences (2027) | PsiGenei",
-    "snippets": [
-      "# Research Internships in India: Fellowships & Lab Placements ## Major Research Fellowship Programmes in India ### Focus Area Science Technology Fellowship (FAST-SF) Eligibility: Students and teachers studying or teaching in Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura, Andaman, Bihar, Chhattisgarh, Himachal Pradesh, Jharkhand, Lakshadweep, Madhya Pradesh, the Union Territories of Jammu & Kashmir and Ladakh, and Uttarakhand only. Same course-years as SRFP (e.g. BSc II year, BE/BTech II-III year, MSc I year, integrated II-IV year)."
-    ],
-    "published_at": null,
-    "providers": [
-      "Tavily"
-    ],
-    "queries": [
-      "Madhya Pradesh first year BTech engineering undergraduate internships research fellowships student programmes 2026-27 2027 official"
-    ],
-    "query_category": "research",
-    "_queue_key": "search:https://psigenei.com/resources/research-internships-india",
-    "status": "retry_wait",
-    "attempts": 1,
-    "seen_count": 12,
-    "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
-    "next_retry_at": "2026-12-24T09:09:47Z",
-    "last_error": "Extraction: RuntimeError: OpenRouter failed: OpenRouter did not return valid JSON",
-    "last_attempt_at": "2026-12-23T09:09:47Z",
-    "query_sources": [
-      "general"
-    ]
-  },
-  {
-    "url": "https://www.freejobalert.com/articles/iit-indore-junior-research-fellow-jrf-recruitment-2026-3091179",
-    "title": "IIT Indore Junior Research Fellow Recruitment 2026",
-    "snippets": [
-      "Quick answer: Indian Institute of Technology Indore (IIT Indore) has announced 1 vacancy for Junior Research Fellow. Apply online by 2 January 2027. Qualification: B.Tech/B.E, M.E/M.Tech, M.Sc, maximum age 30 years. Job location: Madhya Pradesh. The notification PDF, application link, fee, salary and selection process are given below. [...] Indian Institute of Technology Indore (IIT Indore), Madhya Pradesh, has invited applications for the post of Junior Research Fellow (JRF). Applications go by email to [\\[email protected\\]]() and must be sent by 2 January 2027. The post is for Civil Engineering Department, IIT Indore, Indore. Qualification required: M.E./M.Tech./M.Sc. in Geotechnical Engineering, Soil Mechanics & Foundation Engineering, Rock Mechanics, or Earth Science/Engineering Geology with 02 year experience. B.E./B.Tech. [...] # IIT Indore Junior Research Fellow (JRF) Recruitment 2027 - Overview | | | |---|---| | Organisation | Indian Institute of Technology Indore (IIT Indore),"
-    ],
-    "published_at": "Wed, 16 Dec 2026 12:31:01 GMT",
-    "providers": [
-      "Tavily"
-    ],
-    "queries": [
-      "Madhya Pradesh first year BTech engineering undergraduate internships research fellowships student programmes 2026-27 2027 official"
-    ],
-    "query_category": "research",
-    "_queue_key": "search:https://www.freejobalert.com/articles/iit-indore-junior-research-fellow-jrf-recruitment-2026-3091179",
-    "status": "queued",
-    "attempts": 0,
-    "seen_count": 11,
-    "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-23T20:42:02Z",
-    "next_retry_at": "2026-12-23T09:09:47Z",
-    "query_sources": [
-      "general"
-    ]
-  },
-  {
     "url": "https://sageuniversity.in/blogs/best-btech-colleges-madhya-pradesh",
     "title": "Best B.Tech Colleges in Madhya Pradesh (2026): Top Engineering Colleges, Placements & Admission Guide",
     "snippets": [
@@ -621,9 +569,9 @@
     "_queue_key": "search:https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -646,9 +594,9 @@
     "_queue_key": "search:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -671,9 +619,9 @@
     "_queue_key": "search:https://developers.googleblog.com/using-decision-models-with-a2ui",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -696,9 +644,9 @@
     "_queue_key": "search:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -721,9 +669,9 @@
     "_queue_key": "search:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -746,9 +694,9 @@
     "_queue_key": "search:https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -771,9 +719,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -796,9 +744,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -821,9 +769,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -846,9 +794,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -871,9 +819,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -896,9 +844,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1059,9 +1007,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1084,9 +1032,9 @@
     "_queue_key": "search:https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1109,9 +1057,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 24,
+    "seen_count": 25,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -2797,9 +2745,9 @@
     "_queue_key": "search:https://unstop.com/competitions/udgam-2027-national-prototype-showcase-innovation-challenge-udgam-2027-iit-jammu-1826228/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 8,
+    "seen_count": 9,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2822,9 +2770,9 @@
     "_queue_key": "search:https://unstop.com/competitions/crp-building-india-case-study-competition-2027-nationbuilding-foundation-of-india-1759161",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2847,9 +2795,9 @@
     "_queue_key": "search:https://unstop.com/competitions/crp-building-india-case-study-competition-2027-nationbuilding-foundation-of-india-1759161/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2872,9 +2820,9 @@
     "_queue_key": "search:https://unstop.com/competitions/the-innovation-challenge-building-india-inc-2026-dms-iit-delhi-1637966",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2897,9 +2845,9 @@
     "_queue_key": "search:https://unstop.com/competitions/crp-kainos-kiit-school-of-innovation-entrepreneurial-leadership-1813100/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2922,9 +2870,9 @@
     "_queue_key": "search:https://unstop.com/workshops/22477/media-advertising-research-presentations/saizen-global-insights-consulting",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -4126,9 +4074,9 @@
     "_queue_key": "search:https://cigmapedia.com/scholarships/top-scholarships-for-engineering-students",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-26T19:25:32Z"
   },
   {
@@ -4151,9 +4099,9 @@
     "_queue_key": "search:https://thestudentscholarships.com/ratan-tata-scholarship-for-engineering-students",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-26T19:25:32Z"
   },
   {
@@ -4242,7 +4190,8 @@
       "Tavily"
     ],
     "queries": [
-      "India campus ambassador student partner campus leader programme applications 2027 official technology"
+      "India campus ambassador student partner campus leader programme applications 2027 official technology",
+      "student developer ambassador campus expert student community programme applications 2027 official"
     ],
     "query_category": "leadership",
     "query_sources": [
@@ -4251,9 +4200,9 @@
     "_queue_key": "search:https://builder.aws.com/content/3N8JyGVyJKAaxGyK4MFovxGKmeZ/student-ambassador-programs-checked-one-by-one-whats-actually-open-in-december",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-26T19:25:32Z"
   },
   {
@@ -4276,9 +4225,9 @@
     "_queue_key": "search:https://www.linkedin.com/pulse/64-student-ambassador-programs-checked-one-whats-actually-amaan-ahmad-dm1kf",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-26T19:25:32Z"
   },
   {
@@ -4328,9 +4277,9 @@
     "_queue_key": "search:https://cap.esummit.in/",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-26T19:25:32Z"
   },
   {
@@ -4453,9 +4402,9 @@
     "_queue_key": "search:https://www.linkedin.com/posts/talent-to-watch_what-could-you-build-in-2027-that-youd-be-activity-7530301007860535296-HIyb",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-26T19:25:32Z"
   },
   {
@@ -4478,9 +4427,9 @@
     "_queue_key": "search:https://developers.google.com/open-source/gsoc/timeline",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-26T19:25:32Z"
   },
   {
@@ -4503,9 +4452,9 @@
     "_queue_key": "search:https://logicwiz.ai/guides/free-internships-and-research-programs-for-engineering-students-december-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-26T19:25:32Z"
   },
   {
@@ -4528,9 +4477,9 @@
     "_queue_key": "search:https://summerofcode.withgoogle.com/programs/2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-26T19:25:32Z"
   },
   {
@@ -4553,9 +4502,9 @@
     "_queue_key": "search:https://iitianvibes.com/blog/deadline-desk/google-ospo-google-summer-of-code-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-26T19:25:32Z"
   },
   {
@@ -4578,9 +4527,9 @@
     "_queue_key": "search:https://www.instagram.com/popular/google-summer-of-code-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-26T19:25:32Z"
   },
   {
@@ -4628,9 +4577,9 @@
     "_queue_key": "search:https://unstop.com/workshops",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-26T19:25:32Z"
   },
   {
@@ -5355,9 +5304,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 4,
+    "seen_count": 5,
     "first_seen_at": "2026-12-29T00:12:16Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-29T00:12:16Z"
   },
   {
@@ -5380,9 +5329,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 4,
+    "seen_count": 5,
     "first_seen_at": "2026-12-29T00:12:16Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-29T00:12:16Z"
   },
   {
@@ -5405,39 +5354,10 @@
     "_queue_key": "search:https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 4,
+    "seen_count": 5,
     "first_seen_at": "2026-12-29T00:12:16Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-29T00:12:16Z"
-  },
-  {
-    "url": "https://internshala.com/internships",
-    "title": "5590 Internships in India - Paid Summer Internships in December 2026",
-    "snippets": [
-      "5590 Internships in India - Paid Summer Internships in December 2026 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placement Assistance Courses Online Degrees Universal AI by MIT Open Learning Contact Us Register - As a Student Register - As an Employer Login Sign up offer Sign up now to unlock FREE AI Career Guide worth ₹599 Custom job alerts delivered to your inbox By signing up, you agree to our Terms and Conditions and Privacy Policy . Sign up with Google OR Sign up with Email Filters Profile Location Work from home Part-time Desired minimum monthly stipend (₹) ₹ 2000 ₹ 4000 ₹ 6000 ₹ 8000 ₹ 10000 View more filters Starting from (or after) d M' y Max. duration (months) 1 Months 2 Months 3 Months 4 Months 6 Months 12 Months 24 Months 36 Months Internships with job offer Fast response Early applicant Internships for women Clear All Apply Keyword Search Home Internships Filters As per my preferences Profile Location Work from home Part Time Stipend Salary Experience As per my preferences Profile Location Work from home Part Time Stipend Salary Experience All Filters Save this search as alert 5590 Total Internships Latest Summer Internships Save this search as alert Filters Profile Engineering Business/MBA Computer Science Humanities Media Creative Writing Graphic Design Finance Civil Engineering Chemical Engineering Location Mumbai Bangalore Delhi Hyderabad Pune Chennai Kolkata Ahmedabad Work from home Part-time Desired minimum monthly stipend (₹) 0 2K 4K 6K 8K 10K View more filters Starting from"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: Internshala Internship Listings"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "source_id": "internshala",
-    "source_authority": "discovery_platform",
-    "change_hash": "592c30aa8702a7462fbb05748be76ca893a0c5a7ed6ff60b65efc00963cf076b",
-    "previous_change_hash": "abef6fd164743100d9951fd28dae741576d0958d82ae2d03a6c9d6bb680a9b70",
-    "change_detected_at": "2026-12-30T03:50:12Z",
-    "change_summary": "5590 Internships in India - Paid Summer Internships in December 2026 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placem",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:internshala",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-29T01:19:35Z",
-    "last_seen_at": "2026-12-30T03:51:07Z",
-    "next_retry_at": "2026-12-30T03:51:07Z"
   },
   {
     "url": "https://innovateindia.mygov.in/",
@@ -5565,9 +5485,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5590,9 +5510,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5615,9 +5535,9 @@
     "_queue_key": "search:https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5890,38 +5810,259 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-30T10:45:53Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-30T10:45:53Z"
   },
   {
-    "url": "https://internship.aicte-india.org/",
-    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+    "url": "https://www.alcedoinfo.com/blog/scholarships-for-engineering-students",
+    "title": "Scholarships for Engineering Students 2026–27: Apply | alcedo",
     "snippets": [
-      "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of Maharashtra Internship Find your thing All Internships Every live opening across Bharat Remote & Hybrid Work from your hostel room Highest Stipend Best-paid postings first Closing This Week Apply before the gate shuts Browse by State Pick your state, then your district AI / ML & Data The most-applied domain of 2026 Flagship national missions & state portals Indian Army Internship Cyber defence & engineering cell TULIP Smart Cities Internship Ministry of Housing & Urban Affairs CPWD Internship Central Public Works Department — MoHUA National Highways Authority of India Internship NHAI — MoRTH Highways & Infrastructure Panchayati Raj & Rural Internship 2.5 Lakh Gram Panchayats & Jal Jeevan AMRUT 2.0 Water Mission Internship MoHUA Urban Water & Sanitation Mission C-DAC Dashboard Internships via C-DAC, NIELIT & ERNET MoRTH Road Transport Internship Road safety, VAHAN & green mobility Land Ports Authority Internship Integrated Check Posts & border trade Government of Maharashtra Internship Higher & Technical Education Dept (HTED) Internship Report 2025-26 National placement & state metrics Selected Interns Meet who made it this season Impact Reports Placement data, state by state Amrit Sarovar Geotagged Submissions Interactive GIS Water Conservation Map AMRUTAM 2.0 Pin Well Login Well Management Web Admin Portal AICTE Super Admin National Governance & Employer KYC Desk State Admin De"
+      "# Scholarships for Engineering Students in India: Eligibility and Application Guide (2026–27) ## Scholarships for engineering students: quick comparison | Scheme | Key eligibility | Financial assistance | 2026–27 status | |---|---|---|---| | Reliance Foundation UG | Eligible first-year full-time degree students; merit and means | Up to ₹2 lakh over degree | Closed for 2026–27 | | Foundation For Excellence (FFE) | First-year professional degree students meeting rank and financial criteria | Varies by programme | Check sponsor's current listing | [...] ## How to find a private scholarship for engineering students ### Reliance Foundation Undergraduate Scholarship The 2026–27 intake is closed on the sponsor's official scheme page. It offered selected undergraduate students up to ₹2 lakh across the degree, not ₹2 lakh every year. Published criteria included resident Indian citizenship, at least 60% in Class 12, first-year full-time undergraduate enrolment, a household income below ₹15 lakh"
+    ],
+    "published_at": "Sun, 27 Dec 2026 02:29:35 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India merit need based college scholarship undergraduate engineering students 2027 official"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.alcedoinfo.com/blog/scholarships-for-engineering-students",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
+    "next_retry_at": "2026-12-30T21:24:35Z"
+  },
+  {
+    "url": "https://scholarlify.com/b/65/engineering-scholarships-india",
+    "title": "Engineering Scholarships India 2026-27: AICTE, CSIR, Tata, Infosys and More — Apply After JEE Results | Scholarlify",
+    "snippets": [
+      "# Engineering Scholarships India 2026-27: AICTE, CSIR, Tata, Infosys and More — Apply After JEE Results The Central Sector Scheme of Scholarships for College and University Students under the National Scholarship Portal is specifically targeted at merit students from low-income families. Eligibility: Students who scored above the 80th percentile in Class 12 board exams. Family income must be below Rs 4.5 lakh per annum. This includes students in BTech programmes at recognised institutions. [...] The Infosys Foundation runs a scholarship programme for students from underprivileged backgrounds who have secured admission to engineering or technology programmes. Eligibility: Students from families with annual income below Rs 3 lakh. Must be enrolled in an accredited engineering institution. Female students and students from rural areas are given preference. Benefit: Financial support to cover tuition and living expenses. [...] The Sitaram Jindal Foundation scholarship is a well-established"
+    ],
+    "published_at": "Tue, 23 Jun 2026 00:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India merit need based college scholarship undergraduate engineering students 2027 official"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://scholarlify.com/b/65/engineering-scholarships-india",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
+    "next_retry_at": "2026-12-30T21:24:35Z"
+  },
+  {
+    "url": "https://www.indiansarkarijobs.com/2026/12/upcoming-scholarships-2027.html",
+    "title": "Upcoming Scholarships 2027 - Latest Government and Private Scholarships | Indian Sarkari Jobs",
+    "snippets": [
+      "# Upcoming Scholarships 2027 in India ## 3. Government Scholarships 2027 in India ### 3.2 AICTE Pragati Scholarship Scheme Financial assistance: Up to ₹50,000 per year under the applicable scheme guidelines. The scholarship is useful for eligible students studying engineering and other approved technical programmes. It is not a general scholarship for every undergraduate course. Check AICTE Pragati Scholarship ### 3.3 AICTE Saksham Scholarship Scheme AICTE Saksham Scholarship Scheme provides educational support to eligible specially abled students pursuing approved technical diploma or degree programmes."
     ],
     "published_at": null,
     "providers": [
-      "OfficialSourceMonitor"
+      "Tavily"
     ],
     "queries": [
-      "Changed page: AICTE National Internship Portal"
+      "India merit need based college scholarship undergraduate engineering students 2027 official"
     ],
-    "query_category": "research",
-    "force_recheck": true,
-    "source_id": "aicte-home",
-    "source_authority": "official",
-    "change_hash": "4a4c1679c691ce71edc94c20e95ea3ebcc46cc2c6dcebde4ac291cfb2767692d",
-    "previous_change_hash": "99fb93201bb9a7a94905bac357860235b380f159047bed94bdf4365b5644d561",
-    "change_detected_at": "2026-12-30T13:15:03Z",
-    "change_summary": "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of M",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:aicte-home",
+    "query_category": "scholarships",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.indiansarkarijobs.com/2026/12/upcoming-scholarships-2027.html",
     "status": "queued",
     "attempts": 0,
-    "first_seen_at": "2026-12-30T13:15:09Z",
-    "last_seen_at": "2026-12-30T13:15:09Z",
-    "next_retry_at": "2026-12-30T13:15:09Z"
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
+    "next_retry_at": "2026-12-30T21:24:35Z"
+  },
+  {
+    "url": "https://luma.com/63dhl25w",
+    "title": "Innovashtra 2027 – National Campus Ambassador Programme · Luma",
+    "snippets": [
+      "# ​Innovashtra 2027 – National Campus Ambassador Programme ## ​🌟 What's in It for You? ​The programme is designed to provide meaningful opportunities for personal and professional growth. - ​Represent your institution within a national innovation ecosystem. - ​Develop leadership, communication, marketing and community-building skills. - ​Connect with student leaders from colleges and universities across India. - ​Expand your professional and entrepreneurial network. [...] ## ​👥 Who Can Apply? ​Students from all academic disciplines, institutions, cities and states across India are encouraged to apply. ​Previous leadership or campus ambassador experience is appreciated but not mandatory. We value enthusiasm, commitment, creativity and the willingness to take initiative. ## ​🏆 Innovashtra 2027 – National Innovation Hackathon ​Round 1 – National Online Hackathon 📅 20 February 2027, 10:00 AM IST to 21 February 2027, 5:30 PM IST 🌐 Mode: Online [...] ## ​🇮🇳 Your Campus. Your Leadership. Your"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India campus ambassador student partner campus leader programme applications 2027 official technology"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://luma.com/63dhl25w",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
+    "next_retry_at": "2026-12-30T21:24:35Z"
+  },
+  {
+    "url": "https://campus.mygov.in/",
+    "title": "Welcome to the MyGov Campus Ambassador Program – An opportunity to become representatives of New India",
+    "snippets": [
+      "logo cmplogo 13735 Total number of Ambassadors Ambassadors 16 No of Universities/Colleges in the Campus Ambassador Program Campus Ambassador Program 24223 Total Referrals Program Welcome to the MyGov Campus Ambassador Program, the only campus program that will provide you an opportunity to become representatives of New India. Start Date & Time 01/12/2026 12:00 am End Date & Time 11/12/2026 11:00 pm Start Date & Time 02/12/2026 9:00 pm End Date & Time 15/12/2026 10:00 pm"
+    ],
+    "published_at": "Tue, 24 Nov 2026 08:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India campus ambassador student partner campus leader programme applications 2027 official technology"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://campus.mygov.in/",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
+    "next_retry_at": "2026-12-30T21:24:35Z"
+  },
+  {
+    "url": "https://www.indiascienceandtechnology.gov.in/internships/techfest-college-ambassador-program-2026",
+    "title": "Techfest College Ambassador Program 2026 | India Science, Technology & Innovation - ISTI Portal",
+    "snippets": [
+      "# Techfest College Ambassador Program 2026 | | | | --- | --- | | About: | A national-level leadership and campus empowerment initiative by Techfest, IIT Bombay. Selected student leaders serve as the official face of the festival on their campuses, executing weekly leadership tasks and moving through a gamified progression hierarchy (Bronze → Silver → Gold → Diamond). The program offers opportunities to work on real-world corporate projects, attend career-building sessions with industry experts, and earn prestigious completion [...] | Eligibility: | Must be a regular student enrolled in a recognized higher education institution who possesses strong communication skills, leadership potential, and an interest in promoting science and technology initiatives. Selection is based on application credentials and campus reach. | | Area: | Science, Technology | | Target Group: | Academia, Under-Graduates, Students, Post-Graduation |"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India campus ambassador student partner campus leader programme applications 2027 official technology"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.indiascienceandtechnology.gov.in/internships/techfest-college-ambassador-program-2026",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
+    "next_retry_at": "2026-12-30T21:24:35Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=nKewTi9Qm40",
+    "title": "Elon Musk’s Grok Is Looking for YOU! 🤯 Become a Student Ambassador | FREE Swags & San Francisco Trip",
+    "snippets": [
+      "# Elon Musk’s Grok Is Looking for YOU! 🤯 Become a Student Ambassador / FREE Swags & San Francisco Trip 🤖 The Grok Campus Leads Program 2027 (Spring Cohort) is now accepting applications from university students who are passionate about Artificial Intelligence, technology, innovation, leadership, and community building. 🎁 BENEFITS FOR SELECTED CAMPUS LEADS [...] 🎓 WHO CAN APPLY? Current university students who are passionate about AI, technology, leadership, and building student communities. Applicants should be comfortable organizing events, connecting with fellow students, and contributing to their campus ecosystem. 📅 IMPORTANT APPLICATION DATES 🟢 Applications Open: December 14, 2026 🔴 Application Deadline: January 5, 2027 🎯 Cohort: Spring 2027 🔗 OFFICIAL WEBSITE & APPLICATION 🌐 Official Grok Campus Leads Website: 📝 Direct Application Form: [...] ## Transcript So all campus leads are eligible to participate in both the cohorts. Expect a commitment of five hours per week. So per week i"
+    ],
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "student developer ambassador campus expert student community programme applications 2027 official"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.youtube.com/watch?v=nKewTi9Qm40",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
+    "next_retry_at": "2026-12-30T21:24:35Z"
+  },
+  {
+    "url": "https://www.ukcisa.org.uk/our-work/student-ambassador-programme-apply",
+    "title": "Student Ambassador Programme: apply",
+    "snippets": [
+      "Call the UKCISA student advice helpline, Monday-Friday from 13.00 to 16.00. # Student Ambassador Programme: apply Applications are now open for the 2027-2028 Programme. The deadline to apply is 9:00 AM (UK time) on Monday 26 October 2026. [...] ## About the Programme Read through the information below to understand more about what the Programme entails and how to apply. Applications for the 2027-28 Programme closed at 9am on Monday 26 October 2026. As a #WeAreInternational Student Ambassador, you will join a team of ambassadors and help the UK deliver a world-class international student experience. Together, you will share responsibility to engage in activities relating to four main areas: [...] ### The application process ##### Stage 3 – Join the #WeAreInternational Student Ambassador Programme! After the interviews, we will make our final decision on who will become #WeAreInternational Student Ambassadors. Once confirmed, you will be expected to prepare to take part in training and d"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "student developer ambassador campus expert student community programme applications 2027 official"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.ukcisa.org.uk/our-work/student-ambassador-programme-apply",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
+    "next_retry_at": "2026-12-30T21:24:35Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal",
+    "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+    "snippets": [
+      "Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored on the desktop. Previously, reaching services such as Amazon S3 or Amazon CloudWatch meant creating IAM users and distributing access keys to each desktop. With IAM roles, applications, scripts, and the AWS Command Line Interface (CLI) and software development kits (SDKs) use temporary credentials from the role automatically, with no profile or additional configuration. Roles can be set at the directory level, where every WorkSpace in the directory inherits the role by default, or on an individual WorkSpace, where the role overrides the directory role. Administrators can give a whole fleet the same permissions, or give specific desktops different ones. Roles can be created in the WorkSpaces"
+    ],
+    "published_at": "Tue, 29 Dec 2026 17:10:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
+    "next_retry_at": "2026-12-30T21:24:35Z"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "snippets": [
+      "When you give several coding agents work in the same repository, you may hear yourself ask some familiar questions: How do I keep changes separate? Who checks the work? And what happens when everyone tries to push at once? As the content manager of the GitHub Blog, I have a front-row seat to what's happening at GitHub and what you all are most interested in exploring. I saw these questions run through some of our most-read stories of 2026. You read about how agents remember what they learn and when it helps to get a second opinion. You also explored Git and Git architecture. Lots of readers returned to the basics. Grab a hot beverage and a warm blanket, then let's dig into the stories that stood out this year. Bring an agent into your app or repository If you're building a tool of your own, the GitHub Copilot SDK lets you give it an agent that can plan a task, call tools, and edit files."
+    ],
+    "published_at": "Wed, 30 Dec 2026 16:00:00 +0000",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: GitHub Blog"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2026-12-30T21:24:35Z",
+    "next_retry_at": "2026-12-30T21:24:35Z"
   }
 ]

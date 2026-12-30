@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T13:15:03Z",
+  "updated_at": "2026-12-30T21:24:35Z",
   "discovery": {
-    "ran_at": "2026-12-30T10:45:53Z",
+    "ran_at": "2026-12-30T21:24:35Z",
     "queries_requested": 6,
-    "query_rotation_slot": 41634,
+    "query_rotation_slot": 41635,
     "query_categories": [
       "events",
       "leadership",
+      "learning",
+      "opensource",
       "scholarships"
     ],
     "query_sources": [
@@ -15,13 +17,13 @@
       "unstop"
     ],
     "unstop_search_queries_requested": 2,
-    "unstop_result_urls": 10,
+    "unstop_result_urls": 7,
     "search_provider_calls_succeeded": 6,
     "feed_items_found": 24,
-    "unique_candidates_found": 53,
-    "new_queue_items": 11,
+    "unique_candidates_found": 50,
+    "new_queue_items": 10,
     "queue_processed": 4,
-    "queue_remaining": 235,
+    "queue_remaining": 242,
     "new_page_scrape_attempts": 4,
     "new_pages_scraped": 4,
     "ai_extraction_attempts": 4,
@@ -29,11 +31,11 @@
     "llm_provider_counts": {
       "OpenRouter": 4
     },
-    "new_review_leads": 2,
-    "update_review_leads": 2,
-    "non_opportunities": 2,
+    "new_review_leads": 3,
+    "update_review_leads": 1,
+    "non_opportunities": 1,
     "skipped": 0,
-    "pending_total": 48,
+    "pending_total": 51,
     "errors": []
   },
   "source_monitor": {
@@ -549,9 +551,9 @@
     "note": "Expired or stale records are hidden from public results until a human re-verifies them."
   },
   "queue": {
-    "total": 236,
-    "queued": 233,
-    "retry_wait": 3,
+    "total": 242,
+    "queued": 240,
+    "retry_wait": 2,
     "manual_review": 0
   },
   "source_summary": {
