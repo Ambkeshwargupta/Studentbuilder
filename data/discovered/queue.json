@@ -5376,17 +5376,17 @@
     "force_recheck": true,
     "source_id": "innovate-india",
     "source_authority": "official",
-    "change_hash": "98ffa343589b9a16264d1f0fd326e410c88c09d1fae9dc84d0952f065d76402b",
-    "previous_change_hash": "5f7f61f1066816e35916b655023331798777b8c7bbb81cd88c00f55dbc4521b5",
-    "change_detected_at": "2026-12-29T14:03:03Z",
+    "change_hash": "90c83feed06a4d531760c5660c387c6d963727f95cc128c080e72d6d5518e0f5",
+    "previous_change_hash": "98ffa343589b9a16264d1f0fd326e410c88c09d1fae9dc84d0952f065d76402b",
+    "change_detected_at": "2026-12-30T22:59:59Z",
     "change_summary": "Innovate India GOVERNMENT OF INDIA Skip to main content English हिन्दी - Hindi অসমীয়া - Assamese বাংলা - Bengali ગુજરાતી - Gujarati ಕನ್ನಡ - Kannada മലയാളം - Malayalam मराठी - Marathi ଓଡ଼ିଆ - Odia ਪੰਜਾਬੀ - Punjabi தமிழ் - Tamil తెలుగు - Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Text Spacing Others Big Cursor Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram MyGov Linkedin MyGov Whatsapp Latest INITIATIVES Select Ministry -- Select Ministry -- Department of Atomic Energy Ministry of Agriculture and Farmers Welfare ",
     "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
     "_queue_key": "monitor:innovate-india",
-    "status": "retry_wait",
+    "status": "queued",
     "attempts": 1,
     "first_seen_at": "2026-12-29T14:03:33Z",
-    "last_seen_at": "2026-12-29T14:03:33Z",
-    "next_retry_at": "2026-12-30T21:50:30Z",
+    "last_seen_at": "2026-12-30T23:00:27Z",
+    "next_retry_at": "2026-12-30T23:00:27Z",
     "last_error": "Extraction: RuntimeError: OpenRouter failed: OpenRouter extraction failed: google/gemma-4-26b-a4b-it:free: RuntimeError: HTTP 429 from openrouter.ai: {\"error\":{\"message\":\"Provider returned error\",\"code\":429",
     "last_attempt_at": "2026-12-29T21:50:30Z"
   },
@@ -6064,5 +6064,121 @@
     "first_seen_at": "2026-12-30T21:24:35Z",
     "last_seen_at": "2026-12-30T21:24:35Z",
     "next_retry_at": "2026-12-30T21:24:35Z"
+  },
+  {
+    "url": "https://www.mygov.in/home/do",
+    "title": "Task | MyGov",
+    "snippets": [
+      "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram MyGov Linkedin MyGov Whatsapp Search by Title All Categories Do/Tasks Discuss Poll/Survey Blog Talk Quiz Prime Campaigns Pledge Podcast Media Periodicals X Recent Searches Close Groups Do/Tasks Discuss Poll/Survey Blog Talk Quiz MG Prime Campaigns Pledge Podcast Media Periodicals ✦ Beyond Engagement Real Impact Andaman & Nicobar Islands Arunachal Pradesh Assam Chandigarh Chhattisgarh Dadra and Nagar Haveli and Daman and Diu Goa Gujarat Haryana Himachal Pradesh Jammu And Kashmir Jharkhand Karnataka Ladakh Madhya Pradesh Maharashtra Manipur Mizoram Nagaland Rajasthan Tamil Nadu Tripura Uttar Pradesh Uttarakhand Lakshadweep Odisha Puducherry Sikkim ✦ From State to Nation Together Blog Campus Innovate India Pledge Quiz Saathi Self4Society Transforming India PM Events ✦ Explore What Matters In One Place MyGov: An Overview Associate with MyGov Work at MyGov Circulars Pulse Newsletter Tenders Weekly Newsletter Meity Dashboard Sectors Skills Area of Interest Age Group National Events Archive Sites ✦ Knowledge for Every Citizen Contact Us FAQ Feedback Help Link To Us Public Grievance Site Map Terms & Conditions Usage of Aadhaar Web Information Manager ICC MyGov Social Points and Badges Website Policies ✦ Your Feedback Matters Together, Let's Engage In Good Governance Login/Register Group Autonomous Bodies Bhabha Atomic Research Centre Constitutional Bodies Honourable Judicial Bodies of "
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitor"
+    ],
+    "queries": [
+      "Changed page: MyGov Official Tasks and Competitions"
+    ],
+    "query_category": "events",
+    "force_recheck": true,
+    "source_id": "mygov-task",
+    "source_authority": "official",
+    "change_hash": "54c110614db8a6ad880cf25987f4e1ef46f161cec78359d61a2fee02bbd75272",
+    "previous_change_hash": "905a2b4cece76c4f8269e331501f589033024f7cc05d23bc70d3a9ccdf2baaac",
+    "change_detected_at": "2026-12-30T22:59:59Z",
+    "change_summary": "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram ",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
+    "_queue_key": "monitor:mygov-task",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-30T23:00:23Z",
+    "last_seen_at": "2026-12-30T23:00:23Z",
+    "next_retry_at": "2026-12-30T23:00:23Z"
+  },
+  {
+    "url": "https://www.csir.res.in/",
+    "title": "CSIR Announcements",
+    "snippets": [
+      "पेंशनर्स कॉर्नर कर्मचारी कॉर्नर खोज साइट मैप स्क्रीन रीडर एक्सेस मुख्य सामग्री पर जाएं A- A A+ A A English Hindi वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research विज्ञान एवं प्रौद्योगिकी मंत्रालय Ministry of Science & Technology सीएसआईआर में आपका स्वागत है Welcome to CSIR वेबसाइट में प्रवेश करने के लिए अपनी पसंदीदा भाषा का चयन करें Select your Preferred Language to Enter the Website हिन्दी English वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research वैज्ञानिक और औद्योगिक अनुसंधान विभाग Department of Scientific and Industrial Research (विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार) Ministry of Science & Technology, Govt. of India मुख्य पृष्ठ हमारे बारे में सीएसआईआर के बारे में विजन और मिशन प्रोफ़ाइल संगठनात्मक संरचना सीएसआईआर नेटवर्क मानचित्र सीएसआईआर लीडर्स सीएसआईआर डायरेक्टरी विज्ञान, प्रौद्योगिकी एवं नवोन्‍मेष प्रबन्‍धन संरचना केन्‍द्रीय येाजना निदेशालय सीपीडी का मैंडेट एवं गतिविधियाँ अधिकारियों और कर्मचारियों का विवरण नवोन्‍मेष प्रबन्‍धन निदेशालय आईएमडी का मैनडेट निदेशालय के कर्मचारियों का विवरण आईएमडी की गतिविधियां एचसीपी और एमएलपी परियोजनाएं मिशन मोड प्रोजेक्ट फास्ट ट्रैक अनुवाद और फास्ट ट्रैक व्यावसायीकरण परियोजनाएं नवाचार संरक्षण इकाई (आईपीयू) प्रौद्योगिकी प्रबंधन निदेशालय सूचना उत्पाद अनुसंधान एवं विकास यूनिट (यूआरडीआईपी) सीएसआईआर-अंतर्राष्‍ट्रीय विज्ञान एवं प्रौद्योगिकी कार्य निदेशालय इस्‍टैड के बारे में सीएसआईआर-इस्‍टैड फॉर्म अक्सर पूछे जाने वाले प्रश्न/कार्यालय ज्ञापन/प्रक्रियात्मक जानकारी सामान्य प्रश्न इस्‍टैड की प्रक्रियात्मक जानकारी अंतर्राष्ट्रीय सहयोग से संबंधित ओएम अंतर्राष्ट्रीय अनुसंधान एवं विकास अद्यतन प्रस्तावों के लिए कॉल/घोषणाएँ टीम इस्‍टैड और निर्देशिका साइंस डिप्लोमेसी जर्नल सीएसआईआर आउटरीच विज्ञान संचार और प्रसार निदेशालय (एससीडीडी) एससीडीडी का अधिदेश अधिकारियों और कर्मचारियों का विवरण महानिदेशक के कार्यकारी निदेशालय सीएसआईआर-इनोवेशन कॉम्प्लेक्स मुंबई (सी-आईसीएम) CSIR – Business Development Group About CSIR-BDG Activities of CSIR-BDG Advantage of CSIR-BDG सीएसआईआर वार्षिक लेखा वार्षिक विवरण सीएसआईआर वार्षिक अनुदान/बजट पूर्व निदेशक जेनरल सामान्य प्रश्न शोक सन्देश नियम और विनियम तथा उपविधियाँ सीएसआईआर - एमबीएसए बुकिंग आर एंड डी गतिविधियॉ और आउटपुट सीएसआईआर थीम डायेरेक्टोरेट्"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitor"
+    ],
+    "queries": [
+      "Changed page: CSIR Announcements"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "source_id": "csir",
+    "source_authority": "official",
+    "change_hash": "23938e5bfa6c272f8aa1f7d8d16c30ffc012b69c69c8ecf994fe41984471f7ad",
+    "previous_change_hash": "bcaf08ebed396f131153cc6e081fba84c98b929213fa8ed67bd7020ee8c3629f",
+    "change_detected_at": "2026-12-30T22:59:59Z",
+    "change_summary": "पेंशनर्स कॉर्नर कर्मचारी कॉर्नर खोज साइट मैप स्क्रीन रीडर एक्सेस मुख्य सामग्री पर जाएं A- A A+ A A English Hindi वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research विज्ञान एवं प्रौद्योगिकी मंत्रालय Ministry of Science & Technology सीएसआईआर में आपका स्वागत है Welcome to CSIR वेबसाइट में प्रवेश करने के लिए अपनी पसंदीदा भाषा का चयन करें Select your Preferred Language to Enter the Website हिन्दी English वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research वैज्ञानिक और औद्योगिक अनुसंधान विभाग Department of Scientific and Industrial Research (विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार) Ministry of Science & Technology, Govt. of India मुख्य पृष्ठ हमारे बारे में सीएसआईआर के बारे में विजन और मिशन प्रोफ़ाइल संगठनात्मक संरचना सीएसआईआर न",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
+    "_queue_key": "monitor:csir",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-30T23:00:59Z",
+    "last_seen_at": "2026-12-30T23:00:59Z",
+    "next_retry_at": "2026-12-30T23:00:59Z"
+  },
+  {
+    "url": "https://devfolio.co/hackathons",
+    "title": "Hackathons | Devfolio",
+    "snippets": [
+      "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons HorizonFest 2027 Hackathon Theme No Restrictions Offline Open Starts 01/01/27 Apply now Hack Nexus 2027 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 24/01/27 Apply now GOA BUILDATHON 27 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 16/01/27 Apply now Techacks 5.0 Hackathon Theme AI HealthTech Hardware + 1000 participating Offline Open Starts 15/01/27 Apply now Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now UEC BuildFest Hackathon 2027 Hackathon Theme No Restrictions Online Open Live Apply now HACK 6.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Apply now Incursion of Coders -Hackathon (8 Hour) Hackathon Theme No Restrictions Offline Open Starts 04/01/27 Apply now Startup Sengal 2027 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 06/01/27 Apply now Makeathon 9.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 30/01/27 Apply now Flat Hack Hackathon Theme No Restrictions Offline Open Starts 09/01/27 Apply now SKYVEX'27 Hackathon Theme AI HealthTech + 250 participating Online Open Live Apply now PeakHacks 2027 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 16/01/27 Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 Apply now Convergence-1.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 05/02/27 Apply now Electrothon 9.0 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 05/03/27 Apply now DevNexus Vidisha Hackathon Theme No Restrictions Offline Open Starts 24/01/27 Apply now Minefesto 2K27 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 20/02/27 Apply now doubleSlash 5.0 Hackathon Theme No Restrictions + 250 participating Offline Open Starts 27/02/27 Apply now HackTU 8.0 Hackathon Theme No Restrictions + 250 participating Offline Open "
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitor"
+    ],
+    "queries": [
+      "Changed page: Devfolio Hackathons"
+    ],
+    "query_category": "events",
+    "force_recheck": true,
+    "source_id": "devfolio",
+    "source_authority": "discovery_platform",
+    "change_hash": "b47117a76ac1cf94cbe0270e7f478292349dfa58f66dd9958ea94f171b0d70e2",
+    "previous_change_hash": "72a69f72cc0c15f43c702f8afaa0420a589a6297b329cc008a9a3a9333138981",
+    "change_detected_at": "2026-12-30T22:59:59Z",
+    "change_summary": "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons HorizonFest 2027 Hackathon Theme No Restrictions Offline Open Starts 01/01/27 Apply now Hack Nexus 2027 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 24/01/27 Apply now GOA BUILDATHON 27 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 16/01/27 Apply now Techacks 5.0 Hackathon Theme AI HealthTech Hardware + 1000 participating Offline Open Starts 15/01/27 Apply now Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now UEC BuildFest Hackathon 2027 Hackathon Theme No Restrictions Online Open Live Apply now HACK ",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
+    "_queue_key": "monitor:devfolio",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-30T23:01:12Z",
+    "last_seen_at": "2026-12-30T23:01:12Z",
+    "next_retry_at": "2026-12-30T23:01:12Z"
+  },
+  {
+    "url": "https://internshala.com/internships",
+    "title": "5549 Internships in India - Paid Summer Internships in December 2026",
+    "snippets": [
+      "5549 Internships in India - Paid Summer Internships in December 2026 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placement Assistance Courses Online Degrees Universal AI by MIT Open Learning Contact Us Register - As a Student Register - As an Employer Login Sign up offer Sign up now to unlock FREE AI Career Guide worth ₹599 Custom job alerts delivered to your inbox By signing up, you agree to our Terms and Conditions and Privacy Policy . Sign up with Google OR Sign up with Email Filters Profile Location Work from home Part-time Desired minimum monthly stipend (₹) ₹ 2000 ₹ 4000 ₹ 6000 ₹ 8000 ₹ 10000 View more filters Starting from (or after) d M' y Max. duration (months) 1 Months 2 Months 3 Months 4 Months 6 Months 12 Months 24 Months 36 Months Internships with job offer Fast response Early applicant Internships for women Clear All Apply Keyword Search Home Internships Filters As per my preferences Profile Location Work from home Part Time Stipend Salary Experience As per my preferences Profile Location Work from home Part Time Stipend Salary Experience All Filters Save this search as alert 5549 Total Internships Latest Summer Internships Save this search as alert Filters Profile Engineering Business/MBA Computer Science Humanities Media Creative Writing Graphic Design Finance Civil Engineering Chemical Engineering Location Mumbai Bangalore Delhi Hyderabad Pune Chennai Kolkata Ahmedabad Work from home Part-time Desired minimum monthly stipend (₹) 0 2K 4K 6K 8K 10K View more filters Starting from"
+    ],
+    "published_at": null,
+    "providers": [
+      "OfficialSourceMonitor"
+    ],
+    "queries": [
+      "Changed page: Internshala Internship Listings"
+    ],
+    "query_category": "research",
+    "force_recheck": true,
+    "source_id": "internshala",
+    "source_authority": "discovery_platform",
+    "change_hash": "29230e2fdade585e3d2422055e55fed4a8e17528e3494d3c8f45545a66385695",
+    "previous_change_hash": "592c30aa8702a7462fbb05748be76ca893a0c5a7ed6ff60b65efc00963cf076b",
+    "change_detected_at": "2026-12-30T22:59:59Z",
+    "change_summary": "5549 Internships in India - Paid Summer Internships in December 2026 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placem",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
+    "_queue_key": "monitor:internshala",
+    "status": "queued",
+    "attempts": 0,
+    "first_seen_at": "2026-12-30T23:01:19Z",
+    "last_seen_at": "2026-12-30T23:01:19Z",
+    "next_retry_at": "2026-12-30T23:01:19Z"
   }
 ]
