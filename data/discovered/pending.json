@@ -1,5 +1,176 @@
 [
   {
+    "id": "0663bba4d38917b0",
+    "title": "TATA CRUCIBLE 2026 Campus Quiz",
+    "organization": "Tata Group",
+    "description": "Participate now to win ₹2.5 Lakh cash prize and other rewards! All college student eligible Tata group internship",
+    "category": "events",
+    "programme_type": "quiz",
+    "eligibility": "All college student eligible",
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": "₹2.5 Lakhs Cash Prize",
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://internshala.com/tata-crucible-campus-quiz?utm_source=logged_out_ribbon",
+    "source_url": "https://internshala.com/internships",
+    "source_domain": "internshala.com",
+    "source_authority": "discovery_platform",
+    "source_page_title": "5550 Internships in India - Paid Summer Internships in December 2026",
+    "published_at_from_search": null,
+    "lead_completeness_score": 70,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Third-party discovery platform: locate and confirm the original organiser announcement.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "TATA CRUCIBLE 2026",
+        "source_url": "https://internshala.com/internships"
+      },
+      {
+        "field": "organization",
+        "quote": "Tata Group",
+        "source_url": "https://internshala.com/internships"
+      },
+      {
+        "field": "eligibility",
+        "quote": "All college student eligible",
+        "source_url": "https://internshala.com/internships"
+      },
+      {
+        "field": "stipend_or_benefit",
+        "quote": "₹2.5 Lakhs Cash Prize",
+        "source_url": "https://internshala.com/internships"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://internshala.com/tata-crucible-campus-quiz?utm_source=logged_out_ribbon",
+        "source_url": "https://internshala.com/internships"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: Internshala Internship Listings"
+    ],
+    "first_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_checked_at": "2026-12-31T21:24:33Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "internshala",
+    "change_detected_at": "2026-12-31T13:32:29Z",
+    "change_summary": "5663 Internships in India - Paid Summer Internships in December 2026 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placem",
+    "previous_change_hash": "29230e2fdade585e3d2422055e55fed4a8e17528e3494d3c8f45545a66385695",
+    "current_change_hash": "de4975eb9c3b23924a303c4ddade933d42a1c4ab9c4f4654d84573af2cd4cd20",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
+    "id": "8372e55cdfd97a11",
+    "title": "Innerve 11.0",
+    "organization": "Devfolio",
+    "description": "Hackathon Theme No Restrictions +1000participating Offline Open Starts 29/01/27",
+    "category": "events",
+    "programme_type": "hackathon",
+    "eligibility": null,
+    "academic_year": null,
+    "location": "Offline",
+    "mode": "offline",
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": "29/01/27",
+    "closing_date": null,
+    "application_url": "https://innerve-11.devfolio.co/",
+    "source_url": "https://devfolio.co/hackathons",
+    "source_domain": "devfolio.co",
+    "source_authority": "discovery_platform",
+    "source_page_title": "Hackathons | Devfolio",
+    "published_at_from_search": null,
+    "lead_completeness_score": 63,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Third-party discovery platform: locate and confirm the original organiser announcement.",
+      "Eligibility is not explicit in the extracted page evidence."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "Open",
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Innerve 11.0",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "location",
+        "quote": "Offline",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "mode",
+        "quote": "Offline",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "opening_date",
+        "quote": "Starts 29/01/27",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://innerve-11.devfolio.co/",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "status_claim",
+        "quote": "Open",
+        "source_url": "https://devfolio.co/hackathons"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: Devfolio Hackathons"
+    ],
+    "first_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_checked_at": "2026-12-31T21:24:33Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "devfolio",
+    "change_detected_at": "2026-12-31T13:32:29Z",
+    "change_summary": "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons HorizonFest 2027 Hackathon Theme No Restrictions Offline Open Starts 01/01/27 Apply now Hack Nexus 2027 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 24/01/27 Apply now Techacks 5.0 Hackathon Theme AI HealthTech Hardware + 1000 participating Offline Open Starts 15/01/27 Apply now GOA BUILDATHON 27 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 16/01/27 Apply now Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now HACK 6.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Ap",
+    "previous_change_hash": "b47117a76ac1cf94cbe0270e7f478292349dfa58f66dd9958ea94f171b0d70e2",
+    "current_change_hash": "2060b2466beed1da57f18614b3a56662c2a5c91449d2a3621d3e911d4fb82a42",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
     "id": "322b0f69f174061a",
     "title": "TATA CRUCIBLE 2026",
     "organization": "Tata Group",
@@ -210,9 +381,9 @@
       "Madhya Pradesh first year BTech engineering undergraduate internships research fellowships student programmes 2026-27 2027 official"
     ],
     "first_seen_at": "2026-12-30T21:24:35Z",
-    "last_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2026-12-31T21:24:33Z",
     "last_checked_at": "2026-12-30T21:24:35Z",
-    "seen_count": 1
+    "seen_count": 2
   },
   {
     "id": "77f50cb420285414",
@@ -2034,9 +2205,9 @@
       "site:cni.iisc.ac.in/opportunities/research-intern IISc Centre for Networked Intelligence research intern undergraduate application Summer 2027"
     ],
     "first_seen_at": "2026-12-26T09:59:14Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
+    "last_seen_at": "2026-12-31T21:24:33Z",
     "last_checked_at": "2026-12-26T09:59:14Z",
-    "seen_count": 2,
+    "seen_count": 3,
     "is_update_review": false,
     "is_initial_source_scan": true,
     "source_id": "iisc-cni-research-intern",
@@ -2709,9 +2880,9 @@
       "site:kriti.iitkgp.ac.in/programs/grishma IIT Kharagpur GRISHMA undergraduate summer research programme next cycle applications eligibility"
     ],
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
+    "last_seen_at": "2026-12-31T21:24:33Z",
     "last_checked_at": "2026-12-25T20:33:50Z",
-    "seen_count": 2,
+    "seen_count": 3,
     "is_update_review": false,
     "is_initial_source_scan": true,
     "source_id": "iitkgp-grishma",
