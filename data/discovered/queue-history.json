@@ -1,5 +1,41 @@
 [
   {
+    "url": "https://devfolio.co/hackathons",
+    "title": "Hackathons | Devfolio",
+    "outcome": "not_an_opportunity",
+    "processed_at": "2026-12-31T10:56:19Z",
+    "providers": [
+      "OfficialSourceMonitor"
+    ]
+  },
+  {
+    "url": "https://www.csir.res.in/",
+    "title": "CSIR Announcements",
+    "outcome": "not_an_opportunity",
+    "processed_at": "2026-12-31T10:56:19Z",
+    "providers": [
+      "OfficialSourceMonitor"
+    ]
+  },
+  {
+    "url": "https://www.mygov.in/home/do",
+    "title": "Task | MyGov",
+    "outcome": "not_an_opportunity",
+    "processed_at": "2026-12-31T10:56:19Z",
+    "providers": [
+      "OfficialSourceMonitor"
+    ]
+  },
+  {
+    "url": "https://innovateindia.mygov.in/",
+    "title": "Innovate India",
+    "outcome": "not_an_opportunity",
+    "processed_at": "2026-12-31T10:56:19Z",
+    "providers": [
+      "OfficialSourceMonitor"
+    ]
+  },
+  {
     "url": "https://www.freejobalert.com/articles/iit-indore-junior-research-fellow-jrf-recruitment-2026-3091179",
     "title": "IIT Indore Junior Research Fellow Recruitment 2026",
     "outcome": "review_lead_created",
