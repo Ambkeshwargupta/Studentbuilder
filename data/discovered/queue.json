@@ -1,55 +1,5 @@
 [
   {
-    "url": "https://sageuniversity.in/blogs/best-btech-colleges-madhya-pradesh",
-    "title": "Best B.Tech Colleges in Madhya Pradesh (2026): Top Engineering Colleges, Placements & Admission Guide",
-    "snippets": [
-      "# Best B.Tech Colleges in Madhya Pradesh (2026): Top Engineering Colleges, Placements & Admission Guide Madhya Pradesh is rapidly emerging as one of India’s most promising destinations for technical and engineering education. With the expansion of IT infrastructure, smart city projects, and industrial development, the demand for skilled engineers has significantly increased across the state. Cities such as Indore, Bhopal, Gwalior, and Jabalpur host some of the best B.Tech colleges in Madhya Pradesh, offering quality education, modern infrastructure, and strong placement opportunities. [...] ## Top 10 Best B.Tech Colleges in Madhya Pradesh (2026) Maulana Azad National Institute of Technology (MANIT) is one of the most prestigious engineering institutes in India. As a centrally funded NIT, it offers high-quality education, research opportunities, and excellent campus placements. 3. IET DAVV Indore The Institute of Engineering and Technology (IET DAVV) is a reputed government engineering"
-    ],
-    "published_at": null,
-    "providers": [
-      "Tavily"
-    ],
-    "queries": [
-      "Madhya Pradesh first year BTech engineering undergraduate internships research fellowships student programmes 2026-27 2027 official"
-    ],
-    "query_category": "research",
-    "_queue_key": "search:https://sageuniversity.in/blogs/best-btech-colleges-madhya-pradesh",
-    "status": "queued",
-    "attempts": 0,
-    "seen_count": 12,
-    "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-27T19:47:23Z",
-    "next_retry_at": "2026-12-23T09:09:47Z",
-    "query_sources": [
-      "general"
-    ]
-  },
-  {
-    "url": "https://admissioncore.com/colleges/amity-university-madhya-pradesh",
-    "title": "Amity University Madhya Pradesh Admission, Courses and Fees | AdmissionCore",
-    "snippets": [
-      "# Amity University Madhya Pradesh ## 📄 Admission 2026–27 ### Eligibility (B.Tech Computer Science and Engineering) View detailed admission process → ## 🏛 About the University Amity University Madhya Pradesh is an established Private University located in Gwalior, Madhya Pradesh, approved by the UGC. The institution offers comprehensive undergraduate, postgraduate, and research degrees across engineering, management, commerce, arts, and applied sciences. ✔ UGC-recognized Private University in Gwalior, Madhya Pradesh ✔ Comprehensive degree offerings from undergraduate to doctoral levels ✔"
-    ],
-    "published_at": null,
-    "providers": [
-      "Tavily"
-    ],
-    "queries": [
-      "Madhya Pradesh first year BTech engineering undergraduate internships research fellowships student programmes 2026-27 2027 official"
-    ],
-    "query_category": "research",
-    "_queue_key": "search:https://admissioncore.com/colleges/amity-university-madhya-pradesh",
-    "status": "queued",
-    "attempts": 0,
-    "seen_count": 13,
-    "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
-    "next_retry_at": "2026-12-23T09:09:47Z",
-    "query_sources": [
-      "general"
-    ]
-  },
-  {
     "url": "https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68",
     "title": "Skill Hackathon 2027: Dates, Prizes & Registration",
     "snippets": [
@@ -569,9 +519,9 @@
     "_queue_key": "search:https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -594,9 +544,9 @@
     "_queue_key": "search:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -619,9 +569,9 @@
     "_queue_key": "search:https://developers.googleblog.com/using-decision-models-with-a2ui",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -644,9 +594,9 @@
     "_queue_key": "search:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -669,9 +619,9 @@
     "_queue_key": "search:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -694,9 +644,9 @@
     "_queue_key": "search:https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -719,9 +669,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -744,9 +694,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -769,9 +719,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -794,9 +744,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -819,9 +769,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -844,9 +794,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1007,9 +957,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1032,9 +982,9 @@
     "_queue_key": "search:https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1057,9 +1007,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 28,
+    "seen_count": 29,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -2295,7 +2245,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student"
+      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student",
+      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2028 application call research paper student"
     ],
     "query_category": "events",
     "query_sources": [
@@ -2304,9 +2255,9 @@
     "_queue_key": "search:https://www.mpysc.in/guideline.php",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2320,7 +2271,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student"
+      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student",
+      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2028 application call research paper student"
     ],
     "query_category": "events",
     "query_sources": [
@@ -2329,9 +2281,9 @@
     "_queue_key": "search:https://www.mpysc.in/pdf/Revised_List_Selected_Participants_41stMPYSC.pdf",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2345,7 +2297,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student"
+      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student",
+      "site:mpysc.in Madhya Pradesh Young Scientist Congress 2028 application call research paper student"
     ],
     "query_category": "events",
     "query_sources": [
@@ -2354,9 +2307,9 @@
     "_queue_key": "search:https://www.mpysc.in/pdf/Abstract_Booklet-MPYSC_2025.pdf",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2429,9 +2382,9 @@
     "_queue_key": "search:http://career.rgpv.ac.in/staticpage/registeredalumni_display.aspx",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2454,9 +2407,9 @@
     "_queue_key": "search:http://career.rgpv.ac.in/StaticPage/Frm_ContactUs.aspx",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2504,9 +2457,9 @@
     "_queue_key": "search:https://www.mpmissionexcellence.org/",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2529,9 +2482,9 @@
     "_queue_key": "search:https://tavily.com/knowledge/company/f37gtXuY4Aqq",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2579,9 +2532,9 @@
     "_queue_key": "search:https://www.freejobalert.com/articles/manit-junior-research-fellow-recruitment-2026-apply-online-3074999",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2720,7 +2673,8 @@
       "Tavily"
     ],
     "queries": [
-      "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY 2027 eligibility cycle"
+      "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY 2027 eligibility cycle",
+      "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY 2028 eligibility cycle"
     ],
     "query_category": "research",
     "query_sources": [
@@ -2729,9 +2683,9 @@
     "_queue_key": "search:https://entri.app/blog/iit-research-internship-programmes",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-24T20:39:33Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2747,7 +2701,8 @@
     "queries": [
       "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2027 -site:api.unstop.com",
       "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January 2027 -site:api.unstop.com",
-      "India university innovation challenge student competition registration deadline 2027 official"
+      "India university innovation challenge student competition registration deadline 2027 official",
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2028 -site:api.unstop.com"
     ],
     "query_category": "events",
     "query_sources": [
@@ -2757,9 +2712,9 @@
     "_queue_key": "search:https://unstop.com/competitions/udgam-2027-national-prototype-showcase-innovation-challenge-udgam-2027-iit-jammu-1826228/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 9,
+    "seen_count": 10,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2823,7 +2778,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2027 -site:api.unstop.com"
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2027 -site:api.unstop.com",
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2028 -site:api.unstop.com"
     ],
     "query_category": "events",
     "query_sources": [
@@ -2832,9 +2788,9 @@
     "_queue_key": "search:https://unstop.com/competitions/the-innovation-challenge-building-india-inc-2026-dms-iit-delhi-1637966",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -2873,7 +2829,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:unstop.com/workshops student bootcamp free technology AI cloud certification learning programme India 2027 -site:api.unstop.com"
+      "site:unstop.com/workshops student bootcamp free technology AI cloud certification learning programme India 2027 -site:api.unstop.com",
+      "site:unstop.com/workshops student bootcamp free technology AI cloud certification learning programme India 2028 -site:api.unstop.com"
     ],
     "query_category": "learning",
     "query_sources": [
@@ -2882,9 +2839,9 @@
     "_queue_key": "search:https://unstop.com/workshops/22477/media-advertising-research-presentations/saizen-global-insights-consulting",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-24T20:39:33Z",
-    "last_seen_at": "2026-12-30T21:24:35Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-24T20:39:33Z"
   },
   {
@@ -5366,9 +5323,9 @@
     "_queue_key": "search:https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 8,
+    "seen_count": 9,
     "first_seen_at": "2026-12-29T00:12:16Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-29T00:12:16Z"
   },
   {
@@ -5466,9 +5423,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 6,
+    "seen_count": 7,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5491,9 +5448,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 6,
+    "seen_count": 7,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5516,9 +5473,9 @@
     "_queue_key": "search:https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 6,
+    "seen_count": 7,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5791,9 +5748,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 5,
+    "seen_count": 6,
     "first_seen_at": "2026-12-30T10:45:53Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-30T10:45:53Z"
   },
   {
@@ -6016,9 +5973,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 4,
+    "seen_count": 5,
     "first_seen_at": "2026-12-30T21:24:35Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-30T21:24:35Z"
   },
   {
@@ -6041,9 +5998,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 4,
+    "seen_count": 5,
     "first_seen_at": "2026-12-30T21:24:35Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-30T21:24:35Z"
   },
   {
@@ -6391,39 +6348,10 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-31T21:24:33Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2026-12-31T21:24:33Z"
-  },
-  {
-    "url": "https://internshala.com/internships",
-    "title": "5427 Internships in India - Paid Summer Internships in January 2027",
-    "snippets": [
-      "5427 Internships in India - Paid Summer Internships in January 2027 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placement Assistance Courses Online Degrees Universal AI by MIT Open Learning Contact Us Register - As a Student Register - As an Employer Login Sign up offer Sign up now to unlock FREE AI Career Guide worth ₹599 Custom job alerts delivered to your inbox By signing up, you agree to our Terms and Conditions and Privacy Policy . Sign up with Google OR Sign up with Email Filters Profile Location Work from home Part-time Desired minimum monthly stipend (₹) ₹ 2000 ₹ 4000 ₹ 6000 ₹ 8000 ₹ 10000 View more filters Starting from (or after) d M' y Max. duration (months) 1 Months 2 Months 3 Months 4 Months 6 Months 12 Months 24 Months 36 Months Internships with job offer Fast response Early applicant Internships for women Clear All Apply Keyword Search Home Internships Filters As per my preferences Profile Location Work from home Part Time Stipend Salary Experience As per my preferences Profile Location Work from home Part Time Stipend Salary Experience All Filters Save this search as alert 5427 Total Internships Latest Summer Internships Save this search as alert Filters Profile Engineering Business/MBA Computer Science Humanities Media Creative Writing Graphic Design Finance Civil Engineering Chemical Engineering Location Mumbai Bangalore Delhi Hyderabad Pune Chennai Kolkata Ahmedabad Work from home Part-time Desired minimum monthly stipend (₹) 0 2K 4K 6K 8K 10K View more filters Starting from "
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: Internshala Internship Listings"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "source_id": "internshala",
-    "source_authority": "discovery_platform",
-    "change_hash": "dcdc00dde93980c79267426e7cc823797d31ceead4154a1ffb38faca4ad0b1b6",
-    "previous_change_hash": "de4975eb9c3b23924a303c4ddade933d42a1c4ab9c4f4654d84573af2cd4cd20",
-    "change_detected_at": "2027-01-01T04:11:01Z",
-    "change_summary": "5427 Internships in India - Paid Summer Internships in January 2027 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placeme",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:internshala",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2027-01-01T04:12:13Z",
-    "last_seen_at": "2027-01-01T04:12:13Z",
-    "next_retry_at": "2027-01-01T04:12:13Z"
   },
   {
     "url": "https://unstop.com/scholarships/central-sector-scheme-of-scholarship-for-college-and-university-students-2025-26-department-of-higher-educa-1601192",
@@ -6545,38 +6473,309 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2027-01-01T11:05:05Z",
-    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "next_retry_at": "2027-01-01T11:05:05Z"
   },
   {
-    "url": "https://internship.aicte-india.org/",
-    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+    "url": "https://career.rgpv.ac.in/",
+    "title": "RGPV Career Portal",
     "snippets": [
-      "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of Maharashtra Internship Find your thing All Internships Every live opening across Bharat Remote & Hybrid Work from your hostel room Highest Stipend Best-paid postings first Closing This Week Apply before the gate shuts Browse by State Pick your state, then your district AI / ML & Data The most-applied domain of 2026 Flagship national missions & state portals Indian Army Internship Cyber defence & engineering cell TULIP Smart Cities Internship Ministry of Housing & Urban Affairs CPWD Internship Central Public Works Department — MoHUA National Highways Authority of India Internship NHAI — MoRTH Highways & Infrastructure Panchayati Raj & Rural Internship 2.5 Lakh Gram Panchayats & Jal Jeevan AMRUT 2.0 Water Mission Internship MoHUA Urban Water & Sanitation Mission C-DAC Dashboard Internships via C-DAC, NIELIT & ERNET MoRTH Road Transport Internship Road safety, VAHAN & green mobility Land Ports Authority Internship Integrated Check Posts & border trade Government of Maharashtra Internship Higher & Technical Education Dept (HTED) Internship Report 2025-26 National placement & state metrics Selected Interns Meet who made it this season Impact Reports Placement data, state by state Amrit Sarovar Geotagged Submissions Interactive GIS Water Conservation Map AMRUTAM 2.0 Pin Well Login Well Management Web Admin Portal AICTE Super Admin National Governance & Employer KYC Desk State Admin De"
+      "Centralized placement and career guidance platform for students of RGPV affiliated technical institutes across Madhya Pradesh. [...] RGPV Career Portal is a centralized placement and career guidance platform designed to connect students from affiliated technical institutes across Madhya Pradesh with employment opportunities. The portal ensures equal access to placement drives, streamlines recruiter interactions, and enables efficient student verification and institute-level data management. By digitizing placement activities, RGPV has created a unified ecosystem that benefits students, institutions, and recruiters alike. [...] It is a matter of great honour and deep responsibility for me to assume the office of Vice Chancellor of Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), the State Technological University of Madhya Pradesh. I join this esteemed University with humility, gratitude, and a strong commitment to serve. RGPV is not merely an institution; it is a large academic family,"
     ],
     "published_at": null,
     "providers": [
-      "OfficialSourceMonitor"
+      "Tavily"
     ],
     "queries": [
-      "Changed page: AICTE National Internship Portal"
+      "site:career.rgpv.ac.in Madhya Pradesh technical university campus placement recruitment career opportunity students"
     ],
-    "query_category": "research",
-    "force_recheck": true,
-    "source_id": "aicte-home",
-    "source_authority": "official",
-    "change_hash": "4a4c1679c691ce71edc94c20e95ea3ebcc46cc2c6dcebde4ac291cfb2767692d",
-    "previous_change_hash": "99fb93201bb9a7a94905bac357860235b380f159047bed94bdf4365b5644d561",
-    "change_detected_at": "2027-01-01T13:59:57Z",
-    "change_summary": "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of M",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:aicte-home",
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://career.rgpv.ac.in/",
     "status": "queued",
     "attempts": 0,
-    "first_seen_at": "2027-01-01T14:00:03Z",
-    "last_seen_at": "2027-01-01T14:00:03Z",
-    "next_retry_at": "2027-01-01T14:00:03Z"
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "next_retry_at": "2027-01-01T21:42:02Z"
+  },
+  {
+    "url": "https://career.rgpv.ac.in/StaticPage/Frm_AboutUs.aspx",
+    "title": "About Us",
+    "snippets": [
+      "28: Entrepreneurs Alumni Image 29 Image 30 Registration List of Alumni Image 31Image 32About Us Image 33 About Rajiv Gandhi Proudyogiki Vishwavidyalaya Image 34 RGPV Established in the year 1998, by Madhya Pradesh Vidhan Sabha Act 13, 1998. Over a sprawling Campus of about 247 acres, the Rajiv Gandhi Proudyogiki Vishwavidyalaya is marching towards development into a center of excellence in the arena of Technical Education, Research and Innovations. [...] It is also an attempt to reduce the time and cost of the recruiters since the information about every student as well as the institute can be fetched and also complete educational verification of each student from all over Madhya Pradesh is possible here itself. RGPV Career Portal is a main initiative of University. The main objective of the career portal is to automate the Placement Activities online including career guidance section for the students of RGPV. [...] Contact Person Dr. Shikha Agrawal Director Centre for University Place"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:career.rgpv.ac.in Madhya Pradesh technical university campus placement recruitment career opportunity students"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://career.rgpv.ac.in/StaticPage/Frm_AboutUs.aspx",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "next_retry_at": "2027-01-01T21:42:02Z"
+  },
+  {
+    "url": "http://career.rgpv.ac.in/staticpage/frm_aboutus.aspx",
+    "title": "About Us - RGPV Career Portal | Rajiv Gandhi Proudyogiki Vishwavidyalaya",
+    "snippets": [
+      "More - About, Career Portal, Features and Benefits RGPV Established in the year 1998, by Madhya Pradesh Vidhan Sabha Act 13, 1998. Over a sprawling Campus of about 247 acres, the Rajiv Gandhi Proudyogiki Vishwavidyalaya is marching towards development into a center of excellence in the arena of Technical Education, Research and Innovations. [...] The Library of Rajiv Gandhi Technical University is equipped with books, periodicals, national and international journals, CD-ROMS, covering all aspects of academic studies and research material. RGPV has taken major initiatives for centralized placements of students, of all technical institutes affiliated to it. The centralized placement is the endeavor to provide an equal opportunity to the students from all over the state. [...] RGPV career portal is an extantion of RGPV service portal and University placement department will administer all activities/process at all time. University Placement department shall register employers. Post job va"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:career.rgpv.ac.in Madhya Pradesh technical university campus placement recruitment career opportunity students"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:http://career.rgpv.ac.in/staticpage/frm_aboutus.aspx",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "next_retry_at": "2027-01-01T21:42:02Z"
+  },
+  {
+    "url": "http://demosl56-01.rvsolutions.in/ernet/website-088/sites/default/files/documents/research_projects.pdf",
+    "title": "http://demosl56-01.rvsolutions.in/ernet/website-088/sites/default/files/documents/research_projects.pdf",
+    "snippets": [
+      "1 MADHYA PRADESH COUNCIL OF SCIENCE AND TECHNOLOGY Vigyan Bhawan, Nehru Nagar, Bhopal 462 003 (M.P.). Phone No. (0755) 2671610/12; Fax No. (0755) 2671600. Website: www. mpcost.nic.in PROFORMA FOR SUBMISSION OF RESEARCH PROJECTS (Ten copies to be submitted) SECTION – A GENERAL 1. Name(s) of the Applicant(s): 2. Department (Full Address): 3. [...] Signature of Principal Investigator Signature of Executive Authority of Institute with Seal 2 MADHYA PRADESH COUNCIL OF SCIENCE AND TECHNOLOGY Vigyan Bhawan, Science Hills, Nehru Nagar, Bhopal 462 003 (M.P.). Phone No. (0755) 2671610/12; Fax No. (0755) 2671600. Web site : www. mpcost.nic.in SCHEME FOR RESEARCH PROJECTS 1. Background The Science and Technology needs of the State are met by the Madhya Pradesh Council of Science and Technology (MPCST), Bhopal. [...] 5 (iii) Maximum two projects will be sanctioned to the same Principal Investigator so that new researchers may also avail the opportunity of the scheme. 3. Modus Operandi 1. The applic"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "Madhya Pradesh college undergraduate engineering research support Anusandhan MPCST student call applications official"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:http://demosl56-01.rvsolutions.in/ernet/website-088/sites/default/files/documents/research_projects.pdf",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "next_retry_at": "2027-01-01T21:42:02Z"
+  },
+  {
+    "url": "https://erickvupia.daneblogger.com/42733846/b-tech-admission-in-madhya-pradesh-2027-eligibility-jee-main-and-dte-counselling-explained",
+    "title": "B.Tech Admission in Madhya Pradesh 2027: Eligibility, JEE Main and DTE Counselling Explained",
+    "snippets": [
+      "Applicants should verify the available programmes, eligibility requirements, admission routes, and campus-specific information through official sources. Important State Government Engineering Colleges Students who want to explore state engineering institutions can consider several colleges across Madhya Pradesh. SGSITS Indore Shri Govindram Seksaria Institute of Technology and Science is an institution students may include in their engineering college research."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "Madhya Pradesh college undergraduate engineering research support Anusandhan MPCST student call applications official"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://erickvupia.daneblogger.com/42733846/b-tech-admission-in-madhya-pradesh-2027-eligibility-jee-main-and-dte-counselling-explained",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "next_retry_at": "2027-01-01T21:42:02Z"
+  },
+  {
+    "url": "https://iitianvibes.com/blog/deadline-desk/iit-kharagpur-kriti-grishma-2027",
+    "title": "IIT Kharagpur KRITI Summer Internship 2027: Dates, Eligibility",
+    "snippets": [
+      "# IIT Kharagpur KRITI GRISHMA Undergraduate Summer Research Program 2027 Tell me when it opens ## What IIT Kharagpur KRITI Summer Internship 2027 is Eight week mentored research programme for undergraduates from other institutions, run under IIT Kharagpur's KRITI initiative. ## Who can apply for IIT Kharagpur KRITI Summer Internship 2027 Undergraduates in 3rd year or above in science, engineering, medicine or humanities at any Indian institution except IIT Kharagpur. 1st and 2nd year and PG students cannot apply. [...] The organiser's rules Undergraduate students (3rd year and above) from institutions across India, other than IIT Kharagpur. ## What it pays > “Fellowship of up to INR 22,000 per month” ## Important dates Dates Not announced yet Last cycle applications 5 to 18 April 2026 Checked 29 December 2026, on IIT Kharagpur's own page ## The receipt Copied word for word from IIT Kharagpur's own page, so you can check it yourself: > “Applications Close 18 Apr 2026” [...] ## FAQ ### W"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY 2028 eligibility cycle"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://iitianvibes.com/blog/deadline-desk/iit-kharagpur-kriti-grishma-2027",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "next_retry_at": "2027-01-01T21:42:02Z"
+  },
+  {
+    "url": "https://agrawalprayer.github.io/rekindled/internship-page.html",
+    "title": "Undergraduate Research Internships · Prarthana Agrawal",
+    "snippets": [
+      "# Undergraduate Research Internships | Internship Program | Organisation | Country | Eligibility | Subject | Deadline | Duration | Funding | |---|---|---|---|---|---|---|---| | Summer Intern Fellowship | IIT Kharagpur | India | 4, 5 | Physics, Maths, Chemistry (listed projects) | 29-Feb | \\- | Funded | | Summer Research Program | IISER Mohali | India | 2, 3, 4 | Listed Projects | 14-Apr | 2-3 months | Maybe Funded | | Physics of Life Monsoon School | NCBS | India | 3, 4, 5 | Biology, Physics | Early Mar | 10 days | \\- |"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY 2028 eligibility cycle"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://agrawalprayer.github.io/rekindled/internship-page.html",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "next_retry_at": "2027-01-01T21:42:02Z"
+  },
+  {
+    "url": "https://iiserconnect.com/research-internship-at-iit-kharagpur-how-to-apply-eligibility-and-what-to-expect",
+    "title": "IIT Kharagpur Research Internship: How to Apply",
+    "snippets": [
+      "An IIT Kharagpur research internship is a short, full-time research stay in a faculty group at IIT Kharagpur, usually over the summer. The main organised route is GRISHMA, the Undergraduate Summer Research Program under its KRITI initiative. Outside that programme there is no single central application: you write directly to a professor. [...] # The three routes in 1. GRISHMA — the organised summer programme. GRISHMA is the Undergraduate Summer Research Program at IIT Kharagpur, organised under KRITI. The KRITI portal lists it as an eight-week programme with a capacity of 200, open to undergraduates from other institutions; the 2026 edition ran in May–July 2026. [...] # What to do next If funding is the blocker, apply for the SRFP or the JNCASR SRFP first. ## Frequently asked questions What is the main research internship at IIT Kharagpur? GRISHMA, the Undergraduate Summer Research Program under KRITI — an eight-week programme with a capacity of 200, open to undergraduates from other i"
+    ],
+    "published_at": "Sat, 21 Nov 2026 18:38:54 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY 2028 eligibility cycle"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://iiserconnect.com/research-internship-at-iit-kharagpur-how-to-apply-eligibility-and-what-to-expect",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "next_retry_at": "2027-01-01T21:42:02Z"
+  },
+  {
+    "url": "https://www.talentd.in/articles/iit-kharagpur-grishma-internship-2026",
+    "title": "IIT Kharagpur GRISHMA Internship: Eligibility, Stipend and Dates",
+    "snippets": [
+      "# IIT Kharagpur GRISHMA Internship: Eligibility, Stipend and Dates Apply now Want to spend your summer doing real research at an IIT campus? The IIT Kharagpur GRISHMA Internship might be one of the most interesting options out there. This 8‑week undergraduate research program brings students from colleges across India to IIT Kharagpur, where they work directly with faculty on real research problems. And yes, the program comes with financial support that covers most expenses during the stay. [...] Applications for the 2026 cycle closed on April 18, 2026. The next cycle is expected to open around April 2027. In the meantime, review the eligibility criteria and start preparing your documents. This way, you will be ready to apply as soon as applications open. Program IIT Kharagpur GRISHMA Internship | Institute | Indian Institute of Technology Kharagpur | Program Type | Undergraduate Summer Research Internship | Duration | 8 Weeks [...] ## What is IIT Kharagpur GRISHMA Internship? The IIT"
+    ],
+    "published_at": "Fri, 10 Apr 2026 08:49:32 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India undergraduate summer research internship official IISc IIT Kharagpur NIOS MeitY 2028 eligibility cycle"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.talentd.in/articles/iit-kharagpur-grishma-internship-2026",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "next_retry_at": "2027-01-01T21:42:02Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/innovation-challenge-udgam-2025-iit-guwahati-1288113",
+    "title": "Innovation Challenge - 2024 | 1288113 // Unstop",
+    "snippets": [
+      "Login Pi # Innovation Challenge1288113 ## Indian Institute of Technology (IIT), Guwahati Udgam 2025 Online Updated On: 08 Jan 25, 07:38 AM EST Prizes worth ₹ 7,75,000 Hackathon Robotics Case Study Presentation Business Plan * Details * Dates & Deadlines * Prizes * Reviews * FAQs & Discussions [...] ## All that you need to know about Innovation Challenge The Innovation Challenge is one of the most exciting competitions held during Udgam, IIT Guwahati's flagship entrepreneurship summit. Organized by E-Cell IIT Guwahati, this competition brings together innovators and problem-solvers to tackle real-world challenges across domains like Defence, Deep-Tech, Web 3, Women in Tech, and North-East India-specific issues. With prizes worth INR 7,75,000, the Innovation Challenge promises an enriching experience for all participants. Eligibility Criteria: [...] \\This opportunity has been listed by Indian Institute of Technology (IIT), Guwahati . Unstop is not liable for any content mentioned in this"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2028 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/innovation-challenge-udgam-2025-iit-guwahati-1288113",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "next_retry_at": "2027-01-01T21:42:02Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/startup-expo-case-competition-iit-delhi-1740065/amp",
+    "title": "Mystery Business Challenge 3.0 - 2026",
+    "snippets": [
+      "Registration Closed # Startup Expo Case Competition ## Indian Institute of Technology (IIT), Delhi Registered 1,800 Registration Deadline 1 Sep'26, 12:00 AM IST Team Size 3 - 5 Members Eligibility All ## Refer & Win MacBook, iPhone, Apple Watch, Cash and more! Refer now Know more"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2028 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/startup-expo-case-competition-iit-delhi-1740065/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "next_retry_at": "2027-01-01T21:42:02Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/aideate-an-ai-based-case-competition-iit-delhi-1548908",
+    "title": "AIdeate: An AI based Case Competition - 2025 | 1548908 // Unstop",
+    "snippets": [
+      "Pi Online # AIdeate: An AI based Case Competition1548908 ## Indian Institute of Technology (IIT), Delhi Team Size Individual Participation Registration Deadline 27 Sep 25, 02:29 PM EST Case Study Business Plan Data Science Entrepreneurship Data Analytics Prizes worth ₹ 1,20,000 ## Eligibility Engineering Students MBA Students Postgraduate Undergraduate ## All that you need to know about AIdeate: An AI based Case Competition Organizer:"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2028 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/aideate-an-ai-based-case-competition-iit-delhi-1548908",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "next_retry_at": "2027-01-01T21:42:02Z"
   }
 ]

@@ -1,5 +1,143 @@
 [
   {
+    "id": "67b9c7e97b66548d",
+    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India",
+    "organization": "AICTE, Ministry of Education, Government of India",
+    "description": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+    "category": "other",
+    "programme_type": "internship",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://internship.aicte-india.org/internships",
+    "source_url": "https://internship.aicte-india.org/",
+    "source_domain": "internship.aicte-india.org",
+    "source_authority": "official",
+    "source_page_title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+    "published_at_from_search": null,
+    "lead_completeness_score": 77,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+        "source_url": "https://internship.aicte-india.org/"
+      },
+      {
+        "field": "description",
+        "quote": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+        "source_url": "https://internship.aicte-india.org/"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://internship.aicte-india.org/internships",
+        "source_url": "https://internship.aicte-india.org/"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: AICTE National Internship Portal"
+    ],
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_checked_at": "2027-01-01T21:42:02Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "aicte-home",
+    "change_detected_at": "2027-01-01T13:59:57Z",
+    "change_summary": "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of M",
+    "previous_change_hash": "99fb93201bb9a7a94905bac357860235b380f159047bed94bdf4365b5644d561",
+    "current_change_hash": "4a4c1679c691ce71edc94c20e95ea3ebcc46cc2c6dcebde4ac291cfb2767692d",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
+    "id": "ebee25066cde58b5",
+    "title": "5427 Internships in India - Paid Summer Internships in January 2027",
+    "organization": "Internshala",
+    "description": "5427 Total Internships Latest Summer Internships",
+    "category": "other",
+    "programme_type": "internship",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://internshala.com/internships",
+    "source_domain": "internshala.com",
+    "source_authority": "discovery_platform",
+    "source_page_title": "5187 Internships in India - Paid Summer Internships in January 2027",
+    "published_at_from_search": null,
+    "lead_completeness_score": 27,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Third-party discovery platform: locate and confirm the original organiser announcement.",
+      "Eligibility is not explicit in the extracted page evidence.",
+      "A direct application URL was not found verbatim in the source page.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "organization",
+        "quote": "Internshala",
+        "source_url": "https://internshala.com/internships"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: Internshala Internship Listings"
+    ],
+    "first_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_checked_at": "2027-01-01T21:42:02Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "internshala",
+    "change_detected_at": "2027-01-01T04:11:01Z",
+    "change_summary": "5427 Internships in India - Paid Summer Internships in January 2027 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placeme",
+    "previous_change_hash": "de4975eb9c3b23924a303c4ddade933d42a1c4ab9c4f4654d84573af2cd4cd20",
+    "current_change_hash": "dcdc00dde93980c79267426e7cc823797d31ceead4154a1ffb38faca4ad0b1b6",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
     "id": "fd43e59c4177dc6a",
     "title": "National Internship Portal by AICTE,Ministry of Education, Government of India.Internships for AICTE, UGC, IGNOUand other students.",
     "organization": "AICTE,Ministry of Education, Government of India",
@@ -2110,9 +2248,9 @@
       "site:mpysc.in Madhya Pradesh Young Scientist Congress 2027 application call research paper student"
     ],
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2027-01-01T21:42:02Z",
     "last_checked_at": "2026-12-26T19:25:32Z",
-    "seen_count": 1,
+    "seen_count": 2,
     "is_update_review": false,
     "is_initial_source_scan": true,
     "source_id": "mp-young-scientist-congress",
