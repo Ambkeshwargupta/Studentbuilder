@@ -1,5 +1,138 @@
 [
   {
+    "id": "fd43e59c4177dc6a",
+    "title": "National Internship Portal by AICTE,Ministry of Education, Government of India.Internships for AICTE, UGC, IGNOUand other students.",
+    "organization": "AICTE,Ministry of Education, Government of India",
+    "description": "National Internship Portal by AICTE,Ministry of Education, Government of India.Internships for AICTE, UGC, IGNOUand other students.",
+    "category": "other",
+    "programme_type": "internship",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": "https://internship.aicte-india.org/internships?sort=newest",
+    "source_url": "https://internship.aicte-india.org/",
+    "source_domain": "internship.aicte-india.org",
+    "source_authority": "official",
+    "source_page_title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
+    "published_at_from_search": null,
+    "lead_completeness_score": 69,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Eligibility is not explicit in the extracted page evidence.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "1 CroreTarget by 2027",
+    "evidence": [
+      {
+        "field": "academic_year",
+        "quote": "1 CroreTarget by 2027",
+        "source_url": "https://internship.aicte-india.org/"
+      },
+      {
+        "field": "application_url",
+        "quote": "[View recently added internships](https://internship.aicte-india.org/internships?sort=newest)",
+        "source_url": "https://internship.aicte-india.org/"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: AICTE National Internship Portal"
+    ],
+    "first_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_checked_at": "2027-01-01T11:05:05Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "aicte-home",
+    "change_detected_at": "2026-12-31T22:53:07Z",
+    "change_summary": "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of M",
+    "previous_change_hash": "4a4c1679c691ce71edc94c20e95ea3ebcc46cc2c6dcebde4ac291cfb2767692d",
+    "current_change_hash": "99fb93201bb9a7a94905bac357860235b380f159047bed94bdf4365b5644d561",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
+    "id": "966194b4deff62b7",
+    "title": "Hackathons | Devfolio",
+    "organization": "Devfolio",
+    "description": "Hackathon",
+    "category": "events",
+    "programme_type": "hackathon",
+    "eligibility": null,
+    "academic_year": null,
+    "location": null,
+    "mode": null,
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": null,
+    "closing_date": null,
+    "application_url": null,
+    "source_url": "https://devfolio.co/hackathons",
+    "source_domain": "devfolio.co",
+    "source_authority": "discovery_platform",
+    "source_page_title": "Hackathons | Devfolio",
+    "published_at_from_search": null,
+    "lead_completeness_score": 27,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Third-party discovery platform: locate and confirm the original organiser announcement.",
+      "Eligibility is not explicit in the extracted page evidence.",
+      "A direct application URL was not found verbatim in the source page.",
+      "No explicit application date was extracted."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": null,
+    "evidence": [
+      {
+        "field": "programme_type",
+        "quote": "Hackathon",
+        "source_url": "https://devfolio.co/hackathons"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: Devfolio Hackathons"
+    ],
+    "first_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
+    "last_checked_at": "2027-01-01T11:05:05Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "devfolio",
+    "change_detected_at": "2027-01-01T04:11:01Z",
+    "change_summary": "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now HACK 6.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Apply now UEC BuildFest Hackathon 2027 Hackathon Theme No Restrictions Online Open Live Apply now Startup Sengal 2027 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 06/01/27 Apply now Incursion of Coders -Hackathon (8 Hour) Hackathon Theme No Restrictions Offline Open Starts 04/01/27 Apply now Makeathon 9.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 30/01/27 App",
+    "previous_change_hash": "2060b2466beed1da57f18614b3a56662c2a5c91449d2a3621d3e911d4fb82a42",
+    "current_change_hash": "f55abb5feed65c542bafbbcd2ab004c0c2394554ff1c888fa096b4af76921bf7",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
     "id": "0663bba4d38917b0",
     "title": "TATA CRUCIBLE 2026 Campus Quiz",
     "organization": "Tata Group",
@@ -2277,9 +2410,9 @@
       "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech"
     ],
     "first_seen_at": "2026-12-26T09:59:14Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "last_checked_at": "2026-12-26T09:59:14Z",
-    "seen_count": 2,
+    "seen_count": 3,
     "is_update_review": false,
     "is_initial_source_scan": true,
     "source_id": "meity-diis-eligibility",

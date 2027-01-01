@@ -569,9 +569,9 @@
     "_queue_key": "search:https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -594,9 +594,9 @@
     "_queue_key": "search:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -619,9 +619,9 @@
     "_queue_key": "search:https://developers.googleblog.com/using-decision-models-with-a2ui",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -644,9 +644,9 @@
     "_queue_key": "search:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -669,9 +669,9 @@
     "_queue_key": "search:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -694,9 +694,9 @@
     "_queue_key": "search:https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -719,9 +719,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -744,9 +744,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -769,9 +769,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -794,9 +794,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -819,9 +819,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -844,9 +844,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1007,9 +1007,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1032,9 +1032,9 @@
     "_queue_key": "search:https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1057,9 +1057,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 27,
+    "seen_count": 28,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1558,7 +1558,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:internship.mospi.gov.in National Internship in Official Statistics NIOS 2026-27 undergraduate eligibility application deadline"
+      "site:internship.mospi.gov.in National Internship in Official Statistics NIOS 2026-27 undergraduate eligibility application deadline",
+      "site:internship.mospi.gov.in National Internship in Official Statistics NIOS 2027-28 undergraduate eligibility application deadline"
     ],
     "query_category": "research",
     "query_sources": [
@@ -1567,9 +1568,9 @@
     "_queue_key": "search:https://internship.mospi.gov.in/uploads/3308f180-25f8-4043-b920-a7554f7ae61c.pdf",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1583,7 +1584,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:internship.mospi.gov.in National Internship in Official Statistics NIOS 2026-27 undergraduate eligibility application deadline"
+      "site:internship.mospi.gov.in National Internship in Official Statistics NIOS 2026-27 undergraduate eligibility application deadline",
+      "site:internship.mospi.gov.in National Internship in Official Statistics NIOS 2027-28 undergraduate eligibility application deadline"
     ],
     "query_category": "research",
     "query_sources": [
@@ -1592,9 +1594,9 @@
     "_queue_key": "search:https://internship.mospi.gov.in/",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1608,7 +1610,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech"
+      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech",
+      "site:intern.meity.gov.in Digital India Internship Scheme 2028 application schedule eligibility BTech"
     ],
     "query_category": "research",
     "query_sources": [
@@ -1617,9 +1620,9 @@
     "_queue_key": "search:https://intern.meity.gov.in/public/assets/Files/Digital_India_Internship_Scheme_for_Students_manual.pdf",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1633,7 +1636,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech"
+      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech",
+      "site:intern.meity.gov.in Digital India Internship Scheme 2028 application schedule eligibility BTech"
     ],
     "query_category": "research",
     "query_sources": [
@@ -1642,9 +1646,9 @@
     "_queue_key": "search:https://intern.meity.gov.in/track-application",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1658,7 +1662,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech"
+      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech",
+      "site:intern.meity.gov.in Digital India Internship Scheme 2028 application schedule eligibility BTech"
     ],
     "query_category": "research",
     "query_sources": [
@@ -1667,9 +1672,9 @@
     "_queue_key": "search:https://intern.meity.gov.in/",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1683,7 +1688,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech"
+      "site:intern.meity.gov.in Digital India Internship Scheme 2027 application schedule eligibility BTech",
+      "site:intern.meity.gov.in Digital India Internship Scheme 2028 application schedule eligibility BTech"
     ],
     "query_category": "research",
     "query_sources": [
@@ -1692,9 +1698,9 @@
     "_queue_key": "search:https://intern.meity.gov.in/student/results",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1717,9 +1723,9 @@
     "_queue_key": "search:https://www.merayuva.mp.gov.in/",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1742,9 +1748,9 @@
     "_queue_key": "search:https://merayuva.mp.gov.in/about-us",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1792,9 +1798,9 @@
     "_queue_key": "search:https://www.merayuva.mp.gov.in/scheme/employment-oriented-vocational-training-scheme",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1842,9 +1848,9 @@
     "_queue_key": "search:https://mpcost.gov.in/scheme-program/m-p-young-scientist-congress",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1867,9 +1873,9 @@
     "_queue_key": "search:https://mpcost.gov.in/r-d-projects-programme",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1892,9 +1898,9 @@
     "_queue_key": "search:https://mpcost.gov.in/scheme-program/scheme-formats",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1917,9 +1923,9 @@
     "_queue_key": "search:https://mpcost.gov.in/",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1942,9 +1948,9 @@
     "_queue_key": "search:https://mpcost.gov.in/silver-jubilee-fellowship",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -1958,7 +1964,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2026-27 -site:api.unstop.com"
+      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2026-27 -site:api.unstop.com",
+      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2027-28 -site:api.unstop.com"
     ],
     "query_category": "scholarships",
     "query_sources": [
@@ -1967,9 +1974,9 @@
     "_queue_key": "search:https://unstop.com/scholarships/post-matric-scholarship-for-obc-students-delhi-2025-26-ministry-of-social-justice-and-empowerment-governmen-1608847",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 4,
+    "seen_count": 5,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2008,7 +2015,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2026-27 -site:api.unstop.com"
+      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2026-27 -site:api.unstop.com",
+      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2027-28 -site:api.unstop.com"
     ],
     "query_category": "scholarships",
     "query_sources": [
@@ -2017,9 +2025,9 @@
     "_queue_key": "search:https://unstop.com/scholarships/merit-scholarship-for-scstobc-students-collegeprofessional-institutions-delhi-2025-26-government-of-nct-of--1608878",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 4,
+    "seen_count": 5,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2083,7 +2091,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2027 -site:api.unstop.com"
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2027 -site:api.unstop.com",
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2028 -site:api.unstop.com"
     ],
     "query_category": "leadership",
     "query_sources": [
@@ -2092,9 +2101,9 @@
     "_queue_key": "search:https://unstop.com/internships/campus-ambassador-program-samanvay-2026-department-of-management-studies-doms-indian-institute-of-technology-1748006/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 4,
+    "seen_count": 5,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2108,7 +2117,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2027 -site:api.unstop.com"
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2027 -site:api.unstop.com",
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2028 -site:api.unstop.com"
     ],
     "query_category": "leadership",
     "query_sources": [
@@ -2117,9 +2127,9 @@
     "_queue_key": "search:https://unstop.com/internships/vbt26-campus-ambassador-opportunity-vision-beyond-tomorrow-avantika-university-1835477/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 4,
+    "seen_count": 5,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2133,7 +2143,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2027 -site:api.unstop.com"
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2027 -site:api.unstop.com",
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2028 -site:api.unstop.com"
     ],
     "query_category": "leadership",
     "query_sources": [
@@ -2142,9 +2153,9 @@
     "_queue_key": "search:https://unstop.com/internships/campus-ambassador-iit-bombay-1484773",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 4,
+    "seen_count": 5,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -2158,7 +2169,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2027 -site:api.unstop.com"
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2027 -site:api.unstop.com",
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2028 -site:api.unstop.com"
     ],
     "query_category": "leadership",
     "query_sources": [
@@ -2167,9 +2179,9 @@
     "_queue_key": "search:https://unstop.com/internships/campus-ambassador-spotlight-media-1837227/amp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 4,
+    "seen_count": 5,
     "first_seen_at": "2026-12-24T10:24:06Z",
-    "last_seen_at": "2026-12-30T10:45:53Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-24T10:24:06Z"
   },
   {
@@ -5204,9 +5216,9 @@
     "_queue_key": "search:https://www.merayuva.mp.gov.in/blog-events",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-28T11:30:08Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-28T11:30:08Z"
   },
   {
@@ -5229,9 +5241,9 @@
     "_queue_key": "search:http://www.merayuva.mp.gov.in/scheme/youth-entrepreneur-scheme",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-28T11:30:08Z",
-    "last_seen_at": "2026-12-28T11:30:08Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-28T11:30:08Z"
   },
   {
@@ -5354,9 +5366,9 @@
     "_queue_key": "search:https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 7,
+    "seen_count": 8,
     "first_seen_at": "2026-12-29T00:12:16Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-29T00:12:16Z"
   },
   {
@@ -5454,9 +5466,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 5,
+    "seen_count": 6,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5479,9 +5491,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 5,
+    "seen_count": 6,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5504,9 +5516,9 @@
     "_queue_key": "search:https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 5,
+    "seen_count": 6,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5779,9 +5791,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 4,
+    "seen_count": 5,
     "first_seen_at": "2026-12-30T10:45:53Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-30T10:45:53Z"
   },
   {
@@ -6004,9 +6016,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-30T21:24:35Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-30T21:24:35Z"
   },
   {
@@ -6029,9 +6041,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-30T21:24:35Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-30T21:24:35Z"
   },
   {
@@ -6379,126 +6391,10 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-31T21:24:33Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
     "next_retry_at": "2026-12-31T21:24:33Z"
-  },
-  {
-    "url": "https://internship.aicte-india.org/",
-    "title": "National Internship Portal by AICTE, Ministry of Education, Government of India. Internships for AICTE, UGC, IGNOU and other students.",
-    "snippets": [
-      "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of Maharashtra Internship Find your thing All Internships Every live opening across Bharat Remote & Hybrid Work from your hostel room Highest Stipend Best-paid postings first Closing This Week Apply before the gate shuts Browse by State Pick your state, then your district AI / ML & Data The most-applied domain of 2026 Flagship national missions & state portals Indian Army Internship Cyber defence & engineering cell TULIP Smart Cities Internship Ministry of Housing & Urban Affairs CPWD Internship Central Public Works Department — MoHUA National Highways Authority of India Internship NHAI — MoRTH Highways & Infrastructure Panchayati Raj & Rural Internship 2.5 Lakh Gram Panchayats & Jal Jeevan AMRUT 2.0 Water Mission Internship MoHUA Urban Water & Sanitation Mission C-DAC Dashboard Internships via C-DAC, NIELIT & ERNET MoRTH Road Transport Internship Road safety, VAHAN & green mobility Land Ports Authority Internship Integrated Check Posts & border trade Government of Maharashtra Internship Higher & Technical Education Dept (HTED) Internship Report 2025-26 National placement & state metrics Selected Interns Meet who made it this season Impact Reports Placement data, state by state Amrit Sarovar Geotagged Submissions Interactive GIS Water Conservation Map AMRUTAM 2.0 Pin Well Login Well Management Web Admin Portal AICTE Super Admin National Governance & Employer KYC Desk State Admin De"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: AICTE National Internship Portal"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "source_id": "aicte-home",
-    "source_authority": "official",
-    "change_hash": "99fb93201bb9a7a94905bac357860235b380f159047bed94bdf4365b5644d561",
-    "previous_change_hash": "4a4c1679c691ce71edc94c20e95ea3ebcc46cc2c6dcebde4ac291cfb2767692d",
-    "change_detected_at": "2026-12-31T22:53:07Z",
-    "change_summary": "भारत सरकार · Government of India · Ministry of Education भारत सरकार Government of India शिक्षा मंत्रालय Ministry of Education भारत सरकार भारत सरकार · Government of India · Ministry of Education Important Note Helpline & Support अखिल भारतीय तकनीकी शिक्षा परिषद् All India Council for Technical Education Hire Interns Login Register Free LIVE Important Note Recently Posted Internships Internship Report 2025-26 AMRUTAM 2.0 Pin Well Login Selected Interns Amrit Sarovar Geotagged Submissions More interesting internships Indian Army Internship TULIP Smart Cities Internship CPWD Internship National Highways Authority of India Internship Panchayati Raj & Rural Internship AMRUT 2.0 Water Mission Internship C-DAC Dashboard MoRTH Road Transport Internship Land Ports Authority Internship Government of M",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:aicte-home",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2026-12-31T22:53:12Z",
-    "last_seen_at": "2026-12-31T22:53:12Z",
-    "next_retry_at": "2026-12-31T22:53:12Z"
-  },
-  {
-    "url": "https://www.mygov.in/home/do",
-    "title": "Task | MyGov",
-    "snippets": [
-      "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram MyGov Linkedin MyGov Whatsapp Search by Title All Categories Do/Tasks Discuss Poll/Survey Blog Talk Quiz Prime Campaigns Pledge Podcast Media Periodicals X Recent Searches Close Groups Do/Tasks Discuss Poll/Survey Blog Talk Quiz MG Prime Campaigns Pledge Podcast Media Periodicals ✦ Beyond Engagement Real Impact Andaman & Nicobar Islands Arunachal Pradesh Assam Chandigarh Chhattisgarh Dadra and Nagar Haveli and Daman and Diu Goa Gujarat Haryana Himachal Pradesh Jammu And Kashmir Jharkhand Karnataka Ladakh Madhya Pradesh Maharashtra Manipur Mizoram Nagaland Rajasthan Tamil Nadu Tripura Uttar Pradesh Uttarakhand Lakshadweep Odisha Puducherry Sikkim ✦ From State to Nation Together Blog Campus Innovate India Pledge Quiz Saathi Self4Society Transforming India PM Events ✦ Explore What Matters In One Place MyGov: An Overview Associate with MyGov Work at MyGov Circulars Pulse Newsletter Tenders Weekly Newsletter Meity Dashboard Sectors Skills Area of Interest Age Group National Events Archive Sites ✦ Knowledge for Every Citizen Contact Us FAQ Feedback Help Link To Us Public Grievance Site Map Terms & Conditions Usage of Aadhaar Web Information Manager ICC MyGov Social Points and Badges Website Policies ✦ Your Feedback Matters Together, Let's Engage In Good Governance Login/Register Group Autonomous Bodies Bhabha Atomic Research Centre Constitutional Bodies Honourable Judicial Bodies of "
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: MyGov Official Tasks and Competitions"
-    ],
-    "query_category": "events",
-    "force_recheck": true,
-    "source_id": "mygov-task",
-    "source_authority": "official",
-    "change_hash": "a1da8161155e0566522b6a6fd9b5acf1ad5b7a9a08e37ab60f4bc7a0e221b004",
-    "previous_change_hash": "3d8f681c8cf59b9d307f3d96fd17467c851a47faac322ccefbb0234087e6045e",
-    "change_detected_at": "2027-01-01T04:11:01Z",
-    "change_summary": "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram ",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:mygov-task",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2027-01-01T04:11:18Z",
-    "last_seen_at": "2027-01-01T04:11:18Z",
-    "next_retry_at": "2027-01-01T04:11:18Z"
-  },
-  {
-    "url": "https://www.csir.res.in/",
-    "title": "CSIR Announcements",
-    "snippets": [
-      "पेंशनर्स कॉर्नर कर्मचारी कॉर्नर खोज साइट मैप स्क्रीन रीडर एक्सेस मुख्य सामग्री पर जाएं A- A A+ A A English Hindi वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research विज्ञान एवं प्रौद्योगिकी मंत्रालय Ministry of Science & Technology सीएसआईआर में आपका स्वागत है Welcome to CSIR वेबसाइट में प्रवेश करने के लिए अपनी पसंदीदा भाषा का चयन करें Select your Preferred Language to Enter the Website हिन्दी English वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research वैज्ञानिक और औद्योगिक अनुसंधान विभाग Department of Scientific and Industrial Research (विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार) Ministry of Science & Technology, Govt. of India मुख्य पृष्ठ हमारे बारे में सीएसआईआर के बारे में विजन और मिशन प्रोफ़ाइल संगठनात्मक संरचना सीएसआईआर नेटवर्क मानचित्र सीएसआईआर लीडर्स सीएसआईआर डायरेक्टरी विज्ञान, प्रौद्योगिकी एवं नवोन्‍मेष प्रबन्‍धन संरचना केन्‍द्रीय येाजना निदेशालय सीपीडी का मैंडेट एवं गतिविधियाँ अधिकारियों और कर्मचारियों का विवरण नवोन्‍मेष प्रबन्‍धन निदेशालय आईएमडी का मैनडेट निदेशालय के कर्मचारियों का विवरण आईएमडी की गतिविधियां एचसीपी और एमएलपी परियोजनाएं मिशन मोड प्रोजेक्ट फास्ट ट्रैक अनुवाद और फास्ट ट्रैक व्यावसायीकरण परियोजनाएं नवाचार संरक्षण इकाई (आईपीयू) प्रौद्योगिकी प्रबंधन निदेशालय सूचना उत्पाद अनुसंधान एवं विकास यूनिट (यूआरडीआईपी) सीएसआईआर-अंतर्राष्‍ट्रीय विज्ञान एवं प्रौद्योगिकी कार्य निदेशालय इस्‍टैड के बारे में सीएसआईआर-इस्‍टैड फॉर्म अक्सर पूछे जाने वाले प्रश्न/कार्यालय ज्ञापन/प्रक्रियात्मक जानकारी सामान्य प्रश्न इस्‍टैड की प्रक्रियात्मक जानकारी अंतर्राष्ट्रीय सहयोग से संबंधित ओएम अंतर्राष्ट्रीय अनुसंधान एवं विकास अद्यतन प्रस्तावों के लिए कॉल/घोषणाएँ टीम इस्‍टैड और निर्देशिका साइंस डिप्लोमेसी जर्नल सीएसआईआर आउटरीच विज्ञान संचार और प्रसार निदेशालय (एससीडीडी) एससीडीडी का अधिदेश अधिकारियों और कर्मचारियों का विवरण महानिदेशक के कार्यकारी निदेशालय सीएसआईआर-इनोवेशन कॉम्प्लेक्स मुंबई (सी-आईसीएम) CSIR – Business Development Group About CSIR-BDG Activities of CSIR-BDG Advantage of CSIR-BDG सीएसआईआर वार्षिक लेखा वार्षिक विवरण सीएसआईआर वार्षिक अनुदान/बजट पूर्व निदेशक जेनरल सामान्य प्रश्न शोक सन्देश नियम और विनियम तथा उपविधियाँ सीएसआईआर - एमबीएसए बुकिंग आर एंड डी गतिविधियॉ और आउटपुट सीएसआईआर थीम डायेरेक्टोरेट्"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: CSIR Announcements"
-    ],
-    "query_category": "research",
-    "force_recheck": true,
-    "source_id": "csir",
-    "source_authority": "official",
-    "change_hash": "0d0d3f4e7eea206c364c9c15c27eac81fdc1028e380524721aef1ecba9dc5f2c",
-    "previous_change_hash": "23938e5bfa6c272f8aa1f7d8d16c30ffc012b69c69c8ecf994fe41984471f7ad",
-    "change_detected_at": "2027-01-01T04:11:01Z",
-    "change_summary": "पेंशनर्स कॉर्नर कर्मचारी कॉर्नर खोज साइट मैप स्क्रीन रीडर एक्सेस मुख्य सामग्री पर जाएं A- A A+ A A English Hindi वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research विज्ञान एवं प्रौद्योगिकी मंत्रालय Ministry of Science & Technology सीएसआईआर में आपका स्वागत है Welcome to CSIR वेबसाइट में प्रवेश करने के लिए अपनी पसंदीदा भाषा का चयन करें Select your Preferred Language to Enter the Website हिन्दी English वैज्ञानिक तथा औद्योगिक अनुसंधान परिषद् Council of Scientific & Industrial Research वैज्ञानिक और औद्योगिक अनुसंधान विभाग Department of Scientific and Industrial Research (विज्ञान एवं प्रौद्योगिकी मंत्रालय, भारत सरकार) Ministry of Science & Technology, Govt. of India मुख्य पृष्ठ हमारे बारे में सीएसआईआर के बारे में विजन और मिशन प्रोफ़ाइल संगठनात्मक संरचना सीएसआईआर न",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:csir",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2027-01-01T04:11:57Z",
-    "last_seen_at": "2027-01-01T04:11:57Z",
-    "next_retry_at": "2027-01-01T04:11:57Z"
-  },
-  {
-    "url": "https://devfolio.co/hackathons",
-    "title": "Hackathons | Devfolio",
-    "snippets": [
-      "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now HACK 6.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Apply now UEC BuildFest Hackathon 2027 Hackathon Theme No Restrictions Online Open Live Apply now Startup Sengal 2027 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 06/01/27 Apply now Incursion of Coders -Hackathon (8 Hour) Hackathon Theme No Restrictions Offline Open Starts 04/01/27 Apply now Makeathon 9.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 30/01/27 Apply now SKYVEX'27 Hackathon Theme AI HealthTech + 250 participating Online Open Live Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 Apply now PeakHacks 2027 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 16/01/27 Apply now Convergence-1.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 05/02/27 Apply now Electrothon 9.0 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 05/03/27 Apply now DevNexus Vidisha Hackathon Theme No Restrictions Offline Open Starts 24/01/27 Apply now doubleSlash 5.0 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 27/02/27 Apply now Minefesto 2K27 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 20/02/27 Apply now HackTU 8.0 Hackathon Theme No Restrictions + 250 participating Offline Open Starts 06/02/27 Apply now HackJNU5.0 Hackathon Theme No Restrictions Offline Open Starts 29/01/27 Apply now HACK2027 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 18/02/27 Apply now Astrathon Hackathon Theme No Restrictions + 100 participating Offline Open Starts 30/01/27 Apply now DAY ZERO 2027 Hackathon Theme No Restrictions Offline Open Starts 06/03/27 Apply now CUREX 2K27 National-Level Hackathon Hackathon Theme No Restrictions Online Open Starts 25/03/27 Apply n"
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: Devfolio Hackathons"
-    ],
-    "query_category": "events",
-    "force_recheck": true,
-    "source_id": "devfolio",
-    "source_authority": "discovery_platform",
-    "change_hash": "f55abb5feed65c542bafbbcd2ab004c0c2394554ff1c888fa096b4af76921bf7",
-    "previous_change_hash": "2060b2466beed1da57f18614b3a56662c2a5c91449d2a3621d3e911d4fb82a42",
-    "change_detected_at": "2027-01-01T04:11:01Z",
-    "change_summary": "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now HACK 6.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Apply now UEC BuildFest Hackathon 2027 Hackathon Theme No Restrictions Online Open Live Apply now Startup Sengal 2027 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 06/01/27 Apply now Incursion of Coders -Hackathon (8 Hour) Hackathon Theme No Restrictions Offline Open Starts 04/01/27 Apply now Makeathon 9.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 30/01/27 App",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:devfolio",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2027-01-01T04:12:08Z",
-    "last_seen_at": "2027-01-01T04:12:08Z",
-    "next_retry_at": "2027-01-01T04:12:08Z"
   },
   {
     "url": "https://internshala.com/internships",
@@ -6528,5 +6424,130 @@
     "first_seen_at": "2027-01-01T04:12:13Z",
     "last_seen_at": "2027-01-01T04:12:13Z",
     "next_retry_at": "2027-01-01T04:12:13Z"
+  },
+  {
+    "url": "https://unstop.com/scholarships/central-sector-scheme-of-scholarship-for-college-and-university-students-2025-26-department-of-higher-educa-1601192",
+    "title": "Central Sector Scheme of Scholarship for College and University Students 2025-26 - 2025",
+    "snippets": [
+      "# Central Sector Scheme of Scholarship for College and University Students 2025-26 ## All that you need to know about Central Sector Scheme of Scholarship for College and University Students 2025-26 The Central Sector Scheme of Scholarship for College and University Students 2025–26 is a Government of India initiative designed to support meritorious students from economically disadvantaged families. Implemented by the Ministry of Education through the National Scholarship Portal (NSP), it provides financial assistance of up to ₹20,000 per year to help students continue their undergraduate or postgraduate education without financial stress. Programme Overview: [...] This scheme aims to reduce the financial burden on deserving students by offering annual scholarship support. It ensures that learners can focus on academic progress and long-term career development while pursuing regular college or university-level studies. Key Takeaways: * Offers ₹12,000 per year for undergraduate student."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2027-28 -site:api.unstop.com"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/scholarships/central-sector-scheme-of-scholarship-for-college-and-university-students-2025-26-department-of-higher-educa-1601192",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
+    "next_retry_at": "2027-01-01T11:05:05Z"
+  },
+  {
+    "url": "https://unstop.com/scholarships/dr-reddys-foundation-sashakt-scholarship-2023-dr-reddys-laboratories-limited-683428",
+    "title": "Dr. Reddy's Foundation Sashakt Scholarship 2023 - 2023 | 683428 // Unstop",
+    "snippets": [
+      "# Dr. Reddy's Foundation Sashakt Scholarship 2023 ## All that you need to know about Dr. Reddy's Foundation Sashakt Scholarship 2023 It provides a level playing ground to girl students, especially from rural India and low socio-economic backgrounds, to get access to quality education in some of India’s best science institutions by offering financial support and mentorship throughout their undergraduate studies. The scholarships are limited to students securing admissions in the 12 specified science colleges. The selected fellows will receive a scholarship worth INR 2.4 lakhs (INR 80,000 per annum) for 3 years of study."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2027-28 -site:api.unstop.com"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/scholarships/dr-reddys-foundation-sashakt-scholarship-2023-dr-reddys-laboratories-limited-683428",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
+    "next_retry_at": "2027-01-01T11:05:05Z"
+  },
+  {
+    "url": "https://unstop.com/scholarships/internshala-trainings-internshala-56355/amp",
+    "title": "Internshala Trainings",
+    "snippets": [
+      "# Internshala Trainings ## All that you need to know about Internshala Trainings Who is eligible for the scholarship? Any student (an Indian national) currently studying in a college (Undergraduate or Postgraduate) having a family income of lower than 2 lacs per year is eligible to apply. What is the purpose of this scholarship? To help young minds of India excel in the field of their interest by providing them industry relevant training programs. What are the selection criteria? Your application will be evaluated on the basis of following criteria:"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/scholarships India undergraduate college scholarships financial aid application deadline 2027-28 -site:api.unstop.com"
+    ],
+    "query_category": "scholarships",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/scholarships/internshala-trainings-internshala-56355/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
+    "next_retry_at": "2027-01-01T11:05:05Z"
+  },
+  {
+    "url": "https://unstop.com/internships/puch-ai-campus-hero-puchai-1483385/amp",
+    "title": "Campus Ambassador Internship - PuchAI",
+    "snippets": [
+      "# Puch AI Campus Hero ## Details Puch AI is building the country’s first full-scale AI assistant entirely on WhatsApp, making AI accessible and conversational for every Indian student. Now, we're inviting dynamic, tech-savvy students to join our Campus Heroes Program - and lead the AI revolution across 1,000+ Indian colleges! check out the official website above for more details, before filling the form. What is the Campus Heroes Program? [...] An exclusive student ambassador initiative to build awareness, drive adoption, and shape the future of how Indian students study - smarter, faster, and in their own language. Perks & Growth Milestones * Hero: Welcome Box, Official Certificate of Recognition * Champion: Creator Kit, Digital Title Badge * Top Performers: Apple iPhone, MacBook, PlayStation 5, AirPods, Internships with Puch AI (Stipend: ₹75,000/month)"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com campus ambassador student partner campus leader programmes India applications 2028 -site:api.unstop.com"
+    ],
+    "query_category": "leadership",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/internships/puch-ai-campus-hero-puchai-1483385/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
+    "next_retry_at": "2027-01-01T11:05:05Z"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock",
+    "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+    "snippets": [
+      "Today, Kimi K3.2 Flash from Moonshot AI is available on Amazon Bedrock, expanding our open weight model portfolio with the security and governance that customers rely on. Customers using Amazon Bedrock can now run high-volume, latency-sensitive use cases such as document processing, information extraction, and parallel agentic coding on Kimi K3.2 Flash, which delivers fast, cost-efficient results. According to Moonshot AI, Kimi K3.2 Flash is its first Flash model, an open-weight, natively multimodal model with a 1-million-token context window and support for image and video inputs. Moonshot AI reports strong performance across coding, reasoning, and agentic tasks. Kimi K3.2 Flash complements Kimi K3.1 Pro, which remains the stronger choice for complex planning and code review, and the two work well together, with K3.1 Pro orchestrating and K3.2 Flash running parallel subagents. On Amazon"
+    ],
+    "published_at": "Wed, 30 Dec 2026 20:33:00 GMT",
+    "providers": [
+      "RSS"
+    ],
+    "queries": [
+      "Feed: AWS What's New"
+    ],
+    "query_category": "other",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-01T11:05:05Z",
+    "last_seen_at": "2027-01-01T11:05:05Z",
+    "next_retry_at": "2027-01-01T11:05:05Z"
   }
 ]
