@@ -1,14 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T06:55:21Z",
+  "updated_at": "2027-01-02T10:23:52Z",
   "discovery": {
-    "ran_at": "2027-01-01T21:42:02Z",
+    "ran_at": "2027-01-02T10:23:52Z",
     "queries_requested": 6,
-    "query_rotation_slot": 41639,
+    "query_rotation_slot": 41640,
     "query_categories": [
       "events",
-      "learning",
-      "other",
       "research"
     ],
     "query_sources": [
@@ -16,13 +14,13 @@
       "unstop"
     ],
     "unstop_search_queries_requested": 2,
-    "unstop_result_urls": 6,
+    "unstop_result_urls": 10,
     "search_provider_calls_succeeded": 6,
     "feed_items_found": 24,
-    "unique_candidates_found": 50,
-    "new_queue_items": 12,
+    "unique_candidates_found": 49,
+    "new_queue_items": 17,
     "queue_processed": 4,
-    "queue_remaining": 270,
+    "queue_remaining": 286,
     "new_page_scrape_attempts": 4,
     "new_pages_scraped": 4,
     "ai_extraction_attempts": 4,
@@ -31,10 +29,10 @@
       "OpenRouter": 4
     },
     "new_review_leads": 2,
-    "update_review_leads": 2,
+    "update_review_leads": 1,
     "non_opportunities": 2,
     "skipped": 0,
-    "pending_total": 57,
+    "pending_total": 59,
     "errors": []
   },
   "source_monitor": {
@@ -553,8 +551,8 @@
     "note": "Expired or stale records are hidden from public results until a human re-verifies them."
   },
   "queue": {
-    "total": 273,
-    "queued": 272,
+    "total": 286,
+    "queued": 285,
     "retry_wait": 1,
     "manual_review": 0
   },

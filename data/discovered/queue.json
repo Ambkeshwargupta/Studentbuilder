@@ -1,30 +1,5 @@
 [
   {
-    "url": "https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68",
-    "title": "Skill Hackathon 2027: Dates, Prizes & Registration",
-    "snippets": [
-      "Skip to content Home › Software Engineering hackathons Skill Hackathon 2027 Organised by Symbiosis University of Applied Sciences (SUAS), Indore, Madhya Pradesh Live now Skill Hackathon 2027 — competition hosted on Unstop. Dates Nov 15, 2026 – Feb 23, 2027 Format In-person · Indore, Madhya Pradesh Prize ₹300,000 Entry Paid (see the official page for the fee) Registration closes Jan 15, 2027 Topic Software Engineering Listed from unstop.com Register on the official page Similar hackathons open"
-    ],
-    "published_at": null,
-    "providers": [
-      "Tavily"
-    ],
-    "queries": [
-      "Madhya Pradesh student hackathons university innovation challenges engineering competitions registrations 2027 official"
-    ],
-    "query_category": "events",
-    "_queue_key": "search:https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68",
-    "status": "queued",
-    "attempts": 0,
-    "seen_count": 13,
-    "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T21:24:33Z",
-    "next_retry_at": "2026-12-23T09:09:47Z",
-    "query_sources": [
-      "general"
-    ]
-  },
-  {
     "url": "https://unstop.com/hackathons/skill-hackathon-2027-symbiosis-skill-hackathon-20-ssh-2027-symbiosis-university-of-applied-sciences-suas-indo-1770707/amp",
     "title": "Skill Hackathon - 2026",
     "snippets": [
@@ -141,15 +116,16 @@
       "India undergraduate summer research internship 2027 IIT NIT IISc IISER IIIT official application first year second year",
       "India winter internship undergraduate engineering research institute 2027 official",
       "international undergraduate student research internship fellowship open to India 2027 official",
-      "India government research laboratory student internship undergraduate applications 2026 2027 official organisation"
+      "India government research laboratory student internship undergraduate applications 2026 2027 official organisation",
+      "India undergraduate summer research internship 2028 IIT NIT IISc IISER IIIT official application first year second year"
     ],
     "query_category": "research",
     "_queue_key": "search:https://apjraise.org/blog/research-internships-for-undergraduates-india",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 17,
+    "seen_count": 18,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-31T10:56:19Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -216,15 +192,16 @@
       "Tavily"
     ],
     "queries": [
-      "India undergraduate summer research internship 2027 IIT NIT IISc IISER IIIT official application first year second year"
+      "India undergraduate summer research internship 2027 IIT NIT IISc IISER IIIT official application first year second year",
+      "India undergraduate summer research internship 2028 IIT NIT IISc IISER IIIT official application first year second year"
     ],
     "query_category": "research",
     "_queue_key": "search:https://www.csestack.org/summer-internship-iit-nit-iiit-apply",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -241,15 +218,16 @@
       "Tavily"
     ],
     "queries": [
-      "India undergraduate summer research internship 2027 IIT NIT IISc IISER IIIT official application first year second year"
+      "India undergraduate summer research internship 2027 IIT NIT IISc IISER IIIT official application first year second year",
+      "India undergraduate summer research internship 2028 IIT NIT IISc IISER IIIT official application first year second year"
     ],
     "query_category": "research",
     "_queue_key": "search:https://www.instagram.com/popular/iit-summer-internship-application-process",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -266,15 +244,16 @@
       "Tavily"
     ],
     "queries": [
-      "site:nit.ac.in summer internship undergraduate BTech students 2027 official"
+      "site:nit.ac.in summer internship undergraduate BTech students 2027 official",
+      "site:nit.ac.in summer internship undergraduate BTech students 2028 official"
     ],
     "query_category": "research",
     "_queue_key": "search:https://www.nit.ac.in/blog/b-tech-vs-bca-which-is-better-in-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -291,15 +270,16 @@
       "Tavily"
     ],
     "queries": [
-      "site:nit.ac.in summer internship undergraduate BTech students 2027 official"
+      "site:nit.ac.in summer internship undergraduate BTech students 2027 official",
+      "site:nit.ac.in summer internship undergraduate BTech students 2028 official"
     ],
     "query_category": "research",
     "_queue_key": "search:https://www.nit.ac.in/blog/btech-lateral-entry-admission-2027",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 13,
+    "seen_count": 14,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2026-12-29T10:58:24Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -519,9 +499,9 @@
     "_queue_key": "search:https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -544,9 +524,9 @@
     "_queue_key": "search:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -569,9 +549,9 @@
     "_queue_key": "search:https://developers.googleblog.com/using-decision-models-with-a2ui",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -594,9 +574,9 @@
     "_queue_key": "search:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -619,9 +599,9 @@
     "_queue_key": "search:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -644,9 +624,9 @@
     "_queue_key": "search:https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -669,9 +649,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -694,9 +674,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -719,9 +699,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -744,9 +724,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -769,9 +749,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -794,9 +774,9 @@
     "_queue_key": "search:https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -957,9 +937,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -982,9 +962,9 @@
     "_queue_key": "search:https://blog.github.com/open-source/git/highlights-from-git-2-98",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -1007,9 +987,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 29,
+    "seen_count": 30,
     "first_seen_at": "2026-12-23T09:09:47Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-23T09:09:47Z",
     "query_sources": [
       "general"
@@ -2955,7 +2935,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January 2027 -site:api.unstop.com"
+      "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January 2027 -site:api.unstop.com",
+      "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January 2028 -site:api.unstop.com"
     ],
     "query_category": "events",
     "query_sources": [
@@ -2964,9 +2945,9 @@
     "_queue_key": "search:https://unstop.com/competitions/crp-idea-20-indias-most-premier-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1656405",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 5,
+    "seen_count": 6,
     "first_seen_at": "2026-12-25T10:33:28Z",
-    "last_seen_at": "2026-12-31T10:56:19Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-25T10:33:28Z"
   },
   {
@@ -3207,7 +3188,8 @@
       "Tavily"
     ],
     "queries": [
-      "India engineering undergraduate internship first year second year stipend official organisation apply 2027"
+      "India engineering undergraduate internship first year second year stipend official organisation apply 2027",
+      "India government research laboratory student internship undergraduate applications 2027 2028 official organisation"
     ],
     "query_category": "research",
     "query_sources": [
@@ -3216,9 +3198,9 @@
     "_queue_key": "search:https://drdo.gov.in/drdo/sites/default/files/vacancy/advtTBRL10112026.pdf",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2026-12-25T20:33:50Z",
-    "last_seen_at": "2026-12-29T21:50:30Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-25T20:33:50Z"
   },
   {
@@ -4512,7 +4494,8 @@
       "Tavily"
     ],
     "queries": [
-      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2027 -site:api.unstop.com"
+      "site:unstop.com/competitions IIT NIT university case competition innovation challenge students India registrations open 2027 -site:api.unstop.com",
+      "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January 2028 -site:api.unstop.com"
     ],
     "query_category": "events",
     "query_sources": [
@@ -4521,9 +4504,9 @@
     "_queue_key": "search:https://unstop.com/competitions/ideathon-flagship-innovation-challenge-chennai-institute-of-technology-1716460",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 1,
+    "seen_count": 2,
     "first_seen_at": "2026-12-26T19:25:32Z",
-    "last_seen_at": "2026-12-26T19:25:32Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-26T19:25:32Z"
   },
   {
@@ -5323,9 +5306,9 @@
     "_queue_key": "search:https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 9,
+    "seen_count": 10,
     "first_seen_at": "2026-12-29T00:12:16Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-29T00:12:16Z"
   },
   {
@@ -5423,9 +5406,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 7,
+    "seen_count": 8,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5448,9 +5431,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 7,
+    "seen_count": 8,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5473,9 +5456,9 @@
     "_queue_key": "search:https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 7,
+    "seen_count": 8,
     "first_seen_at": "2026-12-29T21:50:30Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-29T21:50:30Z"
   },
   {
@@ -5748,9 +5731,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 6,
+    "seen_count": 7,
     "first_seen_at": "2026-12-30T10:45:53Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-30T10:45:53Z"
   },
   {
@@ -5973,9 +5956,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 5,
+    "seen_count": 6,
     "first_seen_at": "2026-12-30T21:24:35Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-30T21:24:35Z"
   },
   {
@@ -5998,9 +5981,9 @@
     "_queue_key": "search:https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 5,
+    "seen_count": 6,
     "first_seen_at": "2026-12-30T21:24:35Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-30T21:24:35Z"
   },
   {
@@ -6348,9 +6331,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 3,
+    "seen_count": 4,
     "first_seen_at": "2026-12-31T21:24:33Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2026-12-31T21:24:33Z"
   },
   {
@@ -6473,9 +6456,9 @@
     "_queue_key": "search:https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock",
     "status": "queued",
     "attempts": 0,
-    "seen_count": 2,
+    "seen_count": 3,
     "first_seen_at": "2027-01-01T11:05:05Z",
-    "last_seen_at": "2027-01-01T21:42:02Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
     "next_retry_at": "2027-01-01T11:05:05Z"
   },
   {
@@ -6779,90 +6762,428 @@
     "next_retry_at": "2027-01-01T21:42:02Z"
   },
   {
-    "url": "https://www.mygov.in/home/do",
-    "title": "Task | MyGov",
+    "url": "https://iiserconnect.com/research-internships-for-first-year-students-is-it-too-early",
+    "title": "Research Internship for First-Year Students in India",
     "snippets": [
-      "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram MyGov Linkedin MyGov Whatsapp Search by Title All Categories Do/Tasks Discuss Poll/Survey Blog Talk Quiz Prime Campaigns Pledge Podcast Media Periodicals X Recent Searches Close Groups Do/Tasks Discuss Poll/Survey Blog Talk Quiz MG Prime Campaigns Pledge Podcast Media Periodicals ✦ Beyond Engagement Real Impact Andaman & Nicobar Islands Arunachal Pradesh Assam Chandigarh Chhattisgarh Dadra and Nagar Haveli and Daman and Diu Goa Gujarat Haryana Himachal Pradesh Jammu And Kashmir Jharkhand Karnataka Ladakh Madhya Pradesh Maharashtra Manipur Mizoram Nagaland Rajasthan Tamil Nadu Tripura Uttar Pradesh Uttarakhand Lakshadweep Odisha Puducherry Sikkim ✦ From State to Nation Together Blog Campus Innovate India Pledge Quiz Saathi Self4Society Transforming India PM Events ✦ Explore What Matters In One Place MyGov: An Overview Associate with MyGov Work at MyGov Circulars Pulse Newsletter Tenders Weekly Newsletter Meity Dashboard Sectors Skills Area of Interest Age Group National Events Archive Sites ✦ Knowledge for Every Citizen Contact Us FAQ Feedback Help Link To Us Public Grievance Site Map Terms & Conditions Usage of Aadhaar Web Information Manager ICC MyGov Social Points and Badges Website Policies ✦ Your Feedback Matters Together, Let's Engage In Good Governance Login/Register Group Autonomous Bodies Bhabha Atomic Research Centre Constitutional Bodies Honourable Judicial Bodies of "
+      "# What a research internship for first-year students can realistically look like A first-year student has usually finished one semester, or none at all, when summer applications open. You have no university grades yet, no lab technique, and no record a selector can judge beyond your Class X and XII marks. Programmes want students who have covered enough of the degree to be useful in a lab for a few weeks. That is why the rules below are so consistent — second year at the earliest for most routes, third or final year for many. [...] # What to do instead in your first year It decides whether your year-two application is strong or thin. Protect your marks: JNCASR wants 65% in Class X and XII and 60% in previous semesters; IISER Pune wants 60% overall or 80% in the stream of interest. Learn one useful skill properly — one programming language, or one lab technique practised until reliable. Read one paper a week, all the way through, with a notebook. Get into a lab at your own college, even"
     ],
-    "published_at": null,
+    "published_at": "Sat, 21 Nov 2026 19:43:16 GMT",
     "providers": [
-      "OfficialSourceMonitor"
+      "Tavily"
     ],
     "queries": [
-      "Changed page: MyGov Official Tasks and Competitions"
-    ],
-    "query_category": "events",
-    "force_recheck": true,
-    "source_id": "mygov-task",
-    "source_authority": "official",
-    "change_hash": "015ff76765777dcc83f3d2696a0cf97650de1b496b9a0da0b01f0bd1918d7521",
-    "previous_change_hash": "a1da8161155e0566522b6a6fd9b5acf1ad5b7a9a08e37ab60f4bc7a0e221b004",
-    "change_detected_at": "2027-01-01T22:56:41Z",
-    "change_summary": "Task | MyGov Skip to main content GOVERNMENT OF INDIA Skip to main content English language English हिन्दी Hindi অসমীয়া Assamese বাংলা Bengali ગુજરાતી Gujarati ಕನ್ನಡ Kannada മലയാളം Malayalam मराठी Marathi ଓଡ଼ିଆ Odia ਪੰਜਾਬੀ Punjabi தமிழ் Tamil తెలుగు Telugu Accessibility Accessibility Tools Color Adjustment High contrast icon High Contrast Dark contrast icon Dark Contrast Highlight Links Highlight Links Invert Invert Saturation Low Saturation High Saturation Desaturate Text Size Increase Text icon Increase Text Decrease Text icon Decrease Text Reset font size icon Reset Text Line Height Line Height Text Spacing Text Spacing Navigation Adjustment Big Cursor Big Cursor Hide Image Hide Image Screen Reader icon Screen Reader Follow us MyGov Twitter MyGov Facebook MyGov Youtube MyGov Instagram ",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:mygov-task",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2027-01-01T22:57:05Z",
-    "last_seen_at": "2027-01-01T22:57:05Z",
-    "next_retry_at": "2027-01-01T22:57:05Z"
-  },
-  {
-    "url": "https://devfolio.co/hackathons",
-    "title": "Hackathons | Devfolio",
-    "snippets": [
-      "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now HACK 6.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Apply now Incursion of Coders -Hackathon (8 Hour) Hackathon Theme No Restrictions Offline Open Starts 04/01/27 Apply now Startup Sengal 2027 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 06/01/27 Apply now SKYVEX'27 Hackathon Theme AI HealthTech + 250 participating Online Open Live Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 Apply now PeakHacks 2027 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 16/01/27 Apply now UEC BuildFest Hackathon 2027 Hackathon Theme No Restrictions Online Open Live Apply now Electrothon 9.0 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 05/03/27 Apply now DevNexus Vidisha Hackathon Theme No Restrictions Offline Open Starts 24/01/27 Apply now doubleSlash 5.0 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 27/02/27 Apply now Minefesto 2K27 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 20/02/27 Apply now Makeathon 9.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 30/01/27 Apply now CODERAVE 2.0 Hackathon Theme No Restrictions Online Open Starts 13/02/27 Apply now Convergence-1.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 05/02/27 Apply now HackTU 8.0 Hackathon Theme No Restrictions + 500 participating Offline Open Starts 06/02/27 Apply now HackJNU5.0 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 29/01/27 Apply now HACK2027 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 18/02/27 Apply now Astrathon Hackathon Theme No Restrictions + 100 participating Offline Open Starts 30/01/27 Apply now DAY ZERO 2027 Hackathon Theme No Restrictions Offline Open Starts 06/03/27 Apply now "
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: Devfolio Hackathons"
-    ],
-    "query_category": "events",
-    "force_recheck": true,
-    "source_id": "devfolio",
-    "source_authority": "discovery_platform",
-    "change_hash": "668155ac7d1724e9b1e5776bcbf93049656bd3112f2f27febcafe1133ba961ae",
-    "previous_change_hash": "f55abb5feed65c542bafbbcd2ab004c0c2394554ff1c888fa096b4af76921bf7",
-    "change_detected_at": "2027-01-01T22:56:41Z",
-    "change_summary": "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now HACK 6.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Apply now Incursion of Coders -Hackathon (8 Hour) Hackathon Theme No Restrictions Offline Open Starts 04/01/27 Apply now Startup Sengal 2027 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 06/01/27 Apply now SKYVEX'27 Hackathon Theme AI HealthTech + 250 participating Online Open Live Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 ",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:devfolio",
-    "status": "queued",
-    "attempts": 0,
-    "first_seen_at": "2027-01-01T22:57:30Z",
-    "last_seen_at": "2027-01-01T22:57:30Z",
-    "next_retry_at": "2027-01-01T22:57:30Z"
-  },
-  {
-    "url": "https://internshala.com/internships",
-    "title": "5187 Internships in India - Paid Summer Internships in January 2027",
-    "snippets": [
-      "5187 Internships in India - Paid Summer Internships in January 2027 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placement Assistance Courses Online Degrees Universal AI by MIT Open Learning Contact Us Register - As a Student Register - As an Employer Login Sign up offer Sign up now to unlock FREE AI Career Guide worth ₹599 Custom job alerts delivered to your inbox By signing up, you agree to our Terms and Conditions and Privacy Policy . Sign up with Google OR Sign up with Email Filters Profile Location Work from home Part-time Desired minimum monthly stipend (₹) ₹ 2000 ₹ 4000 ₹ 6000 ₹ 8000 ₹ 10000 View more filters Starting from (or after) d M' y Max. duration (months) 1 Months 2 Months 3 Months 4 Months 6 Months 12 Months 24 Months 36 Months Internships with job offer Fast response Early applicant Internships for women Clear All Apply Keyword Search Home Internships Filters As per my preferences Profile Location Work from home Part Time Stipend Salary Experience As per my preferences Profile Location Work from home Part Time Stipend Salary Experience All Filters Save this search as alert 5187 Total Internships Latest Summer Internships Save this search as alert Filters Profile Engineering Business/MBA Computer Science Humanities Media Creative Writing Graphic Design Finance Civil Engineering Chemical Engineering Location Mumbai Bangalore Delhi Hyderabad Pune Chennai Kolkata Ahmedabad Work from home Part-time Desired minimum monthly stipend (₹) 0 2K 4K 6K 8K 10K View more filters Starting from "
-    ],
-    "published_at": null,
-    "providers": [
-      "OfficialSourceMonitor"
-    ],
-    "queries": [
-      "Changed page: Internshala Internship Listings"
+      "India undergraduate summer research internship 2028 IIT NIT IISc IISER IIIT official application first year second year"
     ],
     "query_category": "research",
-    "force_recheck": true,
-    "source_id": "internshala",
-    "source_authority": "discovery_platform",
-    "change_hash": "1877332cf87d910596b31e640194fb219482db26500b5c0f9254564f5f157912",
-    "previous_change_hash": "dcdc00dde93980c79267426e7cc823797d31ceead4154a1ffb38faca4ad0b1b6",
-    "change_detected_at": "2027-01-01T22:56:41Z",
-    "change_summary": "5187 Internships in India - Paid Summer Internships in January 2027 TATA CRUCIBLE 2026: Participate now to win ₹2.5 Lakh cash prize and other rewards! For college students -> For Others -> Close Cancel Close Close Close Close Cancel Yes Loading, please wait... Student Employer / T&P Login with Google OR Email Password Forgot password? Login New to Internshala? Register ( Student / Company ) Your account is put on hold. Your account is put on hold. What happened? We have determined that this account is violation of Internshala's rules . Specifically for, If you wish to appeal this, or seek further clarification, please contact our team at complaints@internshala.com If this has happened by mistake, it will automatically be reverted within 24 hours. Home Internships Jobs Courses Offer Placeme",
-    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field.",
-    "_queue_key": "monitor:internshala",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://iiserconnect.com/research-internships-for-first-year-students-is-it-too-early",
     "status": "queued",
     "attempts": 0,
-    "first_seen_at": "2027-01-01T22:57:34Z",
-    "last_seen_at": "2027-01-01T22:57:34Z",
-    "next_retry_at": "2027-01-01T22:57:34Z"
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://groups.google.com/g/ranaresearchgroup/c/qfrchCzqZTc",
+    "title": "Summer Research Programs in India for students",
+    "snippets": [
+      "# Summer Research Programs in India for students ## PRASHANT SINGH RANA Link: IIT Hyderabad Summer Internship Deadline: 20 March Link: NITI Ayog Best for aspirants who are aiming for UPSC Online application link open from 1st to 10th of every month Link: IISER Pune Summer Internship Deadline: 29 February Link: IISER Bhopal Summer Internship Deadline: 31 March Link: IISER Kolkata Summer Internship Deadline: 8 March Link: IIIT Allahabad Summer Internship Registration fee: 7500 Deadline: May 12 Link:"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India undergraduate summer research internship 2028 IIT NIT IISc IISER IIIT official application first year second year"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://groups.google.com/g/ranaresearchgroup/c/qfrchCzqZTc",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://www.nit.ac.in/blog/top-career-opportunities-in-electronics-and-communication-engineering-in-2025",
+    "title": "Top Career Opportunities in Electronics and Communication Engineering in 2025 | Narula Institute of Technology",
+    "snippets": [
+      "# Narula Institute of Technology: Pioneering ECE Education in Kolkata The B.Tech program in ECE at Narula Institute of Technology is meticulously crafted to meet contemporary industrial demands. Students are exposed to real-world applications through robust laboratory training, project-based learning, and internship opportunities with reputed organizations. The department emphasizes research-led pedagogy, encouraging students to work on cutting-edge technologies such as IoT, VLSI, wireless communication, robotics, and AI-enabled systems."
+    ],
+    "published_at": "Thu, 17 Jul 2025 00:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:nit.ac.in summer internship undergraduate BTech students 2028 official"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.nit.ac.in/blog/top-career-opportunities-in-electronics-and-communication-engineering-in-2025",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://www.nit.ac.in/pdf/B.Tech_ECE_25.pdf",
+    "title": "https://www.nit.ac.in/pdf/B.Tech_ECE_25.pdf",
+    "snippets": [
+      "PRACTICAL 1 PRJ Project EC881 Grand Viva 0 0 0 8 4 2 PRJ Project EC882 Internship/Entrepreneurship 0 0 0 8 4 Total of Theory, Practical 20 8 Total Credit in 4th year -28 Curriculum for Undergraduate Degree (B.Tech.) in ECE (w.e.f. AY: 2025-26) R25 B.TECH. ECE 1st Year 1st Semester Sl. No. Broad Category Category Paper Code Subject Contact Hours/ Week Credit Points L T P Total A."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:nit.ac.in summer internship undergraduate BTech students 2028 official"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.nit.ac.in/pdf/B.Tech_ECE_25.pdf",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://www.nit.ac.in/pdf/ecs-ug-r-23.pdf",
+    "title": "Curriculum for B. Tech under Autonomy",
+    "snippets": [
+      "# Curriculum Structure |5 th Semester|||||||||| |---|---|---|---|---|---|---|---|---|---| | 2 | ENGG | Major | ECS592 | Internet of Things Lab | 0 | 0 | 3 | 3 | 1.5 | | 3 | ENGG | Skill Enhancement Course | ECS593 | Design & Simulation Lab | 0 | 0 | 3 | 3 | 1.5 | | 4 | | Internship | ECS581 | Industrial Training (Minimum 2 weeks) | 0 | 0 | 0 | 0 | 1 | | 5 | PRJ | Project | ECS582 | Minor Project- I | 0 | 0 | 2 | 2 | 1 | | TOTAL CREDIT | 25 | 19 .5 | [...] |7 th Semester|||||||||| |---|---|---|---|---|---|---|---|---|---| | 8 | HUM | Ability Enhancement Course | HU(ECS)791 | Business Communication | 0 | 0 | 0 | 2 | 1 | | 4 | | Internship | ECS781 | Internship (Minimum one month) | 0 | 0 | 0 | 0 | 2 | | 5 | PRJ | Project | ECS782 | Major Project-I | 0 | 0 | 8 | 8 | 4 | | TOTAL CREDIT | 29 | 23 |"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:nit.ac.in summer internship undergraduate BTech students 2028 official"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.nit.ac.in/pdf/ecs-ug-r-23.pdf",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://drdo.gov.in/drdo/sites/default/files/vacancy/advtTBRL10112026Modified.pdf",
+    "title": "TBRL, Chandigarh invites application for Paid Internship for Engg/Science UG/PG Students",
+    "snippets": [
+      "# Advertisement for the Paid Internship (Engineering / Science Students) As part of internship scheme introduced by Government of India, TBRL invites applications from students (Indian citizens) with excellent academics record for the Paid Internship for a period of Six months (January 2027 – June 2027). Applications are invited from eligible students pursuing Under-Graduation (UG) in Engineering / Post-Graduation (PG) in Science in the academic year 2027-2028 in the prescribed format, latest by 25 November 2026, for the following disciplines: [...] ## A. Terms & Conditions: 1. Minimum Educational Qualifications & Eligibility: Pursuing Graduation in Engineering / Post Graduation in Science, full time course in the respective discipline from a recognized Indian College / Institute / University. Engineering students who are studying in third / final year B.E. / B.Tech. / B.Sc. (Four years degree course) and Science students, who are studying in the second year in M.Sc. in the academic ye"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India government research laboratory student internship undergraduate applications 2027 2028 official organisation"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://drdo.gov.in/drdo/sites/default/files/vacancy/advtTBRL10112026Modified.pdf",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=GUiX8whM5oA",
+    "title": "DRDO INMAS Paid Internship 2027 🔬 | ₹5,000 Stipend | Eligibility, 8 Vacancies & Last Date",
+    "snippets": [
+      "# DRDO INMAS Paid Internship 2027 🔬 / ₹5,000 Stipend / Eligibility, 8 Vacancies & Last Date Looking for a paid research internship at a prestigious DRDO laboratory? The Institute of Nuclear Medicine and Allied Sciences (INMAS), DRDO, Delhi, has announced its six-month internship programme for eligible final-year undergraduate and postgraduate students. 📌 Internship Highlights: Total Vacancies: 8 (3 UG + 5 PG) Duration: 6 Months Stipend: ₹5,000 per month Location: INMAS, Delhi Tentative Start Date: 1 February 2027 Application Fee: No Fee Last Date: 30 December 2026 [...] 🎓 Eligible Courses: B.E., B.Tech, M.Sc. and M.Tech students in specified disciplines. 🔬 Research Areas: Biotechnology, Life Sciences, Microbiology, Chemistry, Computer Science, Machine Learning, Biomedical Sciences, Materials Science and other specified disciplines. 📩 Application Email: research-academic@gov.in 🔗 Official Notification / Application: 🌐 DRDO Official Website:"
+    ],
+    "published_at": "Wed, 09 Dec 2026 00:00:00 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India government research laboratory student internship undergraduate applications 2027 2028 official organisation"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.youtube.com/watch?v=GUiX8whM5oA",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://www.instagram.com/p/DgcW7jmCMnO",
+    "title": "Acumen GATE Academy on Instagram: \"🔬 **DRDO PAID INTERNSHIP 2027–28 | 08 POSITIONS** An exciting research internship opportunity with t…\"",
+    "snippets": [
+      "# Acumen GATE Academy on Instagram: \"🔬 DRDO PAID INTERNSHIP 2027–28 | 08 POSITIONS An exciting research internship opportunity with t…\" 🔬 DRDO PAID INTERNSHIP 2027–28 | 08 POSITIONS An exciting research internship opportunity with the Government of India! The Institute of Nuclear Medicine and Allied Sciences (INMAS), DRDO, has invited applications for its six-month paid internship programme for undergraduate and postgraduate students. 📌 Vacancy Details [...] 📅 Last Date to Apply: 30 December 2026 🚀 Tentative Internship Start: 1 February 2027 📧 Contact: research-academic@gov.in ⚠️ Read the official notification carefully for application instructions and required documents. Save and share with eligible students! #DRDO #INMAS #PaidInternship #ResearchInternship #GovernmentOpportunity #EngineeringStudents #MSc #MTech #BTech #Internship2027 #AcumenGateAcademy"
+    ],
+    "published_at": "Wed, 02 Dec 2026 10:38:25 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India government research laboratory student internship undergraduate applications 2027 2028 official organisation"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://www.instagram.com/p/DgcW7jmCMnO",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://education21.in/niti-aayog-internship",
+    "title": "NITI Aayog Internship 2027: Eligibility, How to Apply",
+    "snippets": [
+      "Updated on 1 January 2027 The NITI Aayog internship is open to undergraduate, postgraduate and research students, and applications are accepted online from the 1st to the 10th of every month. The January 2027 window runs until 11:59 pm on 10 January. The internship lasts six weeks to six months and is unpaid. [...] # Key facts | Scheme | NITI Internship Scheme | |---|---| | Offered by | NITI Aayog, Government of India | | Who can apply | Undergraduate, postgraduate and research students of recognised institutions in India or abroad | | Application window | 1st (12:00 am) to 10th (11:59 pm) of every month | | Joining months on the form today | March to August 2027 |"
+    ],
+    "published_at": "Fri, 01 Jan 2027 06:34:42 GMT",
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "India government research laboratory student internship undergraduate applications 2027 2028 official organisation"
+    ],
+    "query_category": "research",
+    "query_sources": [
+      "general"
+    ],
+    "_queue_key": "search:https://education21.in/niti-aayog-internship",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/et-gen-ai-hackathon-economic-times-1608780",
+    "title": "ET Gen AI Hackathon - 2025 | 1608780",
+    "snippets": [
+      "# Phase 4: Grand Finale The ET Gen AI Hackathon, in partnership with Unstop, is a nation-scale innovation challenge designed to discover and celebrate India’s brightest emerging AI talent. This flagship competition brings students together to solve real-world GenAI problem statements across business innovation, social impact, and open innovation domains. [...] Across a multi-phase journey - beginning with an online GenAI assessment, moving into an intensive prototype build marathon, and culminating in a high-energy offline grand finale - participants ideate, innovate, and present transformative AI solutions. With expert mentorship, structured evaluation, and massive national visibility, the hackathon aims to accelerate India’s GenAI ecosystem. This is the platform where students turn ideas into impactful solutions and ... Read More [...] # Certificates & Recognition How can I participate in this competition? You can participate in this competition by clicking on the 'Register' button i"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January 2028 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/et-gen-ai-hackathon-economic-times-1608780",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/vanguard-2026-the-flagship-strategy-case-competition-indian-institute-of-management-iim-kozhikode-1605548/amp",
+    "title": "Vanguard 2026: The Fabbrix Strategy Challenge - 2025",
+    "snippets": [
+      "Registration Closed # Vanguard 2026: The Flagship Strategy Case Competition ## Indian Institute of Management (IIM), Kozhikode #Case Study #Business Plan Registered 1,444 Registration Deadline 18 Dec'25, 07:00 PM IST Team Size 2 - 4 Members Eligibility Undergraduate Postgraduate Engineering Students Management Arts, Commerce, Sciences & Others Law Medical ## Refer & Win MacBook, iPhone, Apple Watch, Cash and more! Refer now Know more [...] ## All that you need to know about Vanguard 2026: The Flagship Strategy Case Competition * Vanguard 2026 is the flagship strategy case competition hosted by PGP-BL at IIM Kozhikode. * It is a national, multi-round competition designed to test problem-solving, strategy formulation, business acumen, and storytelling. * Open to all students across India from UG and PG."
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January 2028 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/vanguard-2026-the-flagship-strategy-case-competition-indian-institute-of-management-iim-kozhikode-1605548/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://unstop.com/competitions/crp-idea-20-indias-most-premier-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1656405/amp",
+    "title": "iDEA 2.0: India's Most Premier Hackathon! - 2026",
+    "snippets": [
+      "# iDEA 2.0: India's Most Premier Hackathon! ## Refer & Win ## K. J. Somaiya College of Engineering (KJSCE), Vidyavihar MacBook, iPhone, Apple Watch, Cash and more! ## iDEA 2.0: India's Most Premier Hackathon!: Stages and Timelines ### Registration Opens Team registration begins. Form your squad of 4 and secure your spot in the hackathon. ### Extended Registration round Extended Registration round [...] ## All that you need to know about iDEA 2.0: India's Most Premier Hackathon! ### Theme Ai-CSPARC - AI Powered Innovation for Customer: Security, Privacy, Assurance, Reliance, Convenience Digital Trust | Ease of doing Business. ### Eligibility ### Process & Phases Phase 1 - Registration & Idea Submission Register your team and submit your innovative idea addressing one of the 10 problem statements. Deadline: March 22, 2026. Extended March 29, 2026 [...] Format ### Rules Beyond cash prizes, participants benefit from expert mentorship, internship opportunities with Union Bank and partners,"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/competitions India student flagship corporate challenges hackathons open registration deadline January 2028 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/competitions/crp-idea-20-indias-most-premier-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1656405/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://unstop.com/hackathons/pre-ai-summit-hackathon-advitiya26-indian-institute-of-technology-iit-ropar-1629704/amp",
+    "title": "Pre-AI Summit Hackathon, School of AI & Data Engineering, IIT Ropar - 2026",
+    "snippets": [
+      "# Pre-AI Summit \"Hackathon on AI for Social Good\" ## All that you need to know about Pre-AI Summit \"Hackathon on AI for Social Good\" - Detailed problem statements, datasets, evaluation protocol, and input/output formats will be revealed on-site at IIT Ropar - This information will be shared 1 hour before the hackathon begins to ensure fairness Eligibility: - Open to undergraduate, postgraduate, and PhD students from India graduating in 2027, 2028 and 2029. Team Size: - 4 members per team Registration & Confirmation:"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/hackathons university student hackathons India open registration prize pool 2028 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/hackathons/pre-ai-summit-hackathon-advitiya26-indian-institute-of-technology-iit-ropar-1629704/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://unstop.com/hackathons/hardware-hack-presidency-university-pu-bangalore-1652406",
+    "title": "Hardware Hack - 2026",
+    "snippets": [
+      "# Hardware Hack ## Presidency University (PU), Bangalore Registration Deadline 03 Apr 26, 06:30 PM CUT IT Operations Others Image 6: Hardware Hack / hackathons Prizes worth ₹ 60,000 Image 7: Prize Icon ## Eligibility Undergraduate Postgraduate Engineering Students Arts, Commerce, Sciences & Others ## All that you need to know about Hardware Hack Event Planner: Eligibility: * Open to students from recognized institutions across India * Team Size: 3–4 members * Cross-disciplinary teams encouraged Registration Fee:"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/hackathons university student hackathons India open registration prize pool 2028 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/hackathons/hardware-hack-presidency-university-pu-bangalore-1652406",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://unstop.com/hackathons/mini-smart-india-hackathon-2026-presidency-university-pu-bangalore-1650656/amp",
+    "title": "Mini Smart India Hackathon 2026 - 2026",
+    "snippets": [
+      "# Mini Smart India Hackathon 2026 ## Key Highlights - 24-hour non-stop offline hackathon - 3 Tracks: Software Edition, Hardware Edition & Student Innovation - Open Innovation Theme — Any Domain - Total Prize Pool: ₹45,000 - Certificates for all participants, finalists & winners - Mentorship during hackathon - Open to all college & university students [...] ## Event Details - Design and prototype hardware-based solutions — IoT, robotics, embedded systems, circuits, and more. - Student Innovation - An open category for creative, out-of-the-box ideas. Think beyond tech — social innovation, business models, design solutions, or anything that solves a real problem. Open to all streams. Awards & Prizes — Total Pool: ₹45,000 [...] ## Contact the organisers Send queries to organizers ## Download attachments ## Rewards and Prizes? Win from a ₹45,000 prize pool across 3 tracks — Software, Hardware & Student Innovation. ### Winner (Rank 1) Prize Type: Cash Amount: ₹15,000 Perks: Winner Certificat"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/hackathons university student hackathons India open registration prize pool 2028 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/hackathons/mini-smart-india-hackathon-2026-presidency-university-pu-bangalore-1650656/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://unstop.com/hackathons/protex-build-innovate-transform-igdtuw-delhi-1661411/amp",
+    "title": "Protex : Hackathon - 2026",
+    "snippets": [
+      "# Protex: Hack-2-Win ## All that you need to know about Protex: Hack-2-Win - Student Status: Open to students from the 2026, 2027, 2028, and 2029 graduating batches only - Team Size: Teams must consist of 1 to 4 members - Graduation Year Rule: All team members must be from the same graduation year - Inter-College Teams: Allowed: provided all members are from the same graduation year - Inter-Specialization Teams: Allowed: members can be from different branches or specializations"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/hackathons university student hackathons India open registration prize pool 2028 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/hackathons/protex-build-innovate-transform-igdtuw-delhi-1661411/amp",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
+  },
+  {
+    "url": "https://unstop.com/hackathons/smart-ami-hackathon-axis-my-india-1421192",
+    "title": "https://unstop.com/hackathons/smart-ami-hackathon-axis-my-india-1421192",
+    "snippets": [
+      "* Open only to final-year students of Bachelor's and Master's programs. * Inter-college teams are NOT allowed (all team members must be from the same institution). * Inter-specialization teams are allowed (members can be from different departments within the same institution). * Each team must consist of a Maximum of 3 members. Hackathon Format: [...] * Registration Deadline 21 Mar 25, 07:27 AM CUT * Registrations closing date 31 Mar 25, 07:38 AM CUT Rewards and Prizes Win from a total prize pool of ₹1,50,000 along with internship & job opportunities! ### Winner 75,000 Certificate Image 9: Trophy Icon ### First Runner Up 50,000 Certificate Image 10: Trophy Icon ### Second Runner Up 25,000 Certificate Image 11: Trophy Icon ### Participation Certificate Certificate Image 12: Trophy Icon In Pictures"
+    ],
+    "published_at": null,
+    "providers": [
+      "Tavily"
+    ],
+    "queries": [
+      "site:unstop.com/hackathons university student hackathons India open registration prize pool 2028 -site:api.unstop.com"
+    ],
+    "query_category": "events",
+    "query_sources": [
+      "unstop"
+    ],
+    "_queue_key": "search:https://unstop.com/hackathons/smart-ami-hackathon-axis-my-india-1421192",
+    "status": "queued",
+    "attempts": 0,
+    "seen_count": 1,
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "next_retry_at": "2027-01-02T10:23:52Z"
   }
 ]

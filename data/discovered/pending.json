@@ -1,5 +1,196 @@
 [
   {
+    "id": "3e8f34a546693fa7",
+    "title": "Innerve 11.0",
+    "organization": "Devfolio",
+    "description": "Hackathon Theme No Restrictions Offline Open Starts 29/01/27",
+    "category": "events",
+    "programme_type": "hackathon",
+    "eligibility": null,
+    "academic_year": null,
+    "location": "Offline",
+    "mode": "offline",
+    "stipend_or_benefit": null,
+    "application_deadline": null,
+    "opening_date": "29/01/27",
+    "closing_date": null,
+    "application_url": "https://innerve-11.devfolio.co/",
+    "source_url": "https://devfolio.co/hackathons",
+    "source_domain": "devfolio.co",
+    "source_authority": "discovery_platform",
+    "source_page_title": "Hackathons | Devfolio",
+    "published_at_from_search": null,
+    "lead_completeness_score": 63,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Third-party discovery platform: locate and confirm the original organiser announcement.",
+      "Eligibility is not explicit in the extracted page evidence."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "Open",
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "Innerve 11.0",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "description",
+        "quote": "Hackathon Theme No Restrictions Offline Open Starts 29/01/27",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "location",
+        "quote": "Offline",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "mode",
+        "quote": "Offline",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "opening_date",
+        "quote": "Starts 29/01/27",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "application_url",
+        "quote": "https://innerve-11.devfolio.co/",
+        "source_url": "https://devfolio.co/hackathons"
+      },
+      {
+        "field": "status_claim",
+        "quote": "Open",
+        "source_url": "https://devfolio.co/hackathons"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "A previously monitored page changed. Compare the current cycle with the previous record before publishing."
+    ],
+    "discovery_methods": [
+      "OfficialSourceMonitor"
+    ],
+    "discovery_sources": [],
+    "search_queries": [
+      "Changed page: Devfolio Hackathons"
+    ],
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "last_checked_at": "2027-01-02T10:23:52Z",
+    "seen_count": 1,
+    "is_update_review": true,
+    "is_initial_source_scan": false,
+    "source_id": "devfolio",
+    "change_detected_at": "2027-01-01T22:56:41Z",
+    "change_summary": "Hackathons | Devfolio Skip to content Type to begin search, or use the global shortcut + k Type to begin search, or use the global shortcut + k Your hackathons Open All open hackathons Innerve 11.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 29/01/27 Apply now HACK 6.0 Hackathon Theme No Restrictions + 1000 participating Offline Open Starts 22/01/27 Apply now Incursion of Coders -Hackathon (8 Hour) Hackathon Theme No Restrictions Offline Open Starts 04/01/27 Apply now Startup Sengal 2027 Hackathon Theme No Restrictions + 100 participating Offline Open Starts 06/01/27 Apply now SKYVEX'27 Hackathon Theme AI HealthTech + 250 participating Online Open Live Apply now Winter of Code 6.0 Hackathon Theme No Restrictions + 1000 participating Online Open Starts 10/01/27 ",
+    "previous_change_hash": "f55abb5feed65c542bafbbcd2ab004c0c2394554ff1c888fa096b4af76921bf7",
+    "current_change_hash": "668155ac7d1724e9b1e5776bcbf93049656bd3112f2f27febcafe1133ba961ae",
+    "authority_note": "A change signal, not proof of an open opportunity. Verify original organiser page and every field."
+  },
+  {
+    "id": "2f258936c37e308d",
+    "title": "SKILL HACKATHON 2027",
+    "organization": "SYMBIOSIS UNIVERSITY OF APPLIED SCIENCES (SUAS), INDORE, MADHYA PRADESH",
+    "description": "Software Engineering hackathon organized by Symbiosis University of Applied Sciences (SUAS), Indore, Madhya Pradesh. Team size 1–4 members. In-person event at Super Corridor, Near Airport, Bada Bangarda, Indore, Madhya Pradesh 453112.",
+    "category": "events",
+    "programme_type": "hackathon",
+    "eligibility": null,
+    "academic_year": null,
+    "location": "In-Person • Super Corridor, Near Airport, Bada Bangarda, Indore, Madhya Pradesh 453112, Indore, Madhya Pradesh, India",
+    "mode": "in-person",
+    "stipend_or_benefit": null,
+    "application_deadline": "Jan 15, 2027",
+    "opening_date": "Nov 16, 2026",
+    "closing_date": "Feb 23, 2027",
+    "application_url": null,
+    "source_url": "https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68",
+    "source_domain": "www.devsafar.app",
+    "source_authority": "unclassified",
+    "source_page_title": "Skill Hackathon 2027: Dates, Prizes & Registration",
+    "published_at_from_search": null,
+    "lead_completeness_score": 58,
+    "lead_completeness_tier": "partially_complete",
+    "lead_completeness_factors": [
+      "Publisher authority is not classified in the curated source registry.",
+      "Eligibility is not explicit in the extracted page evidence.",
+      "A direct application URL was not found verbatim in the source page."
+    ],
+    "status": "needs_review",
+    "application_status": "unknown",
+    "llm_provider": "OpenRouter",
+    "llm_model": "openrouter/free",
+    "status_claim_from_page": "Registrations Open",
+    "evidence": [
+      {
+        "field": "title",
+        "quote": "SKILL HACKATHON 2027",
+        "source_url": "https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68"
+      },
+      {
+        "field": "organizaion",
+        "quote": "BY: SYMBIOSIS UNIVERSITY OF APPLIED SCIENCES (SUAS), INDORE, MADHYA PRADESH",
+        "source_url": "https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68"
+      },
+      {
+        "field": "description",
+        "quote": "SOFTWARE",
+        "source_url": "https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68"
+      },
+      {
+        "field": "location",
+        "quote": "In-Person • Super Corridor, Near Airport, Bada Bangarda, Indore, Madhya Pradesh 453112, Indore, Madhya Pradesh, India",
+        "source_url": "https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68"
+      },
+      {
+        "field": "mode",
+        "quote": "In-Person",
+        "source_url": "https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68"
+      },
+      {
+        "field": "application_deadline",
+        "quote": "Registration Dates Nov 16, 2026 - Jan 15, 2027",
+        "source_url": "https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68"
+      },
+      {
+        "field": "opening_date",
+        "quote": "Event Dates Nov 16, 2026 - Feb 23, 2027",
+        "source_url": "https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68"
+      },
+      {
+        "field": "closing_date",
+        "quote": "Event Dates Nov 16, 2026 - Feb 23, 2027",
+        "source_url": "https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68"
+      },
+      {
+        "field": "status_claim",
+        "quote": "Registrations Open",
+        "source_url": "https://www.devsafar.app/hackathon/7bb5ebdf-ebea-4e26-b208-613322103e68"
+      }
+    ],
+    "evidence_status": "quote_checked",
+    "review_warnings": [
+      "The extracted title or date fields include an earlier cycle year (2026); confirm this is a current call, not an archived cycle."
+    ],
+    "discovery_methods": [
+      "Tavily"
+    ],
+    "discovery_sources": [
+      "general"
+    ],
+    "search_queries": [
+      "Madhya Pradesh student hackathons university innovation challenges engineering competitions registrations 2027 official"
+    ],
+    "first_seen_at": "2027-01-02T10:23:52Z",
+    "last_seen_at": "2027-01-02T10:23:52Z",
+    "last_checked_at": "2027-01-02T10:23:52Z",
+    "seen_count": 1
+  },
+  {
     "id": "67b9c7e97b66548d",
     "title": "National Internship Portal by AICTE, Ministry of Education, Government of India",
     "organization": "AICTE, Ministry of Education, Government of India",
