@@ -10,7 +10,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": "2026-12-27T21:37:03Z"
@@ -26,13 +26,13 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": "2027-01-01T13:59:57Z"
   },
   "nats": {
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "manual_check_only",
     "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
   },
@@ -47,7 +47,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html;charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": "2026-12-28T14:54:23Z"
@@ -63,7 +63,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html;charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": "2026-12-29T01:18:35Z"
@@ -79,7 +79,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": "2026-12-31T13:32:29Z"
@@ -95,13 +95,13 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": "2026-12-29T01:18:35Z"
   },
   "moefcc-internship": {
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "manual_check_only",
     "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
   },
@@ -116,7 +116,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html;charset=iso-8859-1",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -132,23 +132,23 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
   },
   "cfp": {
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "manual_check_only",
     "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
   },
   "inspire": {
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "manual_check_only",
     "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
   },
   "iitgn-srip": {
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "manual_check_only",
     "last_error": "iitgn-srip: RuntimeError: No readable text"
   },
@@ -163,7 +163,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html;charset=iso-8859-1",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "manual_check_only",
     "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually.",
     "last_changed_at": null
@@ -179,13 +179,13 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
   },
   "iirs-internship": {
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "manual_check_only",
     "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
   },
@@ -200,7 +200,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html;charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -216,7 +216,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html;charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -232,7 +232,7 @@
     "etag": "",
     "last_modified": "Thu, 17 Sep 2026 09:39:45 GMT",
     "content_type": "text/html",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -244,14 +244,14 @@
     "category": "research",
     "authority": "official",
     "url": "https://www.isro.gov.in/Careers.html",
-    "content_hash": "da8d45e5a99447a7e49ebc0fdb3d8d3f65102298b43d2a1f00cd00d90ae177e1",
+    "content_hash": "1745f55dd4337858d37da04dd0794e51928ac4e8ca4bb54a848c027f93261ad5",
     "etag": "",
-    "last_modified": "Tue, 29 Dec 2026 11:45:18 GMT",
+    "last_modified": "Fri, 01 Jan 2027 08:29:59 GMT",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
-    "last_changed_at": "2026-12-29T14:03:03Z"
+    "last_changed_at": "2027-01-02T12:41:57Z"
   },
   "anrf": {
     "source_id": "anrf",
@@ -264,13 +264,13 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html;charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
   },
   "drdo": {
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "manual_check_only",
     "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
   },
@@ -281,14 +281,14 @@
     "category": "research",
     "authority": "official",
     "url": "https://www.csir.res.in/",
-    "content_hash": "0d0d3f4e7eea206c364c9c15c27eac81fdc1028e380524721aef1ecba9dc5f2c",
-    "etag": "\"1798775255\"",
-    "last_modified": "Fri, 01 Jan 2027 03:47:35 GMT",
+    "content_hash": "b496e3c7769800652bef9b2a991e31b0252b085e4d12b9232735a40ef8e8bd65",
+    "etag": "\"1798889007\"",
+    "last_modified": "Sat, 02 Jan 2027 11:23:27 GMT",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
-    "last_changed_at": "2027-01-01T04:11:01Z"
+    "last_changed_at": "2027-01-02T12:41:57Z"
   },
   "csir-hrdg": {
     "source_id": "csir-hrdg",
@@ -301,7 +301,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -317,7 +317,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -333,7 +333,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -349,7 +349,7 @@
     "etag": "\"0bf4574688dd1:0\"",
     "last_modified": "Thu, 10 Dec 2026 01:32:38 GMT",
     "content_type": "text/html",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -365,7 +365,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -381,7 +381,7 @@
     "etag": "",
     "last_modified": "Tue, 20 Oct 2026 03:12:00 GMT",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -397,7 +397,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -409,14 +409,14 @@
     "category": "events",
     "authority": "discovery_platform",
     "url": "https://devfolio.co/hackathons",
-    "content_hash": "668155ac7d1724e9b1e5776bcbf93049656bd3112f2f27febcafe1133ba961ae",
+    "content_hash": "c8d321c7992c4fb9f3617fe16a68732ce9e648cc57f842c5f11675038335f72b",
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
-    "last_changed_at": "2027-01-01T22:56:41Z"
+    "last_changed_at": "2027-01-02T12:41:57Z"
   },
   "unstop": {
     "source_id": "unstop",
@@ -429,7 +429,7 @@
     "etag": "\"6b350275-8831\"",
     "last_modified": "Wed, 30 Dec 2026 13:09:09 GMT",
     "content_type": "text/html",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -445,7 +445,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -461,7 +461,7 @@
     "etag": "\"6b2a9742-29e6d\"",
     "last_modified": "Tue, 22 Dec 2026 15:29:06 GMT",
     "content_type": "text/html",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -473,14 +473,14 @@
     "category": "research",
     "authority": "discovery_platform",
     "url": "https://internshala.com/internships",
-    "content_hash": "1877332cf87d910596b31e640194fb219482db26500b5c0f9254564f5f157912",
+    "content_hash": "25e480606a3190328e4992a46f857524c8e783f4d99317200a0054425211f894",
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
-    "last_changed_at": "2027-01-01T22:56:41Z"
+    "last_changed_at": "2027-01-02T12:41:57Z"
   },
   "mlh-events": {
     "source_id": "mlh-events",
@@ -493,7 +493,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -505,14 +505,14 @@
     "category": "events",
     "authority": "official",
     "url": "https://www.mygov.in/home/do",
-    "content_hash": "015ff76765777dcc83f3d2696a0cf97650de1b496b9a0da0b01f0bd1918d7521",
-    "etag": "W/\"1798844089\"",
-    "last_modified": "Fri, 01 Jan 2027 22:54:49 GMT",
+    "content_hash": "5cfcf0eb72096fa999a281253635f6c6d6602f5bfdac1ee08fa517b6ea1d4b45",
+    "etag": "W/\"1798893524\"",
+    "last_modified": "Sat, 02 Jan 2027 12:38:44 GMT",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
-    "last_changed_at": "2027-01-01T22:56:41Z"
+    "last_changed_at": "2027-01-02T12:41:57Z"
   },
   "nccs-updates": {
     "source_id": "nccs-updates",
@@ -521,14 +521,14 @@
     "category": "research",
     "authority": "official",
     "url": "https://www.nccs.gov.in/",
-    "content_hash": "d2d7ec66bd5e42e6bd35fa8150ed93da4313e0a2f79a2a49b1a9a930e2ab1bd3",
+    "content_hash": "b16afc0ac3b71df45cbb502c36df6fe7be5378ab49a6de20e751b8da8f046197",
     "etag": "",
     "last_modified": "",
     "content_type": "text/html;charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
-    "last_changed_at": "2026-12-24T12:52:10Z"
+    "last_changed_at": "2027-01-02T12:41:57Z"
   },
   "iitgn-srip-info": {
     "source_id": "iitgn-srip-info",
@@ -541,7 +541,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -557,7 +557,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -573,7 +573,7 @@
     "etag": "",
     "last_modified": "Fri, 01 Jan 2027 20:29:24 GMT",
     "content_type": "text/html",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -589,13 +589,13 @@
     "etag": "\"db4-651490f0963c0\"",
     "last_modified": "Fri, 08 May 2026 07:08:07 GMT",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
   },
   "iitr-spark": {
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "manual_check_only",
     "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
   },
@@ -610,7 +610,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -624,9 +624,9 @@
     "url": "https://www.iitk.ac.in/oir/iitk-rise",
     "content_hash": "74c62b3bf7b5a0272c2853e294cbff57ce95197a7c7d1b3ba68b54452b4566e1",
     "etag": "",
-    "last_modified": "Fri, 01 Jan 2027 22:06:26 GMT",
+    "last_modified": "Sat, 02 Jan 2027 11:52:01 GMT",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -642,7 +642,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -655,16 +655,16 @@
     "authority": "official",
     "url": "https://cni.iisc.ac.in/opportunities/research-intern",
     "content_hash": "2c9896db916cd4f9322fb13e512f2a26bbdeea9535e4f40654d4cec4c69b7b91",
-    "etag": "\"6b2ccd77-38ca\"",
-    "last_modified": "Thu, 24 Dec 2026 07:44:55 GMT",
+    "etag": "\"6b387ca9-38c8\"",
+    "last_modified": "Sat, 02 Jan 2027 04:27:21 GMT",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T22:56:41Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
   },
   "mospi-nios": {
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "manual_check_only",
     "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
   },
@@ -679,7 +679,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -695,18 +695,18 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
   },
   "mp-merayuva": {
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "manual_check_only",
     "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
   },
   "mpcost-main": {
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "manual_check_only",
     "last_error": "robots.txt disallows crawling or its policy could not be confirmed; use the official page manually."
   },
@@ -721,7 +721,7 @@
     "etag": "\"dac445ffe56dd1:0\"",
     "last_modified": "Thu, 08 Oct 2026 08:24:01 GMT",
     "content_type": "text/html",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -737,7 +737,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
@@ -753,7 +753,7 @@
     "etag": "",
     "last_modified": "",
     "content_type": "text/html; charset=utf-8",
-    "last_checked_at": "2027-01-01T04:11:01Z",
+    "last_checked_at": "2027-01-02T12:41:57Z",
     "status": "healthy",
     "last_error": null,
     "last_changed_at": null
